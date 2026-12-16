@@ -38,7 +38,29 @@ MANIFEST = {
     "Organic Chemistry - Lecture 6 - Practice Questions": ("Organic Chemistry", "Lecture 6 - Practice Questions", "quiz", "1fwZF72ugcPBUgABdO5DnkUh-G13ycDWY"),
     "Organic Chemistry - Lecture 7 - Practice Questions": ("Organic Chemistry", "Lecture 7 - Practice Questions", "quiz", "1wr4wqdLo5gjObYVLjDNd8uSz6NZHJv_3"),
     "Analytical Chemistry - Labs 6-7 - Practical Reports": ("Analytical Chemistry", "Labs 6-7 - Practical Reports", "practical", "1HPKl2v52pyAlwkdCm87aGaTKi96POzdO"),
+    # Semester 4: Physiology & Pathophysiology
+    "Lecture 1 - Circulatory disturbances": ("Physiology & Pathophysiology", "Pathophysiology - Lecture 1 - Circulatory Disturbances", "lecture", "1CzR5Sx1ENiBB5bIGEhUu-BWOxpgNz1uS"),
+    "Lecture 2 - Blood": ("Physiology & Pathophysiology", "Pathophysiology - Lecture 2 - Blood", "lecture", "15zcmt_JX9KDx_9sFpmNAxTv9WzMOXmHl"),
+    "Lecture 3 - CVS pt1": ("Physiology & Pathophysiology", "Pathophysiology - Lecture 3 - CVS Part 1", "lecture", "1LUTWALxWPkULhsyGTmdCHn6Kw3DrRihc"),
+    "Lecture 4 - CVS pt2": ("Physiology & Pathophysiology", "Pathophysiology - Lecture 4 - CVS Part 2", "lecture", "1hkKgEecznTRZSuwE5jTiTVy7k9l9xP_t"),
+    "Lecture 5 - GIT": ("Physiology & Pathophysiology", "Pathophysiology - Lecture 5 - GIT", "lecture", "1sCDWZHWbIECpiHxVohJco97iE06qdQ44"),
+    "Lecture 6 - Respiratory": ("Physiology & Pathophysiology", "Pathophysiology - Lecture 6 - Respiratory", "lecture", "1WCwFFo5YVvSyolq13l93BGDBpEas0xeT"),
+    "Lecture 1 - Homeostasis, Body Fluids & Blood": ("Physiology & Pathophysiology", "Physiology - Lecture 1 - Homeostasis, Body Fluids & Blood", "lecture", "1LkmHQLBwVnPJBP_2xix-PDmDlFqkbxKt"),
+    "Lecture 2 - Autonomic NS": ("Physiology & Pathophysiology", "Physiology - Lecture 2 - Autonomic Nervous System", "lecture", "1ntT-tMYdInxXhmOskKMyiSd-GOwNotov"),
+    "Lecture 3 - Respiratory Physiology": ("Physiology & Pathophysiology", "Physiology - Lecture 3 - Respiratory", "lecture", "1k61Y0EDtloiYkSEgbWfLwhv6okZWdStZ"),
+    "Lecture 4 - CVS Physiology": ("Physiology & Pathophysiology", "Physiology - Lecture 4 - Cardiovascular", "lecture", "1Q6pWUDgR3NI7jQNi8pBUMlu7sa1UqzB-"),
+    "Lecture 5 - GIT Physiology": ("Physiology & Pathophysiology", "Physiology - Lecture 5 - GIT", "lecture", "1F4D4h1PgFXEswsShDTGnINu7Rnym0jtp"),
+    "Blood": ("Physiology & Pathophysiology", "Pathology Practical - Blood", "practical", "1BRfPHg19ebPkKh3NBbF7adVNHSMsQDbH"),
+    "CVS": ("Physiology & Pathophysiology", "Pathology Practical - CVS", "practical", "1PD_0duzAONFpH_ZmkVtGOc6JkIYQB7wu"),
+    "Circulatory": ("Physiology & Pathophysiology", "Pathology Practical - Circulatory", "practical", "1Ue7m8LRyyhINbnbUy_BaiPAbQ90T7ZQE"),
+    "GIT": ("Physiology & Pathophysiology", "Pathology Practical - GIT", "practical", "1wS2A9QaaHswnx_rgl-Z0xWkDHMssntaI"),
+    "Respiratory": ("Physiology & Pathophysiology", "Pathology Practical - Respiratory", "practical", "1A_wkieek49SXqTS_rIuHXIYM6IRdNIAk"),
+    "Practical Revision": ("Physiology & Pathophysiology", "Pathology Practical - Revision", "practical", "1Cl8zUgjJeftN2lJXrxUVtrpDPY4qy2cH"),
+    "Pathology Practical OnePage": ("Physiology & Pathophysiology", "Pathology Practical - One Page Summary", "sheet", "1R1DenWemEZV3dFfsqwoW5G-38FhCsxY3"),
+    "Pathology Practical OnePageA3": ("Physiology & Pathophysiology", "Pathology Practical - One Page (A3)", "sheet", "19gzD6_ih0D6cDO3G_4jF0BaUHuZuR4AR"),
+    "EDITED Pathology Practical Revision": ("Physiology & Pathophysiology", "Pathology Practical - Edited Revision", "sheet", "1yP14KYly0qhzZOrQ7zikWqBFCKhUZVuv"),
 }
+
 
 BANKS_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "banks_parsed.json")
 
@@ -103,6 +125,8 @@ GENERIC_TERMS = set("""definition definitions section sections type types note n
 
 def clean_lines(raw):
     raw = raw.replace("\f", "\n").replace("\u00ad", "")
+    # slide decks often use Symbol/Wingdings bullets from the private-use area
+    raw = re.sub(r"[\ue000-\uf8ff]", " ", raw)
     lines = [re.sub(r"\s{2,}", " ", ln).strip() for ln in raw.split("\n")]
     counts = Counter(ln for ln in lines if 3 <= len(ln) <= 70)
     out = []
@@ -125,8 +149,10 @@ def clean_lines(raw):
     # merge wrapped lines: a line that ends without punctuation and the next starts lowercase
     merged = []
     for ln in out:
-        if merged and not merged[-1].endswith((".", ":", ";", "?", "!", ")")) and ln[:1].islower():
-            merged[-1] = merged[-1] + " " + ln
+        prev = merged[-1] if merged else ""
+        joins = ln[:1].islower()
+        if prev and joins and not prev.endswith((".", ":", ";", "?", "!", ")")):
+            merged[-1] = prev + " " + ln
         else:
             merged.append(ln)
     return merged
@@ -284,13 +310,15 @@ def definitions(points, limit=12):
 
 
 def build_mcqs(points, terms, seed, limit=8, counts=None):
-    pool = sorted(t for t in terms if 5 <= len(t) <= 20 and t not in GENERIC_TERMS and (not counts or counts.get(t, 0) >= 3))
+    # a short lecture simply cannot repeat a term three times, so ask less of it
+    min_count = 3 if len(points) > 40 else 2
+    pool = sorted(t for t in terms if 5 <= len(t) <= 20 and t not in GENERIC_TERMS and (not counts or counts.get(t, 0) >= min_count))
     rng, mcqs, used = seed, [], set()
     ranked = sorted(points, key=lambda x: (0 if re.search(r"\b(is|are|refers to|means|defined as)\b", x, re.I) else 1, -len(x.split())))
     for p in ranked:
         if len(mcqs) >= limit:
             break
-        if len(p.split()) < 7:
+        if len(p.split()) < 5:
             continue
         low = p.lower()
         for t in pool:
@@ -376,6 +404,7 @@ def main():
     text_dir = sys.argv[1] if len(sys.argv) > 1 else "/tmp/raw"
     subjects, lectures = {}, []
     handwritten = handwritten_sets()
+    seen_signatures = set()
     for stem, (subject, title, kind, drive_id) in MANIFEST.items():
         path = os.path.join(text_dir, stem + ".txt")
         if not os.path.exists(path):
@@ -385,6 +414,8 @@ def main():
         words = sum(len(p.split()) for p in points)
         pages = 0
         pdf = os.path.join("/downloads", stem + ".pdf")
+        if not os.path.exists(pdf) and os.path.exists(os.path.join("/downloads", stem)):
+            pdf = os.path.join("/downloads", stem)
         if os.path.exists(pdf):
             try:
                 info = subprocess.run(["pdfinfo", pdf], capture_output=True, text=True).stdout
@@ -405,6 +436,11 @@ def main():
             "topics": headings[:8],
             "ready": len(points) >= 12,
         }
+        signature = " ".join(points[:6]).lower()[:240]
+        if signature and signature in seen_signatures:
+            continue
+        if signature:
+            seen_signatures.add(signature)
         if entry["ready"]:
             counts = term_counts(points)
             terms = terms_from(points)

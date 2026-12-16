@@ -21,7 +21,7 @@ MAP = {
 
 def clean(title):
     """Drop the source's own '(45 questions)' tail; the app counts them itself."""
-    return re.sub(r"\s*\(\d+\s*questions?\)\s*$", "", title).strip()
+    return re.sub(r"\s*\(\d+\s*(?:questions?)?\)?\s*$", "", title).strip()
 
 
 def main():

@@ -38,18 +38,18 @@ export default {
    "ready": 0
   },
   {
+   "name": "Physiology & Pathophysiology",
+   "code": "PHP",
+   "accent": "#C45C7C",
+   "lectures": 16,
+   "ready": 16
+  },
+  {
    "name": "Pharmacognosy-II",
    "code": "PG2",
    "accent": "#2FA98C",
    "lectures": 2,
    "ready": 2
-  },
-  {
-   "name": "Physiology & Pathophysiology",
-   "code": "PHP",
-   "accent": "#C45C7C",
-   "lectures": 1,
-   "ready": 1
   },
   {
    "name": "Pharmaceutics-I",
@@ -191,12 +191,12 @@ export default {
     {
      "prompt": "Thrombosis: formation of a solid mass of ______ elements and fibrin within any part of the cardiovascular system. The mass is a thrombus.",
      "options": [
+      "accumulation",
       "blood",
-      "arterial",
       "arteries",
-      "accumulation"
+      "arterial"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Thrombosis: formation of a solid mass of blood elements and fibrin within any part of the cardiovascular system. The mass is a thrombus.”",
      "difficulty": "medium"
     },
@@ -204,11 +204,11 @@ export default {
      "prompt": "Venous ______ is the most common type.",
      "options": [
       "accumulation",
+      "arterial",
       "thrombus",
-      "arteries",
-      "arterial"
+      "arteries"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Venous thrombus is the most common type.”",
      "difficulty": "easy"
     },
@@ -217,34 +217,34 @@ export default {
      "options": [
       "Accumulation",
       "Arterial",
-      "Edema",
-      "Arteries"
+      "Arteries",
+      "Edema"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Edema has 5 causes: OP in blood ↓, OP in tissue ↑, HP in blood ↑, lymphatic obstruction, ↑ permeability.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Ischemia: deficient ______ blood supply to an organ or tissue due to partial or complete occlusion of its artery.",
      "options": [
-      "accumulation",
+      "arterial",
       "arteries",
       "collaterals",
-      "arterial"
+      "accumulation"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Ischemia: deficient arterial blood supply to an organ or tissue due to partial or complete occlusion of its artery.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Hyperemia: increase in blood flow in an organ or tissue due to dilatation of ______ or arterioles.",
      "options": [
+      "accumulation",
       "arteries",
-      "collaterals",
       "congestion",
-      "accumulation"
+      "collaterals"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Hyperemia: increase in blood flow in an organ or tissue due to dilatation of arteries or arterioles.”",
      "difficulty": "medium"
     },
@@ -252,11 +252,11 @@ export default {
      "prompt": "______: an area of coagulative necrosis (liquefactive in the brain) caused by sudden ischemia.",
      "options": [
       "Increased",
+      "Injury",
       "Infarct",
-      "Ischemia",
-      "Injury"
+      "Ischemia"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Infarct: an area of coagulative necrosis (liquefactive in the brain) caused by sudden ischemia.”",
      "difficulty": "medium"
     },
@@ -265,22 +265,22 @@ export default {
      "options": [
       "Accumulation",
       "Collaterals",
-      "Congestion",
-      "Endothelial"
+      "Endothelial",
+      "Congestion"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Congestion: passive hyperemia due to engorgement of veins and venules by blood.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Edema: ______ of fluid in interstitial tissue, serous cavities or lung alveoli.",
      "options": [
-      "collaterals",
+      "accumulation",
       "endothelial",
       "fluid",
-      "accumulation"
+      "collaterals"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Edema: accumulation of fluid in interstitial tissue, serous cavities or lung alveoli.”",
      "difficulty": "easy"
     }
@@ -461,24 +461,24 @@ export default {
     {
      "prompt": "Source: Lecture 1 – ______ disturbances, Prof. Marwa Mosaad (slides 3–10: normal circulation, hyperaemia & congestion, lt/rt ventricular failure, systemic venous congestion, oedema). Thrombosis and everything after it are outside this map.",
      "options": [
-      "Circulatory",
+      "Arterioles",
       "Blood",
       "Capillaries",
-      "Arterioles"
+      "Circulatory"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Source: Lecture 1 – Circulatory disturbances, Prof. Marwa Mosaad (slides 3–10: normal circulation, hyperaemia & congestion, lt/rt ventricular failure, systemic venous congestion, oedema). Thrombosis and everything after it are outside this map.”",
      "difficulty": "hard"
     },
     {
      "prompt": "SELF-TEST — ______ answer is on the slides above cover the page and answer from memory.",
      "options": [
-      "arterioles",
       "every",
+      "blood",
       "capillaries",
-      "blood"
+      "arterioles"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “SELF-TEST — every answer is on the slides above cover the page and answer from memory.”",
      "difficulty": "medium"
     },
@@ -486,11 +486,11 @@ export default {
      "prompt": "Which generalized oedema is most ______ in the face & eye lids, and which as ascites?",
      "options": [
       "arterioles",
-      "blood",
       "obvious",
-      "capillaries"
+      "capillaries",
+      "blood"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Which generalized oedema is most obvious in the face & eye lids, and which as ascites?”",
      "difficulty": "medium"
     },
@@ -499,34 +499,34 @@ export default {
      "options": [
       "arterioles",
       "capillaries",
-      "congestion",
-      "blood"
+      "blood",
+      "congestion"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Congestion: is passive hyperaemia due to engorgement of veins and venules by blood.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Define hyperaemia and ______. Which one is active and which is passive?",
      "options": [
-      "congestion",
+      "arterioles",
       "capillaries",
       "failure",
-      "arterioles"
+      "congestion"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Define hyperaemia and congestion. Which one is active and which is passive?”",
      "difficulty": "easy"
     },
     {
      "prompt": "Physiological: in skeletal & cardiac muscles in ______ artery muscular exercise, in GIT after eating.",
      "options": [
-      "arterioles",
       "pulmonary",
+      "capillaries",
       "failure",
-      "capillaries"
+      "arterioles"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Physiological: in skeletal & cardiac muscles in pulmonary artery muscular exercise, in GIT after eating.”",
      "difficulty": "medium"
     },
@@ -534,11 +534,11 @@ export default {
      "prompt": "Name the two types of venous congestion and the side of heart ______ behind each.",
      "options": [
       "arterioles",
-      "capillaries",
       "failure",
-      "heart"
+      "heart",
+      "capillaries"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Name the two types of venous congestion and the side of heart failure behind each.”",
      "difficulty": "medium"
     },
@@ -547,10 +547,10 @@ export default {
      "options": [
       "arterioles",
       "capillaries",
-      "heart",
-      "systemic"
+      "systemic",
+      "heart"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “If the right ventricle fails → systemic venous lymphatic obstruction as in elephantiasis.”",
      "difficulty": "medium"
     }
@@ -730,9 +730,9 @@ export default {
     {
      "prompt": "When total WBC ______ is high, the rise can reflect malignant myeloblasts rather than functioning WBCs.",
      "options": [
-      "anemia",
-      "blood",
-      "deficiency",
+      "cancer",
+      "capacity",
+      "cells",
       "count"
      ],
      "answer": 3,
@@ -740,87 +740,87 @@ export default {
      "difficulty": "medium"
     },
     {
-     "prompt": "Iron handling: Diet → stomach → duodenal absorption → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone ______ (RBC synthesis).",
+     "prompt": "Dietary ______ is rare (lecture).",
      "options": [
-      "marrow",
-      "blood",
       "deficiency",
-      "anemia"
+      "agranulocytosis",
+      "anemia",
+      "absorption"
      ],
      "answer": 0,
+     "explanation": "From the lecture: “Dietary deficiency is rare (lecture).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Iron handling: Diet → stomach → duodenal ______ → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone marrow (RBC synthesis).",
+     "options": [
+      "agranulocytosis",
+      "absorption",
+      "average",
+      "anemia"
+     ],
+     "answer": 1,
      "explanation": "From the lecture: “Iron handling: Diet → stomach → duodenal absorption → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone marrow (RBC synthesis).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Slide 5 lists ______ as >80 fL, which conflicts with the normocytic range. Verify with the lecturer.",
+     "options": [
+      "malignant",
+      "marked",
+      "microcytic",
+      "marrow"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Slide 5 lists microcytic as >80 fL, which conflicts with the normocytic range. Verify with the lecturer.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Clinical: Weakness from ______, sore beefy tongue, CNS defects. Subacute combined degeneration of the spinal cord.",
      "options": [
+      "agranulocytosis",
+      "average",
       "blood",
-      "anemia",
-      "granulocyte",
-      "deficiency"
+      "anemia"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Clinical: Weakness from anemia, sore beefy tongue, CNS defects. Subacute combined degeneration of the spinal cord.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Reduced oxygen-carrying capacity of ______ due to fewer RBCs or lower hemoglobin (Hb) concentration.",
      "options": [
-      "deficiency",
-      "granulocyte",
       "blood",
-      "infection"
+      "cancer",
+      "capacity",
+      "average"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Reduced oxygen-carrying capacity of blood due to fewer RBCs or lower hemoglobin (Hb) concentration.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Pathogenesis in the lecture: Neoplastic myeloblasts proliferate in ______ → replace normal hematopoietic elements.",
+     "options": [
+      "malignant",
+      "marrow",
+      "myeloblasts",
+      "marked"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Pathogenesis in the lecture: Neoplastic myeloblasts proliferate in marrow → replace normal hematopoietic elements.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______: Koilonychia (spoon-shaped nails), cheilosis (cracks at mouth corners), smooth atrophic tongue.",
      "options": [
-      "Deficiency",
-      "Granulocyte",
-      "Infection",
-      "Severe"
-     ],
-     "answer": 3,
-     "explanation": "From the lecture: “Severe: Koilonychia (spoon-shaped nails), cheilosis (cracks at mouth corners), smooth atrophic tongue.”",
-     "difficulty": "easy"
-    },
-    {
-     "prompt": "Severe ______ loss: Agranulocytosis. Clinical: Infection risk, chills, fever, fatigue, ulcers.",
-     "options": [
-      "granulocyte",
-      "infection",
-      "neutrophilia",
-      "deficiency"
-     ],
-     "answer": 0,
-     "explanation": "From the lecture: “Severe granulocyte loss: Agranulocytosis. Clinical: Infection risk, chills, fever, fatigue, ulcers.”",
-     "difficulty": "easy"
-    },
-    {
-     "prompt": "Bacterial ______. A marked reactive rise may be a leukemoid reaction.",
-     "options": [
-      "deficiency",
-      "infection",
-      "reactive",
-      "neutrophilia"
-     ],
-     "answer": 1,
-     "explanation": "From the lecture: “Bacterial infection. A marked reactive rise may be a leukemoid reaction.”",
-     "difficulty": "easy"
-    },
-    {
-     "prompt": "Leukocytosis: ↑ WBC count. ______: ↑ neutrophils (a granulocyte).",
-     "options": [
-      "Deficiency",
-      "Reactive",
-      "Neutrophilia",
-      "Shift"
+      "Agranulocytosis",
+      "Average",
+      "Severe",
+      "Cancer"
      ],
      "answer": 2,
-     "explanation": "From the lecture: “Leukocytosis: ↑ WBC count. Neutrophilia: ↑ neutrophils (a granulocyte).”",
+     "explanation": "From the lecture: “Severe: Koilonychia (spoon-shaped nails), cheilosis (cracks at mouth corners), smooth atrophic tongue.”",
      "difficulty": "easy"
     }
    ],
@@ -991,96 +991,96 @@ export default {
      "prompt": "Atheromatous plaques in the intima of large and medium ______ thicken and stiffen the wall and protrude into the lumen.",
      "options": [
       "aldosterone",
+      "arterioles",
       "arteries",
-      "disease",
-      "cells"
+      "benign"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Atheromatous plaques in the intima of large and medium arteries thicken and stiffen the wall and protrude into the lumen.”",
      "difficulty": "medium"
     },
     {
-     "prompt": "Small arteries / arterioles: Hyaline ______, especially in kidneys. Homogeneous pink wall thickening, loss of wall detail and lumen narrowing.",
+     "prompt": "Small arteries / ______: Hyaline arteriolosclerosis, especially in kidneys. Homogeneous pink wall thickening, loss of wall detail and lumen narrowing.",
      "options": [
       "aldosterone",
-      "fibrinoid",
       "arteriolosclerosis",
-      "macrophages"
+      "benign",
+      "arterioles"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Small arteries / arterioles: Hyaline arteriolosclerosis, especially in kidneys. Homogeneous pink wall thickening, loss of wall detail and lumen narrowing.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Proposed pathway: Genetic changes affecting aldosterone metabolism → ↑ aldosterone → salt and water retention → ______ volume expansion.",
+     "options": [
+      "plasma",
+      "platelet",
+      "pressure",
+      "plaque"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Proposed pathway: Genetic changes affecting aldosterone metabolism → ↑ aldosterone → salt and water retention → plasma volume expansion.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Macrophage free radicals oxidize LDL → ______ toxicity → exposed connective tissue → platelet adhesion and microthrombi.",
+     "options": [
+      "aldosterone",
+      "endothelial",
+      "benign",
+      "arteriolosclerosis"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Macrophage free radicals oxidize LDL → endothelial toxicity → exposed connective tissue → platelet adhesion and microthrombi.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Platelet mitogens → smooth muscle ______ migrate media → intima and proliferate.",
      "options": [
       "aldosterone",
-      "disease",
-      "fibrinoid",
-      "cells"
+      "benign",
+      "cells",
+      "chronic"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Platelet mitogens → smooth muscle cells migrate media → intima and proliferate.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Primary / essential / idiopathic: ≈95%, no specific cause, ______ >40 years.",
      "options": [
-      "often",
-      "disease",
-      "fibrinoid",
-      "aldosterone"
+      "aldosterone",
+      "benign",
+      "chronic",
+      "often"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Primary / essential / idiopathic: ≈95%, no specific cause, often >40 years.”",
      "difficulty": "easy"
     },
     {
-     "prompt": "Hyperplastic arteriolosclerosis: Concentric onion-skin thickening narrows the ______.",
+     "prompt": "Dyslipidemia (important under 45 in lecture), hypertension, ______, smoking, inactivity, stress.",
      "options": [
-      "aldosterone",
-      "lumen",
-      "fibrinoid",
-      "disease"
-     ],
-     "answer": 1,
-     "explanation": "From the lecture: “Hyperplastic arteriolosclerosis: Concentric onion-skin thickening narrows the lumen.”",
-     "difficulty": "easy"
-    },
-    {
-     "prompt": "______/SMCs release PDGF, TNF, FGF and IL-1.",
-     "options": [
-      "Aldosterone",
-      "Disease",
-      "Macrophages",
-      "Fibrinoid"
-     ],
-     "answer": 2,
-     "explanation": "From the lecture: “Macrophages/SMCs release PDGF, TNF, FGF and IL-1.”",
-     "difficulty": "easy"
-    },
-    {
-     "prompt": "Secondary: ≈5%, identifiable underlying ______, often renal.",
-     "options": [
-      "aldosterone",
-      "fibrinoid",
-      "intima",
-      "disease"
-     ],
-     "answer": 3,
-     "explanation": "From the lecture: “Secondary: ≈5%, identifiable underlying disease, often renal.”",
-     "difficulty": "easy"
-    },
-    {
-     "prompt": "Monocytes enter the ______ and become macrophages.",
-     "options": [
-      "intima",
-      "fibrinoid",
-      "malignant",
+      "diabetes",
+      "benign",
+      "chronic",
       "aldosterone"
      ],
      "answer": 0,
-     "explanation": "From the lecture: “Monocytes enter the intima and become macrophages.”",
+     "explanation": "From the lecture: “Dyslipidemia (important under 45 in lecture), hypertension, diabetes, smoking, inactivity, stress.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Endothelial injury → oxidized LDL → foam cells → ______.",
+     "options": [
+      "platelet",
+      "plaque",
+      "primary",
+      "pressure"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Endothelial injury → oxidized LDL → foam cells → plaque.”",
      "difficulty": "easy"
     }
    ],
@@ -1275,34 +1275,34 @@ export default {
      "options": [
       "Blood",
       "Children",
-      "Exudate",
-      "Consolidation"
+      "Consolidation",
+      "Exudate"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Consolidation of lung tissue due to the presence of intra-alveolar inflammatory exudate of infective origin.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Systemic effect: exotoxin spreads in the ______ → injury to different organs.",
      "options": [
-      "blood",
+      "children",
       "exudate",
       "inflammation",
-      "children"
+      "blood"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Systemic effect: exotoxin spreads in the blood → injury to different organs.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Microscopic: bronchi, bronchioles and adjacent alveoli full of suppurative ______.",
      "options": [
-      "children",
       "exudate",
+      "inflammation",
       "multiple",
-      "inflammation"
+      "children"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Microscopic: bronchi, bronchioles and adjacent alveoli full of suppurative exudate.”",
      "difficulty": "easy"
     },
@@ -1310,11 +1310,11 @@ export default {
      "prompt": "Diffuse suppurative ______ of the tonsil and surrounding tissue.",
      "options": [
       "children",
-      "multiple",
       "inflammation",
-      "pseudomembrane"
+      "pseudomembrane",
+      "multiple"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Diffuse suppurative inflammation of the tonsil and surrounding tissue.”",
      "difficulty": "easy"
     },
@@ -1323,34 +1323,34 @@ export default {
      "options": [
       "children",
       "multiple",
-      "spread",
-      "pseudomembrane"
+      "pseudomembrane",
+      "spread"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Local effect: pseudomembrane in the upper respiratory tract (URT).”",
      "difficulty": "easy"
     },
     {
      "prompt": "Acute ______ = Group A betahemolytic streptococci (most common).",
      "options": [
-      "tonsillitis",
+      "children",
       "multiple",
       "spread",
-      "children"
+      "tonsillitis"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Acute tonsillitis = Group A betahemolytic streptococci (most common).”",
      "difficulty": "easy"
     },
     {
      "prompt": "Yellowish dots on the ______ = acute follicular tonsillitis.",
      "options": [
-      "children",
       "tonsil",
+      "multiple",
       "spread",
-      "multiple"
+      "children"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Yellowish dots on the tonsil = acute follicular tonsillitis.”",
      "difficulty": "easy"
     },
@@ -1358,11 +1358,11 @@ export default {
      "prompt": "Diphtheria = C. diphtheriae, droplet, ______, incubation 1–7 days.",
      "options": [
       "multiple",
-      "spread",
       "children",
-      "suppurative"
+      "suppurative",
+      "spread"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Diphtheria = C. diphtheriae, droplet, children, incubation 1–7 days.”",
      "difficulty": "easy"
     }
@@ -1429,8 +1429,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Abscess in the ______ and surrounding tissue. Unilateral.",
-     "back": "Tonsil",
+     "front": "Abscess in the tonsil and surrounding ______. Unilateral.",
+     "back": "Tissue",
      "kind": "cloze"
     },
     {
@@ -1782,100 +1782,100 @@ export default {
    },
    "mcqs": [
     {
-     "prompt": "LV free wall rupture is the most common type of ______ rupture.",
+     "prompt": "Arrhythmia is the most ______ complication of acute MI according to the lecture.",
      "options": [
-      "angina",
-      "blood",
-      "myocardial",
+      "changes",
+      "congestion",
+      "common",
       "coronary"
      ],
      "answer": 2,
+     "explanation": "From the lecture: “Arrhythmia is the most common complication of acute MI according to the lecture.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "LV free wall rupture is the most common type of ______ rupture.",
+     "options": [
+      "adequate",
+      "angina",
+      "blood",
+      "myocardial"
+     ],
+     "answer": 3,
      "explanation": "From the lecture: “LV free wall rupture is the most common type of myocardial rupture.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Atherosclerosis is the major cause of reduced coronary ______ flow.",
      "options": [
+      "blood",
       "angina",
-      "coronary",
-      "death",
-      "blood"
+      "changes",
+      "adequate"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Atherosclerosis is the major cause of reduced coronary blood flow.”",
      "difficulty": "easy"
     },
     {
-     "prompt": "IHD is an imbalance between cardiac blood supply ______.",
+     "prompt": "IHD is an ______ between cardiac blood supply ischemia.",
      "options": [
-      "ischemia",
-      "coronary",
-      "death",
-      "angina"
+      "impaired",
+      "imbalance",
+      "ischemic",
+      "ischemia"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “IHD is an imbalance between cardiac blood supply ischemia.”",
      "difficulty": "easy"
     },
     {
      "prompt": "______ pain is relieved by rest or sublingual nitroglycerine.",
      "options": [
-      "Coronary",
+      "Adequate",
+      "Changes",
       "Angina",
-      "Decreased",
-      "Death"
+      "Congestion"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Angina pain is relieved by rest or sublingual nitroglycerine.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Angina is transient ischemia without myocyte ______.",
      "options": [
-      "coronary",
       "decreased",
-      "death",
-      "dysfunction"
+      "demand",
+      "diastolic",
+      "death"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Angina is transient ischemia without myocyte death.”",
      "difficulty": "easy"
     },
     {
-     "prompt": "Sudden occlusion of big ______ artery → VF.",
+     "prompt": "Early ischemic ______ are potentially reversible.",
      "options": [
-      "decreased",
-      "dysfunction",
-      "failure",
-      "coronary"
-     ],
-     "answer": 3,
-     "explanation": "From the lecture: “Sudden occlusion of big coronary artery → VF.”",
-     "difficulty": "easy"
-    },
-    {
-     "prompt": "______ blood and oxygen supply to the myocardium.",
-     "options": [
-      "Decreased",
-      "Failure",
-      "Myocyte",
-      "Dysfunction"
+      "changes",
+      "congestion",
+      "coronary",
+      "adequate"
      ],
      "answer": 0,
-     "explanation": "From the lecture: “Decreased blood and oxygen supply to the myocardium.”",
+     "explanation": "From the lecture: “Early ischemic changes are potentially reversible.”",
      "difficulty": "easy"
     },
     {
-     "prompt": "Transient myocardial ischemia insufficient to cause ______ death.",
+     "prompt": "Heart failure: Failure of the ventricular myocardium to maintain ______ circulation for the needs of the body.",
      "options": [
-      "dysfunction",
-      "myocyte",
-      "necrosis",
-      "failure"
+      "congestion",
+      "adequate",
+      "decreased",
+      "coronary"
      ],
      "answer": 1,
-     "explanation": "From the lecture: “Transient myocardial ischemia insufficient to cause myocyte death.”",
-     "difficulty": "easy"
+     "explanation": "From the lecture: “Heart failure: Failure of the ventricular myocardium to maintain adequate circulation for the needs of the body.”",
+     "difficulty": "medium"
     }
    ],
    "cards": [
@@ -1985,7 +1985,7 @@ export default {
    "kind": "practical",
    "category": "practical",
    "pages": 8,
-   "words": 20,
+   "words": 84,
    "driveId": "1t-q75geY0OiUYOWzdQUfM4t0L-1qf1cj",
    "driveUrl": "https://drive.google.com/file/d/1t-q75geY0OiUYOWzdQUfM4t0L-1qf1cj/view",
    "topics": [],
@@ -2153,11 +2153,11 @@ export default {
      "prompt": "Glycerin of ______ acid is an admixture of glyceryl borate and glycerin, mixed while hot, because glyceryl borate is too viscid to be used alone – so it is used together with glycerin for use as a throat paint.",
      "options": [
       "balance",
-      "benzoate",
       "boric",
-      "borate"
+      "borate",
+      "benzoate"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Glycerin of boric acid is an admixture of glyceryl borate and glycerin, mixed while hot, because glyceryl borate is too viscid to be used alone – so it is used together with glycerin for use as a throat paint.”",
      "difficulty": "hard"
     },
@@ -2166,34 +2166,34 @@ export default {
      "options": [
       "acacia",
       "acidic",
-      "action",
-      "adult"
+      "adult",
+      "action"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “The adult dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.”",
      "difficulty": "hard"
     },
     {
      "prompt": "When a formula specifies a total amount, we may ______ how much of each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor:.",
      "options": [
-      "determine",
+      "daily",
       "dilution",
       "directed",
-      "daily"
+      "determine"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “When a formula specifies a total amount, we may determine how much of each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor:.”",
      "difficulty": "hard"
     },
     {
      "prompt": "When a ______ specifies a total amount, we may determine how much each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor.",
      "options": [
-      "factor",
       "formula",
+      "filter",
       "final",
-      "filter"
+      "factor"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “When a formula specifies a total amount, we may determine how much each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor.”",
      "difficulty": "hard"
     },
@@ -2201,11 +2201,11 @@ export default {
      "prompt": "A sulpha drug suspension ______ 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?",
      "options": [
       "calamine",
-      "calculate",
       "contains",
-      "calculated"
+      "calculated",
+      "calculate"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “A sulpha drug suspension contains 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?”",
      "difficulty": "hard"
     },
@@ -2214,34 +2214,34 @@ export default {
      "options": [
       "effect",
       "elixir",
-      "emulsion",
-      "evaporation"
+      "evaporation",
+      "emulsion"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “At temperatures above 150°C, glycerin instead forms Acrolein (CH2=CHCHO) – a colorless liquid, b.p. 52°C, with an extremely unpleasant smell resembling burning fats – so the evaporation step is kept at or below 150°C.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The nomogram is used to determine BSA (in m²) from weight and height: the BSA is read where a straight line connecting the height and weight of the ______ intersects the surface-area column.",
      "options": [
-      "child",
+      "calamine",
       "calculate",
       "calculated",
-      "calamine"
+      "child"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “The nomogram is used to determine BSA (in m²) from weight and height: the BSA is read where a straight line connecting the height and weight of the child intersects the surface-area column.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The term “percent” and its sign (%) mean “by the hundred” or “in a hundred” percentage ______ “rate per hundred.” So 50 percent (or 50%) and a percentage of 50 are equivalent expressions.",
      "options": [
-      "magnesium",
       "means",
+      "meals",
       "measure",
-      "meals"
+      "magnesium"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “The term “percent” and its sign (%) mean “by the hundred” or “in a hundred” percentage means “rate per hundred.” So 50 percent (or 50%) and a percentage of 50 are equivalent expressions.”",
      "difficulty": "hard"
     }
@@ -2449,12 +2449,12 @@ export default {
     {
      "prompt": "Special modification. Peppermint oil is not soluble in water, so it cannot simply be stirred in. Talc acts as a distributing (levigating) ______: the oil coats the powder, the water extracts the oil from it, and the talc is then removed by filtration. This is why the preparation is filtered at all — the filter keeps the talc back, not the drug.",
      "options": [
+      "acacia",
       "agent",
-      "added",
       "addition",
-      "acacia"
+      "added"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Special modification. Peppermint oil is not soluble in water, so it cannot simply be stirred in. Talc acts as a distributing (levigating) agent: the oil coats the powder, the water extracts the oil from it, and the talc is then removed by filtration. This is why the preparation is filtered at all — the filter keeps the talc back, not the drug.”",
      "difficulty": "hard"
     },
@@ -2462,11 +2462,11 @@ export default {
      "prompt": "How this sheet is organised. Each part gives the shared principle once, then every preparation in that family as a card: prescription, calculations, procedure, use, label and the one thing that makes it ______. Part 5 is the identification table for exam questions that give you only the ingredients.",
      "options": [
       "daily",
+      "diagram",
       "different",
-      "dilute",
-      "diagram"
+      "dilute"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “How this sheet is organised. Each part gives the shared principle once, then every preparation in that family as a card: prescription, calculations, procedure, use, label and the one thing that makes it different. Part 5 is the identification table for exam questions that give you only the ingredients.”",
      "difficulty": "hard"
     },
@@ -2475,34 +2475,34 @@ export default {
      "options": [
       "calculation",
       "carbonate",
-      "calamine",
-      "cardamom"
+      "cardamom",
+      "calamine"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “A liquid preparation in which an insoluble solid is dispersed throughout a vehicle — it is not dissolved. The liquid looks uniform while it is being shaken and separates on standing. Three preparations in this sheet: the white mixture, the kaolin suspension and the calamine lotion (the suspension type).”",
      "difficulty": "hard"
     },
     {
      "prompt": "A suspended solid settles to the bottom on standing. If the ______ is not shaken, the first spoonfuls are weak liquid and the last ones are almost solid drug — an overdose. The label tells the patient to redisperse it so that every dose is the same.",
      "options": [
-      "beaker",
+      "bottle",
       "bicarbonate",
       "borax",
-      "bottle"
+      "beaker"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “A suspended solid settles to the bottom on standing. If the bottle is not shaken, the first spoonfuls are weak liquid and the last ones are almost solid drug — an overdose. The label tells the patient to redisperse it so that every dose is the same.”",
      "difficulty": "hard"
     },
     {
      "prompt": "A preparation in which the drug is completely dissolved in a vehicle, so the liquid is clear and uniform. Eight of the thirteen preparations in this sheet belong here: simple mixture, effervescent solution, mouthwash, simple syrup, peppermint water, mercurochrome paint, iodine tincture, sodium ______ ear drops.",
      "options": [
+      "acacia",
       "bicarbonate",
-      "added",
       "addition",
-      "acacia"
+      "added"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “A preparation in which the drug is completely dissolved in a vehicle, so the liquid is clear and uniform. Eight of the thirteen preparations in this sheet belong here: simple mixture, effervescent solution, mouthwash, simple syrup, peppermint water, mercurochrome paint, iodine tincture, sodium bicarbonate ear drops.”",
      "difficulty": "hard"
     },
@@ -2510,11 +2510,11 @@ export default {
      "prompt": "Same bottle, two numbers. Both are draughts, both are labelled white with the shake instruction, both take 5 g of gum. What changes is the row of the ratio table — fixed 4:2:1 against mineral 3:2:1 — and that pulls ______ other number with it.",
      "options": [
       "eight",
+      "emulsion",
       "every",
-      "external",
-      "emulsion"
+      "external"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Same bottle, two numbers. Both are draughts, both are labelled white with the shake instruction, both take 5 g of gum. What changes is the row of the ratio table — fixed 4:2:1 against mineral 3:2:1 — and that pulls every other number with it.”",
      "difficulty": "hard"
     },
@@ -2523,22 +2523,22 @@ export default {
      "options": [
       "acacia",
       "added",
-      "alcohol",
-      "addition"
+      "addition",
+      "alcohol"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “A solution is filtered while it is thin, never shaken, and its water is always what is left after the other liquids. The only things that change are the order the liquids go in and whether the drug dissolves in water or in alcohol.”",
      "difficulty": "hard"
     },
     {
      "prompt": "A liquid preparation in which one liquid is dispersed as tiny droplets through another liquid it will not mix with — here oil through water. A third substance, the emulsifying agent (gum ______), coats the droplets so they stay apart.",
      "options": [
-      "added",
+      "acacia",
       "addition",
       "adjust",
-      "acacia"
+      "added"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “A liquid preparation in which one liquid is dispersed as tiny droplets through another liquid it will not mix with — here oil through water. A third substance, the emulsifying agent (gum acacia), coats the droplets so they stay apart.”",
      "difficulty": "hard"
     }
@@ -2716,11 +2716,11 @@ export default {
      "prompt": "The ______ dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.",
      "options": [
       "aspirin",
-      "bottle",
       "adult",
-      "calculate"
+      "calculate",
+      "bottle"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “The adult dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.”",
      "difficulty": "hard"
     },
@@ -2729,34 +2729,34 @@ export default {
      "options": [
       "sodium",
       "strength",
-      "substance",
-      "solution"
+      "solution",
+      "substance"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “They do not react with each other in solution (no free acid, so no eﬀervescence, and no precipitate forms). Each simply dissolves in the vehicle, so plain dissolution is enough and no special compounding technique is needed.”",
      "difficulty": "hard"
     },
     {
      "prompt": "A sulpha drug suspension ______ 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?",
      "options": [
-      "contains",
+      "calculate",
       "chemical",
       "child",
-      "calculate"
+      "contains"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “A sulpha drug suspension contains 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?”",
      "difficulty": "hard"
     },
     {
      "prompt": "How many grams of a chemical are left in a 1-oz. (avoir.) ______ after enough of it has been used to make 2000 tablets, each containing 1/200 gr of the chemical?",
      "options": [
-      "aspirin",
       "bottle",
+      "calculate",
       "chemical",
-      "calculate"
+      "aspirin"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “How many grams of a chemical are left in a 1-oz. (avoir.) bottle after enough of it has been used to make 2000 tablets, each containing 1/200 gr of the chemical?”",
      "difficulty": "hard"
     },
@@ -2764,11 +2764,11 @@ export default {
      "prompt": "The dose of mitocin injection is 20 mg per day. Using the nomogram, determine the daily dose for a ______ who weighs 144 lb and measures 68 inches in height.",
      "options": [
       "pharmacist",
-      "phenyl",
       "patient",
-      "potassium"
+      "potassium",
+      "phenyl"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “The dose of mitocin injection is 20 mg per day. Using the nomogram, determine the daily dose for a patient who weighs 144 lb and measures 68 inches in height.”",
      "difficulty": "hard"
     },
@@ -2777,34 +2777,34 @@ export default {
      "options": [
       "Calculate",
       "Chemical",
-      "Child",
-      "Aspirin"
+      "Aspirin",
+      "Child"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “The contents of two containers of Aspirin are weighed: 10℥, 5ʒ, 15 gr and 1 lb, 2℥, 2ʒ, 18 gr, respectively. What is the combined weight of the contents?”",
      "difficulty": "hard"
     },
     {
      "prompt": "If the adult dose of a drug is 100 mg, what would be the dose for a ______ with a BSA of 0.7 square meters?",
      "options": [
-      "child",
+      "calculate",
       "chemical",
       "citrate",
-      "calculate"
+      "child"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “If the adult dose of a drug is 100 mg, what would be the dose for a child with a BSA of 0.7 square meters?”",
      "difficulty": "hard"
     },
     {
      "prompt": "An alcoholic solution of a ______ has a specific gravity of 0.82. What is the ratio strength.",
      "options": [
-      "calculate",
       "chemical",
+      "citrate",
       "elixir",
-      "citrate"
+      "calculate"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “An alcoholic solution of a chemical has a specific gravity of 0.82. What is the ratio strength.”",
      "difficulty": "medium"
     }
@@ -2851,8 +2851,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "______ tablets contain 325 mg of aspirin. How many tablets may be prepared from 5 kg of aspirin?",
-     "back": "Aspirin",
+     "front": "Aspirin ______ contain 325 mg of aspirin. How many tablets may be prepared from 5 kg of aspirin?",
+     "back": "Tablets",
      "kind": "cloze"
     },
     {
@@ -3681,6 +3681,3887 @@ export default {
     "Corrected G (G’)"
    ],
    "ready": false
+  },
+  {
+   "id": "lecture-1-circulatory-disturbances",
+   "subject": "Physiology & Pathophysiology",
+   "title": "Pathophysiology - Lecture 1 - Circulatory Disturbances",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 23,
+   "words": 409,
+   "driveId": "1CzR5Sx1ENiBB5bIGEhUu-BWOxpgNz1uS",
+   "driveUrl": "https://drive.google.com/file/d/1CzR5Sx1ENiBB5bIGEhUu-BWOxpgNz1uS/view",
+   "topics": [
+    "Prof. Marwa Mosaad",
+    "Venous Congestion",
+    "Left Ventricular Failure",
+    "Pathogenesis (Causes= Predisposing Factors)",
+    "Endothelial Injury",
+    "Abnormal Blood Flow",
+    "A. Partial",
+    "Ex. Angina Pectoris"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Professor of pathology, Ain Shams University.",
+     "Differentiate between hyperemia and congestion.",
+     "List causes of systemic and pulmonary venous congestion and explain their clinical picture.",
+     "Explain pathogenesis and causes of edema.",
+     "Define thrombus, explain its mechanism and list its complications.",
+     "Define ischemia and infarction and explain their pathogensis."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "List types of hemorrhage and shock.",
+       "Hyperemia: is an increase in blood flow in an organ or tissue due to dilatation of arteries or arterioles i.e. active hyperaemia.",
+       "Congestion: is passive hyperaemia due to engorgement of veins and venules by blood."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Congested pulsating neck veins due to increased venous pressure.",
+       "Oedema of lower limbs due to increased venous pressure.",
+       "Accumulation of fluids in interstitial tissue, serous cavities or lung alveoli osmotic hydrostatic."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Rough surface + coagulation system.",
+       "Changes in bl.composition stasis +.",
+       "Platelets function OR bl. viscosity+= solid components +/- fluid components coag. system."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Def.: Bl. supply relative to the demand.",
+       "Failure of removal of wastes pain.",
+       "Ex. Lung & Intestine https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Recent_hemorrhagic_infarcts.jpg/220px-Recent_hemorrhagic_infarcts.jpg."
+      ]
+     }
+    ],
+    "revision": [
+     "List types of hemorrhage and shock.",
+     "Hyperemia: is an increase in blood flow in an organ or tissue due to dilatation of arteries or arterioles i.e. active hyperaemia.",
+     "Congestion: is passive hyperaemia due to engorgement of veins and venules by blood.",
+     "In muscular exercise, in GIT as in case of case of Rt. side HF after eating.",
+     "Pulmonary : bl. accumulates in pulmonary.",
+     "Right Ventricular Failure the lungs: Show the picture of cvs followed by pulmonary edema.",
+     "Chronic venous congestion all over the body.",
+     "C/P of Rt side heart failure :."
+    ],
+    "definitions": [
+     {
+      "term": "Hyperemia",
+      "definition": "is an increase in blood flow in an organ or tissue due to dilatation of arteries or arterioles i.e. active hyperaemia."
+     },
+     {
+      "term": "Congestion",
+      "definition": "is passive hyperaemia due to engorgement of veins and venules by blood."
+     },
+     {
+      "term": "Congestion (renal)",
+      "definition": "glomerular diseases Most obvious in face & eye lids."
+     },
+     {
+      "term": "Signs",
+      "definition": "Pale face, cold skin, rapid pulse, sweating, shallow respiration and low blood pressure."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Hyperemia: is an increase in ______ flow in an organ or tissue due to dilatation of arteries or arterioles i.e. active hyperaemia.",
+     "options": [
+      "congestion",
+      "explain",
+      "failure",
+      "blood"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Hyperemia: is an increase in blood flow in an organ or tissue due to dilatation of arteries or arterioles i.e. active hyperaemia.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______: is passive hyperaemia due to engorgement of veins and venules by blood.",
+     "options": [
+      "Congestion",
+      "Failure",
+      "Organ",
+      "Explain"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Congestion: is passive hyperaemia due to engorgement of veins and venules by blood.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Vital process in which there’s formation of a ______ mass made up of blood elements and fibrin within any part of the CVS.",
+     "options": [
+      "explain",
+      "solid",
+      "organ",
+      "failure"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Vital process in which there’s formation of a solid mass made up of blood elements and fibrin within any part of the CVS.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Deficient arterial blood supply to an ______ or tissue due to partial or complete occlusion of its artery.",
+     "options": [
+      "explain",
+      "failure",
+      "organ",
+      "pressure"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Deficient arterial blood supply to an organ or tissue due to partial or complete occlusion of its artery.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Right Ventricular ______ the lungs: Show the picture of cvs followed by pulmonary edema.",
+     "options": [
+      "Explain",
+      "Pressure",
+      "Pulmonary",
+      "Failure"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Right Ventricular Failure the lungs: Show the picture of cvs followed by pulmonary edema.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Signs: Pale face, cold skin, rapid pulse, sweating, shallow respiration and low blood ______.",
+     "options": [
+      "pressure",
+      "pulmonary",
+      "tissue",
+      "explain"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Signs: Pale face, cold skin, rapid pulse, sweating, shallow respiration and low blood pressure.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "List causes of systemic and pulmonary venous congestion and ______ their clinical picture.",
+     "options": [
+      "pulmonary",
+      "explain",
+      "veins",
+      "tissue"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “List causes of systemic and pulmonary venous congestion and explain their clinical picture.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Accumulation of fluids in interstitial ______, serous cavities or lung alveoli osmotic hydrostatic.",
+     "options": [
+      "pulmonary",
+      "veins",
+      "tissue",
+      "venous"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Accumulation of fluids in interstitial tissue, serous cavities or lung alveoli osmotic hydrostatic.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Hyperemia",
+     "back": "is an increase in blood flow in an organ or tissue due to dilatation of arteries or arterioles i.e. active hyperaemia.",
+     "kind": "definition"
+    },
+    {
+     "front": "Congestion",
+     "back": "is passive hyperaemia due to engorgement of veins and venules by blood.",
+     "kind": "definition"
+    },
+    {
+     "front": "Congestion (renal)",
+     "back": "glomerular diseases Most obvious in face & eye lids.",
+     "kind": "definition"
+    },
+    {
+     "front": "Signs",
+     "back": "Pale face, cold skin, rapid pulse, sweating, shallow respiration and low blood pressure.",
+     "kind": "definition"
+    },
+    {
+     "front": "List causes of systemic and ______ venous congestion and explain their clinical picture.",
+     "back": "Pulmonary",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ pathogenesis and causes of edema.",
+     "back": "Explain",
+     "kind": "cloze"
+    },
+    {
+     "front": "Hyperemia: is an increase in blood flow in an organ or ______ due to dilatation of arteries or arterioles i.e. active hyperaemia.",
+     "back": "Tissue",
+     "kind": "cloze"
+    },
+    {
+     "front": "Right Ventricular ______ the lungs: Show the picture of cvs followed by pulmonary edema.",
+     "back": "Failure",
+     "kind": "cloze"
+    },
+    {
+     "front": "Chronic ______ congestion all over the body.",
+     "back": "Venous",
+     "kind": "cloze"
+    },
+    {
+     "front": "Congested pulsating neck veins due to increased venous ______.",
+     "back": "Pressure",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 3
+  },
+  {
+   "id": "lecture-2-blood",
+   "subject": "Physiology & Pathophysiology",
+   "title": "Pathophysiology - Lecture 2 - Blood",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 20,
+   "words": 133,
+   "driveId": "15zcmt_JX9KDx_9sFpmNAxTv9WzMOXmHl",
+   "driveUrl": "https://drive.google.com/file/d/15zcmt_JX9KDx_9sFpmNAxTv9WzMOXmHl/view",
+   "topics": [
+    "Prof.Marwa Mosaad",
+    "• Anemia"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Professor of pathology, Ain Shams University.",
+     "Define anemia, describe its clinical manifestations, list its types and causes.",
+     "Define leukopenia and its causes.",
+     "Explain pathogenesis and clinical picture of leukemia.",
+     "Causes of iron deficiency anemia http://www.uspharmacist.com/CMSImagesContent/2010/9/_USP1009-Anemia-T2.gif.",
+     "Clinical picture of iron def anemia http://image.slidesharecdn.com/anemia2011-110310112104-phpapp01/95/anemia-2011-14-728.jpg?cb=1299756106."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Megaloblastic anemia due to vitamin B12 deficiency.",
+       "May be caused by decreased intrinsic factor associated with gastrectomy, pernicious anemia."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Clinical picture of B12 deficiency.",
+       "Non neoplastic disorders of WBCs leukopenia/ neutropenia."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Leukemia is a cancer of the blood or bone marrow. Bone marrow produces blood cells. Leukemia can develop due to a problem with blood cell production. It usually affects the leukocytes, or white blood cells.",
+       "Neoplastic myeloblasts proliferate inside bone marrow replacing hematopoitic elements leading to defective production of mature."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "CBC: pancytopenia, increased total leukocytic count formed of malignant myeloblasts."
+      ]
+     }
+    ],
+    "revision": [
+     "Megaloblastic anemia due to vitamin B12 deficiency.",
+     "May be caused by decreased intrinsic factor associated with gastrectomy, pernicious anemia.",
+     "Clinical picture of B12 deficiency.",
+     "Non neoplastic disorders of WBCs leukopenia/ neutropenia.",
+     "Leukemia is a cancer of the blood or bone marrow. Bone marrow produces blood cells. Leukemia can develop due to a problem with blood cell production. It usually affects the leukocytes, or white blood cells.",
+     "Neoplastic myeloblasts proliferate inside bone marrow replacing hematopoitic elements leading to defective production of mature.",
+     "CBC: pancytopenia, increased total leukocytic count formed of malignant myeloblasts."
+    ],
+    "definitions": [
+     {
+      "term": "Leukemia",
+      "definition": "a cancer of the blood or bone marrow. Bone marrow produces blood cells. Leukemia can develop due to a problem with blood cell production. It usually affects the leukocytes, or white blood cells."
+     },
+     {
+      "term": "CBC",
+      "definition": "pancytopenia, increased total leukocytic count formed of malignant myeloblasts."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Leukemia is a cancer of the blood or bone marrow. Bone marrow produces blood cells. Leukemia can develop due to a problem with blood cell ______. It usually affects the leukocytes, or white blood cells.",
+     "options": [
+      "anemia",
+      "anemia-",
+      "production",
+      "blood"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Leukemia is a cancer of the blood or bone marrow. Bone marrow produces blood cells. Leukemia can develop due to a problem with blood cell production. It usually affects the leukocytes, or white blood cells.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Neoplastic myeloblasts proliferate inside bone ______ replacing hematopoitic elements leading to defective production of mature.",
+     "options": [
+      "anemia",
+      "anemia-",
+      "blood",
+      "marrow"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Neoplastic myeloblasts proliferate inside bone marrow replacing hematopoitic elements leading to defective production of mature.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "May be caused by decreased intrinsic factor associated with gastrectomy, pernicious ______.",
+     "options": [
+      "anemia",
+      "blood",
+      "cells",
+      "anemia-"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “May be caused by decreased intrinsic factor associated with gastrectomy, pernicious anemia.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Define anemia, describe its ______ manifestations, list its types and causes.",
+     "options": [
+      "anemia-",
+      "clinical",
+      "cells",
+      "blood"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Define anemia, describe its clinical manifestations, list its types and causes.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "CBC: pancytopenia, increased total leukocytic count formed of malignant ______.",
+     "options": [
+      "anemia-",
+      "blood",
+      "myeloblasts",
+      "cells"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “CBC: pancytopenia, increased total leukocytic count formed of malignant myeloblasts.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Explain pathogenesis and clinical picture of ______.",
+     "options": [
+      "anemia-",
+      "blood",
+      "cells",
+      "leukemia"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Explain pathogenesis and clinical picture of leukemia.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Clinical picture of iron def anemia http://image.slidesharecdn.com/anemia2011-110310112104-phpapp01/95/______2011-14-728.jpg?cb=1299756106.",
+     "options": [
+      "anemia-",
+      "cells",
+      "deficiency",
+      "blood"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Clinical picture of iron def anemia http://image.slidesharecdn.com/anemia2011-110310112104-phpapp01/95/anemia-2011-14-728.jpg?cb=1299756106.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Megaloblastic anemia due to vitamin B12 ______.",
+     "options": [
+      "blood",
+      "deficiency",
+      "define",
+      "cells"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Megaloblastic anemia due to vitamin B12 deficiency.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Leukemia",
+     "back": "a cancer of the blood or bone marrow. Bone marrow produces blood cells. Leukemia can develop due to a problem with blood cell production. It usually affects the leukocytes, or white blood cells.",
+     "kind": "definition"
+    },
+    {
+     "front": "CBC",
+     "back": "pancytopenia, increased total leukocytic count formed of malignant myeloblasts.",
+     "kind": "definition"
+    },
+    {
+     "front": "Define anemia, describe its ______ manifestations, list its types and causes.",
+     "back": "Clinical",
+     "kind": "cloze"
+    },
+    {
+     "front": "Explain pathogenesis and clinical ______ of leukemia.",
+     "back": "Picture",
+     "kind": "cloze"
+    },
+    {
+     "front": "Causes of iron ______ anemia http://www.uspharmacist.com/CMSImagesContent/2010/9/_USP1009-Anemia-T2.gif.",
+     "back": "Deficiency",
+     "kind": "cloze"
+    },
+    {
+     "front": "Clinical picture of iron def ______ http://image.slidesharecdn.com/anemia2011-110310112104-phpapp01/95/anemia-2011-14-728.jpg?cb=1299756106.",
+     "back": "Anemia",
+     "kind": "cloze"
+    },
+    {
+     "front": "Leukemia is a cancer of the blood or bone ______. Bone marrow produces blood cells. Leukemia can develop due to a problem with blood cell production. It usually affects the leukocytes, or white blood cells.",
+     "back": "Marrow",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "lecture-3-cvs-pt1",
+   "subject": "Physiology & Pathophysiology",
+   "title": "Pathophysiology - Lecture 3 - CVS Part 1",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 33,
+   "words": 574,
+   "driveId": "1LUTWALxWPkULhsyGTmdCHn6Kw3DrRihc",
+   "driveUrl": "https://drive.google.com/file/d/1LUTWALxWPkULhsyGTmdCHn6Kw3DrRihc/view",
+   "topics": [
+    "Prof.Marwa Mosaad Shakweer",
+    "➢ Smoking",
+    "Extended Modular Program"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Pathology of cardiovascular system part 1.",
+     "Professor of pathology, Ain Shams.",
+     "List predisposing factors of atherosclerosis.",
+     "Define hypertension and identify its types.",
+     "Identify clinical presentations and complications of hypertension.",
+     "It is from Greek root words for \"hardening\"."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "It affects mainly large and medium sized arteries.",
+       "It is characterized by intimal lesions called atheroma (atheromatous or atherosclerotic plaques), that protrude into vascular lumina.",
+       "It is the most frequent and clinically important arterial disease."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Smooth muscle cell proliferation and matrix synthesis can help to repair a damaged vessel wall but also can lead to luminal occlusion.",
+       "Reaction to endothelial injury: Non-denuding endothelial injury lead to adherence of blood monocytes which are activated, imbibe LDL and actively enter the intima and become macrophages.",
+       "Active macrophages release free radicals that oxidize LDL which is toxic to endothelium causing endothelial loss and exposure of subendothelial connective tissue to blood components. This leads to platelet adhesion forming microthrombi."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "These may be due to thrombosis, hemorrhage of the plaque.",
+       "It is a permanent elevation of the blood pressure above 140 mm Hg (systolic) and 90 mm-Hg.",
+       "It is the commonest type (95%), occurring after the age of 40 years."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Walls of left atrium become also hypertrophic.",
+       "The affected small arteries and arterioles in the body particularly those of the kidney show hyalinosis.",
+       "It is marked by homogeneous, pink hyaline thickening of the arteriolar walls, with loss of underlying structural details, and luminal narrowing."
+      ]
+     }
+    ],
+    "revision": [
+     "It affects mainly large and medium sized arteries.",
+     "It is characterized by intimal lesions called atheroma (atheromatous or atherosclerotic plaques), that protrude into vascular lumina.",
+     "It is the most frequent and clinically important arterial disease.",
+     "B- Carotid atherosclerotic disease and stroke.",
+     "Risk Factors for atherosclerotic arterial disease:.",
+     "Constitutional risk factors: These are nonmodifiable major risk factors :.",
+     "Female incidence increases after the menopause.",
+     "A) Potentially controllable risk factors: can be controlled by modifying life style and/or by pharmacotherapy :."
+    ],
+    "definitions": []
+   },
+   "mcqs": [
+    {
+     "prompt": "SMCs, macrophages and matrix accumulate LDL from the plasma, a process that is enhanced by the presence of increased LDL in the ______. SMCs and endothelial cells have LDL receptors on their surfaces.",
+     "options": [
+      "activated",
+      "characterized",
+      "blood",
+      "disease"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “SMCs, macrophages and matrix accumulate LDL from the plasma, a process that is enhanced by the presence of increased LDL in the blood. SMCs and endothelial cells have LDL receptors on their surfaces.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Active macrophages release free radicals that oxidize LDL which is toxic to endothelium causing ______ loss and exposure of subendothelial connective tissue to blood components. This leads to platelet adhesion forming microthrombi.",
+     "options": [
+      "activated",
+      "atherosclerosis",
+      "atherosclerotic",
+      "endothelial"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Active macrophages release free radicals that oxidize LDL which is toxic to endothelium causing endothelial loss and exposure of subendothelial connective tissue to blood components. This leads to platelet adhesion forming microthrombi.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Reaction to endothelial injury: Non-denuding endothelial injury lead to adherence of blood monocytes which are ______, imbibe LDL and actively enter the intima and become macrophages.",
+     "options": [
+      "activated",
+      "atherosclerotic",
+      "characterized",
+      "atherosclerosis"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Reaction to endothelial injury: Non-denuding endothelial injury lead to adherence of blood monocytes which are activated, imbibe LDL and actively enter the intima and become macrophages.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "It is marked by homogeneous, pink hyaline thickening of the arteriolar ______, with loss of underlying structural details, and luminal narrowing.",
+     "options": [
+      "characterized",
+      "walls",
+      "factors",
+      "disease"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “It is marked by homogeneous, pink hyaline thickening of the arteriolar walls, with loss of underlying structural details, and luminal narrowing.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "It is characterized by intimal lesions called atheroma (atheromatous or ______ plaques), that protrude into vascular lumina.",
+     "options": [
+      "atherosclerosis",
+      "characterized",
+      "atherosclerotic",
+      "disease"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “It is characterized by intimal lesions called atheroma (atheromatous or atherosclerotic plaques), that protrude into vascular lumina.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "It is a permanent elevation of the blood ______ above 140 mm Hg (systolic) and 90 mm-Hg.",
+     "options": [
+      "atherosclerosis",
+      "characterized",
+      "disease",
+      "pressure"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “It is a permanent elevation of the blood pressure above 140 mm Hg (systolic) and 90 mm-Hg.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "It is ______ by a rapidly progressive form of hypertension reaching high levels e.g. 280/180 mmHg.",
+     "options": [
+      "characterized",
+      "disease",
+      "factors",
+      "atherosclerosis"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “It is characterized by a rapidly progressive form of hypertension reaching high levels e.g. 280/180 mmHg.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "It is the most frequent and clinically important arterial ______.",
+     "options": [
+      "atherosclerosis",
+      "disease",
+      "heart",
+      "factors"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “It is the most frequent and clinically important arterial disease.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Define ______ and identify its types.",
+     "back": "Hypertension",
+     "kind": "cloze"
+    },
+    {
+     "front": "It is characterized by intimal lesions called atheroma (atheromatous or ______ plaques), that protrude into vascular lumina.",
+     "back": "Atherosclerotic",
+     "kind": "cloze"
+    },
+    {
+     "front": "It is the most frequent and clinically important arterial ______.",
+     "back": "Disease",
+     "kind": "cloze"
+    },
+    {
+     "front": "Risk ______ for atherosclerotic arterial disease:.",
+     "back": "Factors",
+     "kind": "cloze"
+    },
+    {
+     "front": "NB: Any increase in LDL increases the risk for ______ but increase in HDL is protective against atherosclerosis (as in premenopausal females).",
+     "back": "Atherosclerosis",
+     "kind": "cloze"
+    },
+    {
+     "front": "Thus, ______ injury or dysfunction contributes to pathologic processes including thrombosis, atherosclerosis, and hypertensive vascular lesions.",
+     "back": "Endothelial",
+     "kind": "cloze"
+    },
+    {
+     "front": "Smooth muscle cell ______ and matrix synthesis can help to repair a damaged vessel wall but also can lead to luminal occlusion.",
+     "back": "Proliferation",
+     "kind": "cloze"
+    },
+    {
+     "front": "Reaction to endothelial injury: Non-denuding endothelial injury lead to adherence of blood monocytes which are activated, imbibe LDL and actively enter the intima and become ______.",
+     "back": "Macrophages",
+     "kind": "cloze"
+    },
+    {
+     "front": "Platelets release various factors one of which has been identified as being mitogenic causing migration of(SMCs) into the ______ and proliferation there.",
+     "back": "Intima",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ macrophages and SMCs secrete numerous cytokines e.g. (PDGF),(TNF),(FGF) and interleukin 1, some of which may also have mitogenic capability.",
+     "back": "Activated",
+     "kind": "cloze"
+    },
+    {
+     "front": "SMCs, macrophages and matrix accumulate LDL from the plasma, a process that is enhanced by the presence of ______ LDL in the blood. SMCs and endothelial cells have LDL receptors on their surfaces.",
+     "back": "Increased",
+     "kind": "cloze"
+    },
+    {
+     "front": "It is a permanent elevation of the blood ______ above 140 mm Hg (systolic) and 90 mm-Hg.",
+     "back": "Pressure",
+     "kind": "cloze"
+    },
+    {
+     "front": "It is ______ by a slowly progressive rise (in years) in blood pressure (below 200/100).",
+     "back": "Characterized",
+     "kind": "cloze"
+    },
+    {
+     "front": "Microscopic ______ changes in malignant hypertension:.",
+     "back": "Vascular",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 4
+  },
+  {
+   "id": "lecture-4-cvs-pt2",
+   "subject": "Physiology & Pathophysiology",
+   "title": "Pathophysiology - Lecture 4 - CVS Part 2",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 22,
+   "words": 246,
+   "driveId": "1hkKgEecznTRZSuwE5jTiTVy7k9l9xP_t",
+   "driveUrl": "https://drive.google.com/file/d/1hkKgEecznTRZSuwE5jTiTVy7k9l9xP_t/view",
+   "topics": [
+    "Marwa Mosaad Shakweer",
+    "Heart Failure",
+    "Heart Failure",
+    "Acute Heart Failure",
+    "Chronic Heart Failure",
+    "Right Ventricular Failure",
+    "Left Ventricular Failure",
+    "Right Ventricular Failure"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Pathology of CVS part II.",
+     "Identify types, causes, and clinical presentations of heart failure.",
+     "Explain pathogenesis of ischemic heart disease.",
+     "List clinical presentations of ischemic heart disease.",
+     "Enumerate complications of ischemic heart disease.",
+     "Heart failure is a state in which the ventricular myocardium fails to maintain a circulation adequate for the needs of the body despite adequate venous filling pressure."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "The causal factors develop suddenly or rapidly leading to sudden death.",
+       "Occurs when the causal factors develop slowly.",
+       "In Chronic HF , Cardiac output is diminished and tissue hypoxia results."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Kidneys: The GFR falls due to decreased RBF with salt and water retention.",
+       "The brain: Cerebral hypoxia lead to irritability and restlessness.",
+       "Coronary embolism from the aortic valve."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "It is necrosis of heart muscles resulting from ischemia.",
+       "It is common in males between 45-54 years.",
+       "It is 4-5 times common in males as in females."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Risk factors as atherosclerosis “AS”.",
+       "It is due to sudden thrombotic occlusion of atherosclerotic stenosed coronaries by atherosclerosis.",
+       "Biochemical: aerobic glycolysis stops, leading to a drop in adenosine triphosphate (ATP) and accumulation of metabolites (e.g., lactic acid) in the cardiac myocytes."
+      ]
+     }
+    ],
+    "revision": [
+     "The causal factors develop suddenly or rapidly leading to sudden death.",
+     "Occurs when the causal factors develop slowly.",
+     "In Chronic HF , Cardiac output is diminished and tissue hypoxia results.",
+     "Left Ventricular Failure the lungs: Show the picture of cvs followed by pulmonary edema. Sometimes pleural effusion.",
+     "Kidneys: The GFR falls due to decreased RBF with salt and water retention.",
+     "The brain: Cerebral hypoxia lead to irritability and restlessness.",
+     "Coronary embolism from the aortic valve.",
+     "It is also commonly referred to as \"heart attack\"."
+    ],
+    "definitions": [
+     {
+      "term": "Heart failure",
+      "definition": "a state in which the ventricular myocardium fails to maintain a circulation adequate for the needs of the body despite adequate venous filling pressure."
+     },
+     {
+      "term": "Kidneys",
+      "definition": "The GFR falls due to decreased RBF with salt and water retention."
+     },
+     {
+      "term": "The brain",
+      "definition": "Cerebral hypoxia lead to irritability and restlessness."
+     },
+     {
+      "term": "The brain (biochemical)",
+      "definition": "aerobic glycolysis stops, leading to a drop in adenosine triphosphate (ATP) and accumulation of metabolites (e.g., lactic acid) in the cardiac myocytes."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Heart ______ is a state in which the ventricular myocardium fails to maintain a circulation adequate for the needs of the body despite adequate venous filling pressure.",
+     "options": [
+      "adequate",
+      "atherosclerosis",
+      "cardiac",
+      "failure"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Heart failure is a state in which the ventricular myocardium fails to maintain a circulation adequate for the needs of the body despite adequate venous filling pressure.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Are the most ______ complication in acute MI. These occur due to ischemic injury or irritation to the conduction system.",
+     "options": [
+      "common",
+      "causal",
+      "clinical",
+      "cardiac"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Are the most common complication in acute MI. These occur due to ischemic injury or irritation to the conduction system.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "It is due to sudden thrombotic occlusion of atherosclerotic stenosed coronaries by ______.",
+     "options": [
+      "adequate",
+      "atherosclerosis",
+      "causal",
+      "cardiac"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “It is due to sudden thrombotic occlusion of atherosclerotic stenosed coronaries by atherosclerosis.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "In Chronic HF , ______ output is diminished and tissue hypoxia results.",
+     "options": [
+      "Adequate",
+      "Causal",
+      "Cardiac",
+      "Clinical"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “In Chronic HF , Cardiac output is diminished and tissue hypoxia results.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "It is 4-5 times common in ______ as in females.",
+     "options": [
+      "adequate",
+      "causal",
+      "clinical",
+      "males"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “It is 4-5 times common in males as in females.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "It is also commonly referred to as \"______ attack\".",
+     "options": [
+      "heart",
+      "causal",
+      "clinical",
+      "adequate"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “It is also commonly referred to as \"heart attack\".”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "It is common in males between 45-54 ______.",
+     "options": [
+      "adequate",
+      "years",
+      "clinical",
+      "causal"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “It is common in males between 45-54 years.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Left ______ Failure the lungs: Show the picture of cvs followed by pulmonary edema. Sometimes pleural effusion.",
+     "options": [
+      "Adequate",
+      "Causal",
+      "Ventricular",
+      "Clinical"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Left Ventricular Failure the lungs: Show the picture of cvs followed by pulmonary edema. Sometimes pleural effusion.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Heart failure",
+     "back": "a state in which the ventricular myocardium fails to maintain a circulation adequate for the needs of the body despite adequate venous filling pressure.",
+     "kind": "definition"
+    },
+    {
+     "front": "Kidneys",
+     "back": "The GFR falls due to decreased RBF with salt and water retention.",
+     "kind": "definition"
+    },
+    {
+     "front": "The brain",
+     "back": "Cerebral hypoxia lead to irritability and restlessness.",
+     "kind": "definition"
+    },
+    {
+     "front": "The brain (biochemical)",
+     "back": "aerobic glycolysis stops, leading to a drop in adenosine triphosphate (ATP) and accumulation of metabolites (e.g., lactic acid) in the cardiac myocytes.",
+     "kind": "definition"
+    },
+    {
+     "front": "Identify types, causes, and clinical presentations of heart ______.",
+     "back": "Failure",
+     "kind": "cloze"
+    },
+    {
+     "front": "Explain pathogenesis of ______ heart disease.",
+     "back": "Ischemic",
+     "kind": "cloze"
+    },
+    {
+     "front": "List clinical presentations of ischemic heart ______.",
+     "back": "Disease",
+     "kind": "cloze"
+    },
+    {
+     "front": "The causal ______ develop suddenly or rapidly leading to sudden death.",
+     "back": "Factors",
+     "kind": "cloze"
+    },
+    {
+     "front": "It is ______ in males between 45-54 years.",
+     "back": "Common",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "lecture-5-git",
+   "subject": "Physiology & Pathophysiology",
+   "title": "Pathophysiology - Lecture 5 - GIT",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 20,
+   "words": 680,
+   "driveId": "1sCDWZHWbIECpiHxVohJco97iE06qdQ44",
+   "driveUrl": "https://drive.google.com/file/d/1sCDWZHWbIECpiHxVohJco97iE06qdQ44/view",
+   "topics": [
+    "Prof.Marwa Mosaad"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Define Gastroesophageal Reflux disease and explain its pathogenesis, clinical presentations.",
+     "Explain pathogenesis of peptic ulcer.",
+     "List manifestations of peptic ulcer.",
+     "Explain pathogenesis and clinical presentations of colon cancer.",
+     "Most common cause of esophagitis Due to reflux of gastric or duodenal contents into lower esophagus Esophageal squamous epithelium is prone to injury from acid.",
+     "Due to decreased efficiency of esophageal antireflux mechanisms, especially lower esophageal tone, the primary barrier to reflux."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Increased risk with alcohol and other central nervous system depressants.",
+       "Other risk factors are delayed gastric emptying, hypothyroidism, pregnancy, sliding hiatal hernia, tobacco.",
+       "Pain may be mistaken for myocardial infarction."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "H. pylori related ulcers: Produces urease (to protect it from acid), protease (breaks down glycoproteins in gastric mucus), phospholipase (damages epithelial cells, may release leukotrienes).",
+       "Attracts neutrophils that produce myeloperoxidase leading to destruction of epithelial cells.",
+       "NSAIDs induced PU: The gastric mucosa protects itself from gastric acid with a layer of mucus, the secretion of which is stimulated by certain prostaglandins. NSAIDs block the function of cyclooxygenase 1 (COX-1), which is essential for the production of these prostaglandins."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Primary epithelial malignancy arising in the colorectum.",
+       "Second or third most common cancer and cause of cancer deaths in men and in women 98% of colonic cancers are adenocarcinomas.",
+       "More common in men than women Most common cause of cancer related death among nonsmokers Peak age 60 - 79 years < 20% of cases occur before age 50."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Right sided carcinomas cause anemia (due to blood loss) and vague abdominal pain.",
+       "Left sided carcinomas cause change in bowel habits (diarrhea or constipation) and rectal bleeding.",
+       "Some patients may be asymptomatic, and tumors are detected by screening, especially if lesion is early."
+      ]
+     }
+    ],
+    "revision": [
+     "Increased risk with alcohol and other central nervous system depressants.",
+     "Other risk factors are delayed gastric emptying, hypothyroidism, pregnancy, sliding hiatal hernia, tobacco.",
+     "Pain may be mistaken for myocardial infarction.",
+     "Endoscopy: linear ulcers at distal esophagus, often with exudate.",
+     "Normal in 50 60% of symptomatic patients - thus biopsy required if clinically suggestive of reflux esophagitis even if normal endoscopy.",
+     "Transformation of squamous epithelium into columner epithelium: may transform to cancer.",
+     "Surgery to reduce hiatal hernia.",
+     "Erosion of GI epithelium due to acidpeptic juices which is chronic and usually solitary."
+    ],
+    "definitions": [
+     {
+      "term": "Other risk factors",
+      "definition": "delayed gastric emptying, hypothyroidism, pregnancy, sliding hiatal hernia, tobacco."
+     },
+     {
+      "term": "Endoscopy",
+      "definition": "linear ulcers at distal esophagus, often with exudate."
+     },
+     {
+      "term": "NSAIDs induced PU",
+      "definition": "The gastric mucosa protects itself from gastric acid with a layer of mucus, the secretion of which is stimulated by certain prostaglandins. NSAIDs block the function of cyclooxygenase 1 (COX-1), which is essential for the production of these prostaglandins."
+     },
+     {
+      "term": "Risk factors",
+      "definition": "older age, obesity, physical inactivity, alcohol consumption, inflammatory bowel disease, family history of colorectal neoplasia."
+     },
+     {
+      "term": "Dietary risk factors",
+      "definition": "low vegetable fiber, increased beef consumption, decreased vitamins A / C / E."
+     },
+     {
+      "term": "Https",
+      "definition": "//www.pathologyoutlines.com/topic/esophagusr eflux.html. Accessed March 22nd, 2020."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "______ ulcers on greater curvature or not in antrum are more likely to be related to NSAID use, ulceration may also be caused by tumors, infections.",
+     "options": [
+      "Accessed",
+      "Alcohol",
+      "Gastric",
+      "Cancer"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Gastric ulcers on greater curvature or not in antrum are more likely to be related to NSAID use, ulceration may also be caused by tumors, infections.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Most ______ cause of esophagitis Due to reflux of gastric or duodenal contents into lower esophagus Esophageal squamous epithelium is prone to injury from acid.",
+     "options": [
+      "cancer",
+      "colon",
+      "consumption",
+      "common"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Most common cause of esophagitis Due to reflux of gastric or duodenal contents into lower esophagus Esophageal squamous epithelium is prone to injury from acid.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Some ______ may be asymptomatic, and tumors are detected by screening, especially if lesion is early.",
+     "options": [
+      "patients",
+      "peptic",
+      "pylori",
+      "pathogenesis"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Some patients may be asymptomatic, and tumors are detected by screening, especially if lesion is early.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "May arise anywhere in the colorectum, but sigmoid ______ and rectum are most common sites.",
+     "options": [
+      "accessed",
+      "colon",
+      "cancer",
+      "alcohol"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “May arise anywhere in the colorectum, but sigmoid colon and rectum are most common sites.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Erosion of GI ______ due to acidpeptic juices which is chronic and usually solitary.",
+     "options": [
+      "epithelial",
+      "esophageal",
+      "epithelium",
+      "esophagitis"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Erosion of GI epithelium due to acidpeptic juices which is chronic and usually solitary.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Other risk ______ are delayed gastric emptying, hypothyroidism, pregnancy, sliding hiatal hernia, tobacco.",
+     "options": [
+      "accessed",
+      "alcohol",
+      "cancer",
+      "factors"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Other risk factors are delayed gastric emptying, hypothyroidism, pregnancy, sliding hiatal hernia, tobacco.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Weight gain, in ______ ulcer, as the pain is relieved by eating.",
+     "options": [
+      "duodenal",
+      "alcohol",
+      "cancer",
+      "accessed"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Weight gain, in duodenal ulcer, as the pain is relieved by eating.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Abdominal pain, classically epigastric, strongly correlated with mealtimes. In case of duodenal ______, the pain appears about three hours after taking a meal and wakes the person from sleep.",
+     "options": [
+      "accessed",
+      "ulcers",
+      "cancer",
+      "alcohol"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Abdominal pain, classically epigastric, strongly correlated with mealtimes. In case of duodenal ulcers, the pain appears about three hours after taking a meal and wakes the person from sleep.”",
+     "difficulty": "hard"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Other risk factors",
+     "back": "delayed gastric emptying, hypothyroidism, pregnancy, sliding hiatal hernia, tobacco.",
+     "kind": "definition"
+    },
+    {
+     "front": "Endoscopy",
+     "back": "linear ulcers at distal esophagus, often with exudate.",
+     "kind": "definition"
+    },
+    {
+     "front": "NSAIDs induced PU",
+     "back": "The gastric mucosa protects itself from gastric acid with a layer of mucus, the secretion of which is stimulated by certain prostaglandins. NSAIDs block the function of cyclooxygenase 1 (COX-1), which is essential for the production of these prostaglandins.",
+     "kind": "definition"
+    },
+    {
+     "front": "Risk factors",
+     "back": "older age, obesity, physical inactivity, alcohol consumption, inflammatory bowel disease, family history of colorectal neoplasia.",
+     "kind": "definition"
+    },
+    {
+     "front": "Dietary risk factors",
+     "back": "low vegetable fiber, increased beef consumption, decreased vitamins A / C / E.",
+     "kind": "definition"
+    },
+    {
+     "front": "Https",
+     "back": "//www.pathologyoutlines.com/topic/esophagusr eflux.html. Accessed March 22nd, 2020.",
+     "kind": "definition"
+    },
+    {
+     "front": "Define Gastroesophageal Reflux disease and explain its ______, clinical presentations.",
+     "back": "Pathogenesis",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ pathogenesis and clinical presentations of colon cancer.",
+     "back": "Explain",
+     "kind": "cloze"
+    },
+    {
+     "front": "Most common cause of ______ Due to reflux of gastric or duodenal contents into lower esophagus Esophageal squamous epithelium is prone to injury from acid.",
+     "back": "Esophagitis",
+     "kind": "cloze"
+    },
+    {
+     "front": "Due to decreased efficiency of ______ antireflux mechanisms, especially lower esophageal tone, the primary barrier to reflux.",
+     "back": "Esophageal",
+     "kind": "cloze"
+    },
+    {
+     "front": "Increased risk with ______ and other central nervous system depressants.",
+     "back": "Alcohol",
+     "kind": "cloze"
+    },
+    {
+     "front": "Other risk factors are delayed ______ emptying, hypothyroidism, pregnancy, sliding hiatal hernia, tobacco.",
+     "back": "Gastric",
+     "kind": "cloze"
+    },
+    {
+     "front": "Endoscopy: linear ulcers at distal ______, often with exudate.",
+     "back": "Esophagus",
+     "kind": "cloze"
+    },
+    {
+     "front": "Normal in 50 60% of symptomatic ______ - thus biopsy required if clinically suggestive of reflux esophagitis even if normal endoscopy.",
+     "back": "Patients",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 4
+  },
+  {
+   "id": "lecture-6-respiratory",
+   "subject": "Physiology & Pathophysiology",
+   "title": "Pathophysiology - Lecture 6 - Respiratory",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 22,
+   "words": 289,
+   "driveId": "1WCwFFo5YVvSyolq13l93BGDBpEas0xeT",
+   "driveUrl": "https://drive.google.com/file/d/1WCwFFo5YVvSyolq13l93BGDBpEas0xeT/view",
+   "topics": [],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Organism: group A B hemolytic streptococci.",
+     "Symptoms: sore throat, difficulty in swallowing, ear ache, FAHM.",
+     "Signs: tachycardia, enlargement of cervical lymph nodess.",
+     "A) Acute follicular tonsillitis: the suppurative inflammation is confined to the lymph follicles, pus accumulates in the crypts and appears on the surface as yellowish dots.",
+     "B) acute parenchymatous tonsillitis: the suppurative inflammation is diffuse in the tonsils and surrounding tissues.",
+     "C) peritonsillary abscess (quinzy): an abscess is formed in tonsil and peritonsillar tissue."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Mode of infection: droplet infection.",
+       "Effect: - local: pseudomembrane in URT.",
+       "Systemic: due to dissimination of exotoxin into circulation that evokes lesions in many organs of the body."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Papilloma in children: multiple, not precancerous, usually of viral origin, recurrent after removal (reassurance).",
+       "Ccc by increased irritability of tracheobronchial tree to various stimuli resulting in paroxysmal contraction of bronchial airways.",
+       "Cp: expiratory dyspnea, wheeze and cough."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Marked vasodilatation of blood vessels.",
+       "Consolidation of lung tissue by the presence of an intra alveolar inflammatory exudate of infective origin.",
+       "Bacterial, viral, fungal, rickettsial, chlamydial and protozoal."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "In children it usually complicates measels, whooping cough and gastroentritis.",
+       "Causative organism: staphylococci, streptococci, pneumococci and H influenza.",
+       "Microscopic: the bronchi, bronchioles and adjacent alveoli are filled by suppurative exudate."
+      ]
+     }
+    ],
+    "revision": [
+     "Mode of infection: droplet infection.",
+     "Effect: - local: pseudomembrane in URT.",
+     "Systemic: due to dissimination of exotoxin into circulation that evokes lesions in many organs of the body.",
+     "Papilloma of larynx: arise from vocal cord.",
+     "Papilloma in adults: single and precancerous.",
+     "Papilloma in children: multiple, not precancerous, usually of viral origin, recurrent after removal (reassurance).",
+     "Ccc by increased irritability of tracheobronchial tree to various stimuli resulting in paroxysmal contraction of bronchial airways.",
+     "Cp: expiratory dyspnea, wheeze and cough."
+    ],
+    "definitions": [
+     {
+      "term": "Symptoms",
+      "definition": "sore throat, difficulty in swallowing, ear ache, FAHM."
+     },
+     {
+      "term": "Signs",
+      "definition": "tachycardia, enlargement of cervical lymph nodess."
+     },
+     {
+      "term": "Signs (systemic)",
+      "definition": "due to dissimination of exotoxin into circulation that evokes lesions in many organs of the body."
+     },
+     {
+      "term": "Papilloma in children",
+      "definition": "multiple, not precancerous, usually of viral origin, recurrent after removal (reassurance)."
+     },
+     {
+      "term": "Causative organism",
+      "definition": "staphylococci, streptococci, pneumococci and H influenza."
+     },
+     {
+      "term": "Causative organism (microscopic)",
+      "definition": "the bronchi, bronchioles and adjacent alveoli are filled by suppurative exudate."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "A) ______ follicular tonsillitis: the suppurative inflammation is confined to the lymph follicles, pus accumulates in the crypts and appears on the surface as yellowish dots.",
+     "options": [
+      "Abscess",
+      "Alveolar",
+      "Alveoli",
+      "Acute"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “A) Acute follicular tonsillitis: the suppurative inflammation is confined to the lymph follicles, pus accumulates in the crypts and appears on the surface as yellowish dots.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "B) acute parenchymatous tonsillitis: the suppurative inflammation is ______ in the tonsils and surrounding tissues.",
+     "options": [
+      "diffuse",
+      "alveolar",
+      "alveoli",
+      "abscess"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “B) acute parenchymatous tonsillitis: the suppurative inflammation is diffuse in the tonsils and surrounding tissues.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "C) peritonsillary abscess (quinzy): an abscess is formed in tonsil and peritonsillar ______.",
+     "options": [
+      "abscess",
+      "tissue",
+      "alveoli",
+      "alveolar"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “C) peritonsillary abscess (quinzy): an abscess is formed in tonsil and peritonsillar tissue.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Microscopic: the bronchi, bronchioles and adjacent ______ are filled by suppurative exudate.",
+     "options": [
+      "abscess",
+      "alveolar",
+      "alveoli",
+      "antigen"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Microscopic: the bronchi, bronchioles and adjacent alveoli are filled by suppurative exudate.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Mast cell degranulation mediated by ______ cross-linking of IgE bound to IgE Fc receptors (Fc RI).",
+     "options": [
+      "abscess",
+      "alveolar",
+      "bronchi",
+      "antigen"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Mast cell degranulation mediated by antigen cross-linking of IgE bound to IgE Fc receptors (Fc RI).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Consolidation of lung tissue by the presence of an intra ______ inflammatory exudate of infective origin.",
+     "options": [
+      "alveolar",
+      "bronchi",
+      "children",
+      "abscess"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Consolidation of lung tissue by the presence of an intra alveolar inflammatory exudate of infective origin.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Papilloma in ______: multiple, not precancerous, usually of viral origin, recurrent after removal (reassurance).",
+     "options": [
+      "abscess",
+      "children",
+      "consolidation",
+      "bronchi"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Papilloma in children: multiple, not precancerous, usually of viral origin, recurrent after removal (reassurance).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Secondary ______ with pyogenic bacteria transforms the disease into severe suppurative bronchopneumonia.",
+     "options": [
+      "abscess",
+      "bronchi",
+      "infection",
+      "consolidation"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Secondary infection with pyogenic bacteria transforms the disease into severe suppurative bronchopneumonia.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Symptoms",
+     "back": "sore throat, difficulty in swallowing, ear ache, FAHM.",
+     "kind": "definition"
+    },
+    {
+     "front": "Signs",
+     "back": "tachycardia, enlargement of cervical lymph nodess.",
+     "kind": "definition"
+    },
+    {
+     "front": "Signs (systemic)",
+     "back": "due to dissimination of exotoxin into circulation that evokes lesions in many organs of the body.",
+     "kind": "definition"
+    },
+    {
+     "front": "Papilloma in children",
+     "back": "multiple, not precancerous, usually of viral origin, recurrent after removal (reassurance).",
+     "kind": "definition"
+    },
+    {
+     "front": "Causative organism",
+     "back": "staphylococci, streptococci, pneumococci and H influenza.",
+     "kind": "definition"
+    },
+    {
+     "front": "Causative organism (microscopic)",
+     "back": "the bronchi, bronchioles and adjacent alveoli are filled by suppurative exudate.",
+     "kind": "definition"
+    },
+    {
+     "front": "A) Acute follicular tonsillitis: the suppurative ______ is confined to the lymph follicles, pus accumulates in the crypts and appears on the surface as yellowish dots.",
+     "back": "Inflammation",
+     "kind": "cloze"
+    },
+    {
+     "front": "B) acute parenchymatous tonsillitis: the ______ inflammation is diffuse in the tonsils and surrounding tissues.",
+     "back": "Suppurative",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ of larynx: arise from vocal cord.",
+     "back": "Papilloma",
+     "kind": "cloze"
+    },
+    {
+     "front": "Secondary ______ with pyogenic bacteria transforms the disease into severe suppurative bronchopneumonia.",
+     "back": "Infection",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "lecture-1-homeostasis-body-fluids-blood",
+   "subject": "Physiology & Pathophysiology",
+   "title": "Physiology - Lecture 1 - Homeostasis, Body Fluids & Blood",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 50,
+   "words": 796,
+   "driveId": "1LkmHQLBwVnPJBP_2xix-PDmDlFqkbxKt",
+   "driveUrl": "https://drive.google.com/file/d/1LkmHQLBwVnPJBP_2xix-PDmDlFqkbxKt/view",
+   "topics": [
+    "Body Fluids & Blood",
+    "Dr. Sahar Greish",
+    "Body Water",
+    "FLUID COMPARTMENTS",
+    "EXTRA CELLUAR",
+    "INTRA CELLULAR",
+    "Digestive Secretions",
+    "Body Water Distribution"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "The Total Body Water (TBW) represents about.",
+     "Give shape and form to the cells.",
+     "Cushion body organs (e.g. CSF for CNS).",
+     "TBW = 0.6 x Body Weight in adult male (70 Kg).",
+     "Water balance: Input = output.",
+     "Dehydration is an abnormal reduction of the major fluid volumes."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Overhydration is an abnormal increase of total body water.",
+       "Homeostasis is keeping the internal environment constant (dynamic steady state).",
+       "Internal Environment is the extracellular fluid."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Oxygen from the lungs and nutrients from the digestive tract.",
+       "Metabolic wastes from cells to the lungs and kidneys for elimination.",
+       "Hormones from endocrine glands to target organs."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Hemoglobin reversibly binds with oxygen.",
+       "Hemoglobin is composed of the protein globin, made up of two alpha and two beta chains, each bound to a heme group.",
+       "Each heme group bears an atom of iron, which can bind to one oxygen molecule."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Are similar structurally, with different function.",
+       "Highly mobile & can engulf debris or foreign organisms by phagocytosis.",
+       "Account for 1–4% of WBCs."
+      ]
+     }
+    ],
+    "revision": [
+     "Overhydration is an abnormal increase of total body water.",
+     "Homeostasis is keeping the internal environment constant (dynamic steady state).",
+     "Internal Environment is the extracellular fluid.",
+     "Input or gain = output or loss.",
+     "Why do we need a nearly constant internal environment?",
+     "For proper function of the living cells.",
+     "Disturbed homeostasis leads to illness or death.",
+     "Factors that are homeostatically regulated."
+    ],
+    "definitions": [
+     {
+      "term": "Dehydration",
+      "definition": "an abnormal reduction of the major fluid volumes."
+     },
+     {
+      "term": "Overhydration",
+      "definition": "an abnormal increase of total body water."
+     },
+     {
+      "term": "Homeostasis",
+      "definition": "keeping the internal environment constant (dynamic steady state)."
+     },
+     {
+      "term": "Blood",
+      "definition": "a sticky, opaque fluid with metallic taste."
+     },
+     {
+      "term": "Temperature",
+      "definition": "38 C, slightly higher than normal body temperature."
+     },
+     {
+      "term": "One subtype",
+      "definition": "gamma globulins , or immuno globulins act as circulating important in immune response."
+     },
+     {
+      "term": "Hemoglobin",
+      "definition": "composed of the protein globin, made up of two alpha and two beta chains, each bound to a heme group."
+     },
+     {
+      "term": "Erythropoiesis",
+      "definition": "hormonally controlled and depends on adequate supplies of iron, amino acids, folic acid and B vitamins."
+     },
+     {
+      "term": "Stimulus",
+      "definition": "Hypoxia due to decreased RBC count, decreased availability of O2 to blood, or increased tissue demands for O2."
+     },
+     {
+      "term": "Count",
+      "definition": "from 130,000 to 400,000, per cubic millimeter but this count can vary greatly under different physiological conditions."
+     },
+     {
+      "term": "Life span",
+      "definition": "about 5-9 days before being destroyed by the spleen and liver."
+     },
+     {
+      "term": "The platelet plug",
+      "definition": "limited to the immediate area of injury."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "______ is composed of the protein globin, made up of two alpha and two beta chains, each bound to a heme group.",
+     "options": [
+      "Hemoglobin",
+      "Cells",
+      "Concentration",
+      "Blood"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Hemoglobin is composed of the protein globin, made up of two alpha and two beta chains, each bound to a heme group.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ is hormonally controlled and depends on adequate supplies of iron, amino acids, folic acid and B vitamins.",
+     "options": [
+      "Blood",
+      "Erythropoiesis",
+      "Concentration",
+      "Cells"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Erythropoiesis is hormonally controlled and depends on adequate supplies of iron, amino acids, folic acid and B vitamins.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "One subtype is gamma globulins , or immuno globulins act as circulating important in immune ______.",
+     "options": [
+      "blood",
+      "cells",
+      "response",
+      "concentration"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “One subtype is gamma globulins , or immuno globulins act as circulating important in immune response.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Average volume of ______ is 5–6 L for males, and 4–5 L for females.",
+     "options": [
+      "cells",
+      "concentration",
+      "count",
+      "blood"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Average volume of blood is 5–6 L for males, and 4–5 L for females.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ (EPO) released by kidneys (and liver to a smaller extent) is triggered by:.",
+     "options": [
+      "Erythropoietin",
+      "Concentration",
+      "Count",
+      "Cells"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Erythropoietin (EPO) released by kidneys (and liver to a smaller extent) is triggered by:.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Are fragments large ______ called megakaryocytes, which are found in bone marrow.",
+     "options": [
+      "concentration",
+      "cells",
+      "decreased",
+      "count"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Are fragments large cells called megakaryocytes, which are found in bone marrow.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Synthesized in the liver. It is the protein in highest ______.",
+     "options": [
+      "count",
+      "decreased",
+      "concentration",
+      "environment"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Synthesized in the liver. It is the protein in highest concentration.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Dehydration is an abnormal reduction of the major ______ volumes.",
+     "options": [
+      "count",
+      "decreased",
+      "environment",
+      "fluid"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Dehydration is an abnormal reduction of the major fluid volumes.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Dehydration",
+     "back": "an abnormal reduction of the major fluid volumes.",
+     "kind": "definition"
+    },
+    {
+     "front": "Overhydration",
+     "back": "an abnormal increase of total body water.",
+     "kind": "definition"
+    },
+    {
+     "front": "Homeostasis",
+     "back": "keeping the internal environment constant (dynamic steady state).",
+     "kind": "definition"
+    },
+    {
+     "front": "Blood",
+     "back": "a sticky, opaque fluid with metallic taste.",
+     "kind": "definition"
+    },
+    {
+     "front": "Temperature",
+     "back": "38 C, slightly higher than normal body temperature.",
+     "kind": "definition"
+    },
+    {
+     "front": "One subtype",
+     "back": "gamma globulins , or immuno globulins act as circulating important in immune response.",
+     "kind": "definition"
+    },
+    {
+     "front": "Hemoglobin",
+     "back": "composed of the protein globin, made up of two alpha and two beta chains, each bound to a heme group.",
+     "kind": "definition"
+    },
+    {
+     "front": "Erythropoiesis",
+     "back": "hormonally controlled and depends on adequate supplies of iron, amino acids, folic acid and B vitamins.",
+     "kind": "definition"
+    },
+    {
+     "front": "Stimulus",
+     "back": "Hypoxia due to decreased RBC count, decreased availability of O2 to blood, or increased tissue demands for O2.",
+     "kind": "definition"
+    },
+    {
+     "front": "Count",
+     "back": "from 130,000 to 400,000, per cubic millimeter but this count can vary greatly under different physiological conditions.",
+     "kind": "definition"
+    },
+    {
+     "front": "Life span",
+     "back": "about 5-9 days before being destroyed by the spleen and liver.",
+     "kind": "definition"
+    },
+    {
+     "front": "The platelet plug",
+     "back": "limited to the immediate area of injury.",
+     "kind": "definition"
+    },
+    {
+     "front": "Homeostasis is keeping the internal ______ constant (dynamic steady state).",
+     "back": "Environment",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ Environment is the extracellular fluid.",
+     "back": "Internal",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 5
+  },
+  {
+   "id": "lecture-2-autonomic-ns",
+   "subject": "Physiology & Pathophysiology",
+   "title": "Physiology - Lecture 2 - Autonomic Nervous System",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 30,
+   "words": 423,
+   "driveId": "1ntT-tMYdInxXhmOskKMyiSd-GOwNotov",
+   "driveUrl": "https://drive.google.com/file/d/1ntT-tMYdInxXhmOskKMyiSd-GOwNotov/view",
+   "topics": [
+    "Autonomic Nervous",
+    "Dr. Sahar Greish",
+    "Central Nervous System",
+    "Peripheral Nervous System",
+    "Brain Overview",
+    "Central Nervous System",
+    "Peripheral Nervous System",
+    "Cranial Nerves"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Organization of the Nervous System.",
+     "Anatomical organization of the Nervous System.",
+     "The brain + the spinal cord.",
+     "The nervous system outside of the brain and spinal cord.",
+     "Carry info to and from the spinal cord.",
+     "Carry info to and from the brain."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "The spinal cord is divided into segments where pairs of spinal nerves form:.",
+       "The spinal nerves arise from the spinal cord segments as 31 pairs:.",
+       "Responsible for communication between the CNS and the rest of the body."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Difference between Somatic and Autonomic.",
+       "Divisions of Peripheral Nervous System.",
+       "Consists of a single neuron between central nervous system and skeletal-muscle cells."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Both are efferent (motor) systems: “visceromotor”.",
+       "Both involve regulation of the “internal” environment generally outside of our conscious control: “autonomous”.",
+       "Both involve 2 neurons that synapse in a peripheral ganglion."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Postganglionic neurotransmitter for the parasympathetic nervous system.",
+       "Postganglionic Neurotransmitter for the sympathetic supply to sweat glands.",
+       "Postganglionic Neurotransmitter for the sympathetic Nervous system."
+      ]
+     }
+    ],
+    "revision": [
+     "The spinal cord is divided into segments where pairs of spinal nerves form:.",
+     "The spinal nerves arise from the spinal cord segments as 31 pairs:.",
+     "Responsible for communication between the CNS and the rest of the body.",
+     "Conducts impulses from receptors to the CNS.",
+     "Informs the CNS of the state of the body interior and exterior.",
+     "Sensory nerve fibers can be somatic (from skin, skeletal muscles or joints) or visceral (from organs in the ventral body cavity).",
+     "Conducts impulses from CNS to effectors (muscles/glands).",
+     "Somatic nerve fibers that conduct impulses from the CNS to skeletal muscles."
+    ],
+    "definitions": [
+     {
+      "term": "If it",
+      "definition": "inside the central nervous system, it called the nucleus."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "It is a distributing center (nerve ______ originating from limited areas in CNS are distributed to the most areas of the body).",
+     "options": [
+      "brain",
+      "impulses",
+      "central",
+      "cardiac"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “It is a distributing center (nerve impulses originating from limited areas in CNS are distributed to the most areas of the body).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "If it is inside the ______ nervous system, it called the nucleus.",
+     "options": [
+      "brain",
+      "cardiac",
+      "central",
+      "conducts"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “If it is inside the central nervous system, it called the nucleus.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Both are efferent (motor) ______: “visceromotor”.",
+     "options": [
+      "skeletal",
+      "smooth",
+      "somatic",
+      "systems"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Both are efferent (motor) systems: “visceromotor”.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Sensory nerve fibers can be somatic (from skin, skeletal ______ or joints) or visceral (from organs in the ventral body cavity).",
+     "options": [
+      "muscles",
+      "cardiac",
+      "conducts",
+      "brain"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Sensory nerve fibers can be somatic (from skin, skeletal muscles or joints) or visceral (from organs in the ventral body cavity).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ produced in presynaptic membrane, moves across synaptic space binds with receptor on postsynaptic membrane causes impulse potential.",
+     "options": [
+      "Cardiac",
+      "Neurotransmitter",
+      "Nervous",
+      "Conducts"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Neurotransmitter produced in presynaptic membrane, moves across synaptic space binds with receptor on postsynaptic membrane causes impulse potential.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Both involve regulation of the “internal” environment generally ______ of our conscious control: “autonomous”.",
+     "options": [
+      "brain",
+      "cardiac",
+      "outside",
+      "conducts"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Both involve regulation of the “internal” environment generally outside of our conscious control: “autonomous”.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Somatic ______ fibers that conduct impulses from the CNS to skeletal muscles.",
+     "options": [
+      "brain",
+      "cardiac",
+      "conducts",
+      "nerve"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Somatic nerve fibers that conduct impulses from the CNS to skeletal muscles.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Conducts impulses from the CNS to smooth muscle, ______ muscle, and glands.",
+     "options": [
+      "cardiac",
+      "conducts",
+      "glands",
+      "brain"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Conducts impulses from the CNS to smooth muscle, cardiac muscle, and glands.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "If it",
+     "back": "inside the central nervous system, it called the nucleus.",
+     "kind": "definition"
+    },
+    {
+     "front": "Anatomical organization of the ______ System.",
+     "back": "Nervous",
+     "kind": "cloze"
+    },
+    {
+     "front": "The brain + the ______ cord.",
+     "back": "Spinal",
+     "kind": "cloze"
+    },
+    {
+     "front": "The nervous system ______ of the brain and spinal cord.",
+     "back": "Outside",
+     "kind": "cloze"
+    },
+    {
+     "front": "Conducts impulses from ______ to the CNS.",
+     "back": "Receptors",
+     "kind": "cloze"
+    },
+    {
+     "front": "Sensory nerve fibers can be somatic (from skin, ______ muscles or joints) or visceral (from organs in the ventral body cavity).",
+     "back": "Skeletal",
+     "kind": "cloze"
+    },
+    {
+     "front": "Conducts ______ from CNS to effectors (muscles/glands).",
+     "back": "Impulses",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ nerve fibers that conduct impulses from the CNS to skeletal muscles.",
+     "back": "Somatic",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ impulses from the CNS to smooth muscle, cardiac muscle, and glands.",
+     "back": "Conducts",
+     "kind": "cloze"
+    },
+    {
+     "front": "Consists of a single neuron between ______ nervous system and skeletal-muscle cells.",
+     "back": "Central",
+     "kind": "cloze"
+    },
+    {
+     "front": "Between central nervous ______ and effector organ.",
+     "back": "System",
+     "kind": "cloze"
+    },
+    {
+     "front": "Innervates smooth and cardiac muscle, glands, and GI ______.",
+     "back": "Neurons",
+     "kind": "cloze"
+    },
+    {
+     "front": "Can lead only to ______ excitation.",
+     "back": "Muscle",
+     "kind": "cloze"
+    },
+    {
+     "front": "Both are efferent (motor) ______: “visceromotor”.",
+     "back": "Systems",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 3
+  },
+  {
+   "id": "lecture-3-respiratory-physiology",
+   "subject": "Physiology & Pathophysiology",
+   "title": "Physiology - Lecture 3 - Respiratory",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 35,
+   "words": 871,
+   "driveId": "1k61Y0EDtloiYkSEgbWfLwhv6okZWdStZ",
+   "driveUrl": "https://drive.google.com/file/d/1k61Y0EDtloiYkSEgbWfLwhv6okZWdStZ/view",
+   "topics": [
+    "Dr. Sahar Greish",
+    "External Respiration",
+    "Internal Respiration",
+    "The Airways"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Newborn : 30 to 60/minute.",
+     "Early childhood : 20 to 40/minute.",
+     "Late childhood : 15 to 25/minute.",
+     "Respiration is classified into two types:.",
+     "External respiration that involves exchange of respiratory gases, i.e. oxygen and carbon dioxide between lungs and blood.",
+     "Internal respiration, which involves exchange of gases between blood and tissues."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Respiration occurs in two phases:.",
+       "Inspiration during which air enters the lungs from Atmosphere.",
+       "Expiration during which air leaves the lungs."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Each primary bronchus enters the lungs and divides into secondary bronchi.",
+       "Secondary bronchi divide into tertiary bronchi.",
+       "Tertiary bronchi divide several times with reduction in length and diameter into many generations of bronchioles."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Type II alveolar cells secrete alveolar fluid and surfactant.",
+       "Pulmonary surfactant is a mixture of phospholipids and protein.",
+       "It lowers the surface tension of the water layer at the alveolar surface (that is, makes the lungs easier to expand)."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "By the end of the inspiration, the pressure in the alveoli again equals atmospheric pressure, and air flow ceases.",
+       "At the end of inspiration, the nerves to the diaphragm and inspiratory intercostal muscles decrease their firing, and so these muscles relax the chest wall starts to recoil inward to its original smaller dimensions existing between breaths and the lungs passively recoil to their original dimensions.",
+       "Chemical mechanism of regulation of respiration is operated through the chemoreceptors."
+      ]
+     }
+    ],
+    "revision": [
+     "Respiration occurs in two phases:.",
+     "Inspiration during which air enters the lungs from Atmosphere.",
+     "Expiration during which air leaves the lungs.",
+     "During normal breathing, inspiration is an active process and expiration is a passive process.",
+     "Each lung is enclosed by a bilayered serous membrane called pleura or pleural sac.",
+     "Pleura has 2 layers namely inner visceral and outer parietal layers.",
+     "Visceral layer is attached firmly to the surface of the lungs.",
+     "Parietal layer, which is attached to the wall of thoracic cavity."
+    ],
+    "definitions": [
+     {
+      "term": "Each lung",
+      "definition": "enclosed by a bilayered serous membrane called pleura or pleural sac."
+     },
+     {
+      "term": "Visceral layer",
+      "definition": "attached firmly to the surface of the lungs."
+     },
+     {
+      "term": "The airways",
+      "definition": "all the tubes through which air flows between the external environment and the alveoli."
+     },
+     {
+      "term": "Each alveolus",
+      "definition": "like a pouch with the diameter of about."
+     },
+     {
+      "term": "Pulmonary surfactant",
+      "definition": "a mixture of phospholipids and protein."
+     },
+     {
+      "term": "Respiratory membrane",
+      "definition": "the membranous structure through which the exchange of gases occurs."
+     },
+     {
+      "term": "Inspiration",
+      "definition": "initiated by the neurally induced contraction of the diaphragm and the “inspiratory” intercostal muscles located between the ribs."
+     },
+     {
+      "term": "The diaphragm",
+      "definition": "the most important inspiratory muscle during normal quiet breathing."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "The two layers of pleura in each sac are so close to each other, but they are not ______ to each other separated by only a few milliliters of intrapleural fluid.",
+     "options": [
+      "attached",
+      "alveoli",
+      "blood",
+      "alveolar"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The two layers of pleura in each sac are so close to each other, but they are not attached to each other separated by only a few milliliters of intrapleural fluid.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Respiratory membrane separates air in the alveoli from the blood in capillary. It is formed by the ______ membrane and capillary membrane.",
+     "options": [
+      "alveoli",
+      "alveolar",
+      "bronchi",
+      "blood"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Respiratory membrane separates air in the alveoli from the blood in capillary. It is formed by the alveolar membrane and capillary membrane.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The quantity of oxygen reaching the tissues is ______ but the cell is unable to utilize the oxygen because a toxic agent—cyanide.",
+     "options": [
+      "alveoli",
+      "blood",
+      "normal",
+      "bronchi"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The quantity of oxygen reaching the tissues is normal but the cell is unable to utilize the oxygen because a toxic agent—cyanide.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "It lowers the surface tension of the water ______ at the alveolar surface (that is, makes the lungs easier to expand).",
+     "options": [
+      "layers",
+      "located",
+      "lungs",
+      "layer"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “It lowers the surface tension of the water layer at the alveolar surface (that is, makes the lungs easier to expand).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Inspiration is initiated by the neurally induced contraction of the ______ and the “inspiratory” intercostal muscles located between the ribs.",
+     "options": [
+      "diaphragm",
+      "dimensions",
+      "divides",
+      "diameter"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Inspiration is initiated by the neurally induced contraction of the diaphragm and the “inspiratory” intercostal muscles located between the ribs.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "A deep breath increases its secretion (by stretching the type II ______). Its concentration decreases when breaths are small.",
+     "options": [
+      "alveoli",
+      "cells",
+      "bronchi",
+      "blood"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “A deep breath increases its secretion (by stretching the type II cells). Its concentration decreases when breaths are small.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The airways are all the tubes through which air flows between the external environment and the ______.",
+     "options": [
+      "blood",
+      "bronchi",
+      "alveoli",
+      "bronchiole"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The airways are all the tubes through which air flows between the external environment and the alveoli.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "When the diameter of bronchiole becomes 1 mm or less, it is ______ terminal bronchiole.",
+     "options": [
+      "blood",
+      "bronchi",
+      "bronchiole",
+      "called"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “When the diameter of bronchiole becomes 1 mm or less, it is called terminal bronchiole.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Each lung",
+     "back": "enclosed by a bilayered serous membrane called pleura or pleural sac.",
+     "kind": "definition"
+    },
+    {
+     "front": "Visceral layer",
+     "back": "attached firmly to the surface of the lungs.",
+     "kind": "definition"
+    },
+    {
+     "front": "The airways",
+     "back": "all the tubes through which air flows between the external environment and the alveoli.",
+     "kind": "definition"
+    },
+    {
+     "front": "Each alveolus",
+     "back": "like a pouch with the diameter of about.",
+     "kind": "definition"
+    },
+    {
+     "front": "Pulmonary surfactant",
+     "back": "a mixture of phospholipids and protein.",
+     "kind": "definition"
+    },
+    {
+     "front": "Respiratory membrane",
+     "back": "the membranous structure through which the exchange of gases occurs.",
+     "kind": "definition"
+    },
+    {
+     "front": "Inspiration",
+     "back": "initiated by the neurally induced contraction of the diaphragm and the “inspiratory” intercostal muscles located between the ribs.",
+     "kind": "definition"
+    },
+    {
+     "front": "The diaphragm",
+     "back": "the most important inspiratory muscle during normal quiet breathing.",
+     "kind": "definition"
+    },
+    {
+     "front": "Early childhood : 20 to 40/______.",
+     "back": "Minute",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ is classified into two types:.",
+     "back": "Respiration",
+     "kind": "cloze"
+    },
+    {
+     "front": "External respiration that involves exchange of ______ gases, i.e. oxygen and carbon dioxide between lungs and blood.",
+     "back": "Respiratory",
+     "kind": "cloze"
+    },
+    {
+     "front": "Internal respiration, which involves ______ of gases between blood and tissues.",
+     "back": "Exchange",
+     "kind": "cloze"
+    },
+    {
+     "front": "Inspiration during which air ______ the lungs from Atmosphere.",
+     "back": "Enters",
+     "kind": "cloze"
+    },
+    {
+     "front": "During ______ breathing, inspiration is an active process and expiration is a passive process.",
+     "back": "Normal",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 5
+  },
+  {
+   "id": "lecture-4-cvs-physiology",
+   "subject": "Physiology & Pathophysiology",
+   "title": "Physiology - Lecture 4 - Cardiovascular",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 44,
+   "words": 1026,
+   "driveId": "1Q6pWUDgR3NI7jQNi8pBUMlu7sa1UqzB-",
+   "driveUrl": "https://drive.google.com/file/d/1Q6pWUDgR3NI7jQNi8pBUMlu7sa1UqzB-/view",
+   "topics": [
+    "Cardiovascular Physiology",
+    "Dr. Sahar Greish",
+    "• Heart",
+    "• Vascular System",
+    "– Arteries",
+    "– Arterioles",
+    "– Capillaries",
+    "– Venules"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Circulation of blood in the heart.",
+     "Functions of the components of the heart:.",
+     "Atria: receive blood, pump to the ventricles.",
+     "Ventricles: pump to the organs.",
+     "Located between the atrium and ventricle in each half of the heart.",
+     "Permit blood to flow from atrium to ventricle but not from ventricle to atrium."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "The right AV valve is called the tricuspid valve,.",
+       "The left AV valve is called the mitral valve.",
+       "The opening of the right ventricle into the pulmonary trunk and of the left ventricle into the aorta also contain valves, the pulmonary and aortic valves, respectively."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Atrial and ventricular events of cardiac cycle.",
+       "Conduction System of the Heart.",
+       "The heartbeat originates in a specialized cardiac conduction system and spreads via this system to all parts of the myocardium."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Diastolic blood pressure (diastolic pressure) is defined as the minimum pressure exerted in the arteries during diastole of heart.",
+       "Normal diastolic pressure: 80 mm Hg (60 mm Hg to 90 mm.",
+       "Pulse pressure is the difference between the systolic pressure and diastolic pressure."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Sensory area in turn, controls the vasoconstrictor and vasodilator areas.",
+       "Baroreceptors are the receptors, which give response to change in blood pressure.",
+       "Baroreceptors are stretch receptors stimulated by increase in BP."
+      ]
+     }
+    ],
+    "revision": [
+     "The right AV valve is called the tricuspid valve,.",
+     "The left AV valve is called the mitral valve.",
+     "The opening of the right ventricle into the pulmonary trunk and of the left ventricle into the aorta also contain valves, the pulmonary and aortic valves, respectively.",
+     "The pulmonary and the aortic valves are called.",
+     "Function: These valves permit blood to flow into the arteries during ventricular contraction but prevent blood from moving in the opposite direction during ventricular relaxation.",
+     "The 2 Circuits of the CV System.",
+     "The cardiovascular system forms a circle,.",
+     "There are actually two circuits, both originating and terminating in the heart."
+    ],
+    "definitions": [
+     {
+      "term": "Atria",
+      "definition": "receive blood, pump to the ventricles."
+     },
+     {
+      "term": "Function",
+      "definition": "These valves permit blood to flow into the arteries during ventricular contraction but prevent blood from moving in the opposite direction during ventricular relaxation."
+     },
+     {
+      "term": "SA node",
+      "definition": "the normal pace maker of the heart."
+     },
+     {
+      "term": "Heart",
+      "definition": "stimulated by the sympathetic cardioacceleratory center."
+     },
+     {
+      "term": "Arterial blood pressure",
+      "definition": "defined as the lateral • pressure exerted by the column of blood on wall of arteries."
+     },
+     {
+      "term": "Normal systolic pressure",
+      "definition": "120 mm Hg (110 mm Hg to 140 mm."
+     },
+     {
+      "term": "Normal diastolic pressure",
+      "definition": "80 mm Hg (60 mm Hg to 90 mm."
+     },
+     {
+      "term": "Pulse pressure",
+      "definition": "the difference between the systolic pressure and diastolic pressure."
+     },
+     {
+      "term": "Vasomotor center",
+      "definition": "bilaterally situated in the reticular formation of medulla oblongata and the lower part of the pons."
+     },
+     {
+      "term": "Vasoconstrictor area",
+      "definition": "also called the pressor area. It forms the lateral portion of vasomotor center."
+     },
+     {
+      "term": "Sensory area",
+      "definition": "in the nucleus of tractus solitarius, which is situated in posterolateral part of medulla and pons."
+     },
+     {
+      "term": "Baroreceptors",
+      "definition": "the receptors, which give response to change in blood pressure."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "The parts of the heart normally beat in orderly sequence: Contraction of the atria (______ systole) is followed by contraction of the ventricles (ventricular systole) and during diastole all four chambers are relaxed.",
+     "options": [
+      "aorta",
+      "aortic",
+      "atrial",
+      "arterial"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The parts of the heart normally beat in orderly sequence: Contraction of the atria (atrial systole) is followed by contraction of the ventricles (ventricular systole) and during diastole all four chambers are relaxed.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Systemic Circulation starts from left ventricle ends in right ______ transports oxygenated blood to all organs & transports nonoxygenated blood back to the heart is a high-pressure circulation.",
+     "options": [
+      "aorta",
+      "aortic",
+      "arterial",
+      "atrium"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Systemic Circulation starts from left ventricle ends in right atrium transports oxygenated blood to all organs & transports nonoxygenated blood back to the heart is a high-pressure circulation.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Pulmonary Circulation starts from right ventricle ends in left atrium transports nonoxygenated blood to the lungs & transports oxygenated blood back to the ______ is a low-pressure circulation.",
+     "options": [
+      "heart",
+      "aortic",
+      "arterial",
+      "aorta"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Pulmonary Circulation starts from right ventricle ends in left atrium transports nonoxygenated blood to the lungs & transports oxygenated blood back to the heart is a low-pressure circulation.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Mean arterial blood pressure is the average pressure existing in the ______. Normal mean arterial pressure: 93 mm Hg (80 + 13 = 93).",
+     "options": [
+      "aorta",
+      "arteries",
+      "arterial",
+      "aortic"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Mean arterial blood pressure is the average pressure existing in the arteries. Normal mean arterial pressure: 93 mm Hg (80 + 13 = 93).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "So, the stimulation of this area causes vasoconstriction and rise in ______ blood pressure. This area is also concerned with acceleration of heart rate.",
+     "options": [
+      "aorta",
+      "aortic",
+      "arterial",
+      "baroreceptors"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “So, the stimulation of this area causes vasoconstriction and rise in arterial blood pressure. This area is also concerned with acceleration of heart rate.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Baroreceptors are situated in the carotid sinus and wall of the ______ arch and send impulses through glossopharyngeal n & vagus n respectively.",
+     "options": [
+      "aorta",
+      "baroreceptors",
+      "blood",
+      "aortic"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Baroreceptors are situated in the carotid sinus and wall of the aortic arch and send impulses through glossopharyngeal n & vagus n respectively.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Hypertension that is the result of complex and poorly understood processes is not so logically ______ primary, or essential, hypertension (90%).",
+     "options": [
+      "called",
+      "carries",
+      "center",
+      "cardiac"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Hypertension that is the result of complex and poorly understood processes is not so logically called primary, or essential, hypertension (90%).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Arterial blood pressure is ______ as the lateral • pressure exerted by the column of blood on wall of arteries.",
+     "options": [
+      "aorta",
+      "defined",
+      "blood",
+      "baroreceptors"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Arterial blood pressure is defined as the lateral • pressure exerted by the column of blood on wall of arteries.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Atria",
+     "back": "receive blood, pump to the ventricles.",
+     "kind": "definition"
+    },
+    {
+     "front": "Function",
+     "back": "These valves permit blood to flow into the arteries during ventricular contraction but prevent blood from moving in the opposite direction during ventricular relaxation.",
+     "kind": "definition"
+    },
+    {
+     "front": "SA node",
+     "back": "the normal pace maker of the heart.",
+     "kind": "definition"
+    },
+    {
+     "front": "Heart",
+     "back": "stimulated by the sympathetic cardioacceleratory center.",
+     "kind": "definition"
+    },
+    {
+     "front": "Arterial blood pressure",
+     "back": "defined as the lateral • pressure exerted by the column of blood on wall of arteries.",
+     "kind": "definition"
+    },
+    {
+     "front": "Normal systolic pressure",
+     "back": "120 mm Hg (110 mm Hg to 140 mm.",
+     "kind": "definition"
+    },
+    {
+     "front": "Normal diastolic pressure",
+     "back": "80 mm Hg (60 mm Hg to 90 mm.",
+     "kind": "definition"
+    },
+    {
+     "front": "Pulse pressure",
+     "back": "the difference between the systolic pressure and diastolic pressure.",
+     "kind": "definition"
+    },
+    {
+     "front": "Vasomotor center",
+     "back": "bilaterally situated in the reticular formation of medulla oblongata and the lower part of the pons.",
+     "kind": "definition"
+    },
+    {
+     "front": "Vasoconstrictor area",
+     "back": "also called the pressor area. It forms the lateral portion of vasomotor center.",
+     "kind": "definition"
+    },
+    {
+     "front": "Sensory area",
+     "back": "in the nucleus of tractus solitarius, which is situated in posterolateral part of medulla and pons.",
+     "kind": "definition"
+    },
+    {
+     "front": "Baroreceptors",
+     "back": "the receptors, which give response to change in blood pressure.",
+     "kind": "definition"
+    },
+    {
+     "front": "______ of blood in the heart.",
+     "back": "Circulation",
+     "kind": "cloze"
+    },
+    {
+     "front": "Atria: receive blood, pump to the ______.",
+     "back": "Ventricles",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 6
+  },
+  {
+   "id": "lecture-5-git-physiology",
+   "subject": "Physiology & Pathophysiology",
+   "title": "Physiology - Lecture 5 - GIT",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 46,
+   "words": 1084,
+   "driveId": "1F4D4h1PgFXEswsShDTGnINu7Rnym0jtp",
+   "driveUrl": "https://drive.google.com/file/d/1F4D4h1PgFXEswsShDTGnINu7Rnym0jtp/view",
+   "topics": [
+    "Figure 23.1",
+    "Figure 23.2",
+    "• Water 97%",
+    "THANK YOU"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "The alimentary canal or gastrointestinal (GI).",
+     "Tract digests and absorbs food.",
+     "Alimentary canal – mouth, pharynx, esophagus, stomach, small intestine, and large intestine.",
+     "There are six essential activities:.",
+     "Chemical digestion, absorption, and defecation.",
+     "Ingestion – taking food into the digestive tract."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Propulsion – swallowing and peristalsis.",
+       "Peristalsis – waves of contraction and relaxation of muscles in the organ walls.",
+       "Mechanical digestion – chewing, mixing, and churning food."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Sight, smell, thinking of food stimulate the salivary nucleus in brainstem which through parasympathetic efferent stimulate salivation.",
+       "Inherent reflexes, don’t need learning or intact cerebral cortex.",
+       "Mechanical stimulation of buccal cavity stimulate taste receptors afferent 7,9 CN salivary n."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Stimulate bile flow and pancreatic secretion.",
+       "Histamine, gastrin and ACh are important in stimulating acid secretion.",
+       "They facilitate the second messengers which help the expression of H,KATPase on the cell surface."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Bile is an important juice, secreted by liver and stored by in gallbladder.",
+       "Inorganic constituents: bile salts, bile pigments, cholesterol,.",
+       "Organic constituents: Na, K, Ca, Cl, HCo3."
+      ]
+     }
+    ],
+    "revision": [
+     "Propulsion – swallowing and peristalsis.",
+     "Peristalsis – waves of contraction and relaxation of muscles in the organ walls.",
+     "Mechanical digestion – chewing, mixing, and churning food.",
+     "Chemical digestion – catabolic breakdown of food by enzymes.",
+     "GI tract to the blood or lymph.",
+     "Defecation – elimination of indigestible solid wastes.",
+     "Three pairs of extrinsic glands – parotid, submandibular, and sublingual.",
+     "Intrinsic salivary glands (buccal glands) – scattered throughout the oral mucosa."
+    ],
+    "definitions": [
+     {
+      "term": "Alimentary canal",
+      "definition": "mouth, pharynx, esophagus, stomach, small intestine, and large intestine."
+     },
+     {
+      "term": "Ingestion",
+      "definition": "taking food into the digestive tract."
+     },
+     {
+      "term": "Peristalsis",
+      "definition": "waves of contraction and relaxation of muscles in the organ walls."
+     },
+     {
+      "term": "Chemical digestion",
+      "definition": "catabolic breakdown of food by enzymes."
+     },
+     {
+      "term": "Parotid",
+      "definition": "lies anterior to the ear between the masseter muscle and skin."
+     },
+     {
+      "term": "Parotid duct",
+      "definition": "opens into the vestibule next to the second upper molar."
+     },
+     {
+      "term": "Deglutition",
+      "definition": "the act of transforming food from the buccal cavity to the stomach."
+     },
+     {
+      "term": "Food",
+      "definition": "moved towards the esophagus by contraction of the pharyngeal muscles. Protective reflexes are initiated in this phase (elevation of the soft palate, closure of the epiglottis). It is involuntary."
+     },
+     {
+      "term": "Swallowing",
+      "definition": "regulated by the swallowing center in the brain stem."
+     },
+     {
+      "term": "The stomach",
+      "definition": "the most distensible part of the GI tract."
+     },
+     {
+      "term": "Stimuli",
+      "definition": "gastric distension by the volume of ingested material."
+     },
+     {
+      "term": "Bile",
+      "definition": "an important juice, secreted by liver and stored by in gallbladder."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Food is moved towards the esophagus by contraction of the pharyngeal muscles. Protective ______ are initiated in this phase (elevation of the soft palate, closure of the epiglottis). It is involuntary.",
+     "options": [
+      "absorption",
+      "reflexes",
+      "action",
+      "acids"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Food is moved towards the esophagus by contraction of the pharyngeal muscles. Protective reflexes are initiated in this phase (elevation of the soft palate, closure of the epiglottis). It is involuntary.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "In a process called emulsification, bile salt micelles are secreted into the ______ and act to break up the fat droplets into tiny emulsification droplets of triglycerides.",
+     "options": [
+      "digestion",
+      "digestive",
+      "duodenum",
+      "droplets"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “In a process called emulsification, bile salt micelles are secreted into the duodenum and act to break up the fat droplets into tiny emulsification droplets of triglycerides.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Is secreted in response to the presence of chyme in the upper portions of the small ______.",
+     "options": [
+      "absorption",
+      "acids",
+      "action",
+      "intestine"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Is secreted in response to the presence of chyme in the upper portions of the small intestine.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "As a result of the action of these enzymes, polypeptide chains are digested into free amino ______.",
+     "options": [
+      "acids",
+      "action",
+      "amylase",
+      "absorption"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “As a result of the action of these enzymes, polypeptide chains are digested into free amino acids.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Food is moved towards the ______ by peristaltic movement of the esophageal wall. It is involuntary.",
+     "options": [
+      "salivary",
+      "stomach",
+      "secreted",
+      "secrete"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Food is moved towards the stomach by peristaltic movement of the esophageal wall. It is involuntary.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Second, bile serves as a means for excretion of several important waste products from the ______.",
+     "options": [
+      "absorption",
+      "action",
+      "blood",
+      "amylase"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Second, bile serves as a means for excretion of several important waste products from the blood.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Deglutition is the act of transforming food from the ______ cavity to the stomach.",
+     "options": [
+      "absorption",
+      "action",
+      "amylase",
+      "buccal"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Deglutition is the act of transforming food from the buccal cavity to the stomach.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The stimulus for CCK is mainly the presence of ______ foods in the duodenum.",
+     "options": [
+      "fatty",
+      "action",
+      "amylase",
+      "absorption"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The stimulus for CCK is mainly the presence of fatty foods in the duodenum.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Alimentary canal",
+     "back": "mouth, pharynx, esophagus, stomach, small intestine, and large intestine.",
+     "kind": "definition"
+    },
+    {
+     "front": "Ingestion",
+     "back": "taking food into the digestive tract.",
+     "kind": "definition"
+    },
+    {
+     "front": "Peristalsis",
+     "back": "waves of contraction and relaxation of muscles in the organ walls.",
+     "kind": "definition"
+    },
+    {
+     "front": "Chemical digestion",
+     "back": "catabolic breakdown of food by enzymes.",
+     "kind": "definition"
+    },
+    {
+     "front": "Parotid",
+     "back": "lies anterior to the ear between the masseter muscle and skin.",
+     "kind": "definition"
+    },
+    {
+     "front": "Parotid duct",
+     "back": "opens into the vestibule next to the second upper molar.",
+     "kind": "definition"
+    },
+    {
+     "front": "Deglutition",
+     "back": "the act of transforming food from the buccal cavity to the stomach.",
+     "kind": "definition"
+    },
+    {
+     "front": "Food",
+     "back": "moved towards the esophagus by contraction of the pharyngeal muscles. Protective reflexes are initiated in this phase (elevation of the soft palate, closure of the epiglottis). It is involuntary.",
+     "kind": "definition"
+    },
+    {
+     "front": "Swallowing",
+     "back": "regulated by the swallowing center in the brain stem.",
+     "kind": "definition"
+    },
+    {
+     "front": "The stomach",
+     "back": "the most distensible part of the GI tract.",
+     "kind": "definition"
+    },
+    {
+     "front": "Stimuli",
+     "back": "gastric distension by the volume of ingested material.",
+     "kind": "definition"
+    },
+    {
+     "front": "Bile",
+     "back": "an important juice, secreted by liver and stored by in gallbladder.",
+     "kind": "definition"
+    },
+    {
+     "front": "Alimentary canal – mouth, pharynx, esophagus, stomach, small ______, and large intestine.",
+     "back": "Intestine",
+     "kind": "cloze"
+    },
+    {
+     "front": "Ingestion – taking food into the ______ tract.",
+     "back": "Digestive",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 7
+  },
+  {
+   "id": "practical-revision",
+   "subject": "Physiology & Pathophysiology",
+   "title": "Pathology Practical - Revision",
+   "kind": "practical",
+   "category": "practical",
+   "pages": 17,
+   "words": 233,
+   "driveId": "1Cl8zUgjJeftN2lJXrxUVtrpDPY4qy2cH",
+   "driveUrl": "https://drive.google.com/file/d/1Cl8zUgjJeftN2lJXrxUVtrpDPY4qy2cH/view",
+   "topics": [
+    "Practical Revision"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Edited by Dr. Marwa Salah.",
+     "Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.",
+     "Diagnosis: chronic venous congestion of the liver.",
+     "Mural thrombus of left ventricle.",
+     "Comment: the left ventricle shows a large mural thrombus irregular in shape measuring.",
+     "Infective endocaritis (vegetations on mitral valve)."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Comment: the left ventricle of the heart is opened to multiple polypoid large bulky vegetations on the mitral valve ranging in size from ….to …..cm.",
+       "Change of stratified squamous epithelium of the lower third of esophagus into columner mucous secreting epithelium due to reflux esophagitis.",
+       "Comment: the left ventricular wall is thickened > 2cm due to hypertrophy. This is typical for hypertensive heart disease."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Malignant ulcer of Large Intestine.",
+       "Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor, irregular in shape, measuring ….x…cm.",
+       "Ulcer is shown here in the upper fundus. The ulcer is shallow and sharply demarcated, with clean base."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Surrounding by hyperemia and some smaller ulcers.",
+       "Centrilobular zone: congested CV and liver sinusoids.",
+       "Hepatocytes normal in periportal zone (well nourished and away form hypoxia)."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Alveolar septa are thickened by congested dilated capillaries and edema fluid.",
+       "RBCs and haemosiderin laden macrophages (heart failure cells).",
+       "Lines of Zahn: pale areas of platelets alternating with dark areas of RBCs and WBCs on fibrin background."
+      ]
+     }
+    ],
+    "revision": [
+     "Comment: the left ventricle of the heart is opened to multiple polypoid large bulky vegetations on the mitral valve ranging in size from ….to …..cm.",
+     "Change of stratified squamous epithelium of the lower third of esophagus into columner mucous secreting epithelium due to reflux esophagitis.",
+     "Comment: the left ventricular wall is thickened > 2cm due to hypertrophy. This is typical for hypertensive heart disease.",
+     "Malignant ulcer of Large Intestine.",
+     "Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor, irregular in shape, measuring ….x…cm.",
+     "Ulcer is shown here in the upper fundus. The ulcer is shallow and sharply demarcated, with clean base.",
+     "Surrounding by hyperemia and some smaller ulcers.",
+     "Centrilobular zone: congested CV and liver sinusoids."
+    ],
+    "definitions": [
+     {
+      "term": "Diagnosis",
+      "definition": "chronic venous congestion of the liver."
+     },
+     {
+      "term": "Diagnosis (comment)",
+      "definition": "the left ventricle shows a large mural thrombus irregular in shape measuring."
+     },
+     {
+      "term": "Ulcer",
+      "definition": "shown here in the upper fundus. The ulcer is shallow and sharply demarcated, with clean base."
+     },
+     {
+      "term": "Alveolar septa",
+      "definition": "thickened by congested dilated capillaries and edema fluid."
+     },
+     {
+      "term": "Lines of Zahn",
+      "definition": "pale areas of platelets alternating with dark areas of RBCs and WBCs on fibrin background."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty ______ with dark red areas of congestion.",
+     "options": [
+      "comment",
+      "congested",
+      "change",
+      "congestion"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "______: the left ventricle of the heart is opened to multiple polypoid large bulky vegetations on the mitral valve ranging in size from ….to …..cm.",
+     "options": [
+      "Areas",
+      "Congested",
+      "Congestion",
+      "Comment"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Comment: the left ventricle of the heart is opened to multiple polypoid large bulky vegetations on the mitral valve ranging in size from ….to …..cm.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Comment: the ______ is opened to show a malignant ulcer with raised everted edges, necrotic floor, irregular in shape, measuring ….x…cm.",
+     "options": [
+      "intestine",
+      "congested",
+      "congestion",
+      "areas"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor, irregular in shape, measuring ….x…cm.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Comment: the left ventricular wall is thickened > 2cm due to hypertrophy. This is typical for hypertensive ______ disease.",
+     "options": [
+      "areas",
+      "heart",
+      "congestion",
+      "congested"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Comment: the left ventricular wall is thickened > 2cm due to hypertrophy. This is typical for hypertensive heart disease.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Alveolar septa are thickened by ______ dilated capillaries and edema fluid.",
+     "options": [
+      "areas",
+      "congestion",
+      "congested",
+      "epithelium"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Alveolar septa are thickened by congested dilated capillaries and edema fluid.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Comment: the left ventricle shows a large mural thrombus ______ in shape measuring.",
+     "options": [
+      "areas",
+      "congestion",
+      "epithelium",
+      "irregular"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Comment: the left ventricle shows a large mural thrombus irregular in shape measuring.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Diagnosis: chronic venous ______ of the liver.",
+     "options": [
+      "congestion",
+      "epithelium",
+      "large",
+      "areas"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Diagnosis: chronic venous congestion of the liver.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Centrilobular zone: congested CV and ______ sinusoids.",
+     "options": [
+      "areas",
+      "liver",
+      "large",
+      "epithelium"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Centrilobular zone: congested CV and liver sinusoids.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Diagnosis",
+     "back": "chronic venous congestion of the liver.",
+     "kind": "definition"
+    },
+    {
+     "front": "Diagnosis (comment)",
+     "back": "the left ventricle shows a large mural thrombus irregular in shape measuring.",
+     "kind": "definition"
+    },
+    {
+     "front": "Ulcer",
+     "back": "shown here in the upper fundus. The ulcer is shallow and sharply demarcated, with clean base.",
+     "kind": "definition"
+    },
+    {
+     "front": "Alveolar septa",
+     "back": "thickened by congested dilated capillaries and edema fluid.",
+     "kind": "definition"
+    },
+    {
+     "front": "Lines of Zahn",
+     "back": "pale areas of platelets alternating with dark areas of RBCs and WBCs on fibrin background.",
+     "kind": "definition"
+    },
+    {
+     "front": "______: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.",
+     "back": "Comment",
+     "kind": "cloze"
+    },
+    {
+     "front": "Comment: the left ______ shows a large mural thrombus irregular in shape measuring.",
+     "back": "Ventricle",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "pathology-practical-onepage",
+   "subject": "Physiology & Pathophysiology",
+   "title": "Pathology Practical - One Page Summary",
+   "kind": "sheet",
+   "category": "summaries",
+   "pages": 1,
+   "words": 598,
+   "driveId": "1R1DenWemEZV3dFfsqwoW5G-38FhCsxY3",
+   "driveUrl": "https://drive.google.com/file/d/1R1DenWemEZV3dFfsqwoW5G-38FhCsxY3/view",
+   "topics": [
+    "Pathophysiology Practical Revision — Specimens & Slides",
+    "CARDIOVASCULAR SYSTEM",
+    "RESPIRATORY SYSTEM",
+    "Features /The",
+    "GIT (GASTROINTESTINAL)",
+    "Lung 2",
+    "Lung 1",
+    "↓↓MCH. /"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "CVC of the liver (microscopic).",
+     "Nutmeg fruit(yellow fatty change alternating with dark red congestion).",
+     "Specimen: liver. Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish.",
+     "Liver areas of fatty change with dark red areas of congestion. Diagnosis: chronic venous congestion (CVC) of the liver.",
+     "CVC of the lung (gross & microscopic).",
+     "Are of the liver atrophic (pressure necrosis, hypoxia."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Congested central vein & sinusoids, atrophic.",
+       "Gross: lungs enlarged, heavy, firm and deep red (brownDiagnosis:.",
+       "Chronic venous congestion of the lung blood oozes from the cut (CVC)."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Acute lobar pneumonia (serofibrinous inflammation).",
+       "Large, irregular mural thrombus in the left ventricle with a rough surface.",
+       "Infective endocarditis (vegetations on mitral valve)."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Barrett’s esophagus, malignant ulcer of large intestine, peptic ulcer.",
+       "Barrett’s esophagus (diagram + endoscopy).",
+       "The lower lobe of the lung is consolidated (firm cut section)."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Specimen: large intestine. Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor,.",
+       "Malignant ulcer of the…x… largecm.",
+       "Intestine irregular in shape, measuring cancer)."
+      ]
+     }
+    ],
+    "revision": [
+     "Congested central vein & sinusoids, atrophic.",
+     "Gross: lungs enlarged, heavy, firm and deep red (brownDiagnosis:.",
+     "Chronic venous congestion of the lung blood oozes from the cut (CVC).",
+     "Alveolar septa thickened by congested.",
+     "Gross:capillaries enlarged, heavy, deep red.",
+     "Frothy blood contain on cut surface.",
+     "Alveoli oedema thickened septa (congested capillaries, fluid,oedema).",
+     "RBCs and haemosiderin-laden alveoli with oedema, RBCs and macrophages."
+    ],
+    "definitions": [
+     {
+      "term": "Specimen",
+      "definition": "liver. Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish."
+     },
+     {
+      "term": "Blue arrow",
+      "definition": "whitish area of fibrosis (healed MI)."
+     },
+     {
+      "term": "Upper fundus",
+      "definition": "shallow, sharply demarcated base, surrounded by mucosal folds."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Specimen: liver. ______: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish.",
+     "options": [
+      "Comment",
+      "Chronic",
+      "Columnar",
+      "Cancer"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Specimen: liver. Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Specimen: ______ intestine. Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor,.",
+     "options": [
+      "areas",
+      "large",
+      "barrett",
+      "arrow"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Specimen: large intestine. Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor,.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Leukemia is a cancer of the ______ or Diagnosis:.",
+     "options": [
+      "areas",
+      "arrow",
+      "blood",
+      "barrett"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Leukemia is a cancer of the blood or Diagnosis:.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Are of the ______ atrophic (pressure necrosis, hypoxia.",
+     "options": [
+      "areas",
+      "arrow",
+      "barrett",
+      "liver"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Are of the liver atrophic (pressure necrosis, hypoxia.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "This is typical for hypertensive ______ disease.",
+     "options": [
+      "heart",
+      "arrow",
+      "barrett",
+      "areas"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “This is typical for hypertensive heart disease.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Specimen: an opened heart. Comment: the left ventricle shows a large mural thrombus, ______ in shape, measuring …x… cm with rough thrombusmyocardium.",
+     "options": [
+      "areas",
+      "irregular",
+      "barrett",
+      "arrow"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Specimen: an opened heart. Comment: the left ventricle shows a large mural thrombus, irregular in shape, measuring …x… cm with rough thrombusmyocardium.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The underlying showsmyocardial irregular whitish area of fibrosis (blue ______) indicating that point the thrombus was on top of healed.",
+     "options": [
+      "areas",
+      "barrett",
+      "arrow",
+      "cancer"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The underlying showsmyocardial irregular whitish area of fibrosis (blue arrow) indicating that point the thrombus was on top of healed.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Liver areas of fatty change with dark red areas of congestion. Diagnosis: ______ venous congestion (CVC) of the liver.",
+     "options": [
+      "cancer",
+      "columnar",
+      "congested",
+      "chronic"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Liver areas of fatty change with dark red areas of congestion. Diagnosis: chronic venous congestion (CVC) of the liver.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Specimen",
+     "back": "liver. Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish.",
+     "kind": "definition"
+    },
+    {
+     "front": "Blue arrow",
+     "back": "whitish area of fibrosis (healed MI).",
+     "kind": "definition"
+    },
+    {
+     "front": "Upper fundus",
+     "back": "shallow, sharply demarcated base, surrounded by mucosal folds.",
+     "kind": "definition"
+    },
+    {
+     "front": "Nutmeg fruit(yellow fatty change alternating with dark red ______).",
+     "back": "Congestion",
+     "kind": "cloze"
+    },
+    {
+     "front": "Specimen: liver. Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of ______.",
+     "back": "Yellowish",
+     "kind": "cloze"
+    },
+    {
+     "front": "Liver areas of fatty change with dark red areas of congestion. ______: chronic venous congestion (CVC) of the liver.",
+     "back": "Diagnosis",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ central vein & sinusoids, atrophic.",
+     "back": "Congested",
+     "kind": "cloze"
+    },
+    {
+     "front": "Gross: lungs ______, heavy, firm and deep red (brownDiagnosis:.",
+     "back": "Enlarged",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ venous congestion of the lung blood oozes from the cut (CVC).",
+     "back": "Chronic",
+     "kind": "cloze"
+    },
+    {
+     "front": "Frothy blood contain on cut ______.",
+     "back": "Surface",
+     "kind": "cloze"
+    },
+    {
+     "front": "Alveoli oedema ______ septa (congested capillaries, fluid,oedema).",
+     "back": "Thickened",
+     "kind": "cloze"
+    },
+    {
+     "front": "RBCs and haemosiderin-laden alveoli with ______, RBCs and macrophages.",
+     "back": "Oedema",
+     "kind": "cloze"
+    },
+    {
+     "front": "CVC liver, CVC lung, LVH, atherosclerosis, mural ______, infective endocarditis, thrombus.",
+     "back": "Thrombus",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ liver — CVC of the liver (gross).",
+     "back": "Nutmeg",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 4
+  },
+  {
+   "id": "pathology-practical-onepagea3",
+   "subject": "Physiology & Pathophysiology",
+   "title": "Pathology Practical - One Page (A3)",
+   "kind": "sheet",
+   "category": "summaries",
+   "pages": 1,
+   "words": 567,
+   "driveId": "19gzD6_ih0D6cDO3G_4jF0BaUHuZuR4AR",
+   "driveUrl": "https://drive.google.com/file/d/19gzD6_ih0D6cDO3G_4jF0BaUHuZuR4AR/view",
+   "topics": [
+    "Pathophysiology Practical Revision — Specimens & Slides",
+    "CARDIOVASCULAR SYSTEM",
+    "GIT (GASTROINTESTINAL)",
+    "Lung 2",
+    "Lung 1",
+    "RESPIRATORY SYSTEM"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "CVC of the liver (microscopic).",
+     "Specimen: liver. Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion. Diagnosis: chronic venous congestion (CVC) of the liver.",
+     "CVC of the lung (gross & microscopic).",
+     "Mural thrombus of left ventricle.",
+     "Acute lobar pneumonia (serofibrinous inflammation).",
+     "Columnar metaplasia results from chronic gastroesophageal reflux disease (GERD). Note the columnar epithelium to the left (red arrow) and the squamous epithelium to the right (black arrow). This is “typical” Barrett mucosa."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Lobar pneumonia = one whole lobe consolidated.",
+       "Change of stratified squamous epithelium of the lower third of the esophagus into columnar mucous-secreting epithelium due to reflux esophagitis.",
+       "Bronchopneumonia (+ lobar vs broncho diagrams)."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Diagnosis: infective endocarditis (vegetations on mitral valve).",
+       "Specimen: an opened heart. Comment: the left ventricle shows a large mural thrombus, irregular in shape, measuring …x… cm with rough surface. The underlying myocardium shows irregular whitish area of fibrosis (blue arrow) indicating that the thrombus was on top of healed myocardial infarction. Diagnosis: mural thrombus.",
+       "Infective endocarditis (vegetations on mitral valve)."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Periportal zone: hepatocytes normal (well nourished, away from hypoxia). Diagnosis: CVC liver.",
+       "Gross: lungs enlarged, heavy, firm and deep red (brown induration).",
+       "Frothy blood oozes from the cut surface. Micro:."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "RBCs. MCV = HCT ÷.",
+       "Hypersegmented neutrophil and large oval RBCs (compare with the normal smear).",
+       "Malignant ulcer of large intestine."
+      ]
+     }
+    ],
+    "revision": [
+     "Lobar pneumonia = one whole lobe consolidated.",
+     "Change of stratified squamous epithelium of the lower third of the esophagus into columnar mucous-secreting epithelium due to reflux esophagitis.",
+     "Bronchopneumonia (+ lobar vs broncho diagrams).",
+     "Barrett’s esophagus, malignant ulcer of large intestine, peptic ulcer.",
+     "Lines of Zahn: pale areas of platelets alternating with dark areas of RBCs and WBCs on a fibrin background. The 2nd slide.",
+     "Barrett’s esophagus (diagram + endoscopy).",
+     "The lower lobe of the lung is consolidated (firm cut section).",
+     "The colour of the lower lobe is different from the colour of the upper lobe."
+    ],
+    "definitions": [
+     {
+      "term": "Specimen",
+      "definition": "liver. Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion. Diagnosis: chronic venous congestion (CVC) of the liver."
+     },
+     {
+      "term": "Lines of Zahn",
+      "definition": "pale areas of platelets alternating with dark areas of RBCs and WBCs on a fibrin background. The 2nd slide."
+     },
+     {
+      "term": "Diagnosis",
+      "definition": "infective endocarditis (vegetations on mitral valve)."
+     },
+     {
+      "term": "Diagnosis (comment)",
+      "definition": "the left ventricular wall is thickened >."
+     },
+     {
+      "term": "Periportal zone",
+      "definition": "hepatocytes normal (well nourished, away from hypoxia). Diagnosis: CVC liver."
+     },
+     {
+      "term": "Gross",
+      "definition": "lungs enlarged, heavy, firm and deep red (brown induration)."
+     },
+     {
+      "term": "Leukemia",
+      "definition": "a cancer of the blood or bone marrow."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Specimen: liver. ______: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion. Diagnosis: chronic venous congestion (CVC) of the liver.",
+     "options": [
+      "Areas",
+      "Arrow",
+      "Barrett",
+      "Comment"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Specimen: liver. Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion. Diagnosis: chronic venous congestion (CVC) of the liver.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Columnar metaplasia results from chronic gastroesophageal reflux disease (GERD). Note the columnar epithelium to the left (red arrow) and the squamous epithelium to the right (black arrow). This is “typical” ______ mucosa.",
+     "options": [
+      "Barrett",
+      "Arrow",
+      "Blood",
+      "Areas"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Columnar metaplasia results from chronic gastroesophageal reflux disease (GERD). Note the columnar epithelium to the left (red arrow) and the squamous epithelium to the right (black arrow). This is “typical” Barrett mucosa.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Specimen: opened heart. Comment: the left ventricle is opened to show multiple polypoid, large, bulky vegetations on the mitral valve (blue ______), ranging in size from … to … cm.",
+     "options": [
+      "areas",
+      "arrow",
+      "columnar",
+      "blood"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Specimen: opened heart. Comment: the left ventricle is opened to show multiple polypoid, large, bulky vegetations on the mitral valve (blue arrow), ranging in size from … to … cm.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Specimen: large intestine. Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor, irregular in shape, measuring …x… cm. ______:.",
+     "options": [
+      "Areas",
+      "Blood",
+      "Diagnosis",
+      "Columnar"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Specimen: large intestine. Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor, irregular in shape, measuring …x… cm. Diagnosis:.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The colour of the ______ lobe is different from the colour of the upper lobe.",
+     "options": [
+      "large",
+      "liver",
+      "lobar",
+      "lower"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The colour of the lower lobe is different from the colour of the upper lobe.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Cm due to hypertrophy. This is typical for hypertensive ______ disease. Diagnosis:.",
+     "options": [
+      "heart",
+      "blood",
+      "columnar",
+      "areas"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Cm due to hypertrophy. This is typical for hypertensive heart disease. Diagnosis:.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Leukemia is a cancer of the ______ or bone marrow.",
+     "options": [
+      "areas",
+      "blood",
+      "endocarditis",
+      "columnar"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Leukemia is a cancer of the blood or bone marrow.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Specimen: an opened heart. Comment: the left ventricle shows a ______ mural thrombus, irregular in shape, measuring …x… cm with rough surface. The underlying myocardium shows irregular whitish area of fibrosis (blue arrow) indicating that the thrombus was on top of healed myocardial infarction. Diagnosis: mural thrombus.",
+     "options": [
+      "areas",
+      "columnar",
+      "large",
+      "endocarditis"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Specimen: an opened heart. Comment: the left ventricle shows a large mural thrombus, irregular in shape, measuring …x… cm with rough surface. The underlying myocardium shows irregular whitish area of fibrosis (blue arrow) indicating that the thrombus was on top of healed myocardial infarction. Diagnosis: mural thrombus.”",
+     "difficulty": "hard"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Specimen",
+     "back": "liver. Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion. Diagnosis: chronic venous congestion (CVC) of the liver.",
+     "kind": "definition"
+    },
+    {
+     "front": "Lines of Zahn",
+     "back": "pale areas of platelets alternating with dark areas of RBCs and WBCs on a fibrin background. The 2nd slide.",
+     "kind": "definition"
+    },
+    {
+     "front": "Diagnosis",
+     "back": "infective endocarditis (vegetations on mitral valve).",
+     "kind": "definition"
+    },
+    {
+     "front": "Diagnosis (comment)",
+     "back": "the left ventricular wall is thickened >.",
+     "kind": "definition"
+    },
+    {
+     "front": "Periportal zone",
+     "back": "hepatocytes normal (well nourished, away from hypoxia). Diagnosis: CVC liver.",
+     "kind": "definition"
+    },
+    {
+     "front": "Gross",
+     "back": "lungs enlarged, heavy, firm and deep red (brown induration).",
+     "kind": "definition"
+    },
+    {
+     "front": "Leukemia",
+     "back": "a cancer of the blood or bone marrow.",
+     "kind": "definition"
+    },
+    {
+     "front": "Specimen: liver. ______: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion. Diagnosis: chronic venous congestion (CVC) of the liver.",
+     "back": "Comment",
+     "kind": "cloze"
+    },
+    {
+     "front": "Columnar metaplasia results from chronic gastroesophageal reflux disease (GERD). Note the columnar ______ to the left (red arrow) and the squamous epithelium to the right (black arrow). This is “typical” Barrett mucosa.",
+     "back": "Epithelium",
+     "kind": "cloze"
+    },
+    {
+     "front": "Change of stratified squamous epithelium of the lower third of the ______ into columnar mucous-secreting epithelium due to reflux esophagitis.",
+     "back": "Esophagus",
+     "kind": "cloze"
+    },
+    {
+     "front": "Barrett’s esophagus, ______ ulcer of large intestine, peptic ulcer.",
+     "back": "Malignant",
+     "kind": "cloze"
+    },
+    {
+     "front": "Specimen: opened heart. Comment: the left ventricle is opened to show multiple polypoid, large, bulky ______ on the mitral valve (blue arrow), ranging in size from … to … cm.",
+     "back": "Vegetations",
+     "kind": "cloze"
+    },
+    {
+     "front": "Diagnosis: infective ______ (vegetations on mitral valve).",
+     "back": "Endocarditis",
+     "kind": "cloze"
+    },
+    {
+     "front": "Specimen: an opened heart. Comment: the left ventricle shows a large mural thrombus, ______ in shape, measuring …x… cm with rough surface. The underlying myocardium shows irregular whitish area of fibrosis (blue arrow) indicating that the thrombus was on top of healed myocardial infarction. Diagnosis: mural thrombus.",
+     "back": "Irregular",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 4
+  },
+  {
+   "id": "edited-pathology-practical-revision",
+   "subject": "Physiology & Pathophysiology",
+   "title": "Pathology Practical - Edited Revision",
+   "kind": "sheet",
+   "category": "summaries",
+   "pages": 23,
+   "words": 386,
+   "driveId": "1yP14KYly0qhzZOrQ7zikWqBFCKhUZVuv",
+   "driveUrl": "https://drive.google.com/file/d/1yP14KYly0qhzZOrQ7zikWqBFCKhUZVuv/view",
+   "topics": [
+    "Lung / Appearance"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Of the liver (Nutmeg liver).",
+     "Name of is the enlarged.",
+     "Liver a nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.",
+     "Chronic venous congestion liver of the liver.",
+     "Blue arrows: congested central veins.",
+     "Centrilobular zone: congested central vein and sinusoids."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Hepatocytes are atrophic (pressure necrosis, hypoxia).",
+       "Midzonal: fatty change. Periportal zone: normal hepatocytes.",
+       "Centrilobular zone: congested central vein and sinusoids with atrophic hepatocytes. Midzonal:."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Arterythe centre of the plaque consists of semisolid yellow material (fat).",
+       "Black arrow: semisolid yellow fatty material at the centre of the plaque.",
+       "Transverse section of an artery shows a yellow-white elevation on the intima."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Shallow, sharply demarcated ulcer with a clean base, surrounded by hyperemia and some smaller ulcers.",
+       "Stomach clean base, surrounded by mucosal folds.",
+       "Muralthrombus thrombus ofventricle left (on top of healed MI)."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "The thrombo-embolus has the same internal structure as seen in a recent thrombus.",
+       "Pale areas of platelets alternating.",
+       "Blood vessel with dark areas of RBCs and WBCs on a fibrin background."
+      ]
+     }
+    ],
+    "revision": [
+     "Hepatocytes are atrophic (pressure necrosis, hypoxia).",
+     "Midzonal: fatty change. Periportal zone: normal hepatocytes.",
+     "Centrilobular zone: congested central vein and sinusoids with atrophic hepatocytes. Midzonal:.",
+     "Hepatocytes are normal (well nourished).",
+     "Top arrow: thickened, congested alveolar septum. Left arrow: heart failure cells (haemosiderin-laden macrophages).",
+     "Alveolar septa are thickened by congested dilated capillaries and oedema fluid. Alveoli contain oedema fluid, RBCs and haemosiderin-laden macrophages.",
+     "Typical of hypertensive heart disease.",
+     "The left(cross ventricular wall is thickened."
+    ],
+    "definitions": [
+     {
+      "term": "Top arrow",
+      "definition": "thickened, congested alveolar septum. Left arrow: heart failure cells (haemosiderin-laden macrophages)."
+     },
+     {
+      "term": "Alveolar septa",
+      "definition": "thickened by congested dilated capillaries and oedema fluid. Alveoli contain oedema fluid, RBCs and haemosiderin-laden macrophages."
+     },
+     {
+      "term": "Black arrow",
+      "definition": "semisolid yellow fatty material at the centre of the plaque."
+     },
+     {
+      "term": "Black circle",
+      "definition": "the ulcer in the upper fundus."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Alveolar septa are thickened by ______ dilated capillaries and oedema fluid. Alveoli contain oedema fluid, RBCs and haemosiderin-laden macrophages.",
+     "options": [
+      "areas",
+      "arrow",
+      "congested",
+      "black"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Alveolar septa are thickened by congested dilated capillaries and oedema fluid. Alveoli contain oedema fluid, RBCs and haemosiderin-laden macrophages.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ are atrophic (pressure necrosis, hypoxia).",
+     "options": [
+      "Areas",
+      "Arrow",
+      "Black",
+      "Hepatocytes"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Hepatocytes are atrophic (pressure necrosis, hypoxia).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "The left(cross ventricular wall is ______.",
+     "options": [
+      "thickened",
+      "arrow",
+      "black",
+      "areas"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The left(cross ventricular wall is thickened.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Liver a nutmeg appearance due to alternation of yellowish areas of ______ change with dark red areas of congestion.",
+     "options": [
+      "areas",
+      "fatty",
+      "black",
+      "arrow"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Liver a nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Shallow, sharply demarcated ______ with a clean base, surrounded by hyperemia and some smaller ulcers.",
+     "options": [
+      "areas",
+      "arrow",
+      "ulcer",
+      "black"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Shallow, sharply demarcated ulcer with a clean base, surrounded by hyperemia and some smaller ulcers.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Multiple polypoid, ______, bulky vegetations on the mitral valve of the opened left ventricle.",
+     "options": [
+      "areas",
+      "arrow",
+      "black",
+      "large"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Multiple polypoid, large, bulky vegetations on the mitral valve of the opened left ventricle.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The thrombo-embolus has the same internal structure as seen in a recent ______.",
+     "options": [
+      "thrombus",
+      "arrow",
+      "black",
+      "areas"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The thrombo-embolus has the same internal structure as seen in a recent thrombus.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Blood vessel with dark ______ of RBCs and WBCs on a fibrin background.",
+     "options": [
+      "arrow",
+      "areas",
+      "central",
+      "black"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Blood vessel with dark areas of RBCs and WBCs on a fibrin background.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Top arrow",
+     "back": "thickened, congested alveolar septum. Left arrow: heart failure cells (haemosiderin-laden macrophages).",
+     "kind": "definition"
+    },
+    {
+     "front": "Alveolar septa",
+     "back": "thickened by congested dilated capillaries and oedema fluid. Alveoli contain oedema fluid, RBCs and haemosiderin-laden macrophages.",
+     "kind": "definition"
+    },
+    {
+     "front": "Black arrow",
+     "back": "semisolid yellow fatty material at the centre of the plaque.",
+     "kind": "definition"
+    },
+    {
+     "front": "Black circle",
+     "back": "the ulcer in the upper fundus.",
+     "kind": "definition"
+    },
+    {
+     "front": "Centrilobular zone: ______ central vein and sinusoids.",
+     "back": "Congested",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ are atrophic (pressure necrosis, hypoxia).",
+     "back": "Hepatocytes",
+     "kind": "cloze"
+    },
+    {
+     "front": "Centrilobular zone: congested ______ vein and sinusoids with atrophic hepatocytes. Midzonal:.",
+     "back": "Central",
+     "kind": "cloze"
+    },
+    {
+     "front": "Top arrow: ______, congested alveolar septum. Left arrow: heart failure cells (haemosiderin-laden macrophages).",
+     "back": "Thickened",
+     "kind": "cloze"
+    },
+    {
+     "front": "Yellow-white raised ______ on the intima.",
+     "back": "Plaque",
+     "kind": "cloze"
+    },
+    {
+     "front": "Muralthrombus ______ ofventricle left (on top of healed MI).",
+     "back": "Thrombus",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ (on top of healed MI).",
+     "back": "Ventricle",
+     "kind": "cloze"
+    },
+    {
+     "front": "Large, ______ mural thrombus with a rough surface in the left ventricle.",
+     "back": "Irregular",
+     "kind": "cloze"
+    },
+    {
+     "front": "The underlying myocardium shows irregular whitish fibrosis (______ myocardial infarction).",
+     "back": "Healed",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
   },
   {
    "id": "bank-pharmacognosy-ii-herbs-mcq-booklet",
@@ -12882,11 +16763,11 @@ export default {
      "count": 37
     },
     {
-     "title": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44",
+     "title": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)",
      "count": 44
     },
     {
-     "title": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41",
+     "title": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth",
      "count": 41
     }
    ],
@@ -14254,7 +18135,7 @@ export default {
      "answer": 1,
      "explanation": "A clear, sweetened hydroalcoholic solution for oral use",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "The alcohol concentration in an elixir is:",
@@ -14267,7 +18148,7 @@ export default {
      "answer": 0,
      "explanation": "Unique to each formulation, enough to keep all components in solution",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Polyol co-solvents (glycerol, propylene glycol) are added to elixirs to:",
@@ -14280,7 +18161,7 @@ export default {
      "answer": 0,
      "explanation": "Enhance solubility and allow the alcohol concentration to be reduced",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "The alcohol concentration of most elixirs is generally greater than:",
@@ -14293,7 +18174,7 @@ export default {
      "answer": 1,
      "explanation": "10% v/v",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Elixirs need added sweetening agents because:",
@@ -14306,7 +18187,7 @@ export default {
      "answer": 2,
      "explanation": "Their sucrose concentration is lower than in syrups .syrup, sorbitol solution, saccharin sodium ‫بنستخدم‬",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Saccharin sodium is preferred in elixirs because it:",
@@ -14319,7 +18200,7 @@ export default {
      "answer": 1,
      "explanation": "Is used in small quantities and is soluble in the high-alcohol vehicle .‫السكروز ذوبانه محدود في الكحول العالي‬",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Elixirs containing more than about 12% v/v alcohol:",
@@ -14332,7 +18213,7 @@ export default {
      "answer": 1,
      "explanation": "Do not require a preservative",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Essential oils can be used as flavors in elixirs because:",
@@ -14345,7 +18226,7 @@ export default {
      "answer": 0,
      "explanation": "Alcohol dissolves flavors that are poorly soluble in water",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Elixirs should be packaged in tight containers because:",
@@ -14358,7 +18239,7 @@ export default {
      "answer": 3,
      "explanation": "Some components are volatile",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "The alcohol concentration in the USP Phenobarbital Elixir is:",
@@ -14371,7 +18252,7 @@ export default {
      "answer": 1,
      "explanation": "20% v/v",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "In Theophylline Elixir, citric acid is used for:",
@@ -14384,7 +18265,7 @@ export default {
      "answer": 2,
      "explanation": "pH regulation",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Linctuses are:",
@@ -14397,7 +18278,7 @@ export default {
      "answer": 1,
      "explanation": "Viscous oral preparations with a high percentage of sucrose, mainly for cough",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "A sugar-free linctus is formulated by replacing sucrose with:",
@@ -14410,7 +18291,7 @@ export default {
      "answer": 2,
      "explanation": "Sorbitol and a sweetening agent",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Mouthwashes and gargles are designed for:",
@@ -14423,7 +18304,7 @@ export default {
      "answer": 0,
      "explanation": "Treatment of infection and inflammation of the oral cavity .co-solvent ‫ كـ‬alcohol ‫ وممكن‬،vehicle = water",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Alcohol used as co-solvent in mouthwashes may:",
@@ -14436,7 +18317,7 @@ export default {
      "answer": 0,
      "explanation": "Enhance the antimicrobial properties of the therapeutic agent .non-cariogenic sweeteners ‫بيستخدم معاها‬",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Enemas are administered:",
@@ -14449,7 +18330,7 @@ export default {
      "answer": 3,
      "explanation": "Rectally, to ensure clearance of the bowel .‫ بتزود الماء في األمعاء الغليظة أو بتلين البراز‬Osmotic laxatives",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Arachis oil retention enema is an example where:",
@@ -14462,7 +18343,7 @@ export default {
      "answer": 3,
      "explanation": "The vehicle itself promotes bowel evacuation",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Glycerol in enemas is included as a:",
@@ -14475,7 +18356,7 @@ export default {
      "answer": 1,
      "explanation": "Viscosity enhancer to aid retention and reduce seepage",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Aqueous enemas usually contain salts such as phosphates to:",
@@ -14488,7 +18369,7 @@ export default {
      "answer": 0,
      "explanation": "Alter osmolality and increase fluid movement into the rectal contents",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Douches are:",
@@ -14501,7 +18382,7 @@ export default {
      "answer": 3,
      "explanation": "Aqueous solutions for application into body cavities for cleansing or antiseptic purposes",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Nasal solutions are formulated in an aqueous vehicle and not in oil because:",
@@ -14514,7 +18395,7 @@ export default {
      "answer": 3,
      "explanation": "The buffer capacity of the nasal mucosa is low",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Nasal solutions are usually formulated at:",
@@ -14527,7 +18408,7 @@ export default {
      "answer": 2,
      "explanation": "pH 6.8 and isotonic with nasal secretion",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Otic solutions are simple solutions of drugs in:",
@@ -14540,7 +18421,7 @@ export default {
      "answer": 2,
      "explanation": "Water, glycerol, propylene glycol or alcohol/water mixtures",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Irrigation solutions are:",
@@ -14553,7 +18434,7 @@ export default {
      "answer": 1,
      "explanation": "Sterile, large-volume, aqueous isotonic solutions for cleansing body cavities and wounds",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "The film former in collodions is:",
@@ -14566,7 +18447,7 @@ export default {
      "answer": 0,
      "explanation": "Pyroxylin (nitrocellulose) .film ‫) بيتبخر ويسيب‬alcohol/acetone ‫ أو‬alcohol/ether( solvent ‫الـ‬",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Glycerites contain medicaments in not less than:",
@@ -14579,7 +18460,7 @@ export default {
      "answer": 3,
      "explanation": "50% by weight of glycerin .jelly-like ‫ أو‬viscous",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Glycerites are mainly used as:",
@@ -14592,7 +18473,7 @@ export default {
      "answer": 1,
      "explanation": "A vehicle in otic drops (hygroscopic, kept in a tight container) .‫ شفاف وبيتاخد عن طريق الفم‬،Elixir = water + alcohol + sweetener .‫ ليها تركيز كحول مختلف حسب ذوبان المكونات‬formulation ‫كل‬ .‫ده مهم عشان مشكلة الكحول في األطفال‬ .v/v %40 ‫وبعض المستحضرات أكتر من‬ .antimicrobial ‫الكحول نفسه‬ .‫ومتتخزنش في حرارة عالية‬ sorbitol solution ‫ و‬co-solvent ‫ كـ‬propylene glycol 10% ‫بيستخدم‬ .60% .‫ الملتهبة‬mucous membranes ‫بتهدي الـ‬ .bulb syringe ‫ — باستخدام‬Eye, nasal, pharyngeal, vaginal actives: antibiotics, cleansing agents, wax softeners. Pharmaceutical Dosage Form I – Liquid Dosage Forms | 25 / 27",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Spirits (as pharmacopoeial preparations) are:",
@@ -14605,7 +18486,7 @@ export default {
      "answer": 2,
      "explanation": "Alcoholic or hydroalcoholic solutions of volatile oils used mainly as flavoring agents .Peppermint spirit :‫مثال‬",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "In preparing spirits by maceration, the leaves are first macerated in:",
@@ -14618,7 +18499,7 @@ export default {
      "answer": 2,
      "explanation": "Purified water, to remove unwanted watersoluble materials .volatile oil ‫ وإضافة الـ‬filtration ‫ ثم‬،‫ لفترة طويلة‬alcohol ‫وبعدين في‬",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "A disperse system consists of:",
@@ -14631,7 +18512,7 @@ export default {
      "answer": 3,
      "explanation": "At least two phases: a dispersed (internal) phase and a continuous (external) phase",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "A suspension is:",
@@ -14644,7 +18525,7 @@ export default {
      "answer": 2,
      "explanation": "A finely divided solid dispersed uniformly in a liquid dispersion medium",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Coarse dispersions (suspensions and emulsions) have particle size of:",
@@ -14657,7 +18538,7 @@ export default {
      "answer": 1,
      "explanation": "10 – 50 µm",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Which is an advantage of suspensions?",
@@ -14670,7 +18551,7 @@ export default {
      "answer": 3,
      "explanation": "Suitable for poorly soluble drugs without the large solvent volume or co-solvent precipitation of solutions .controlled delivery (IM injections) ‫ وـ‬taste masking :‫كمان‬",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Which is a disadvantage of suspensions?",
@@ -14683,7 +18564,7 @@ export default {
      "answer": 3,
      "explanation": "They are fundamentally unstable and need formulation skill .bulky ‫ وبتكون‬،‫ صعب‬aesthetic suspension :‫وكمان‬",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "An ideal suspension should:",
@@ -14696,7 +18577,7 @@ export default {
      "answer": 3,
      "explanation": "Have a sediment that is easily redispersed by gentle shaking",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Oxytetracycline is given as a suspension of its calcium salt because it:",
@@ -14709,7 +18590,7 @@ export default {
      "answer": 0,
      "explanation": "Hydrolyzes rapidly in aqueous solution",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "The shelf life of reconstituted ampicillin suspension is usually:",
@@ -14722,7 +18603,7 @@ export default {
      "answer": 0,
      "explanation": "7 days at room temperature or 14 days if refrigerated",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Kaolin, magnesium carbonate and magnesium trisilicate in suspensions are used for:",
@@ -14735,7 +18616,7 @@ export default {
      "answer": 0,
      "explanation": "Adsorption of toxins or neutralizing excess acidity",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Menthol and eucalyptus oil are adsorbed on light magnesium carbonate in inhalation suspensions to:",
@@ -14748,7 +18629,7 @@ export default {
      "answer": 3,
      "explanation": "Obtain a more prolonged release",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Calamine Lotion BP is designed to:",
@@ -14761,7 +18642,7 @@ export default {
      "answer": 3,
      "explanation": "Leave a light deposit of the active agent on the skin after evaporation of the medium",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Barium sulphate suspension is used as:",
@@ -14774,7 +18655,7 @@ export default {
      "answer": 2,
      "explanation": "X-ray contrast medium for the alimentary tract",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Vaccines such as diphtheria and tetanus toxoids are adsorbed on:",
@@ -14787,7 +18668,7 @@ export default {
      "answer": 3,
      "explanation": "Aluminium hydroxide or phosphate",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Parenteral suspensions in fixed oils (e.g. sesame oil) are used to:",
@@ -14800,7 +18681,7 @@ export default {
      "answer": 0,
      "explanation": "Control the rate of drug absorption",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "Paracetamol suspension is preferred over the elixir for children because it is:",
@@ -14813,7 +18694,7 @@ export default {
      "answer": 1,
      "explanation": "More palatable Colloidal 1–500 nm، Fine (magmas & gels) 0.5–10 µm، Molecular .< 1 nm .low sedimentation rate، good flow، small uniform particles :‫وكمان‬ .‫ ثابت‬dosage form ‫ بيدي‬insoluble calcium salt ‫الـ‬",
      "difficulty": "course",
-     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications)"
     },
     {
      "prompt": "According to Stokes' law, the sedimentation rate is directly proportional to:",
@@ -14826,7 +18707,7 @@ export default {
      "answer": 1,
      "explanation": "The square of the average particle diameter (d²) ‫الفكرة‬",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Doubling the particle diameter results in:",
@@ -14839,7 +18720,7 @@ export default {
      "answer": 0,
      "explanation": "A fourfold increase in sedimentation rate",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Particle size of a suspended drug can be reduced by:",
@@ -14852,7 +18733,7 @@ export default {
      "answer": 3,
      "explanation": "Controlled precipitation (chemical) or milling (physical)",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Ostwald ripening (crystal growth) means that:",
@@ -14865,7 +18746,7 @@ export default {
      "answer": 3,
      "explanation": "Small particles dissolve and the drug recrystallizes on larger particles, increasing the average size",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Crystal growth in suspensions can be reduced by:",
@@ -14878,7 +18759,7 @@ export default {
      "answer": 2,
      "explanation": "Hydrophilic polymers adsorbed on the drug particles",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Temperature cycling (freeze–thaw) in suspension development is used to:",
@@ -14891,7 +18772,7 @@ export default {
      "answer": 3,
      "explanation": "Monitor changes in particle size and physical stability",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "For good wetting with an aqueous vehicle, the contact angle should be:",
@@ -14904,7 +18785,7 @@ export default {
      "answer": 1,
      "explanation": "Low",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "The contact angle is reduced by incorporating:",
@@ -14917,7 +18798,7 @@ export default {
      "answer": 2,
      "explanation": "Surface-active agents that decrease interfacial tension",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Poorly wetted insoluble particles tend to:",
@@ -14930,7 +18811,7 @@ export default {
      "answer": 2,
      "explanation": "Aggregate spontaneously to lower the free energy",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "In Stokes' equation, increasing the viscosity of the medium:",
@@ -14943,7 +18824,7 @@ export default {
      "answer": 2,
      "explanation": "Decreases the velocity of sedimentation",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Viscosity-increasing agents used in suspensions include:",
@@ -14956,7 +18837,7 @@ export default {
      "answer": 0,
      "explanation": "Methylcellulose, HPMC, acacia and tragacanth",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "If the density difference between the dispersed phase and the medium is zero:",
@@ -14969,7 +18850,7 @@ export default {
      "answer": 2,
      "explanation": "No sedimentation occurs",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "The vehicle density can rarely be increased above about:",
@@ -14982,7 +18863,7 @@ export default {
      "answer": 1,
      "explanation": "1.3 .‫ أضعاف‬4 ‫ بيبقى‬rate ‫ الـ‬،‫ اتضاعف‬diameter ‫لو الـ‬ Reducing below 10 µm needs a lot of energy → compromise. .‫ممكن يحصل بسبب تغير بسيط في درجة الحرارة‬ .solid/liquid interface ‫ وعند‬vehicle/vapour ‫ عند‬adsorption ‫بيتم‬ .dose accuracy ‫ده بيأثر على‬ v = d² (ρs − ρo) g / 18η .‫عشان كده الفرق مش ممكن يتلغي تماًما‬ Pharmaceutical Dosage Form I – Liquid Dosage Forms | 26 / 27",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Density modifiers used to reduce the density difference in suspensions include:",
@@ -14995,7 +18876,7 @@ export default {
      "answer": 3,
      "explanation": "Sorbitol and mannitol .viscosity ‫وممكن كمان تزود الـ‬",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "A powder of density 1.3 g/cc and d = 2.5 µm settles in water at a rate of about:",
@@ -15008,7 +18889,7 @@ export default {
      "answer": 3,
      "explanation": "1.02 × 10⁻⁴ cm/s",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "A flocculated suspension shows:",
@@ -15021,7 +18902,7 @@ export default {
      "answer": 2,
      "explanation": "Rapid sedimentation with a loose, easily redispersed sediment",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "A deflocculated suspension shows:",
@@ -15034,7 +18915,7 @@ export default {
      "answer": 3,
      "explanation": "Slow sedimentation, but the compact sediment (cake) is difficult to redisperse",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Which feature belongs to a flocculated suspension?",
@@ -15047,7 +18928,7 @@ export default {
      "answer": 1,
      "explanation": "Clear supernatant with a distinct boundary from the sediment",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "An advantage of deflocculated systems is:",
@@ -15060,7 +18941,7 @@ export default {
      "answer": 2,
      "explanation": "Slow sedimentation allowing uniform dosing and a pleasing appearance",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "The sedimentation volume F is:",
@@ -15073,7 +18954,7 @@ export default {
      "answer": 1,
      "explanation": "The ratio of the ultimate sediment volume (Vu) to the total suspension volume (Vo)",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "The sedimentation volume of the ideal suspension is:",
@@ -15086,7 +18967,7 @@ export default {
      "answer": 3,
      "explanation": "",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "The degree of flocculation (β) is calculated as:",
@@ -15099,7 +18980,7 @@ export default {
      "answer": 0,
      "explanation": "F / F∞ (F of flocculated ÷ F of deflocculated system)",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "If F = 0.8 for a flocculated suspension and F∞ = 0.2 for the deflocculated one, β equals:",
@@ -15112,7 +18993,7 @@ export default {
      "answer": 1,
      "explanation": "",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "An F value greater than 1 means:",
@@ -15125,7 +19006,7 @@ export default {
      "answer": 3,
      "explanation": "The sediment volume exceeds the original volume; extra vehicle should be added to cover the sediment",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Flocculation equilibrium is a system that is:",
@@ -15138,7 +19019,7 @@ export default {
      "answer": 1,
      "explanation": "Flocculated with no sedimentation or caking",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Controlled flocculation is achieved by:",
@@ -15151,7 +19032,7 @@ export default {
      "answer": 2,
      "explanation": "Particle size control plus flocculating agents, with sufficient viscosity",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "The most common categories of flocculating agents are:",
@@ -15164,7 +19045,7 @@ export default {
      "answer": 3,
      "explanation": "Electrolytes, surfactants and polymers",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Electrolytes cause flocculation by:",
@@ -15177,7 +19058,7 @@ export default {
      "answer": 3,
      "explanation": "Reducing the zeta potential",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Which ion is a more powerful flocculating agent?",
@@ -15190,7 +19071,7 @@ export default {
      "answer": 3,
      "explanation": "Calcium (divalent)",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Ionic surfactants cause flocculation by:",
@@ -15203,7 +19084,7 @@ export default {
      "answer": 0,
      "explanation": "Neutralizing the charge on the particles",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Nonionic surfactants flocculate suspensions because:",
@@ -15216,7 +19097,7 @@ export default {
      "answer": 3,
      "explanation": "Their long structure is adsorbed onto more than one particle",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Hydrophilic polymers help suspension stability by:",
@@ -15229,7 +19110,7 @@ export default {
      "answer": 3,
      "explanation": "Forming a network and acting as protective colloids that sterically prevent adhesion",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Which polymer acts as a polyelectrolyte and a good flocculating agent?",
@@ -15242,7 +19123,7 @@ export default {
      "answer": 1,
      "explanation": "Sodium carboxymethylcellulose (linear) .‫ بس‬steric stability ‫ فبيعمل‬PVP coiled",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Suspended particles larger than 5 µm are:",
@@ -15255,7 +19136,7 @@ export default {
      "answer": 2,
      "explanation": "Gritty and unsuitable for parenteral or ophthalmic preparations .irritation ‫ممكن يسببوا‬",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Particles larger than 25 µm may:",
@@ -15268,7 +19149,7 @@ export default {
      "answer": 0,
      "explanation": "Clog the hypodermic needle (especially acicular particles)",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Very fine particles in a non-flocculated suspension:",
@@ -15281,7 +19162,7 @@ export default {
      "answer": 1,
      "explanation": "Sediment as a hard cake",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Smaller particles increase the viscosity of a concentrated suspension because they have:",
@@ -15294,7 +19175,7 @@ export default {
      "answer": 0,
      "explanation": "Higher specific surface area",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Using smaller particles of a poorly soluble drug improves bioavailability because of:",
@@ -15307,7 +19188,7 @@ export default {
      "answer": 3,
      "explanation": "Higher specific surface area, giving faster dissolution",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "Crystal growth in suspensions can be prevented by:",
@@ -15320,7 +19201,7 @@ export default {
      "answer": 3,
      "explanation": "A narrow particle size range and surfactants or polymeric colloids",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "In polymorphic drugs, the metastable form is:",
@@ -15333,7 +19214,7 @@ export default {
      "answer": 0,
      "explanation": "The most soluble, and it converts to the more stable, less soluble form causing crystallization",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     },
     {
      "prompt": "The first step in the preparation of a suspension is:",
@@ -15346,7 +19227,7 @@ export default {
      "answer": 2,
      "explanation": "Wetting the particle-size-reduced powder (2.5×10⁻⁴)²(1.3−1.0)(980) / (18×0.01). F = Vu / Vo .caking ‫ أو‬sedimentation ‫ بدون‬F = 1: flocculated .4 = 0.2 / 0.8 :‫مثال‬ .sediment ‫ أضعاف‬4 ‫ بيعمل‬flocculated ‫يعني الـ‬ .redispersion ‫ مش عالية لدرجة تصعب الـ‬viscosity ‫وكمان الـ‬ .‫ زاد‬flocculating power ‫ الـ‬،‫ زادت‬valence ‫كل ما الـ‬ .‫ نادًر ا بتستخدم بسبب السمية‬trivalent ions ‫الـ‬ .controlled flocculation ‫عشان كده بنحتاج‬ .dose uniformity ‫وكمان بيحسن‬ .the most stable polymorph ‫ استخدام‬:‫الحل‬ ‫ لو‬flocculating agents ‫ وبعدها‬،suspending agents ‫بعدها‬ .deflocculated Pharmaceutical Dosage Form I – Liquid Dosage Forms | 27 / 27",
      "difficulty": "course",
-     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth"
     }
    ],
    "cards": [],
