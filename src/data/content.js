@@ -44,6 +44,7 @@ export default {
    "subject": "Pathology",
    "title": "Lecture 1 - Circulatory Disturbances",
    "kind": "lecture",
+   "category": "lectures",
    "pages": 1,
    "words": 416,
    "driveId": "1nMl-7btOgQRGVM26lmWSmqjeDD3PtOlg",
@@ -163,11 +164,11 @@ export default {
      "prompt": "Thrombosis: formation of a solid mass of ______ elements and fibrin within any part of the cardiovascular system. The mass is a thrombus.",
      "options": [
       "accumulation",
+      "arterial",
       "blood",
-      "arteries",
-      "arterial"
+      "arteries"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Thrombosis: formation of a solid mass of blood elements and fibrin within any part of the cardiovascular system. The mass is a thrombus.”",
      "difficulty": "medium"
     },
@@ -176,34 +177,34 @@ export default {
      "options": [
       "accumulation",
       "arterial",
-      "thrombus",
-      "arteries"
+      "arteries",
+      "thrombus"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Venous thrombus is the most common type.”",
      "difficulty": "easy"
     },
     {
      "prompt": "______ has 5 causes: OP in blood ↓, OP in tissue ↑, HP in blood ↑, lymphatic obstruction, ↑ permeability.",
      "options": [
-      "Accumulation",
+      "Edema",
       "Arterial",
       "Arteries",
-      "Edema"
+      "Accumulation"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Edema has 5 causes: OP in blood ↓, OP in tissue ↑, HP in blood ↑, lymphatic obstruction, ↑ permeability.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Ischemia: deficient ______ blood supply to an organ or tissue due to partial or complete occlusion of its artery.",
      "options": [
+      "accumulation",
       "arterial",
-      "arteries",
       "collaterals",
-      "accumulation"
+      "arteries"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Ischemia: deficient arterial blood supply to an organ or tissue due to partial or complete occlusion of its artery.”",
      "difficulty": "medium"
     },
@@ -211,11 +212,11 @@ export default {
      "prompt": "Hyperemia: increase in blood flow in an organ or tissue due to dilatation of ______ or arterioles.",
      "options": [
       "accumulation",
+      "collaterals",
       "arteries",
-      "congestion",
-      "collaterals"
+      "congestion"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Hyperemia: increase in blood flow in an organ or tissue due to dilatation of arteries or arterioles.”",
      "difficulty": "medium"
     },
@@ -224,34 +225,34 @@ export default {
      "options": [
       "Increased",
       "Injury",
-      "Infarct",
-      "Ischemia"
+      "Ischemia",
+      "Infarct"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Infarct: an area of coagulative necrosis (liquefactive in the brain) caused by sudden ischemia.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______: passive hyperemia due to engorgement of veins and venules by blood.",
      "options": [
-      "Accumulation",
+      "Congestion",
       "Collaterals",
       "Endothelial",
-      "Congestion"
+      "Accumulation"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Congestion: passive hyperemia due to engorgement of veins and venules by blood.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Edema: ______ of fluid in interstitial tissue, serous cavities or lung alveoli.",
      "options": [
+      "collaterals",
       "accumulation",
-      "endothelial",
       "fluid",
-      "collaterals"
+      "endothelial"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Edema: accumulation of fluid in interstitial tissue, serous cavities or lung alveoli.”",
      "difficulty": "easy"
     }
@@ -335,6 +336,7 @@ export default {
    "subject": "Pathology",
    "title": "Lecture 1 - Mind Map",
    "kind": "summary",
+   "category": "summaries",
    "pages": 1,
    "words": 488,
    "driveId": "1b1IaK9NkFnTLgs-730VYenMu9lxpax7k",
@@ -432,23 +434,23 @@ export default {
      "prompt": "Source: Lecture 1 – ______ disturbances, Prof. Marwa Mosaad (slides 3–10: normal circulation, hyperaemia & congestion, lt/rt ventricular failure, systemic venous congestion, oedema). Thrombosis and everything after it are outside this map.",
      "options": [
       "Arterioles",
-      "Circulatory",
+      "Blood",
       "Capillaries",
-      "Blood"
+      "Circulatory"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Source: Lecture 1 – Circulatory disturbances, Prof. Marwa Mosaad (slides 3–10: normal circulation, hyperaemia & congestion, lt/rt ventricular failure, systemic venous congestion, oedema). Thrombosis and everything after it are outside this map.”",
      "difficulty": "hard"
     },
     {
      "prompt": "SELF-TEST — ______ answer is on the slides above cover the page and answer from memory.",
      "options": [
-      "arterioles",
-      "blood",
       "every",
-      "capillaries"
+      "blood",
+      "capillaries",
+      "arterioles"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “SELF-TEST — every answer is on the slides above cover the page and answer from memory.”",
      "difficulty": "medium"
     },
@@ -456,23 +458,23 @@ export default {
      "prompt": "Which generalized oedema is most ______ in the face & eye lids, and which as ascites?",
      "options": [
       "arterioles",
-      "blood",
+      "obvious",
       "capillaries",
-      "obvious"
+      "blood"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Which generalized oedema is most obvious in the face & eye lids, and which as ascites?”",
      "difficulty": "medium"
     },
     {
      "prompt": "Congestion: is passive hyperaemia due to engorgement of veins and venules by ______.",
      "options": [
-      "blood",
+      "arterioles",
       "capillaries",
-      "congestion",
-      "arterioles"
+      "blood",
+      "congestion"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Congestion: is passive hyperaemia due to engorgement of veins and venules by blood.”",
      "difficulty": "medium"
     },
@@ -480,23 +482,23 @@ export default {
      "prompt": "Define hyperaemia and ______. Which one is active and which is passive?",
      "options": [
       "arterioles",
-      "congestion",
+      "capillaries",
       "failure",
-      "capillaries"
+      "congestion"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Define hyperaemia and congestion. Which one is active and which is passive?”",
      "difficulty": "easy"
     },
     {
      "prompt": "Physiological: in skeletal & cardiac muscles in ______ artery muscular exercise, in GIT after eating.",
      "options": [
-      "arterioles",
-      "capillaries",
       "pulmonary",
-      "failure"
+      "capillaries",
+      "failure",
+      "arterioles"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Physiological: in skeletal & cardiac muscles in pulmonary artery muscular exercise, in GIT after eating.”",
      "difficulty": "medium"
     },
@@ -504,23 +506,23 @@ export default {
      "prompt": "Name the two types of venous congestion and the side of heart ______ behind each.",
      "options": [
       "arterioles",
-      "capillaries",
+      "failure",
       "heart",
-      "failure"
+      "capillaries"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Name the two types of venous congestion and the side of heart failure behind each.”",
      "difficulty": "medium"
     },
     {
      "prompt": "If the right ventricle fails → ______ venous lymphatic obstruction as in elephantiasis.",
      "options": [
-      "systemic",
+      "arterioles",
       "capillaries",
-      "heart",
-      "arterioles"
+      "systemic",
+      "heart"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “If the right ventricle fails → systemic venous lymphatic obstruction as in elephantiasis.”",
      "difficulty": "medium"
     }
@@ -604,6 +606,7 @@ export default {
    "subject": "Pathology",
    "title": "Lecture 2 - Pathology of Blood",
    "kind": "lecture",
+   "category": "lectures",
    "pages": 1,
    "words": 313,
    "driveId": "1xgwpNiTgrEgaROfKfE6K13OOgsjMQ2Mk",
@@ -867,6 +870,7 @@ export default {
    "subject": "Pathology",
    "title": "Lecture 3 - CVS Part 1",
    "kind": "lecture",
+   "category": "lectures",
    "pages": 1,
    "words": 344,
    "driveId": "13_PUxjJSfLFbkk2jL6n8IBGIgAWhs3PG",
@@ -1126,6 +1130,7 @@ export default {
    "subject": "Pathology",
    "title": "Respiratory System - Revision Sheet",
    "kind": "sheet",
+   "category": "summaries",
    "pages": 1,
    "words": 403,
    "driveId": "1POwz0f0riOLM39MlHdytxT3XNYomREgp",
@@ -1413,6 +1418,7 @@ export default {
    "subject": "Pathology",
    "title": "GIT - Revision Sheet",
    "kind": "sheet",
+   "category": "summaries",
    "pages": 1,
    "words": 422,
    "driveId": "1i3W8b89GDBh6vLNHhh3tslnT1lvw7-8g",
@@ -1496,23 +1502,23 @@ export default {
      "prompt": "Greater curvature / non-antral ______ are more likely duodenum and jejunum due to excess gastrin secretion by a tumor.",
      "options": [
       "blood",
-      "ulcers",
+      "cancer",
       "colon",
-      "cancer"
+      "ulcers"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Greater curvature / non-antral ulcers are more likely duodenum and jejunum due to excess gastrin secretion by a tumor.”",
      "difficulty": "medium"
     },
     {
      "prompt": "It is the most ______ cause of esophagitis.",
      "options": [
-      "blood",
-      "cancer",
       "common",
-      "colon"
+      "cancer",
+      "colon",
+      "blood"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “It is the most common cause of esophagitis.”",
      "difficulty": "easy"
     },
@@ -1520,23 +1526,23 @@ export default {
      "prompt": "Esophageal squamous ______ is prone to acid.",
      "options": [
       "blood",
-      "cancer",
+      "epithelium",
       "colon",
-      "epithelium"
+      "cancer"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Esophageal squamous epithelium is prone to acid.”",
      "difficulty": "easy"
     },
     {
      "prompt": "______ ulcer pain occurs about 3 hours after meals and may wake the patient from sleep.",
      "options": [
-      "Duodenal",
+      "Blood",
       "Cancer",
-      "Colon",
-      "Blood"
+      "Duodenal",
+      "Colon"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Duodenal ulcer pain occurs about 3 hours after meals and may wake the patient from sleep.”",
      "difficulty": "medium"
     },
@@ -1544,23 +1550,23 @@ export default {
      "prompt": "Duodenal ulcer → pain relieved by food, and pain may occur 3 ______ after meals.",
      "options": [
       "blood",
-      "hours",
+      "cancer",
       "colon",
-      "cancer"
+      "hours"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Duodenal ulcer → pain relieved by food, and pain may occur 3 hours after meals.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Weight gain may ______ in duodenal ulcer because eating relieves pain.",
      "options": [
-      "blood",
-      "cancer",
       "occur",
-      "colon"
+      "cancer",
+      "colon",
+      "blood"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Weight gain may occur in duodenal ulcer because eating relieves pain.”",
      "difficulty": "easy"
     },
@@ -1568,23 +1574,23 @@ export default {
      "prompt": "H. pylori damages the mucosa, while ______ reduce its protective mechanisms.",
      "options": [
       "Blood",
-      "Cancer",
+      "Nsaids",
       "Colon",
-      "Nsaids"
+      "Cancer"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “H. pylori damages the mucosa, while NSAIDs reduce its protective mechanisms.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Peptic ______: chronic erosion of GI epithelium due to acid-.",
      "options": [
-      "ulcer",
+      "blood",
       "cancer",
-      "colon",
-      "blood"
+      "ulcer",
+      "colon"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Peptic ulcer: chronic erosion of GI epithelium due to acid-.”",
      "difficulty": "easy"
     }
@@ -1658,6 +1664,7 @@ export default {
    "subject": "Pathology",
    "title": "CVS Part II - Revision Sheet",
    "kind": "sheet",
+   "category": "summaries",
    "pages": 1,
    "words": 254,
    "driveId": "1SJD7-rhZPuec3bpZdqyr661a8Aa2Uebl",
@@ -1749,12 +1756,12 @@ export default {
     {
      "prompt": "LV free wall rupture is the most common type of ______ rupture.",
      "options": [
-      "myocardial",
+      "angina",
       "blood",
-      "coronary",
-      "angina"
+      "myocardial",
+      "coronary"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “LV free wall rupture is the most common type of myocardial rupture.”",
      "difficulty": "easy"
     },
@@ -1762,23 +1769,23 @@ export default {
      "prompt": "Atherosclerosis is the major cause of reduced coronary ______ flow.",
      "options": [
       "angina",
-      "blood",
+      "coronary",
       "death",
-      "coronary"
+      "blood"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Atherosclerosis is the major cause of reduced coronary blood flow.”",
      "difficulty": "easy"
     },
     {
      "prompt": "IHD is an imbalance between cardiac blood supply ______.",
      "options": [
-      "angina",
-      "coronary",
       "ischemia",
-      "death"
+      "coronary",
+      "death",
+      "angina"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “IHD is an imbalance between cardiac blood supply ischemia.”",
      "difficulty": "easy"
     },
@@ -1786,23 +1793,23 @@ export default {
      "prompt": "______ pain is relieved by rest or sublingual nitroglycerine.",
      "options": [
       "Coronary",
-      "Death",
+      "Angina",
       "Decreased",
-      "Angina"
+      "Death"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Angina pain is relieved by rest or sublingual nitroglycerine.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Angina is transient ischemia without myocyte ______.",
      "options": [
-      "death",
+      "coronary",
       "decreased",
-      "dysfunction",
-      "coronary"
+      "death",
+      "dysfunction"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Angina is transient ischemia without myocyte death.”",
      "difficulty": "easy"
     },
@@ -1810,23 +1817,23 @@ export default {
      "prompt": "Sudden occlusion of big ______ artery → VF.",
      "options": [
       "decreased",
-      "coronary",
+      "dysfunction",
       "failure",
-      "dysfunction"
+      "coronary"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Sudden occlusion of big coronary artery → VF.”",
      "difficulty": "easy"
     },
     {
      "prompt": "______ blood and oxygen supply to the myocardium.",
      "options": [
-      "Dysfunction",
-      "Failure",
       "Decreased",
-      "Myocyte"
+      "Failure",
+      "Myocyte",
+      "Dysfunction"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Decreased blood and oxygen supply to the myocardium.”",
      "difficulty": "easy"
     },
@@ -1834,11 +1841,11 @@ export default {
      "prompt": "Transient myocardial ischemia insufficient to cause ______ death.",
      "options": [
       "dysfunction",
-      "failure",
+      "myocyte",
       "necrosis",
-      "myocyte"
+      "failure"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Transient myocardial ischemia insufficient to cause myocyte death.”",
      "difficulty": "easy"
     }
@@ -1922,6 +1929,7 @@ export default {
    "subject": "Pathology",
    "title": "Circulatory Disturbances - Practical Slides",
    "kind": "practical",
+   "category": "practical",
    "pages": 11,
    "words": 152,
    "driveId": "1-c9plUphosyfGEf8hQUCIKmT7hPJdwCE",
@@ -1934,6 +1942,7 @@ export default {
    "subject": "Pathology",
    "title": "Respiratory - Practical Slides",
    "kind": "practical",
+   "category": "practical",
    "pages": 7,
    "words": 17,
    "driveId": "1U45y5VU1-VrOpLd5Dzk6C7vPDluimUBW",
@@ -1946,6 +1955,7 @@ export default {
    "subject": "Pathology",
    "title": "GIT - Practical Slides",
    "kind": "practical",
+   "category": "practical",
    "pages": 8,
    "words": 20,
    "driveId": "1t-q75geY0OiUYOWzdQUfM4t0L-1qf1cj",
@@ -1958,6 +1968,7 @@ export default {
    "subject": "Pathology",
    "title": "Blood - Practical Slides",
    "kind": "practical",
+   "category": "practical",
    "pages": 10,
    "words": 122,
    "driveId": "1T3FqYMn_yWALJLT9sBPhaT0gq3tTV8Qy",
@@ -1976,6 +1987,7 @@ export default {
    "subject": "Pathology",
    "title": "CVS - Practical Slides",
    "kind": "practical",
+   "category": "practical",
    "pages": 13,
    "words": 110,
    "driveId": "1ANxTJGoWBYSuUqopiXwi6zwD1n72n3Q2",
@@ -1988,6 +2000,7 @@ export default {
    "subject": "Dosage Forms and Pharmaceutics",
    "title": "Pharmaceutics I - Practical Notes",
    "kind": "practical",
+   "category": "practical",
    "pages": 67,
    "words": 5337,
    "driveId": "1UYgijvtXfOy1nfR7_kaQ1O9KDCO6eo29",
@@ -2113,34 +2126,34 @@ export default {
      "options": [
       "balance",
       "benzoate",
-      "borate",
-      "boric"
+      "boric",
+      "borate"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Glycerin of boric acid is an admixture of glyceryl borate and glycerin, mixed while hot, because glyceryl borate is too viscid to be used alone – so it is used together with glycerin for use as a throat paint.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The ______ dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.",
      "options": [
-      "adult",
+      "acacia",
       "acidic",
       "action",
-      "acacia"
+      "adult"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “The adult dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.”",
      "difficulty": "hard"
     },
     {
      "prompt": "When a formula specifies a total amount, we may ______ how much of each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor:.",
      "options": [
-      "daily",
       "determine",
+      "dilution",
       "directed",
-      "dilution"
+      "daily"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “When a formula specifies a total amount, we may determine how much of each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor:.”",
      "difficulty": "hard"
     },
@@ -2148,11 +2161,11 @@ export default {
      "prompt": "When a ______ specifies a total amount, we may determine how much each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor.",
      "options": [
       "factor",
-      "filter",
       "formula",
-      "final"
+      "final",
+      "filter"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “When a formula specifies a total amount, we may determine how much each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor.”",
      "difficulty": "hard"
     },
@@ -2161,34 +2174,34 @@ export default {
      "options": [
       "calamine",
       "calculate",
-      "calculated",
-      "contains"
+      "contains",
+      "calculated"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “A sulpha drug suspension contains 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?”",
      "difficulty": "hard"
     },
     {
      "prompt": "At temperatures above 150°C, glycerin instead forms Acrolein (CH2=CHCHO) – a colorless liquid, b.p. 52°C, with an extremely unpleasant smell resembling burning fats – so the ______ step is kept at or below 150°C.",
      "options": [
-      "evaporation",
+      "effect",
       "elixir",
       "emulsion",
-      "effect"
+      "evaporation"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “At temperatures above 150°C, glycerin instead forms Acrolein (CH2=CHCHO) – a colorless liquid, b.p. 52°C, with an extremely unpleasant smell resembling burning fats – so the evaporation step is kept at or below 150°C.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The nomogram is used to determine BSA (in m²) from weight and height: the BSA is read where a straight line connecting the height and weight of the ______ intersects the surface-area column.",
      "options": [
-      "calamine",
       "child",
+      "calculate",
       "calculated",
-      "calculate"
+      "calamine"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “The nomogram is used to determine BSA (in m²) from weight and height: the BSA is read where a straight line connecting the height and weight of the child intersects the surface-area column.”",
      "difficulty": "hard"
     },
@@ -2196,11 +2209,11 @@ export default {
      "prompt": "The term “percent” and its sign (%) mean “by the hundred” or “in a hundred” percentage ______ “rate per hundred.” So 50 percent (or 50%) and a percentage of 50 are equivalent expressions.",
      "options": [
       "magnesium",
-      "meals",
       "means",
-      "measure"
+      "measure",
+      "meals"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “The term “percent” and its sign (%) mean “by the hundred” or “in a hundred” percentage means “rate per hundred.” So 50 percent (or 50%) and a percentage of 50 are equivalent expressions.”",
      "difficulty": "hard"
     }
@@ -2284,6 +2297,7 @@ export default {
    "subject": "Dosage Forms and Pharmaceutics",
    "title": "Practical Master Revision Sheet",
    "kind": "sheet",
+   "category": "summaries",
    "pages": 17,
    "words": 5657,
    "driveId": "1FfjLxtTH-kqZMNDIhYEN72tCamEc0LfM",
@@ -2580,6 +2594,7 @@ export default {
    "subject": "Dosage Forms and Pharmaceutics",
    "title": "Surfactants and Emulsions - Quiz with Answers",
    "kind": "quiz",
+   "category": "questions",
    "pages": 51,
    "words": 0,
    "driveId": "1ePlPAju7EFv0Rq2O5eIIjB-5eBZbdsjS",
@@ -2592,6 +2607,7 @@ export default {
    "subject": "Dosage Forms and Pharmaceutics",
    "title": "Pharmaceutics I - Solved Assignments",
    "kind": "sheet",
+   "category": "summaries",
    "pages": 9,
    "words": 886,
    "driveId": "1bVYB_0s8Af6ZQWAu7-BRyyeJjfxb4e-A",
@@ -2673,34 +2689,34 @@ export default {
      "options": [
       "aspirin",
       "bottle",
-      "adult",
-      "calculate"
+      "calculate",
+      "adult"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “The adult dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.”",
      "difficulty": "hard"
     },
     {
      "prompt": "They do not react with each other in ______ (no free acid, so no eﬀervescence, and no precipitate forms). Each simply dissolves in the vehicle, so plain dissolution is enough and no special compounding technique is needed.",
      "options": [
-      "sodium",
+      "solution",
       "strength",
       "substance",
-      "solution"
+      "sodium"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “They do not react with each other in solution (no free acid, so no eﬀervescence, and no precipitate forms). Each simply dissolves in the vehicle, so plain dissolution is enough and no special compounding technique is needed.”",
      "difficulty": "hard"
     },
     {
      "prompt": "A sulpha drug suspension ______ 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?",
      "options": [
+      "calculate",
       "contains",
-      "chemical",
       "child",
-      "calculate"
+      "chemical"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “A sulpha drug suspension contains 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?”",
      "difficulty": "hard"
     },
@@ -2708,11 +2724,11 @@ export default {
      "prompt": "How many grams of a chemical are left in a 1-oz. (avoir.) ______ after enough of it has been used to make 2000 tablets, each containing 1/200 gr of the chemical?",
      "options": [
       "aspirin",
+      "calculate",
       "bottle",
-      "chemical",
-      "calculate"
+      "chemical"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “How many grams of a chemical are left in a 1-oz. (avoir.) bottle after enough of it has been used to make 2000 tablets, each containing 1/200 gr of the chemical?”",
      "difficulty": "hard"
     },
@@ -2721,34 +2737,34 @@ export default {
      "options": [
       "pharmacist",
       "phenyl",
-      "patient",
-      "potassium"
+      "potassium",
+      "patient"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “The dose of mitocin injection is 20 mg per day. Using the nomogram, determine the daily dose for a patient who weighs 144 lb and measures 68 inches in height.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The contents of two containers of ______ are weighed: 10℥, 5ʒ, 15 gr and 1 lb, 2℥, 2ʒ, 18 gr, respectively. What is the combined weight of the contents?",
      "options": [
-      "Calculate",
+      "Aspirin",
       "Chemical",
       "Child",
-      "Aspirin"
+      "Calculate"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “The contents of two containers of Aspirin are weighed: 10℥, 5ʒ, 15 gr and 1 lb, 2℥, 2ʒ, 18 gr, respectively. What is the combined weight of the contents?”",
      "difficulty": "hard"
     },
     {
      "prompt": "If the adult dose of a drug is 100 mg, what would be the dose for a ______ with a BSA of 0.7 square meters?",
      "options": [
+      "calculate",
       "child",
-      "chemical",
       "citrate",
-      "calculate"
+      "chemical"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “If the adult dose of a drug is 100 mg, what would be the dose for a child with a BSA of 0.7 square meters?”",
      "difficulty": "hard"
     },
@@ -2756,11 +2772,11 @@ export default {
      "prompt": "An alcoholic solution of a ______ has a specific gravity of 0.82. What is the ratio strength.",
      "options": [
       "calculate",
+      "citrate",
       "chemical",
-      "elixir",
-      "citrate"
+      "elixir"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “An alcoholic solution of a chemical has a specific gravity of 0.82. What is the ratio strength.”",
      "difficulty": "medium"
     }
@@ -2807,8 +2823,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "______ tablets contain 325 mg of aspirin. How many tablets may be prepared from 5 kg of aspirin?",
-     "back": "Aspirin",
+     "front": "Aspirin ______ contain 325 mg of aspirin. How many tablets may be prepared from 5 kg of aspirin?",
+     "back": "Tablets",
      "kind": "cloze"
     },
     {
@@ -2844,6 +2860,7 @@ export default {
    "subject": "Pharmacognosy",
    "title": "Unorganized Drugs - Summary",
    "kind": "summary",
+   "category": "summaries",
    "pages": 2,
    "words": 234,
    "driveId": "1ZMB02XKy8x5T-iWU4lma6IBmkBAqLhE6",
@@ -3244,6 +3261,7 @@ export default {
    "subject": "Pharmacognosy",
    "title": "Anomalous Roots - Specimen Index",
    "kind": "sheet",
+   "category": "summaries",
    "pages": 1,
    "words": 119,
    "driveId": "1QhcPrWTrcXLMX-2osBQBwv6QBaupXSzF",
@@ -3591,6 +3609,7 @@ export default {
    "subject": "Organic Chemistry",
    "title": "Lecture 6 - Practice Questions",
    "kind": "quiz",
+   "category": "questions",
    "pages": 2,
    "words": 58,
    "driveId": "1fwZF72ugcPBUgABdO5DnkUh-G13ycDWY",
@@ -3605,6 +3624,7 @@ export default {
    "subject": "Organic Chemistry",
    "title": "Lecture 7 - Practice Questions",
    "kind": "quiz",
+   "category": "questions",
    "pages": 4,
    "words": 40,
    "driveId": "1wr4wqdLo5gjObYVLjDNd8uSz6NZHJv_3",
@@ -3619,6 +3639,7 @@ export default {
    "subject": "Analytical Chemistry",
    "title": "Labs 6-7 - Practical Reports",
    "kind": "practical",
+   "category": "practical",
    "pages": 6,
    "words": 77,
    "driveId": "1HPKl2v52pyAlwkdCm87aGaTKi96POzdO",

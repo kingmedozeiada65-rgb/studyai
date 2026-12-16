@@ -5,6 +5,15 @@ import {
 } from './store.js';
 import { esc, icon, ring, barChart, meter, initials, timeAgo, kindLabel, thumbStyle, greeting } from './ui.js';
 
+const CATEGORY_LABEL = {
+  lectures: 'Lecture',
+  summaries: 'Summary',
+  questions: 'Question bank',
+  flashcards: 'Flashcards',
+  practical: 'Practical',
+};
+const CATEGORY_ORDER = ['lectures', 'summaries', 'questions', 'flashcards', 'practical'];
+
 const SHORT = {
   'Dosage Forms and Pharmaceutics': 'Pharmaceutics',
   'Organic Chemistry': 'Organic',
@@ -40,11 +49,12 @@ const lectureItem = (lecture, sub = null) => {
   const accent = subjectOf(lecture.subject).accent;
   const deck = deckStats(lecture);
   const subtitle = sub || `${kindLabel[lecture.kind] || 'Lecture'} · ${lecture.pages} page${lecture.pages === 1 ? '' : 's'}${isReady(lecture) ? ` · ${deck.total} cards` : ' · slides only'}`;
+  const cat = lecture.category || 'lectures';
   return `<button class="item" data-act="open-lecture" data-id="${esc(lecture.id)}">
     <div class="item__thumb" style="${thumbStyle(accent)}">${esc(subjectOf(lecture.subject).code)}</div>
     <div class="grow">
       <div class="item__title clamp2">${esc(lecture.title)}</div>
-      <div class="item__sub">${esc(subtitle)}</div>
+      <div class="item__sub"><span class="typechip typechip--${cat}">${esc(CATEGORY_LABEL[cat] || 'Lectures')}</span> ${esc(subtitle)}</div>
     </div>
     ${isReady(lecture) ? `<span class="pill pill--purple">${deck.known}/${deck.total}</span>` : '<span class="pill pill--muted">PDF</span>'}
   </button>`;
@@ -251,12 +261,24 @@ export function renderLibrary(v) {
   let items = allLectures().filter((l) => state.library[l.id]);
   if (filter !== 'All') items = items.filter((l) => l.subject === filter);
   if (query) items = items.filter((l) => (l.title + ' ' + l.subject + ' ' + (l.topics || []).join(' ')).toLowerCase().includes(query));
-  const groups = [];
+
+  const bySubject = [];
   items.forEach((l) => {
-    const g = groups.find((x) => x.name === l.subject);
-    if (g) g.items.push(l);
-    else groups.push({ name: l.subject, items: [l] });
+    let g = bySubject.find((x) => x.name === l.subject);
+    if (!g) {
+      g = { name: l.subject, total: 0, groups: [] };
+      bySubject.push(g);
+    }
+    g.total += 1;
+    const cat = l.category || 'lectures';
+    let c = g.groups.find((x) => x.key === cat);
+    if (!c) {
+      c = { key: cat, label: CATEGORY_LABEL[cat] || 'Lectures', items: [] };
+      g.groups.push(c);
+    }
+    c.items.push(l);
   });
+  bySubject.forEach((g) => g.groups.sort((a, b) => CATEGORY_ORDER.indexOf(a.key) - CATEGORY_ORDER.indexOf(b.key)));
 
   return `${appbar('Library', { action: `<button class="iconbtn" data-act="go" data-to="upload" aria-label="Upload">${icon('plus')}</button>` })}
   <main class="screen">
@@ -273,15 +295,26 @@ export function renderLibrary(v) {
         )
         .join('')}
     </div>
-    ${groups.length
-      ? groups
+    ${bySubject.length
+      ? bySubject
           .map(
-            (g) => `<section style="margin-bottom:22px">
-              <div class="row row--between" style="margin-bottom:10px">
-                <h2 class="h3">${esc(g.name)}</h2>
-                <span class="pill pill--muted">${g.items.length} files</span>
+            (g) => `<section style="margin-bottom:26px">
+              <div class="row row--between" style="margin-bottom:12px">
+                <h2 class="h3" style="font-size:16px">${esc(g.name)}</h2>
+                <span class="pill pill--muted">${g.total} files</span>
               </div>
-              <div class="stack">${g.items.map((l) => lectureItem(l)).join('')}</div>
+              ${g.groups
+                .map(
+                  (c) => `<div style="margin-bottom:14px">
+                    <div class="grouphead">
+                      <span class="typechip typechip--${c.key}">${esc(c.label)}</span>
+                      <span class="grouphead__count">${c.items.length}</span>
+                      <span class="grouphead__line"></span>
+                    </div>
+                    <div class="stack">${c.items.map((l) => lectureItem(l)).join('')}</div>
+                  </div>`,
+                )
+                .join('')}
             </section>`,
           )
           .join('')

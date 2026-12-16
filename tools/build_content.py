@@ -53,6 +53,17 @@ def handwritten_sets():
         return json.load(fh)
 
 
+# Library grouping: what kind of file this is, so a summary is never mistaken
+# for the lecture he has to study.
+CATEGORY = {
+    "lecture": "lectures",
+    "summary": "summaries",
+    "sheet": "summaries",
+    "quiz": "questions",
+    "practical": "practical",
+    "cards": "flashcards",
+}
+
 SUBJECT_META = {
     "Pathology": {"code": "PAT", "accent": "#8175E8"},
     "Dosage Forms and Pharmaceutics": {"code": "PHM", "accent": "#3D7BFF"},
@@ -368,6 +379,8 @@ def main():
             "subject": subject,
             "title": title,
             "kind": kind,
+            "category": CATEGORY.get(kind, "lectures"),
+            "category": CATEGORY.get(kind, "lectures"),
             "pages": pages,
             "words": words,
             "driveId": drive_id,
