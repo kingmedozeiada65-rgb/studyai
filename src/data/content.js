@@ -55,8 +55,8 @@ export default {
    "name": "Pharmaceutics-I",
    "code": "PH1",
    "accent": "#3D7BFF",
-   "lectures": 1,
-   "ready": 1
+   "lectures": 16,
+   "ready": 16
   },
   {
    "name": "Scientific Writing & communication Skills",
@@ -192,11 +192,11 @@ export default {
      "prompt": "Thrombosis: formation of a solid mass of ______ elements and fibrin within any part of the cardiovascular system. The mass is a thrombus.",
      "options": [
       "accumulation",
+      "arterial",
       "blood",
-      "arteries",
-      "arterial"
+      "arteries"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Thrombosis: formation of a solid mass of blood elements and fibrin within any part of the cardiovascular system. The mass is a thrombus.”",
      "difficulty": "medium"
     },
@@ -205,34 +205,34 @@ export default {
      "options": [
       "accumulation",
       "arterial",
-      "thrombus",
-      "arteries"
+      "arteries",
+      "thrombus"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Venous thrombus is the most common type.”",
      "difficulty": "easy"
     },
     {
      "prompt": "______ has 5 causes: OP in blood ↓, OP in tissue ↑, HP in blood ↑, lymphatic obstruction, ↑ permeability.",
      "options": [
-      "Accumulation",
+      "Edema",
       "Arterial",
       "Arteries",
-      "Edema"
+      "Accumulation"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Edema has 5 causes: OP in blood ↓, OP in tissue ↑, HP in blood ↑, lymphatic obstruction, ↑ permeability.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Ischemia: deficient ______ blood supply to an organ or tissue due to partial or complete occlusion of its artery.",
      "options": [
+      "accumulation",
       "arterial",
-      "arteries",
       "collaterals",
-      "accumulation"
+      "arteries"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Ischemia: deficient arterial blood supply to an organ or tissue due to partial or complete occlusion of its artery.”",
      "difficulty": "medium"
     },
@@ -240,11 +240,11 @@ export default {
      "prompt": "Hyperemia: increase in blood flow in an organ or tissue due to dilatation of ______ or arterioles.",
      "options": [
       "accumulation",
+      "collaterals",
       "arteries",
-      "congestion",
-      "collaterals"
+      "congestion"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Hyperemia: increase in blood flow in an organ or tissue due to dilatation of arteries or arterioles.”",
      "difficulty": "medium"
     },
@@ -253,34 +253,34 @@ export default {
      "options": [
       "Increased",
       "Injury",
-      "Infarct",
-      "Ischemia"
+      "Ischemia",
+      "Infarct"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Infarct: an area of coagulative necrosis (liquefactive in the brain) caused by sudden ischemia.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______: passive hyperemia due to engorgement of veins and venules by blood.",
      "options": [
-      "Accumulation",
+      "Congestion",
       "Collaterals",
       "Endothelial",
-      "Congestion"
+      "Accumulation"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Congestion: passive hyperemia due to engorgement of veins and venules by blood.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Edema: ______ of fluid in interstitial tissue, serous cavities or lung alveoli.",
      "options": [
+      "collaterals",
       "accumulation",
-      "endothelial",
       "fluid",
-      "collaterals"
+      "endothelial"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Edema: accumulation of fluid in interstitial tissue, serous cavities or lung alveoli.”",
      "difficulty": "easy"
     }
@@ -730,12 +730,12 @@ export default {
     {
      "prompt": "When total WBC ______ is high, the rise can reflect malignant myeloblasts rather than functioning WBCs.",
      "options": [
-      "count",
+      "cancer",
       "capacity",
-      "cells",
-      "cancer"
+      "count",
+      "cells"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “When total WBC count is high, the rise can reflect malignant myeloblasts rather than functioning WBCs.”",
      "difficulty": "medium"
     },
@@ -743,23 +743,23 @@ export default {
      "prompt": "Dietary ______ is rare (lecture).",
      "options": [
       "absorption",
-      "deficiency",
+      "agranulocytosis",
       "anemia",
-      "agranulocytosis"
+      "deficiency"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Dietary deficiency is rare (lecture).”",
      "difficulty": "easy"
     },
     {
      "prompt": "Iron handling: Diet → stomach → duodenal ______ → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone marrow (RBC synthesis).",
      "options": [
-      "agranulocytosis",
-      "anemia",
       "absorption",
-      "average"
+      "anemia",
+      "average",
+      "agranulocytosis"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Iron handling: Diet → stomach → duodenal absorption → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone marrow (RBC synthesis).”",
      "difficulty": "medium"
     },
@@ -767,23 +767,23 @@ export default {
      "prompt": "Slide 5 lists ______ as >80 fL, which conflicts with the normocytic range. Verify with the lecturer.",
      "options": [
       "malignant",
-      "marked",
+      "microcytic",
       "marrow",
-      "microcytic"
+      "marked"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Slide 5 lists microcytic as >80 fL, which conflicts with the normocytic range. Verify with the lecturer.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Clinical: Weakness from ______, sore beefy tongue, CNS defects. Subacute combined degeneration of the spinal cord.",
      "options": [
-      "anemia",
+      "agranulocytosis",
       "average",
-      "blood",
-      "agranulocytosis"
+      "anemia",
+      "blood"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Clinical: Weakness from anemia, sore beefy tongue, CNS defects. Subacute combined degeneration of the spinal cord.”",
      "difficulty": "medium"
     },
@@ -791,23 +791,23 @@ export default {
      "prompt": "Reduced oxygen-carrying capacity of ______ due to fewer RBCs or lower hemoglobin (Hb) concentration.",
      "options": [
       "average",
-      "blood",
+      "cancer",
       "capacity",
-      "cancer"
+      "blood"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Reduced oxygen-carrying capacity of blood due to fewer RBCs or lower hemoglobin (Hb) concentration.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Pathogenesis in the lecture: Neoplastic myeloblasts proliferate in ______ → replace normal hematopoietic elements.",
      "options": [
-      "malignant",
-      "marked",
       "marrow",
-      "myeloblasts"
+      "marked",
+      "myeloblasts",
+      "malignant"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Pathogenesis in the lecture: Neoplastic myeloblasts proliferate in marrow → replace normal hematopoietic elements.”",
      "difficulty": "medium"
     },
@@ -815,11 +815,11 @@ export default {
      "prompt": "______: Koilonychia (spoon-shaped nails), cheilosis (cracks at mouth corners), smooth atrophic tongue.",
      "options": [
       "Agranulocytosis",
-      "Average",
+      "Severe",
       "Cancer",
-      "Severe"
+      "Average"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Severe: Koilonychia (spoon-shaped nails), cheilosis (cracks at mouth corners), smooth atrophic tongue.”",
      "difficulty": "easy"
     }
@@ -992,34 +992,34 @@ export default {
      "options": [
       "aldosterone",
       "arterioles",
-      "benign",
-      "arteries"
+      "arteries",
+      "benign"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Atheromatous plaques in the intima of large and medium arteries thicken and stiffen the wall and protrude into the lumen.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Small arteries / ______: Hyaline arteriolosclerosis, especially in kidneys. Homogeneous pink wall thickening, loss of wall detail and lumen narrowing.",
      "options": [
-      "arterioles",
+      "aldosterone",
       "arteriolosclerosis",
       "benign",
-      "aldosterone"
+      "arterioles"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Small arteries / arterioles: Hyaline arteriolosclerosis, especially in kidneys. Homogeneous pink wall thickening, loss of wall detail and lumen narrowing.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Proposed pathway: Genetic changes affecting aldosterone metabolism → ↑ aldosterone → salt and water retention → ______ volume expansion.",
      "options": [
-      "plaque",
       "plasma",
+      "platelet",
       "pressure",
-      "platelet"
+      "plaque"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Proposed pathway: Genetic changes affecting aldosterone metabolism → ↑ aldosterone → salt and water retention → plasma volume expansion.”",
      "difficulty": "medium"
     },
@@ -1027,11 +1027,11 @@ export default {
      "prompt": "Macrophage free radicals oxidize LDL → ______ toxicity → exposed connective tissue → platelet adhesion and microthrombi.",
      "options": [
       "aldosterone",
-      "arteriolosclerosis",
       "endothelial",
-      "benign"
+      "benign",
+      "arteriolosclerosis"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Macrophage free radicals oxidize LDL → endothelial toxicity → exposed connective tissue → platelet adhesion and microthrombi.”",
      "difficulty": "medium"
     },
@@ -1040,34 +1040,34 @@ export default {
      "options": [
       "aldosterone",
       "benign",
-      "chronic",
-      "cells"
+      "cells",
+      "chronic"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Platelet mitogens → smooth muscle cells migrate media → intima and proliferate.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Primary / essential / idiopathic: ≈95%, no specific cause, ______ >40 years.",
      "options": [
-      "often",
+      "aldosterone",
       "benign",
       "chronic",
-      "aldosterone"
+      "often"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Primary / essential / idiopathic: ≈95%, no specific cause, often >40 years.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Dyslipidemia (important under 45 in lecture), hypertension, ______, smoking, inactivity, stress.",
      "options": [
-      "aldosterone",
       "diabetes",
+      "benign",
       "chronic",
-      "benign"
+      "aldosterone"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Dyslipidemia (important under 45 in lecture), hypertension, diabetes, smoking, inactivity, stress.”",
      "difficulty": "easy"
     },
@@ -1075,11 +1075,11 @@ export default {
      "prompt": "Endothelial injury → oxidized LDL → foam cells → ______.",
      "options": [
       "platelet",
-      "pressure",
       "plaque",
-      "primary"
+      "primary",
+      "pressure"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Endothelial injury → oxidized LDL → foam cells → plaque.”",
      "difficulty": "easy"
     }
@@ -1273,12 +1273,12 @@ export default {
     {
      "prompt": "______ of lung tissue due to the presence of intra-alveolar inflammatory exudate of infective origin.",
      "options": [
-      "Blood",
       "Consolidation",
+      "Children",
       "Exudate",
-      "Children"
+      "Blood"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Consolidation of lung tissue due to the presence of intra-alveolar inflammatory exudate of infective origin.”",
      "difficulty": "medium"
     },
@@ -1286,11 +1286,11 @@ export default {
      "prompt": "Systemic effect: exotoxin spreads in the ______ → injury to different organs.",
      "options": [
       "children",
-      "exudate",
       "blood",
-      "inflammation"
+      "inflammation",
+      "exudate"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Systemic effect: exotoxin spreads in the blood → injury to different organs.”",
      "difficulty": "easy"
     },
@@ -1299,34 +1299,34 @@ export default {
      "options": [
       "children",
       "inflammation",
-      "multiple",
-      "exudate"
+      "exudate",
+      "multiple"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Microscopic: bronchi, bronchioles and adjacent alveoli full of suppurative exudate.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Diffuse suppurative ______ of the tonsil and surrounding tissue.",
      "options": [
-      "inflammation",
+      "children",
       "multiple",
       "pseudomembrane",
-      "children"
+      "inflammation"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Diffuse suppurative inflammation of the tonsil and surrounding tissue.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Local effect: ______ in the upper respiratory tract (URT).",
      "options": [
-      "children",
       "pseudomembrane",
+      "multiple",
       "spread",
-      "multiple"
+      "children"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Local effect: pseudomembrane in the upper respiratory tract (URT).”",
      "difficulty": "easy"
     },
@@ -1334,11 +1334,11 @@ export default {
      "prompt": "Acute ______ = Group A betahemolytic streptococci (most common).",
      "options": [
       "children",
-      "multiple",
       "tonsillitis",
-      "spread"
+      "spread",
+      "multiple"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Acute tonsillitis = Group A betahemolytic streptococci (most common).”",
      "difficulty": "easy"
     },
@@ -1347,22 +1347,22 @@ export default {
      "options": [
       "children",
       "multiple",
-      "spread",
-      "tonsil"
+      "tonsil",
+      "spread"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Yellowish dots on the tonsil = acute follicular tonsillitis.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Diphtheria = C. diphtheriae, droplet, ______, incubation 1–7 days.",
      "options": [
-      "children",
+      "multiple",
       "spread",
       "suppurative",
-      "multiple"
+      "children"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Diphtheria = C. diphtheriae, droplet, children, incubation 1–7 days.”",
      "difficulty": "easy"
     }
@@ -1429,8 +1429,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Abscess in the tonsil and surrounding ______. Unilateral.",
-     "back": "Tissue",
+     "front": "Abscess in the ______ and surrounding tissue. Unilateral.",
+     "back": "Tonsil",
      "kind": "cloze"
     },
     {
@@ -2014,12 +2014,12 @@ export default {
     {
      "prompt": "______: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.",
      "options": [
+      "Areas",
       "Comment",
-      "Congestion",
       "Diagnosis",
-      "Areas"
+      "Congestion"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.”",
      "difficulty": "hard"
     },
@@ -2027,11 +2027,11 @@ export default {
      "prompt": "Comment: the left ventricle of the heart is opened to multiple polypoid ______ bulky vegetations on the mitral valve ranging in size from ….to …..cm.",
      "options": [
       "areas",
+      "congestion",
       "large",
-      "diagnosis",
-      "congestion"
+      "diagnosis"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Comment: the left ventricle of the heart is opened to multiple polypoid large bulky vegetations on the mitral valve ranging in size from ….to …..cm.”",
      "difficulty": "hard"
     },
@@ -2040,34 +2040,34 @@ export default {
      "options": [
       "areas",
       "congestion",
-      "mural",
-      "diagnosis"
+      "diagnosis",
+      "mural"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Comment: the left ventricle shows a large mural thrombus irregular in shape measuring ….x…cm with rough surface. The underlying myocardium shows irregular whitish area of fibrosis (blue arrow) indicating that the thrombus was on top of healed myocardial infarction.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Diagnosis: chronic venous ______ of the liver.",
      "options": [
-      "areas",
+      "congestion",
       "diagnosis",
       "endocaritis",
-      "congestion"
+      "areas"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Diagnosis: chronic venous congestion of the liver.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Centrilobular zone: congested CV and ______ sinusoids.",
      "options": [
+      "areas",
       "liver",
-      "diagnosis",
       "endocaritis",
-      "areas"
+      "diagnosis"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Centrilobular zone: congested CV and liver sinusoids.”",
      "difficulty": "easy"
     },
@@ -2075,11 +2075,11 @@ export default {
      "prompt": "______: Infective endocaritis (vegetations on mitral valve).",
      "options": [
       "Areas",
+      "Endocaritis",
       "Diagnosis",
-      "Infective",
-      "Endocaritis"
+      "Infective"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Diagnosis: Infective endocaritis (vegetations on mitral valve).”",
      "difficulty": "easy"
     },
@@ -2088,22 +2088,22 @@ export default {
      "options": [
       "areas",
       "infective",
-      "endocaritis",
-      "irregular"
+      "irregular",
+      "endocaritis"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Infective endocaritis (vegetations on mitral valve).”",
      "difficulty": "easy"
     },
     {
      "prompt": "Mural ______ of left ventricle.",
      "options": [
-      "areas",
+      "thrombus",
       "infective",
       "irregular",
-      "thrombus"
+      "areas"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Mural thrombus of left ventricle.”",
      "difficulty": "easy"
     }
@@ -2235,12 +2235,12 @@ export default {
     {
      "prompt": "Mean corpuscular hemoglobin (MCH):is the ______ mass of Hb per red blood cell (RBC) in a sample of blood.",
      "options": [
+      "anemia",
       "average",
-      "blood",
       "corpuscular",
-      "anemia"
+      "blood"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Mean corpuscular hemoglobin (MCH):is the average mass of Hb per red blood cell (RBC) in a sample of blood.”",
      "difficulty": "medium"
     },
@@ -2248,11 +2248,11 @@ export default {
      "prompt": "Reduction of oxygen carrying capacity of the ______ due to decrease number of RBCs or decrease HB concentration in RBCs.",
      "options": [
       "anemia",
+      "corpuscular",
       "blood",
-      "decrease",
-      "corpuscular"
+      "decrease"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Reduction of oxygen carrying capacity of the blood due to decrease number of RBCs or decrease HB concentration in RBCs.”",
      "difficulty": "medium"
     },
@@ -2261,34 +2261,34 @@ export default {
      "options": [
       "anemia",
       "decrease",
-      "corpuscular",
-      "leukemia"
+      "leukemia",
+      "corpuscular"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Mean corpuscular volume : The average volume of a red blood corpuscle:.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Read cbc report for microcytic hypochromic ______.",
      "options": [
-      "decrease",
+      "anemia",
       "leukemia",
       "report",
-      "anemia"
+      "decrease"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Read cbc report for microcytic hypochromic anemia.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Read cbc ______ for megaloblastic anemia.",
      "options": [
+      "decrease",
       "report",
-      "leukemia",
       "volume",
-      "decrease"
+      "leukemia"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Read cbc report for megaloblastic anemia.”",
      "difficulty": "easy"
     }
@@ -2367,34 +2367,34 @@ export default {
      "options": [
       "Areas",
       "Congestion",
-      "Comment",
-      "Describe"
+      "Describe",
+      "Comment"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Comment: the left ventricular wall is thickened > 2cm due to ______. This is typical for hypertensive heart disease.",
      "options": [
-      "areas",
+      "hypertrophy",
       "congestion",
       "describe",
-      "hypertrophy"
+      "areas"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Comment: the left ventricular wall is thickened > 2cm due to hypertrophy. This is typical for hypertensive heart disease.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______ gross &microscopic picture of CVC of liver.",
      "options": [
+      "Areas",
       "Describe",
-      "Congestion",
       "Gross",
-      "Areas"
+      "Congestion"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Describe gross &microscopic picture of CVC of liver.”",
      "difficulty": "easy"
     },
@@ -2402,11 +2402,11 @@ export default {
      "prompt": "Describe ______ picture of CVC of lung.",
      "options": [
       "areas",
+      "congestion",
       "microscopic",
-      "gross",
-      "congestion"
+      "gross"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Describe microscopic picture of CVC of lung.”",
      "difficulty": "easy"
     },
@@ -2415,34 +2415,34 @@ export default {
      "options": [
       "areas",
       "congestion",
-      "gross",
-      "liver"
+      "liver",
+      "gross"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Describe gross picture of left ventricular hypertrophy.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Diagnosis: chronic venous ______ of the liver.",
      "options": [
-      "areas",
+      "congestion",
       "liver",
       "picture",
-      "congestion"
+      "areas"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Diagnosis: chronic venous congestion of the liver.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Centrilobular zone: congested CV and ______ sinusoids.",
      "options": [
+      "areas",
       "liver",
-      "picture",
       "ventricular",
-      "areas"
+      "picture"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Centrilobular zone: congested CV and liver sinusoids.”",
      "difficulty": "easy"
     }
@@ -2602,34 +2602,34 @@ export default {
      "options": [
       "balance",
       "benzoate",
-      "borate",
-      "boric"
+      "boric",
+      "borate"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Glycerin of boric acid is an admixture of glyceryl borate and glycerin, mixed while hot, because glyceryl borate is too viscid to be used alone – so it is used together with glycerin for use as a throat paint.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The ______ dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.",
      "options": [
-      "adult",
+      "acacia",
       "acidic",
       "action",
-      "acacia"
+      "adult"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “The adult dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.”",
      "difficulty": "hard"
     },
     {
      "prompt": "When a formula specifies a total amount, we may ______ how much of each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor:.",
      "options": [
-      "daily",
       "determine",
+      "dilution",
       "directed",
-      "dilution"
+      "daily"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “When a formula specifies a total amount, we may determine how much of each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor:.”",
      "difficulty": "hard"
     },
@@ -2637,11 +2637,11 @@ export default {
      "prompt": "When a ______ specifies a total amount, we may determine how much each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor.",
      "options": [
       "factor",
-      "filter",
       "formula",
-      "final"
+      "final",
+      "filter"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “When a formula specifies a total amount, we may determine how much each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor.”",
      "difficulty": "hard"
     },
@@ -2650,34 +2650,34 @@ export default {
      "options": [
       "calamine",
       "calculate",
-      "calculated",
-      "contains"
+      "contains",
+      "calculated"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “A sulpha drug suspension contains 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?”",
      "difficulty": "hard"
     },
     {
      "prompt": "At temperatures above 150°C, glycerin instead forms Acrolein (CH2=CHCHO) – a colorless liquid, b.p. 52°C, with an extremely unpleasant smell resembling burning fats – so the ______ step is kept at or below 150°C.",
      "options": [
-      "evaporation",
+      "effect",
       "elixir",
       "emulsion",
-      "effect"
+      "evaporation"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “At temperatures above 150°C, glycerin instead forms Acrolein (CH2=CHCHO) – a colorless liquid, b.p. 52°C, with an extremely unpleasant smell resembling burning fats – so the evaporation step is kept at or below 150°C.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The nomogram is used to determine BSA (in m²) from weight and height: the BSA is read where a straight line connecting the height and weight of the ______ intersects the surface-area column.",
      "options": [
-      "calamine",
       "child",
+      "calculate",
       "calculated",
-      "calculate"
+      "calamine"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “The nomogram is used to determine BSA (in m²) from weight and height: the BSA is read where a straight line connecting the height and weight of the child intersects the surface-area column.”",
      "difficulty": "hard"
     },
@@ -2685,11 +2685,11 @@ export default {
      "prompt": "The term “percent” and its sign (%) mean “by the hundred” or “in a hundred” percentage ______ “rate per hundred.” So 50 percent (or 50%) and a percentage of 50 are equivalent expressions.",
      "options": [
       "magnesium",
-      "meals",
       "means",
-      "measure"
+      "measure",
+      "meals"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “The term “percent” and its sign (%) mean “by the hundred” or “in a hundred” percentage means “rate per hundred.” So 50 percent (or 50%) and a percentage of 50 are equivalent expressions.”",
      "difficulty": "hard"
     }
@@ -2897,12 +2897,12 @@ export default {
     {
      "prompt": "Special modification. Peppermint oil is not soluble in water, so it cannot simply be stirred in. Talc acts as a distributing (levigating) ______: the oil coats the powder, the water extracts the oil from it, and the talc is then removed by filtration. This is why the preparation is filtered at all — the filter keeps the talc back, not the drug.",
      "options": [
-      "acacia",
       "agent",
+      "added",
       "addition",
-      "added"
+      "acacia"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Special modification. Peppermint oil is not soluble in water, so it cannot simply be stirred in. Talc acts as a distributing (levigating) agent: the oil coats the powder, the water extracts the oil from it, and the talc is then removed by filtration. This is why the preparation is filtered at all — the filter keeps the talc back, not the drug.”",
      "difficulty": "hard"
     },
@@ -2910,11 +2910,11 @@ export default {
      "prompt": "How this sheet is organised. Each part gives the shared principle once, then every preparation in that family as a card: prescription, calculations, procedure, use, label and the one thing that makes it ______. Part 5 is the identification table for exam questions that give you only the ingredients.",
      "options": [
       "daily",
-      "diagram",
       "different",
-      "dilute"
+      "dilute",
+      "diagram"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “How this sheet is organised. Each part gives the shared principle once, then every preparation in that family as a card: prescription, calculations, procedure, use, label and the one thing that makes it different. Part 5 is the identification table for exam questions that give you only the ingredients.”",
      "difficulty": "hard"
     },
@@ -2923,34 +2923,34 @@ export default {
      "options": [
       "calculation",
       "carbonate",
-      "cardamom",
-      "calamine"
+      "calamine",
+      "cardamom"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “A liquid preparation in which an insoluble solid is dispersed throughout a vehicle — it is not dissolved. The liquid looks uniform while it is being shaken and separates on standing. Three preparations in this sheet: the white mixture, the kaolin suspension and the calamine lotion (the suspension type).”",
      "difficulty": "hard"
     },
     {
      "prompt": "A suspended solid settles to the bottom on standing. If the ______ is not shaken, the first spoonfuls are weak liquid and the last ones are almost solid drug — an overdose. The label tells the patient to redisperse it so that every dose is the same.",
      "options": [
-      "bottle",
+      "beaker",
       "bicarbonate",
       "borax",
-      "beaker"
+      "bottle"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “A suspended solid settles to the bottom on standing. If the bottle is not shaken, the first spoonfuls are weak liquid and the last ones are almost solid drug — an overdose. The label tells the patient to redisperse it so that every dose is the same.”",
      "difficulty": "hard"
     },
     {
      "prompt": "A preparation in which the drug is completely dissolved in a vehicle, so the liquid is clear and uniform. Eight of the thirteen preparations in this sheet belong here: simple mixture, effervescent solution, mouthwash, simple syrup, peppermint water, mercurochrome paint, iodine tincture, sodium ______ ear drops.",
      "options": [
-      "acacia",
       "bicarbonate",
+      "added",
       "addition",
-      "added"
+      "acacia"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “A preparation in which the drug is completely dissolved in a vehicle, so the liquid is clear and uniform. Eight of the thirteen preparations in this sheet belong here: simple mixture, effervescent solution, mouthwash, simple syrup, peppermint water, mercurochrome paint, iodine tincture, sodium bicarbonate ear drops.”",
      "difficulty": "hard"
     },
@@ -2958,11 +2958,11 @@ export default {
      "prompt": "Same bottle, two numbers. Both are draughts, both are labelled white with the shake instruction, both take 5 g of gum. What changes is the row of the ratio table — fixed 4:2:1 against mineral 3:2:1 — and that pulls ______ other number with it.",
      "options": [
       "eight",
-      "emulsion",
       "every",
-      "external"
+      "external",
+      "emulsion"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Same bottle, two numbers. Both are draughts, both are labelled white with the shake instruction, both take 5 g of gum. What changes is the row of the ratio table — fixed 4:2:1 against mineral 3:2:1 — and that pulls every other number with it.”",
      "difficulty": "hard"
     },
@@ -2971,22 +2971,22 @@ export default {
      "options": [
       "acacia",
       "added",
-      "addition",
-      "alcohol"
+      "alcohol",
+      "addition"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “A solution is filtered while it is thin, never shaken, and its water is always what is left after the other liquids. The only things that change are the order the liquids go in and whether the drug dissolves in water or in alcohol.”",
      "difficulty": "hard"
     },
     {
      "prompt": "A liquid preparation in which one liquid is dispersed as tiny droplets through another liquid it will not mix with — here oil through water. A third substance, the emulsifying agent (gum ______), coats the droplets so they stay apart.",
      "options": [
-      "acacia",
+      "added",
       "addition",
       "adjust",
-      "added"
+      "acacia"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “A liquid preparation in which one liquid is dispersed as tiny droplets through another liquid it will not mix with — here oil through water. A third substance, the emulsifying agent (gum acacia), coats the droplets so they stay apart.”",
      "difficulty": "hard"
     }
@@ -4504,11 +4504,11 @@ export default {
      "prompt": "Leukemia is a cancer of the blood or bone marrow. Bone marrow produces blood cells. Leukemia can develop due to a problem with blood cell ______. It usually affects the leukocytes, or white blood cells.",
      "options": [
       "anemia",
+      "anemia-",
       "production",
-      "blood",
-      "anemia-"
+      "blood"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Leukemia is a cancer of the blood or bone marrow. Bone marrow produces blood cells. Leukemia can develop due to a problem with blood cell production. It usually affects the leukocytes, or white blood cells.”",
      "difficulty": "hard"
     },
@@ -4517,34 +4517,34 @@ export default {
      "options": [
       "anemia",
       "anemia-",
-      "marrow",
-      "blood"
+      "blood",
+      "marrow"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Neoplastic myeloblasts proliferate inside bone marrow replacing hematopoitic elements leading to defective production of mature.”",
      "difficulty": "medium"
     },
     {
      "prompt": "May be caused by decreased intrinsic factor associated with gastrectomy, pernicious ______.",
      "options": [
-      "anemia-",
+      "anemia",
       "blood",
       "cells",
-      "anemia"
+      "anemia-"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “May be caused by decreased intrinsic factor associated with gastrectomy, pernicious anemia.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Define anemia, describe its ______ manifestations, list its types and causes.",
      "options": [
+      "anemia-",
       "clinical",
-      "blood",
       "cells",
-      "anemia-"
+      "blood"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Define anemia, describe its clinical manifestations, list its types and causes.”",
      "difficulty": "easy"
     },
@@ -4552,11 +4552,11 @@ export default {
      "prompt": "CBC: pancytopenia, increased total leukocytic count formed of malignant ______.",
      "options": [
       "anemia-",
+      "blood",
       "myeloblasts",
-      "cells",
-      "blood"
+      "cells"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “CBC: pancytopenia, increased total leukocytic count formed of malignant myeloblasts.”",
      "difficulty": "easy"
     },
@@ -4565,34 +4565,34 @@ export default {
      "options": [
       "anemia-",
       "blood",
-      "leukemia",
-      "cells"
+      "cells",
+      "leukemia"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Explain pathogenesis and clinical picture of leukemia.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Clinical picture of iron def anemia http://image.slidesharecdn.com/anemia2011-110310112104-phpapp01/95/______2011-14-728.jpg?cb=1299756106.",
      "options": [
-      "blood",
+      "anemia-",
       "cells",
       "deficiency",
-      "anemia-"
+      "blood"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Clinical picture of iron def anemia http://image.slidesharecdn.com/anemia2011-110310112104-phpapp01/95/anemia-2011-14-728.jpg?cb=1299756106.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Megaloblastic anemia due to vitamin B12 ______.",
      "options": [
+      "blood",
       "deficiency",
-      "cells",
       "define",
-      "blood"
+      "cells"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Megaloblastic anemia due to vitamin B12 deficiency.”",
      "difficulty": "easy"
     }
@@ -4713,34 +4713,34 @@ export default {
      "options": [
       "activated",
       "characterized",
-      "blood",
-      "disease"
+      "disease",
+      "blood"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “SMCs, macrophages and matrix accumulate LDL from the plasma, a process that is enhanced by the presence of increased LDL in the blood. SMCs and endothelial cells have LDL receptors on their surfaces.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Active macrophages release free radicals that oxidize LDL which is toxic to endothelium causing ______ loss and exposure of subendothelial connective tissue to blood components. This leads to platelet adhesion forming microthrombi.",
      "options": [
-      "activated",
+      "endothelial",
       "atherosclerosis",
       "atherosclerotic",
-      "endothelial"
+      "activated"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Active macrophages release free radicals that oxidize LDL which is toxic to endothelium causing endothelial loss and exposure of subendothelial connective tissue to blood components. This leads to platelet adhesion forming microthrombi.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Reaction to endothelial injury: Non-denuding endothelial injury lead to adherence of blood monocytes which are ______, imbibe LDL and actively enter the intima and become macrophages.",
      "options": [
+      "atherosclerosis",
       "activated",
-      "atherosclerotic",
       "characterized",
-      "atherosclerosis"
+      "atherosclerotic"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Reaction to endothelial injury: Non-denuding endothelial injury lead to adherence of blood monocytes which are activated, imbibe LDL and actively enter the intima and become macrophages.”",
      "difficulty": "hard"
     },
@@ -4748,11 +4748,11 @@ export default {
      "prompt": "It is marked by homogeneous, pink hyaline thickening of the arteriolar ______, with loss of underlying structural details, and luminal narrowing.",
      "options": [
       "characterized",
+      "disease",
       "walls",
-      "factors",
-      "disease"
+      "factors"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “It is marked by homogeneous, pink hyaline thickening of the arteriolar walls, with loss of underlying structural details, and luminal narrowing.”",
      "difficulty": "medium"
     },
@@ -4761,34 +4761,34 @@ export default {
      "options": [
       "atherosclerosis",
       "characterized",
-      "atherosclerotic",
-      "disease"
+      "disease",
+      "atherosclerotic"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “It is characterized by intimal lesions called atheroma (atheromatous or atherosclerotic plaques), that protrude into vascular lumina.”",
      "difficulty": "medium"
     },
     {
      "prompt": "It is a permanent elevation of the blood ______ above 140 mm Hg (systolic) and 90 mm-Hg.",
      "options": [
-      "atherosclerosis",
+      "pressure",
       "characterized",
       "disease",
-      "pressure"
+      "atherosclerosis"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “It is a permanent elevation of the blood pressure above 140 mm Hg (systolic) and 90 mm-Hg.”",
      "difficulty": "medium"
     },
     {
      "prompt": "It is ______ by a rapidly progressive form of hypertension reaching high levels e.g. 280/180 mmHg.",
      "options": [
+      "atherosclerosis",
       "characterized",
-      "disease",
       "factors",
-      "atherosclerosis"
+      "disease"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “It is characterized by a rapidly progressive form of hypertension reaching high levels e.g. 280/180 mmHg.”",
      "difficulty": "medium"
     },
@@ -4796,11 +4796,11 @@ export default {
      "prompt": "It is the most frequent and clinically important arterial ______.",
      "options": [
       "atherosclerosis",
+      "factors",
       "disease",
-      "heart",
-      "factors"
+      "heart"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “It is the most frequent and clinically important arterial disease.”",
      "difficulty": "easy"
     }
@@ -4977,11 +4977,11 @@ export default {
      "prompt": "Heart ______ is a state in which the ventricular myocardium fails to maintain a circulation adequate for the needs of the body despite adequate venous filling pressure.",
      "options": [
       "adequate",
-      "atherosclerosis",
       "failure",
-      "cardiac"
+      "cardiac",
+      "atherosclerosis"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Heart failure is a state in which the ventricular myocardium fails to maintain a circulation adequate for the needs of the body despite adequate venous filling pressure.”",
      "difficulty": "hard"
     },
@@ -4990,34 +4990,34 @@ export default {
      "options": [
       "cardiac",
       "causal",
-      "clinical",
-      "common"
+      "common",
+      "clinical"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Are the most common complication in acute MI. These occur due to ischemic injury or irritation to the conduction system.”",
      "difficulty": "medium"
     },
     {
      "prompt": "It is due to sudden thrombotic occlusion of atherosclerotic stenosed coronaries by ______.",
      "options": [
-      "atherosclerosis",
+      "adequate",
       "cardiac",
       "causal",
-      "adequate"
+      "atherosclerosis"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “It is due to sudden thrombotic occlusion of atherosclerotic stenosed coronaries by atherosclerosis.”",
      "difficulty": "medium"
     },
     {
      "prompt": "In Chronic HF , ______ output is diminished and tissue hypoxia results.",
      "options": [
-      "Adequate",
       "Cardiac",
+      "Causal",
       "Clinical",
-      "Causal"
+      "Adequate"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “In Chronic HF , Cardiac output is diminished and tissue hypoxia results.”",
      "difficulty": "easy"
     },
@@ -5025,11 +5025,11 @@ export default {
      "prompt": "It is 4-5 times common in ______ as in females.",
      "options": [
       "adequate",
-      "causal",
       "males",
-      "clinical"
+      "clinical",
+      "causal"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “It is 4-5 times common in males as in females.”",
      "difficulty": "easy"
     },
@@ -5038,34 +5038,34 @@ export default {
      "options": [
       "adequate",
       "causal",
-      "clinical",
-      "heart"
+      "heart",
+      "clinical"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “It is also commonly referred to as \"heart attack\".”",
      "difficulty": "easy"
     },
     {
      "prompt": "It is common in males between 45-54 ______.",
      "options": [
-      "years",
+      "adequate",
       "causal",
       "clinical",
-      "adequate"
+      "years"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “It is common in males between 45-54 years.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Left ______ Failure the lungs: Show the picture of cvs followed by pulmonary edema. Sometimes pleural effusion.",
      "options": [
-      "Adequate",
       "Ventricular",
+      "Causal",
       "Clinical",
-      "Causal"
+      "Adequate"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Left Ventricular Failure the lungs: Show the picture of cvs followed by pulmonary edema. Sometimes pleural effusion.”",
      "difficulty": "medium"
     }
@@ -5217,12 +5217,12 @@ export default {
     {
      "prompt": "______ ulcers on greater curvature or not in antrum are more likely to be related to NSAID use, ulceration may also be caused by tumors, infections.",
      "options": [
-      "Gastric",
+      "Accessed",
       "Alcohol",
-      "Cancer",
-      "Accessed"
+      "Gastric",
+      "Cancer"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Gastric ulcers on greater curvature or not in antrum are more likely to be related to NSAID use, ulceration may also be caused by tumors, infections.”",
      "difficulty": "hard"
     },
@@ -5230,23 +5230,23 @@ export default {
      "prompt": "Most ______ cause of esophagitis Due to reflux of gastric or duodenal contents into lower esophagus Esophageal squamous epithelium is prone to injury from acid.",
      "options": [
       "cancer",
-      "common",
+      "colon",
       "consumption",
-      "colon"
+      "common"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Most common cause of esophagitis Due to reflux of gastric or duodenal contents into lower esophagus Esophageal squamous epithelium is prone to injury from acid.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Some ______ may be asymptomatic, and tumors are detected by screening, especially if lesion is early.",
      "options": [
-      "pathogenesis",
-      "peptic",
       "patients",
-      "pylori"
+      "peptic",
+      "pylori",
+      "pathogenesis"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Some patients may be asymptomatic, and tumors are detected by screening, especially if lesion is early.”",
      "difficulty": "medium"
     },
@@ -5254,23 +5254,23 @@ export default {
      "prompt": "May arise anywhere in the colorectum, but sigmoid ______ and rectum are most common sites.",
      "options": [
       "accessed",
-      "alcohol",
+      "colon",
       "cancer",
-      "colon"
+      "alcohol"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “May arise anywhere in the colorectum, but sigmoid colon and rectum are most common sites.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Erosion of GI ______ due to acidpeptic juices which is chronic and usually solitary.",
      "options": [
-      "epithelium",
+      "epithelial",
       "esophageal",
-      "esophagitis",
-      "epithelial"
+      "epithelium",
+      "esophagitis"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Erosion of GI epithelium due to acidpeptic juices which is chronic and usually solitary.”",
      "difficulty": "medium"
     },
@@ -5278,23 +5278,23 @@ export default {
      "prompt": "Other risk ______ are delayed gastric emptying, hypothyroidism, pregnancy, sliding hiatal hernia, tobacco.",
      "options": [
       "accessed",
-      "factors",
+      "alcohol",
       "cancer",
-      "alcohol"
+      "factors"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Other risk factors are delayed gastric emptying, hypothyroidism, pregnancy, sliding hiatal hernia, tobacco.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Weight gain, in ______ ulcer, as the pain is relieved by eating.",
      "options": [
-      "accessed",
-      "alcohol",
       "duodenal",
-      "cancer"
+      "alcohol",
+      "cancer",
+      "accessed"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Weight gain, in duodenal ulcer, as the pain is relieved by eating.”",
      "difficulty": "easy"
     },
@@ -5302,11 +5302,11 @@ export default {
      "prompt": "Abdominal pain, classically epigastric, strongly correlated with mealtimes. In case of duodenal ______, the pain appears about three hours after taking a meal and wakes the person from sleep.",
      "options": [
       "accessed",
-      "alcohol",
+      "ulcers",
       "cancer",
-      "ulcers"
+      "alcohol"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Abdominal pain, classically epigastric, strongly correlated with mealtimes. In case of duodenal ulcers, the pain appears about three hours after taking a meal and wakes the person from sleep.”",
      "difficulty": "hard"
     }
@@ -5368,8 +5368,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Other risk ______ are delayed gastric emptying, hypothyroidism, pregnancy, sliding hiatal hernia, tobacco.",
-     "back": "Factors",
+     "front": "Other risk factors are delayed ______ emptying, hypothyroidism, pregnancy, sliding hiatal hernia, tobacco.",
+     "back": "Gastric",
      "kind": "cloze"
     },
     {
@@ -5481,24 +5481,24 @@ export default {
     {
      "prompt": "A) ______ follicular tonsillitis: the suppurative inflammation is confined to the lymph follicles, pus accumulates in the crypts and appears on the surface as yellowish dots.",
      "options": [
-      "Abscess",
+      "Acute",
       "Alveolar",
       "Alveoli",
-      "Acute"
+      "Abscess"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “A) Acute follicular tonsillitis: the suppurative inflammation is confined to the lymph follicles, pus accumulates in the crypts and appears on the surface as yellowish dots.”",
      "difficulty": "hard"
     },
     {
      "prompt": "B) acute parenchymatous tonsillitis: the suppurative inflammation is ______ in the tonsils and surrounding tissues.",
      "options": [
+      "abscess",
       "diffuse",
-      "alveolar",
       "alveoli",
-      "abscess"
+      "alveolar"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “B) acute parenchymatous tonsillitis: the suppurative inflammation is diffuse in the tonsils and surrounding tissues.”",
      "difficulty": "medium"
     },
@@ -5506,11 +5506,11 @@ export default {
      "prompt": "C) peritonsillary abscess (quinzy): an abscess is formed in tonsil and peritonsillar ______.",
      "options": [
       "abscess",
+      "alveolar",
       "tissue",
-      "alveoli",
-      "alveolar"
+      "alveoli"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “C) peritonsillary abscess (quinzy): an abscess is formed in tonsil and peritonsillar tissue.”",
      "difficulty": "medium"
     },
@@ -5519,34 +5519,34 @@ export default {
      "options": [
       "abscess",
       "alveolar",
-      "alveoli",
-      "antigen"
+      "antigen",
+      "alveoli"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Microscopic: the bronchi, bronchioles and adjacent alveoli are filled by suppurative exudate.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Mast cell degranulation mediated by ______ cross-linking of IgE bound to IgE Fc receptors (Fc RI).",
      "options": [
-      "abscess",
+      "antigen",
       "alveolar",
       "bronchi",
-      "antigen"
+      "abscess"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Mast cell degranulation mediated by antigen cross-linking of IgE bound to IgE Fc receptors (Fc RI).”",
      "difficulty": "medium"
     },
     {
      "prompt": "Consolidation of lung tissue by the presence of an intra ______ inflammatory exudate of infective origin.",
      "options": [
+      "abscess",
       "alveolar",
-      "bronchi",
       "children",
-      "abscess"
+      "bronchi"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Consolidation of lung tissue by the presence of an intra alveolar inflammatory exudate of infective origin.”",
      "difficulty": "medium"
     },
@@ -5554,11 +5554,11 @@ export default {
      "prompt": "Papilloma in ______: multiple, not precancerous, usually of viral origin, recurrent after removal (reassurance).",
      "options": [
       "abscess",
+      "bronchi",
       "children",
-      "consolidation",
-      "bronchi"
+      "consolidation"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Papilloma in children: multiple, not precancerous, usually of viral origin, recurrent after removal (reassurance).”",
      "difficulty": "medium"
     },
@@ -5567,10 +5567,10 @@ export default {
      "options": [
       "abscess",
       "bronchi",
-      "infection",
-      "consolidation"
+      "consolidation",
+      "infection"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Secondary infection with pyogenic bacteria transforms the disease into severe suppurative bronchopneumonia.”",
      "difficulty": "easy"
     }
@@ -6012,11 +6012,11 @@ export default {
      "prompt": "It is a distributing center (nerve ______ originating from limited areas in CNS are distributed to the most areas of the body).",
      "options": [
       "brain",
+      "cardiac",
       "impulses",
-      "central",
-      "cardiac"
+      "central"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “It is a distributing center (nerve impulses originating from limited areas in CNS are distributed to the most areas of the body).”",
      "difficulty": "medium"
     },
@@ -6025,34 +6025,34 @@ export default {
      "options": [
       "brain",
       "cardiac",
-      "central",
-      "conducts"
+      "conducts",
+      "central"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “If it is inside the central nervous system, it called the nucleus.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Both are efferent (motor) ______: “visceromotor”.",
      "options": [
-      "skeletal",
+      "systems",
       "smooth",
       "somatic",
-      "systems"
+      "skeletal"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Both are efferent (motor) systems: “visceromotor”.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Sensory nerve fibers can be somatic (from skin, skeletal ______ or joints) or visceral (from organs in the ventral body cavity).",
      "options": [
+      "brain",
       "muscles",
-      "cardiac",
       "conducts",
-      "brain"
+      "cardiac"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Sensory nerve fibers can be somatic (from skin, skeletal muscles or joints) or visceral (from organs in the ventral body cavity).”",
      "difficulty": "medium"
     },
@@ -6060,11 +6060,11 @@ export default {
      "prompt": "______ produced in presynaptic membrane, moves across synaptic space binds with receptor on postsynaptic membrane causes impulse potential.",
      "options": [
       "Cardiac",
+      "Conducts",
       "Neurotransmitter",
-      "Nervous",
-      "Conducts"
+      "Nervous"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Neurotransmitter produced in presynaptic membrane, moves across synaptic space binds with receptor on postsynaptic membrane causes impulse potential.”",
      "difficulty": "medium"
     },
@@ -6073,34 +6073,34 @@ export default {
      "options": [
       "brain",
       "cardiac",
-      "outside",
-      "conducts"
+      "conducts",
+      "outside"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Both involve regulation of the “internal” environment generally outside of our conscious control: “autonomous”.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Somatic ______ fibers that conduct impulses from the CNS to skeletal muscles.",
      "options": [
-      "brain",
+      "nerve",
       "cardiac",
       "conducts",
-      "nerve"
+      "brain"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Somatic nerve fibers that conduct impulses from the CNS to skeletal muscles.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Conducts impulses from the CNS to smooth muscle, ______ muscle, and glands.",
      "options": [
+      "brain",
       "cardiac",
-      "conducts",
       "glands",
-      "brain"
+      "conducts"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Conducts impulses from the CNS to smooth muscle, cardiac muscle, and glands.”",
      "difficulty": "easy"
     }
@@ -6585,24 +6585,24 @@ export default {
     {
      "prompt": "The parts of the heart normally beat in orderly sequence: Contraction of the atria (______ systole) is followed by contraction of the ventricles (ventricular systole) and during diastole all four chambers are relaxed.",
      "options": [
-      "atrial",
+      "aorta",
       "aortic",
       "arterial",
-      "aorta"
+      "atrial"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “The parts of the heart normally beat in orderly sequence: Contraction of the atria (atrial systole) is followed by contraction of the ventricles (ventricular systole) and during diastole all four chambers are relaxed.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Systemic Circulation starts from left ventricle ends in right ______ transports oxygenated blood to all organs & transports nonoxygenated blood back to the heart is a high-pressure circulation.",
      "options": [
-      "aorta",
       "atrium",
+      "aortic",
       "arterial",
-      "aortic"
+      "aorta"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Systemic Circulation starts from left ventricle ends in right atrium transports oxygenated blood to all organs & transports nonoxygenated blood back to the heart is a high-pressure circulation.”",
      "difficulty": "hard"
     },
@@ -6610,11 +6610,11 @@ export default {
      "prompt": "Pulmonary Circulation starts from right ventricle ends in left atrium transports nonoxygenated blood to the lungs & transports oxygenated blood back to the ______ is a low-pressure circulation.",
      "options": [
       "aorta",
-      "aortic",
       "heart",
-      "arterial"
+      "arterial",
+      "aortic"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Pulmonary Circulation starts from right ventricle ends in left atrium transports nonoxygenated blood to the lungs & transports oxygenated blood back to the heart is a low-pressure circulation.”",
      "difficulty": "hard"
     },
@@ -6623,34 +6623,34 @@ export default {
      "options": [
       "aorta",
       "aortic",
-      "arterial",
-      "arteries"
+      "arteries",
+      "arterial"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Mean arterial blood pressure is the average pressure existing in the arteries. Normal mean arterial pressure: 93 mm Hg (80 + 13 = 93).”",
      "difficulty": "hard"
     },
     {
      "prompt": "So, the stimulation of this area causes vasoconstriction and rise in ______ blood pressure. This area is also concerned with acceleration of heart rate.",
      "options": [
-      "arterial",
+      "aorta",
       "aortic",
       "baroreceptors",
-      "aorta"
+      "arterial"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “So, the stimulation of this area causes vasoconstriction and rise in arterial blood pressure. This area is also concerned with acceleration of heart rate.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Baroreceptors are situated in the carotid sinus and wall of the ______ arch and send impulses through glossopharyngeal n & vagus n respectively.",
      "options": [
-      "aorta",
       "aortic",
+      "baroreceptors",
       "blood",
-      "baroreceptors"
+      "aorta"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Baroreceptors are situated in the carotid sinus and wall of the aortic arch and send impulses through glossopharyngeal n & vagus n respectively.”",
      "difficulty": "medium"
     },
@@ -6658,11 +6658,11 @@ export default {
      "prompt": "Hypertension that is the result of complex and poorly understood processes is not so logically ______ primary, or essential, hypertension (90%).",
      "options": [
       "cardiac",
-      "carries",
       "called",
-      "center"
+      "center",
+      "carries"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Hypertension that is the result of complex and poorly understood processes is not so logically called primary, or essential, hypertension (90%).”",
      "difficulty": "medium"
     },
@@ -6671,10 +6671,10 @@ export default {
      "options": [
       "aorta",
       "baroreceptors",
-      "blood",
-      "defined"
+      "defined",
+      "blood"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Arterial blood pressure is defined as the lateral • pressure exerted by the column of blood on wall of arteries.”",
      "difficulty": "medium"
     }
@@ -7141,23 +7141,23 @@ export default {
      "prompt": "Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty ______ with dark red areas of congestion.",
      "options": [
       "comment",
-      "change",
+      "congested",
       "congestion",
-      "congested"
+      "change"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.”",
      "difficulty": "hard"
     },
     {
      "prompt": "______: the left ventricle of the heart is opened to multiple polypoid large bulky vegetations on the mitral valve ranging in size from ….to …..cm.",
      "options": [
-      "Areas",
-      "Congested",
       "Comment",
-      "Congestion"
+      "Congested",
+      "Congestion",
+      "Areas"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Comment: the left ventricle of the heart is opened to multiple polypoid large bulky vegetations on the mitral valve ranging in size from ….to …..cm.”",
      "difficulty": "hard"
     },
@@ -7165,23 +7165,23 @@ export default {
      "prompt": "Comment: the ______ is opened to show a malignant ulcer with raised everted edges, necrotic floor, irregular in shape, measuring ….x…cm.",
      "options": [
       "areas",
-      "congested",
+      "intestine",
       "congestion",
-      "intestine"
+      "congested"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor, irregular in shape, measuring ….x…cm.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Comment: the left ventricular wall is thickened > 2cm due to hypertrophy. This is typical for hypertensive ______ disease.",
      "options": [
-      "heart",
+      "areas",
       "congested",
-      "congestion",
-      "areas"
+      "heart",
+      "congestion"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Comment: the left ventricular wall is thickened > 2cm due to hypertrophy. This is typical for hypertensive heart disease.”",
      "difficulty": "medium"
     },
@@ -7189,23 +7189,23 @@ export default {
      "prompt": "Alveolar septa are thickened by ______ dilated capillaries and edema fluid.",
      "options": [
       "areas",
-      "congested",
+      "congestion",
       "epithelium",
-      "congestion"
+      "congested"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Alveolar septa are thickened by congested dilated capillaries and edema fluid.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Comment: the left ventricle shows a large mural thrombus ______ in shape measuring.",
      "options": [
-      "areas",
-      "congestion",
       "irregular",
-      "epithelium"
+      "congestion",
+      "epithelium",
+      "areas"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Comment: the left ventricle shows a large mural thrombus irregular in shape measuring.”",
      "difficulty": "medium"
     },
@@ -7213,23 +7213,23 @@ export default {
      "prompt": "Diagnosis: chronic venous ______ of the liver.",
      "options": [
       "areas",
-      "epithelium",
+      "congestion",
       "large",
-      "congestion"
+      "epithelium"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Diagnosis: chronic venous congestion of the liver.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Centrilobular zone: congested CV and ______ sinusoids.",
      "options": [
-      "liver",
+      "areas",
       "epithelium",
-      "large",
-      "areas"
+      "liver",
+      "large"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Centrilobular zone: congested CV and liver sinusoids.”",
      "difficulty": "easy"
     }
@@ -7366,24 +7366,24 @@ export default {
     {
      "prompt": "Specimen: liver. ______: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish.",
      "options": [
-      "Cancer",
+      "Comment",
       "Chronic",
       "Columnar",
-      "Comment"
+      "Cancer"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Specimen: liver. Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Specimen: ______ intestine. Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor,.",
      "options": [
+      "areas",
       "large",
-      "arrow",
       "barrett",
-      "areas"
+      "arrow"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Specimen: large intestine. Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor,.”",
      "difficulty": "medium"
     },
@@ -7391,11 +7391,11 @@ export default {
      "prompt": "Leukemia is a cancer of the ______ or Diagnosis:.",
      "options": [
       "areas",
+      "arrow",
       "blood",
-      "barrett",
-      "arrow"
+      "barrett"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Leukemia is a cancer of the blood or Diagnosis:.”",
      "difficulty": "easy"
     },
@@ -7404,34 +7404,34 @@ export default {
      "options": [
       "areas",
       "arrow",
-      "liver",
-      "barrett"
+      "barrett",
+      "liver"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Are of the liver atrophic (pressure necrosis, hypoxia.”",
      "difficulty": "easy"
     },
     {
      "prompt": "This is typical for hypertensive ______ disease.",
      "options": [
-      "areas",
+      "heart",
       "arrow",
       "barrett",
-      "heart"
+      "areas"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “This is typical for hypertensive heart disease.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Specimen: an opened heart. Comment: the left ventricle shows a large mural thrombus, ______ in shape, measuring …x… cm with rough thrombusmyocardium.",
      "options": [
+      "areas",
       "irregular",
-      "arrow",
       "barrett",
-      "areas"
+      "arrow"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Specimen: an opened heart. Comment: the left ventricle shows a large mural thrombus, irregular in shape, measuring …x… cm with rough thrombusmyocardium.”",
      "difficulty": "medium"
     },
@@ -7439,11 +7439,11 @@ export default {
      "prompt": "The underlying showsmyocardial irregular whitish area of fibrosis (blue ______) indicating that point the thrombus was on top of healed.",
      "options": [
       "areas",
+      "barrett",
       "arrow",
-      "cancer",
-      "barrett"
+      "cancer"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “The underlying showsmyocardial irregular whitish area of fibrosis (blue arrow) indicating that point the thrombus was on top of healed.”",
      "difficulty": "medium"
     },
@@ -7452,10 +7452,10 @@ export default {
      "options": [
       "cancer",
       "columnar",
-      "chronic",
-      "congested"
+      "congested",
+      "chronic"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Liver areas of fatty change with dark red areas of congestion. Diagnosis: chronic venous congestion (CVC) of the liver.”",
      "difficulty": "medium"
     }
@@ -7643,34 +7643,34 @@ export default {
      "options": [
       "Areas",
       "Arrow",
-      "Comment",
-      "Barrett"
+      "Barrett",
+      "Comment"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Specimen: liver. Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion. Diagnosis: chronic venous congestion (CVC) of the liver.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Columnar metaplasia results from chronic gastroesophageal reflux disease (GERD). Note the columnar epithelium to the left (red arrow) and the squamous epithelium to the right (black arrow). This is “typical” ______ mucosa.",
      "options": [
-      "Areas",
+      "Barrett",
       "Arrow",
       "Blood",
-      "Barrett"
+      "Areas"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Columnar metaplasia results from chronic gastroesophageal reflux disease (GERD). Note the columnar epithelium to the left (red arrow) and the squamous epithelium to the right (black arrow). This is “typical” Barrett mucosa.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Specimen: opened heart. Comment: the left ventricle is opened to show multiple polypoid, large, bulky vegetations on the mitral valve (blue ______), ranging in size from … to … cm.",
      "options": [
+      "areas",
       "arrow",
-      "blood",
       "columnar",
-      "areas"
+      "blood"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Specimen: opened heart. Comment: the left ventricle is opened to show multiple polypoid, large, bulky vegetations on the mitral valve (blue arrow), ranging in size from … to … cm.”",
      "difficulty": "hard"
     },
@@ -7678,11 +7678,11 @@ export default {
      "prompt": "Specimen: large intestine. Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor, irregular in shape, measuring …x… cm. ______:.",
      "options": [
       "Areas",
+      "Blood",
       "Diagnosis",
-      "Columnar",
-      "Blood"
+      "Columnar"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Specimen: large intestine. Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor, irregular in shape, measuring …x… cm. Diagnosis:.”",
      "difficulty": "hard"
     },
@@ -7691,34 +7691,34 @@ export default {
      "options": [
       "large",
       "liver",
-      "lower",
-      "lobar"
+      "lobar",
+      "lower"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “The colour of the lower lobe is different from the colour of the upper lobe.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Cm due to hypertrophy. This is typical for hypertensive ______ disease. Diagnosis:.",
      "options": [
-      "areas",
+      "heart",
       "blood",
       "columnar",
-      "heart"
+      "areas"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Cm due to hypertrophy. This is typical for hypertensive heart disease. Diagnosis:.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Leukemia is a cancer of the ______ or bone marrow.",
      "options": [
+      "areas",
       "blood",
-      "columnar",
       "endocarditis",
-      "areas"
+      "columnar"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Leukemia is a cancer of the blood or bone marrow.”",
      "difficulty": "easy"
     },
@@ -7726,11 +7726,11 @@ export default {
      "prompt": "Specimen: an opened heart. Comment: the left ventricle shows a ______ mural thrombus, irregular in shape, measuring …x… cm with rough surface. The underlying myocardium shows irregular whitish area of fibrosis (blue arrow) indicating that the thrombus was on top of healed myocardial infarction. Diagnosis: mural thrombus.",
      "options": [
       "areas",
+      "columnar",
       "large",
-      "endocarditis",
-      "columnar"
+      "endocarditis"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Specimen: an opened heart. Comment: the left ventricle shows a large mural thrombus, irregular in shape, measuring …x… cm with rough surface. The underlying myocardium shows irregular whitish area of fibrosis (blue arrow) indicating that the thrombus was on top of healed myocardial infarction. Diagnosis: mural thrombus.”",
      "difficulty": "hard"
     }
@@ -7802,8 +7802,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Specimen: an opened heart. Comment: the left ventricle shows a large mural thrombus, ______ in shape, measuring …x… cm with rough surface. The underlying myocardium shows irregular whitish area of fibrosis (blue arrow) indicating that the thrombus was on top of healed myocardial infarction. Diagnosis: mural thrombus.",
-     "back": "Irregular",
+     "front": "Specimen: an opened heart. Comment: the left ______ shows a large mural thrombus, irregular in shape, measuring …x… cm with rough surface. The underlying myocardium shows irregular whitish area of fibrosis (blue arrow) indicating that the thrombus was on top of healed myocardial infarction. Diagnosis: mural thrombus.",
+     "back": "Ventricle",
      "kind": "cloze"
     }
    ],
@@ -7899,24 +7899,24 @@ export default {
     {
      "prompt": "Alveolar septa are thickened by ______ dilated capillaries and oedema fluid. Alveoli contain oedema fluid, RBCs and haemosiderin-laden macrophages.",
      "options": [
-      "congested",
+      "areas",
       "arrow",
       "black",
-      "areas"
+      "congested"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Alveolar septa are thickened by congested dilated capillaries and oedema fluid. Alveoli contain oedema fluid, RBCs and haemosiderin-laden macrophages.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______ are atrophic (pressure necrosis, hypoxia).",
      "options": [
-      "Areas",
       "Hepatocytes",
+      "Arrow",
       "Black",
-      "Arrow"
+      "Areas"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Hepatocytes are atrophic (pressure necrosis, hypoxia).”",
      "difficulty": "easy"
     },
@@ -7924,11 +7924,11 @@ export default {
      "prompt": "The left(cross ventricular wall is ______.",
      "options": [
       "areas",
-      "arrow",
       "thickened",
-      "black"
+      "black",
+      "arrow"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “The left(cross ventricular wall is thickened.”",
      "difficulty": "easy"
     },
@@ -7937,34 +7937,34 @@ export default {
      "options": [
       "areas",
       "arrow",
-      "black",
-      "fatty"
+      "fatty",
+      "black"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Liver a nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Shallow, sharply demarcated ______ with a clean base, surrounded by hyperemia and some smaller ulcers.",
      "options": [
-      "ulcer",
+      "areas",
       "arrow",
       "black",
-      "areas"
+      "ulcer"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Shallow, sharply demarcated ulcer with a clean base, surrounded by hyperemia and some smaller ulcers.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Multiple polypoid, ______, bulky vegetations on the mitral valve of the opened left ventricle.",
      "options": [
-      "areas",
       "large",
+      "arrow",
       "black",
-      "arrow"
+      "areas"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Multiple polypoid, large, bulky vegetations on the mitral valve of the opened left ventricle.”",
      "difficulty": "medium"
     },
@@ -7972,11 +7972,11 @@ export default {
      "prompt": "The thrombo-embolus has the same internal structure as seen in a recent ______.",
      "options": [
       "areas",
-      "arrow",
       "thrombus",
-      "black"
+      "black",
+      "arrow"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “The thrombo-embolus has the same internal structure as seen in a recent thrombus.”",
      "difficulty": "medium"
     },
@@ -7985,10 +7985,10 @@ export default {
      "options": [
       "arrow",
       "black",
-      "central",
-      "areas"
+      "areas",
+      "central"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Blood vessel with dark areas of RBCs and WBCs on a fibrin background.”",
      "difficulty": "medium"
     }
@@ -8183,12 +8183,12 @@ export default {
     {
      "prompt": "The growing point is divided into 2 halves which grow out into two equally strong ______ and so on in Thallophytes e.g. Carageen = Chondrus.",
      "options": [
-      "branches",
+      "aerial",
       "broken",
-      "bundles",
-      "aerial"
+      "branches",
+      "bundles"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “The growing point is divided into 2 halves which grow out into two equally strong branches and so on in Thallophytes e.g. Carageen = Chondrus.”",
      "difficulty": "hard"
     },
@@ -8196,23 +8196,23 @@ export default {
      "prompt": "When it attaches itself to a ______ by means of tendrils or hooks due to its low content of supporting elements e.g.",
      "options": [
       "aerial",
-      "support",
+      "broken",
       "bundles",
-      "broken"
+      "support"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “When it attaches itself to a support by means of tendrils or hooks due to its low content of supporting elements e.g.”",
      "difficulty": "medium"
     },
     {
      "prompt": "With the main axis of plant lies along the ground. At each node, roots & ______ shoots are given.",
      "options": [
-      "broken",
-      "bundles",
       "aerial",
-      "herbaceous"
+      "bundles",
+      "herbaceous",
+      "broken"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “With the main axis of plant lies along the ground. At each node, roots & aerial shoots are given.”",
      "difficulty": "medium"
     },
@@ -8220,23 +8220,23 @@ export default {
      "prompt": "Small stem with lower parts are woody & ______ in the upper part.",
      "options": [
       "broken",
-      "bundles",
+      "herbaceous",
       "leaves",
-      "herbaceous"
+      "bundles"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Small stem with lower parts are woody & herbaceous in the upper part.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______ parts are woody & herbaceous in the upper part e.g. Thyme.",
      "options": [
-      "Lower",
+      "Broken",
       "Bundles",
-      "Leaves",
-      "Broken"
+      "Lower",
+      "Leaves"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Lower parts are woody & herbaceous in the upper part e.g. Thyme.”",
      "difficulty": "easy"
     },
@@ -8244,23 +8244,23 @@ export default {
      "prompt": "Lower ______ are woody & herbaceous in the upper part.",
      "options": [
       "broken",
-      "parts",
+      "bundles",
       "leaves",
-      "bundles"
+      "parts"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Lower parts are woody & herbaceous in the upper part.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Soft, easily ______, Thick, Fleshy due to Shrubs & trees with large usually green stored water e.g. amounts of secondary xylem e.g. Eucalyptus.",
      "options": [
-      "bundles",
-      "leaves",
       "broken",
-      "organs"
+      "leaves",
+      "organs",
+      "bundles"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Soft, easily broken, Thick, Fleshy due to Shrubs & trees with large usually green stored water e.g. amounts of secondary xylem e.g. Eucalyptus.”",
      "difficulty": "medium"
     },
@@ -8268,11 +8268,11 @@ export default {
      "prompt": "Xylem: Lignified, formed either of 1ry xylem only or it may show a little amount of 2ry ______.",
      "options": [
       "bundles",
-      "leaves",
+      "tissues",
       "organs",
-      "tissues"
+      "leaves"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Xylem: Lignified, formed either of 1ry xylem only or it may show a little amount of 2ry tissues.”",
      "difficulty": "medium"
     }
@@ -8436,12 +8436,12 @@ export default {
     {
      "prompt": "Due to the presence of ______ oils they are used as carminative and digestive.",
      "options": [
+      "action",
       "volatile",
-      "alkaloids",
       "asthma",
-      "action"
+      "alkaloids"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Due to the presence of volatile oils they are used as carminative and digestive.”",
      "difficulty": "medium"
     },
@@ -8449,11 +8449,11 @@ export default {
      "prompt": "It is obtained from leaves & whole plant of Cymbopogon proximus ______ Graminae.",
      "options": [
       "action",
+      "alkaloids",
       "family",
-      "asthma",
-      "alkaloids"
+      "asthma"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “It is obtained from leaves & whole plant of Cymbopogon proximus family Graminae.”",
      "difficulty": "medium"
     },
@@ -8462,34 +8462,34 @@ export default {
      "options": [
       "action",
       "alkaloids",
-      "leaves",
-      "asthma"
+      "asthma",
+      "leaves"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “It is obtained from leaves & whole plant of Cymbopogon citratus family Graminae.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Indole ______, the most important of them are: vinblastine, vincristin, vincrosidine and vincamine.",
      "options": [
-      "action",
+      "alkaloids",
       "asthma",
       "cases",
-      "alkaloids"
+      "action"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Indole alkaloids, the most important of them are: vinblastine, vincristin, vincrosidine and vincamine.”",
      "difficulty": "medium"
     },
     {
      "prompt": "An injection of ______ HCl is used in the resuscitation of new-born infants.",
      "options": [
+      "action",
       "lobeline",
-      "asthma",
       "cases",
-      "action"
+      "asthma"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “An injection of lobeline HCl is used in the resuscitation of new-born infants.”",
      "difficulty": "medium"
     },
@@ -8497,11 +8497,11 @@ export default {
      "prompt": "Which of the following ______ is rich in volatile compounds as Phenolic compounds?",
      "options": [
       "action",
+      "asthma",
       "herbs",
-      "cases",
-      "asthma"
+      "cases"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Which of the following herbs is rich in volatile compounds as Phenolic compounds?”",
      "difficulty": "medium"
     },
@@ -8510,22 +8510,22 @@ export default {
      "options": [
       "Action",
       "Asthma",
-      "Mentha",
-      "Cases"
+      "Cases",
+      "Mentha"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “All of the following are CORRECT regarding the characters of Mentha herb, EXCEPT?”",
      "difficulty": "medium"
     },
     {
      "prompt": "Lobelia is used widely in cases of spasmodic ______ chronic bronchitis.",
      "options": [
-      "action",
+      "asthma",
       "cases",
       "colic",
-      "asthma"
+      "action"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Lobelia is used widely in cases of spasmodic asthma chronic bronchitis.”",
      "difficulty": "easy"
     }
@@ -8682,24 +8682,24 @@ export default {
     {
      "prompt": "The more the temperate climate the less resin is found in the pistillate flowering tops of ______.",
      "options": [
-      "Cannabis",
+      "Blood",
       "Color",
       "Dried",
-      "Blood"
+      "Cannabis"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “The more the temperate climate the less resin is found in the pistillate flowering tops of Cannabis.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Thallophytes are a sub-division of the ______ kingdom but are not differentiated into root, stem and leaves.",
      "options": [
-      "blood",
       "plant",
+      "color",
       "dried",
-      "color"
+      "blood"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Thallophytes are a sub-division of the plant kingdom but are not differentiated into root, stem and leaves.”",
      "difficulty": "medium"
     },
@@ -8707,11 +8707,11 @@ export default {
      "prompt": "They are lower form of ______ that include bacteria, algae, fungi & lichens.",
      "options": [
       "blood",
-      "color",
       "plants",
-      "dried"
+      "dried",
+      "color"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “They are lower form of plants that include bacteria, algae, fungi & lichens.”",
      "difficulty": "medium"
     },
@@ -8720,34 +8720,34 @@ export default {
      "options": [
       "blood",
       "color",
-      "dried",
-      "sativa"
+      "sativa",
+      "dried"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Cannabis sativa is grown in temperate climates for its bast fibers.”",
      "difficulty": "easy"
     },
     {
      "prompt": "______ is a fungus belonging to the class Ascomycetes.",
      "options": [
-      "Ergot",
+      "Blood",
       "Color",
       "Dried",
-      "Blood"
+      "Ergot"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Ergot is a fungus belonging to the class Ascomycetes.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Reddish violet ______ is given in the aqueous layer.",
      "options": [
-      "blood",
       "color",
+      "dried",
       "family",
-      "dried"
+      "blood"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Reddish violet color is given in the aqueous layer.”",
      "difficulty": "easy"
     },
@@ -8755,11 +8755,11 @@ export default {
      "prompt": "TetraHydroCannabinol (Δ9-THC) present in glandular shaggy hair***** most abundantly on the floral calyxes and bracts of ______ plants.",
      "options": [
       "blood",
-      "dried",
       "female",
-      "family"
+      "family",
+      "dried"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “TetraHydroCannabinol (Δ9-THC) present in glandular shaggy hair***** most abundantly on the floral calyxes and bracts of female plants.”",
      "difficulty": "medium"
     }
@@ -8914,23 +8914,23 @@ export default {
      "prompt": "Unlike land plants, ______ plants get their nutrients from the water around them, not through their roots. Instead, their roots are used to anchor them to the seafloor and stop them floating away.",
      "options": [
       "algae",
-      "marine",
+      "brown",
       "green",
-      "brown"
+      "marine"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Unlike land plants, marine plants get their nutrients from the water around them, not through their roots. Instead, their roots are used to anchor them to the seafloor and stop them floating away.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Polypeptides{main one is a 47 amino acids polypeptide}act by increasing K+ influx in nerves and cells leading to severe irritation and edema in ______ dose.",
      "options": [
-      "algae",
-      "brown",
       "large",
-      "green"
+      "brown",
+      "green",
+      "algae"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Polypeptides{main one is a 47 amino acids polypeptide}act by increasing K+ influx in nerves and cells leading to severe irritation and edema in large dose.”",
      "difficulty": "hard"
     },
@@ -8938,23 +8938,23 @@ export default {
      "prompt": "In contrast, brown ______ (Phaeophyta), coloured with fucoxanthin pigment, are usually found in cold or temperate water.",
      "options": [
       "brown",
-      "green",
+      "algae",
       "isolated",
-      "algae"
+      "green"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “In contrast, brown algae (Phaeophyta), coloured with fucoxanthin pigment, are usually found in cold or temperate water.”",
      "difficulty": "medium"
     },
     {
      "prompt": "The holes are pores through which the ______ draws in water for feeding, and expels wastes.",
      "options": [
-      "sponge",
+      "brown",
       "green",
-      "isolated",
-      "brown"
+      "sponge",
+      "isolated"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “The holes are pores through which the sponge draws in water for feeding, and expels wastes.”",
      "difficulty": "medium"
     },
@@ -8962,23 +8962,23 @@ export default {
      "prompt": "They have no nervous ______, so they are the only animals that don't react when disturbed.",
      "options": [
       "brown",
-      "system",
+      "green",
       "isolated",
-      "green"
+      "system"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “They have no nervous system, so they are the only animals that don't react when disturbed.”",
      "difficulty": "medium"
     },
     {
      "prompt": "All ______ are aquatic, completely sessile and filter feeders.",
      "options": [
-      "brown",
-      "green",
       "sponges",
-      "isolated"
+      "green",
+      "isolated",
+      "brown"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “All sponges are aquatic, completely sessile and filter feeders.”",
      "difficulty": "easy"
     },
@@ -8986,23 +8986,23 @@ export default {
      "prompt": "The true producer of ______ is a gram-ve organism.",
      "options": [
       "brown",
-      "green",
+      "tetrodotoxin",
       "isolated",
-      "tetrodotoxin"
+      "green"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “The true producer of tetrodotoxin is a gram-ve organism.”",
      "difficulty": "easy"
     },
     {
      "prompt": "There are three main types of marine ______:.",
      "options": [
-      "plants",
+      "brown",
       "green",
-      "isolated",
-      "brown"
+      "plants",
+      "isolated"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “There are three main types of marine plants:.”",
      "difficulty": "easy"
     }
@@ -9272,8 +9272,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "All tissues ______ cambium of woody plants.",
-     "back": "Outside",
+     "front": "All tissues outside ______ of woody plants.",
+     "back": "Cambium",
      "kind": "cloze"
     },
     {
@@ -9292,13 +9292,13 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Spring or early summer {when the ______ is active} & more easily torn.",
-     "back": "Cambium",
+     "front": "Spring or early summer {when the cambium is ______} & more easily torn.",
+     "back": "Active",
      "kind": "cloze"
     },
     {
-     "front": "Removal of cork, secondary cortex or whole tissues outside the 2ry ______.",
-     "back": "Phloem",
+     "front": "Removal of cork, secondary cortex or whole tissues ______ the 2ry phloem.",
+     "back": "Outside",
      "kind": "cloze"
     },
     {
@@ -9312,8 +9312,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "When ______ or double quills are packed inside one another.",
-     "back": "Single",
+     "front": "When single or double quills are packed ______ one another.",
+     "back": "Inside",
      "kind": "cloze"
     },
     {
@@ -9327,8 +9327,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "The main source of the ______ ingredients.",
-     "back": "Active",
+     "front": "______ as Cinchona, Volatile oil as Cinnamon,.",
+     "back": "Alkaloids",
      "kind": "cloze"
     }
    ],
@@ -9899,23 +9899,23 @@ export default {
      "prompt": "Put a drop on a filter paper, a ______ color is produced.",
      "options": [
       "activity",
-      "yellow",
+      "cells",
       "dried",
-      "cells"
+      "yellow"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Put a drop on a filter paper, a yellow color is produced.”",
      "difficulty": "easy"
     },
     {
      "prompt": "It is a defensive compound produced by ______ under stress conditions .",
      "options": [
-      "activity",
-      "cells",
       "garlic",
-      "dried"
+      "cells",
+      "dried",
+      "activity"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “It is a defensive compound produced by garlic under stress conditions .”",
      "difficulty": "easy"
     },
@@ -9923,23 +9923,23 @@ export default {
      "prompt": "Active Constituents as ______ oil are removed by distillation.",
      "options": [
       "activity",
-      "cells",
+      "volatile",
       "dried",
-      "volatile"
+      "cells"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Active Constituents as volatile oil are removed by distillation.”",
      "difficulty": "easy"
     },
     {
      "prompt": "A ______ that improves the ability of organism to adapt to external and internal disturbances.",
      "options": [
-      "substance",
+      "activity",
       "cells",
-      "dried",
-      "activity"
+      "substance",
+      "dried"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “A substance that improves the ability of organism to adapt to external and internal disturbances.”",
      "difficulty": "medium"
     },
@@ -9947,23 +9947,23 @@ export default {
      "prompt": "Tomex helps to maintain vitality and ______ and to increase mental and physical performance.",
      "options": [
       "cells",
-      "activity",
+      "dried",
       "family",
-      "dried"
+      "activity"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Tomex helps to maintain vitality and activity and to increase mental and physical performance.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Deprived of its ______ & outer dark tissues & known as unbleached.",
      "options": [
-      "cells",
-      "dried",
       "roots",
-      "family"
+      "dried",
+      "family",
+      "cells"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Deprived of its roots & outer dark tissues & known as unbleached.”",
      "difficulty": "easy"
     },
@@ -9971,23 +9971,23 @@ export default {
      "prompt": "______ root & root stock of Polygala senega, Family Polygalaceae.",
      "options": [
       "Cells",
-      "Family",
+      "Dried",
       "Ginseng",
-      "Dried"
+      "Family"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Dried root & root stock of Polygala senega, Family Polygalaceae.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Liquorice, Senega, ______, Dioscorea, Rhubarb, Squill, Gentian, Jalap, Sarsaparilla.",
      "options": [
-      "Ginseng",
+      "Cells",
       "Family",
-      "Phenolic",
-      "Cells"
+      "Ginseng",
+      "Phenolic"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Liquorice, Senega, Ginseng, Dioscorea, Rhubarb, Squill, Gentian, Jalap, Sarsaparilla.”",
      "difficulty": "easy"
     }
@@ -10159,34 +10159,34 @@ export default {
      "options": [
       "chrysophanol",
       "colchicum",
-      "action",
-      "collected"
+      "collected",
+      "action"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “The expectorant action is due to the irritant effect of emetine & cephaline on the GIT, which causes a reflex increase in the secretion of respiratory tract fluid.”",
      "difficulty": "hard"
     },
     {
      "prompt": "______ preparations are used to relieve the pain and inflammations and shorten the duration of acute gout but must be employed with caution.",
      "options": [
-      "Chrysophanol",
+      "Colchicum",
       "Collected",
       "Color",
-      "Colchicum"
+      "Chrysophanol"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Colchicum preparations are used to relieve the pain and inflammations and shorten the duration of acute gout but must be employed with caution.”",
      "difficulty": "medium"
     },
     {
      "prompt": "In the ______ of amoebic dysentery, emetine hydrochloride is given by injection and emetine & bismuth iodide by mouth.",
      "options": [
+      "chrysophanol",
       "treatment",
-      "collected",
       "color",
-      "chrysophanol"
+      "collected"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “In the treatment of amoebic dysentery, emetine hydrochloride is given by injection and emetine & bismuth iodide by mouth.”",
      "difficulty": "medium"
     },
@@ -10194,11 +10194,11 @@ export default {
      "prompt": "Roots are ______ from soil by picking with a pointed stick, then dried in the sun.",
      "options": [
       "chrysophanol",
+      "color",
       "collected",
-      "corms",
-      "color"
+      "corms"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Roots are collected from soil by picking with a pointed stick, then dried in the sun.”",
      "difficulty": "medium"
     },
@@ -10207,34 +10207,34 @@ export default {
      "options": [
       "Chrysophanol",
       "Color",
-      "Corms",
-      "Dioscorea"
+      "Dioscorea",
+      "Corms"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Corms are often collected in early summer in June or July i.e.”",
      "difficulty": "easy"
     },
     {
      "prompt": "______ rhizome & big roots of Rheum palmatum, Rheum officinale deprived of most of the bark Except Rheum rhaponticum, Family.",
      "options": [
-      "Chrysophanol",
+      "Dried",
       "Color",
       "Dioscorea",
-      "Dried"
+      "Chrysophanol"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Dried rhizome & big roots of Rheum palmatum, Rheum officinale deprived of most of the bark Except Rheum rhaponticum, Family.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Shake with ether, separate the ether layer, then add NH3, rose red ______ in aqueous layer.",
      "options": [
+      "chrysophanol",
       "color",
-      "dioscorea",
       "emetine",
-      "chrysophanol"
+      "dioscorea"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Shake with ether, separate the ether layer, then add NH3, rose red color in aqueous layer.”",
      "difficulty": "medium"
     },
@@ -10242,11 +10242,11 @@ export default {
      "prompt": "As an emetic: Due to local irritation of the gastric mucosa, this produces ______ vomiting action.",
      "options": [
       "rhein",
+      "rheum",
       "reflex",
-      "rhizome",
-      "rheum"
+      "rhizome"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “As an emetic: Due to local irritation of the gastric mucosa, this produces reflex vomiting action.”",
      "difficulty": "medium"
     }
@@ -10435,11 +10435,11 @@ export default {
      "prompt": "Borax Test for Anthranols: Add 0.2 g of borax to 5 ml of the aloe soln. and boil. Pour few ______ of this soln. to a test tube of water, a green florescence is produced.",
      "options": [
       "acids",
+      "alcohol",
       "drops",
-      "alkaloids",
-      "alcohol"
+      "alkaloids"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Borax Test for Anthranols: Add 0.2 g of borax to 5 ml of the aloe soln. and boil. Pour few drops of this soln. to a test tube of water, a green florescence is produced.”",
      "difficulty": "hard"
     },
@@ -10448,34 +10448,34 @@ export default {
      "options": [
       "acids",
       "alcohol",
-      "amount",
-      "alkaloids"
+      "alkaloids",
+      "amount"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Shake an amount of freshly powdered colophony in petroleum ether and filter. Shake the filtrate with an equal volume of dil. Copper acetate, a bright blue green colour is produced in the organic layer.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The 2 principal constituents are agarose (the neutral galactose polymer free from sulphate ion), responsible for the gel strength of agar and agaropectin (the sulphonated ______) responsible for making its viscosity.",
      "options": [
-      "acids",
+      "polysaccharide",
       "alcohol",
       "alkaloids",
-      "polysaccharide"
+      "acids"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “The 2 principal constituents are agarose (the neutral galactose polymer free from sulphate ion), responsible for the gel strength of agar and agaropectin (the sulphonated polysaccharide) responsible for making its viscosity.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The ______ is put in boxes and left to cool and dry to form a jelly which is finally cut by knives into strips or bars and dried.",
      "options": [
+      "acids",
       "decoction",
-      "alcohol",
       "alkaloids",
-      "acids"
+      "alcohol"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “The decoction is put in boxes and left to cool and dry to form a jelly which is finally cut by knives into strips or bars and dried.”",
      "difficulty": "hard"
     },
@@ -10483,11 +10483,11 @@ export default {
      "prompt": "The Aloe gel is composed of polysaccharides, vitamins and minerals and is used in cosmetic purposes (Aloe vera ______) for its emollient, moisturizing and healing properties.",
      "options": [
       "plants",
+      "potent",
       "products",
-      "powder",
-      "potent"
+      "powder"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “The Aloe gel is composed of polysaccharides, vitamins and minerals and is used in cosmetic purposes (Aloe vera products) for its emollient, moisturizing and healing properties.”",
      "difficulty": "hard"
     },
@@ -10496,34 +10496,34 @@ export default {
      "options": [
       "cases",
       "color",
-      "colophony",
-      "colour"
+      "colour",
+      "colophony"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “To a 1% soln. of colophony in acetic anhydride, add an amount of sulphuric acid, a bright purplish-red colour is produced rapidly changing to violet.”",
      "difficulty": "hard"
     },
     {
      "prompt": "It is the dried mucilagenous substance prepared from evaporating the ______ decoction of Gelidium species Family Gelidiaeae and bother closely related allied red algae.",
      "options": [
-      "acids",
+      "aqueous",
       "alcohol",
       "alkaloids",
-      "aqueous"
+      "acids"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “It is the dried mucilagenous substance prepared from evaporating the aqueous decoction of Gelidium species Family Gelidiaeae and bother closely related allied red algae.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Aloes is the solid residue obtained by the evaporation of the liquid which drains from transversely cut leaves of several Aloe species ______ Liliaceae.",
      "options": [
+      "Filter",
       "Family",
-      "Followed",
       "Formed",
-      "Filter"
+      "Followed"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Aloes is the solid residue obtained by the evaporation of the liquid which drains from transversely cut leaves of several Aloe species Family Liliaceae.”",
      "difficulty": "hard"
     }
@@ -10732,11 +10732,11 @@ export default {
      "prompt": "The true producer is the gram-negative Pseudoalteromonas living on them. A potent guanidine neurotoxin, Na+ channel blocker: binds voltage-gated Na+ channels, blocks Na+ entry, so no action potentials, no nerve messages, no muscle contraction. Now made by Wex Pharmaceuticals, approved by Health Canada as Halneuron for ______ pain at very low concentration.",
      "options": [
       "cannabidiol",
+      "cannabis",
       "cancer",
-      "carminative",
-      "cannabis"
+      "carminative"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “The true producer is the gram-negative Pseudoalteromonas living on them. A potent guanidine neurotoxin, Na+ channel blocker: binds voltage-gated Na+ channels, blocks Na+ entry, so no action potentials, no nerve messages, no muscle contraction. Now made by Wex Pharmaceuticals, approved by Health Canada as Halneuron for cancer pain at very low concentration.”",
      "difficulty": "hard"
     },
@@ -10745,34 +10745,34 @@ export default {
      "options": [
       "margin",
       "marianum",
-      "marine",
-      "marijuana"
+      "marijuana",
+      "marine"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Oceans cover >70% of the earth: a rich source of bioactive products. Before the early 1970s there was no SCUBA diving or submarines, so marine natural products is a modern science (late 1970s).”",
      "difficulty": "hard"
     },
     {
      "prompt": "Round 1 (fast, ~30 min): read Part A (high-yield cheat sheet + ______ tables + exam traps). This is what examiners love to ask.",
      "options": [
-      "margin",
+      "master",
       "marianum",
       "marijuana",
-      "master"
+      "margin"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Round 1 (fast, ~30 min): read Part A (high-yield cheat sheet + master tables + exam traps). This is what examiners love to ask.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Thyme stem kind: slide L2 says ______, L1 says suffruticose. Depth sickness in slide L4 is called.",
      "options": [
+      "female",
       "fruticose",
-      "fibres",
       "filter",
-      "female"
+      "fibres"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Thyme stem kind: slide L2 says fruticose, L1 says suffruticose. Depth sickness in slide L4 is called.”",
      "difficulty": "medium"
     },
@@ -10780,11 +10780,11 @@ export default {
      "prompt": "Those from lysergic acid are physiologically ______. Ergot should yield about 0.15% total alkaloids calculated as ergotoxine.",
      "options": [
       "acute",
+      "aerial",
       "active",
-      "alkaloid",
-      "aerial"
+      "alkaloid"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Those from lysergic acid are physiologically active. Ergot should yield about 0.15% total alkaloids calculated as ergotoxine.”",
      "difficulty": "medium"
     },
@@ -10793,34 +10793,34 @@ export default {
      "options": [
       "belladonna",
       "blood",
-      "benzene",
-      "brown"
+      "brown",
+      "benzene"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Beam's test (petroleum benzene → alc. KOH → violet-red) is specific to cannabidiol, NOT THC.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Seaweeds are Protista, not plants: ______ (fucoxanthin, cold), green (chlorophyll, warm, most common), red.",
      "options": [
-      "belladonna",
+      "brown",
       "blood",
       "bundles",
-      "brown"
+      "belladonna"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Seaweeds are Protista, not plants: brown (fucoxanthin, cold), green (chlorophyll, warm, most common), red.”",
      "difficulty": "medium"
     },
     {
      "prompt": "The ______ are water insoluble. Extraction: homogenize sample, extract with a suitable organic solvent.",
      "options": [
+      "cannabidiol",
       "compounds",
-      "cannabinoids",
       "cannabis",
-      "cannabidiol"
+      "cannabinoids"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “The compounds are water insoluble. Extraction: homogenize sample, extract with a suitable organic solvent.”",
      "difficulty": "medium"
     }
@@ -11028,12 +11028,12 @@ export default {
     {
      "prompt": "The fresh bark is unsuitable (causes gripping and nausea). During storage enzymatic hydrolysis and oxidation modify the ______ constituents and thus the cathartic activity.",
      "options": [
-      "anthraquinone",
+      "aldehyde",
       "alkaloids",
-      "anthraquinones",
-      "aldehyde"
+      "anthraquinone",
+      "anthraquinones"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “The fresh bark is unsuitable (causes gripping and nausea). During storage enzymatic hydrolysis and oxidation modify the anthraquinone constituents and thus the cathartic activity.”",
      "difficulty": "hard"
     },
@@ -11041,23 +11041,23 @@ export default {
      "prompt": "The cortex is the main source of ______ ingredients (alkaloids in Cinchona, volatile oil in Cinnamon, saponins in Quillaia, anthraquinones in Cascara).",
      "options": [
       "agent",
-      "active",
+      "aldehyde",
       "alkaloids",
-      "aldehyde"
+      "active"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “The cortex is the main source of active ingredients (alkaloids in Cinchona, volatile oil in Cinnamon, saponins in Quillaia, anthraquinones in Cascara).”",
      "difficulty": "medium"
     },
     {
      "prompt": "Pharmacology: salicin is converted by intestinal flora to salicylic acid. Uses: ______, rheumatic ailments, headaches, common cold/influenza, analgesic for headache and toothache.",
      "options": [
-      "family",
-      "ferric",
       "fever",
-      "fibres"
+      "ferric",
+      "fibres",
+      "family"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Pharmacology: salicin is converted by intestinal flora to salicylic acid. Uses: fever, rheumatic ailments, headaches, common cold/influenza, analgesic for headache and toothache.”",
      "difficulty": "medium"
     },
@@ -11065,23 +11065,23 @@ export default {
      "prompt": "Quassia family is Simaroubaceae (slide: Simarubaceae). ______/Cinnamon/Hamamelis names as on slides. Pomegranate family: Punicaceae (as on slide).",
      "options": [
       "Cambium",
-      "Cascara",
+      "Cinchona",
       "Cascarosides",
-      "Cinchona"
+      "Cascara"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Quassia family is Simaroubaceae (slide: Simarubaceae). Cinchona/Cinnamon/Hamamelis names as on slides. Pomegranate family: Punicaceae (as on slide).”",
      "difficulty": "medium"
     },
     {
      "prompt": "______ = deeply concave on the inner side. Recurved = concave side is the outer side.",
      "options": [
-      "Channeled",
+      "Cambium",
       "Cascara",
-      "Cascarosides",
-      "Cambium"
+      "Channeled",
+      "Cascarosides"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Channeled = deeply concave on the inner side. Recurved = concave side is the outer side.”",
      "difficulty": "medium"
     },
@@ -11089,23 +11089,23 @@ export default {
      "prompt": "Incomplete bark = any layer removed (Quillaia is incomplete: ______ bark only).",
      "options": [
       "incomplete",
-      "inner",
+      "insect",
       "inside",
-      "insect"
+      "inner"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Incomplete bark = any layer removed (Quillaia is incomplete: inner bark only).”",
      "difficulty": "easy"
     },
     {
      "prompt": "Quercus infectoria (Fagaceae). Galls are collected before the ______ of the insect.",
      "options": [
-      "emerald",
-      "epiphytes",
       "escape",
-      "eugenol"
+      "epiphytes",
+      "eugenol",
+      "emerald"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Quercus infectoria (Fagaceae). Galls are collected before the escape of the insect.”",
      "difficulty": "easy"
     },
@@ -11113,11 +11113,11 @@ export default {
      "prompt": "Their ______ and number are used to distinguish the bark type.",
      "options": [
       "salicin",
-      "salicylic",
+      "shape",
       "salix",
-      "shape"
+      "salicylic"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Their shape and number are used to distinguish the bark type.”",
      "difficulty": "easy"
     }
@@ -11298,12 +11298,12 @@ export default {
     {
      "prompt": "Lobeline: spasmodic asthma, chronic bronchitis, anti-smoking (nicotine substitute), lobeline HCl injection = respiratory ______ for newborns.",
      "options": [
+      "alkaloids",
       "stimulant",
-      "lobeline",
       "menthol",
-      "alkaloids"
+      "lobeline"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Lobeline: spasmodic asthma, chronic bronchitis, anti-smoking (nicotine substitute), lobeline HCl injection = respiratory stimulant for newborns.”",
      "difficulty": "medium"
     },
@@ -11311,11 +11311,11 @@ export default {
      "prompt": "THC/______: sedative (hysteria, mania), analgesic (neuralgia), anti-emetic in chemotherapy, appetite stimulant (AIDS), CNS stimulant.",
      "options": [
       "alkaloids",
+      "lobeline",
       "resin",
-      "menthol",
-      "lobeline"
+      "menthol"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “THC/resin: sedative (hysteria, mania), analgesic (neuralgia), anti-emetic in chemotherapy, appetite stimulant (AIDS), CNS stimulant.”",
      "difficulty": "medium"
     },
@@ -11324,10 +11324,10 @@ export default {
      "options": [
       "Alkaloids",
       "Lobeline",
-      "Volatile",
-      "Menthol"
+      "Menthol",
+      "Volatile"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Volatile oil rich in citral (geranial + neral).”",
      "difficulty": "easy"
     }
@@ -11688,11 +11688,11 @@ export default {
      "prompt": "Stellate cambium, ______ xylem, wide phloem, wide medullary rays, welldeveloped pith.",
      "options": [
       "abnormal",
+      "cambia",
       "little",
-      "circles",
-      "cambia"
+      "circles"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Stellate cambium, little xylem, wide phloem, wide medullary rays, welldeveloped pith.”",
      "difficulty": "easy"
     },
@@ -11701,34 +11701,34 @@ export default {
      "options": [
       "abnormal",
       "circles",
-      "cambia",
-      "curves"
+      "curves",
+      "cambia"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Tertiary cambia in the xylem as circles, curves or concentric rings.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Only ______ produced on both sides of tertiary cambia.",
      "options": [
-      "abnormal",
+      "parenchyma",
       "circles",
       "curves",
-      "parenchyma"
+      "abnormal"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Only parenchyma produced on both sides of tertiary cambia.”",
      "difficulty": "easy"
     },
     {
      "prompt": "______ at one place → external ridge (keel).",
      "options": [
+      "Circles",
       "Abnormal",
-      "Curves",
       "Developed",
-      "Circles"
+      "Curves"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Abnormal at one place → external ridge (keel).”",
      "difficulty": "easy"
     },
@@ -11736,11 +11736,11 @@ export default {
      "prompt": "Small dense xylem, weak ______, starchy phelloderm.",
      "options": [
       "circles",
+      "curves",
       "phloem",
-      "developed",
-      "curves"
+      "developed"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Small dense xylem, weak phloem, starchy phelloderm.”",
      "difficulty": "easy"
     },
@@ -11749,34 +11749,34 @@ export default {
      "options": [
       "curves",
       "developed",
-      "circles",
-      "interxylary"
+      "interxylary",
+      "circles"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Tertiary cambia as circles and curves.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Well ______, main part of root.",
      "options": [
-      "curves",
+      "developed",
       "interxylary",
       "medullary",
-      "developed"
+      "curves"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Well developed, main part of root.”",
      "difficulty": "easy"
     },
     {
      "prompt": "______ parenchyma with scattered vessel groups.",
      "options": [
+      "Curves",
       "Mostly",
-      "Interxylary",
       "Medullary",
-      "Curves"
+      "Interxylary"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Mostly parenchyma with scattered vessel groups.”",
      "difficulty": "easy"
     }
@@ -11909,12 +11909,12 @@ export default {
     {
      "prompt": "NH3 test persistent froth for 10 mins ______ yellow colour.",
      "options": [
-      "barium",
-      "cells",
       "canary",
-      "color"
+      "cells",
+      "color",
+      "barium"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “NH3 test persistent froth for 10 mins canary yellow colour.”",
      "difficulty": "easy"
     },
@@ -11922,23 +11922,23 @@ export default {
      "prompt": "Picric acid a canary ______ ppt.",
      "options": [
       "barium",
-      "cells",
+      "yellow",
       "color",
-      "yellow"
+      "cells"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Picric acid a canary yellow ppt.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Reticulated xylem vessels (Non ______).",
      "options": [
-      "lignified",
+      "barium",
       "cells",
-      "color",
-      "barium"
+      "lignified",
+      "color"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Reticulated xylem vessels (Non lignified).”",
      "difficulty": "easy"
     },
@@ -11946,29 +11946,4255 @@ export default {
      "prompt": "Bordered pitted xylem ______ (lignified).",
      "options": [
       "barium",
-      "vessels",
+      "cells",
       "color",
-      "cells"
+      "vessels"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Bordered pitted xylem vessels (lignified).”",
      "difficulty": "easy"
     },
     {
      "prompt": "Cherry red / rose-red ______.",
      "options": [
-      "barium",
-      "cells",
       "color",
-      "xylem"
+      "cells",
+      "xylem",
+      "barium"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Cherry red / rose-red color.”",
      "difficulty": "easy"
     }
    ],
    "cards": [],
    "readingMinutes": 2
+  },
+  {
+   "id": "lecture-1-introduction-to-liquid-dosage-forms",
+   "subject": "Pharmaceutics-I",
+   "title": "Pharmaceutics-I - Lecture 1 - Liquid Dosage Forms",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 29,
+   "words": 1886,
+   "driveId": "1Wz4Yuk4usfZFGjw3mM7X_A7Q1NKBngOX",
+   "driveUrl": "https://drive.google.com/file/d/1Wz4Yuk4usfZFGjw3mM7X_A7Q1NKBngOX/view",
+   "topics": [
+    "DOSAGE FORM “I“",
+    "LIQUID DOSAGE FORMS",
+    "MARKS DISTRIBUTION",
+    "Periodical Quizzes",
+    "Oral Examination",
+    "Practical Examination",
+    "Carbon Dioxide",
+    "Acetic Acid"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "The curriculum will be distributed on about 12 lectures.",
+     "An understanding of the properties of solutions, the factors that affect solubility and the process of dissolution is essential because of the importance of solutions in so many areas of pharmaceutical formulation.",
+     "Solution is a homogenous one-phase system consisting of two or more components. The solvent, or mixture of solvents, is phase in which the dispersion occurs, and the solute is the component which is dispersed as molecules or ions in the solvent.",
+     "In general the solvent is present in the greater amount, but there are several exceptions. For example, Syrup BP contains 66.7% w/w of sucrose as the solute in 33.3% w/w of water as the solvent.",
+     "For most pharmaceutical solutions the solvent system is likely to be liquid, and the solute will be either a liquid or a solid. Solid dispersions, in which both solute and solvent are solids, are used for the improvement of the bioavailability of poorly soluble drugs.",
+     "Solutions of gases in liquids are characteristic of aerosols, in which the propellant gas is dispersed or dissolved in the solvent under pressure. On actuation of the valve mechanism the propellant ejects the product from the container. The propellant immediately evaporates, leaving the active agent in the form of tiny droplets or particles or within a foam structure."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Gas dissolved in gas: dry air.",
+       "Gas dissolved in liquid: carbonated water.",
+       "Gas dissolved in solid: floating soap."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "I-Solutions for Internal Use:1- Oral solutions, syrups, elixirs, spirits, and tinctures are prepared and used for the specific effects of the medicinal agents they carry. In these preparations, the medicinal agents are intended to provide systemic effects. The fact that they are administered in solution form usually means that they are soluble in aqueous systems and their absorption from the gastrointestinal tract into the systemic circulation may be expected to occur more rapidly than from suspension or solid dosage forms of the same medicinal agent.",
+       "II-Solutions for External use:1- Injection solutions.",
+       "Sterile and pyrogen free and intended for parenteral administration."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Reverse osmosis systems remove salts, microorganisms and many high molecular weight organics. System capacity depends on the water temperature, total dissolved solids in feed water, operating pressure and the overall recovery of the system.",
+       "C)Water for injection: must be used for the formulation of parenteral solutions and is obtained by sterilizing pyrogen-free distilled water immediately after its collection.",
+       "D)Water for injection free from dissolved gases: water free from CO2 or O2 are used to dissolve special drugs that are sensitive to these gases. It is obtained by boiling pyrogen-free distilled water for 10 min and immediately sealing in its final container and then sterilized."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "III- Aqueous acids: The official undiluted organic and inorganic acids.",
+       "The non-aqueous solvents are used when the active ingredients not insure complete solubility or unstable in aqueous solvents. Also, the non-aqueous solvents over an advantage over the aqueous in that it can be used for depot therapy (releasing the drugs slowly). It is essential that in choosing a suitable solvent, its toxicity, irritancy and sensitizing potential are taken into account, as well as its flammability, cost, stability and compatibility with other excipients. A far wider range of solvents are available for use as part of the manufacture of pharmaceuticals. In these instances the solvent is removed before packaging and is therefore not present in the final products ( such as acetone, light petroleum and chloroform).",
+       "Next to water, alcohol is the most useful solvent in pharmacy. It is used as a primary solvent for many organic compounds. Together with water, it forms a hydroalcoholic mixture that dissolves both alcohol-soluble and water-soluble substances."
+      ]
+     }
+    ],
+    "revision": [
+     "Gas dissolved in gas: dry air.",
+     "Gas dissolved in liquid: carbonated water.",
+     "Gas dissolved in solid: floating soap.",
+     "Liquid dissolved in gas: moist air.",
+     "Liquid dissolved in liquid: vinegar.",
+     "Liquid dissolved in solid: Amalgum.",
+     "Solid dissolved in gas: Mothballs in Air.",
+     "Solid dissolved in liquid: sweet tea."
+    ],
+    "definitions": [
+     {
+      "term": "Solution",
+      "definition": "a homogenous one-phase system consisting of two or more components. The solvent, or mixture of solvents, is phase in which the dispersion occurs, and the solute is the component which is dispersed as molecules or ions in the solvent."
+     },
+     {
+      "term": "I-Water",
+      "definition": "Water is the solvent most widely used as a vehicle for pharmaceutical products, because of its physiological compatibility and lack of toxicity. It possesses a high dielectric constant, which is essential for ensuring the dissolution of a wide range of ionizable materials."
+     },
+     {
+      "term": "Hammemlis water",
+      "definition": "used as astringent in after shave lotions and other cosmetic products, Camphor water is frequently prescribed in eye drops and eye washes for its slight refreshing and stimulating effects."
+     },
+     {
+      "term": "III- Aqueous acids",
+      "definition": "The official undiluted organic and inorganic acids."
+     },
+     {
+      "term": "The final volume",
+      "definition": "generally about 3% less than what would otherwise be expected."
+     },
+     {
+      "term": "The product",
+      "definition": "volatile and flammable and should be stored in a tight container remote from fire. It is employed as a rubefacient externally and as a soothing rub for bedridden patients, a germicide for instruments, and a skin cleanser prior to injection. It is also used as a vehicle for topical preparations."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "The non-aqueous solvents are used when the ______ ingredients not insure complete solubility or unstable in aqueous solvents. Also, the non-aqueous solvents over an advantage over the aqueous in that it can be used for depot therapy (releasing the drugs slowly). It is essential that in choosing a suitable solvent, its toxicity, irritancy and sensitizing potential are taken into account, as well as its flammability, cost, stability and compatibility with other excipients. A far wider range of solvents are available for use as part of the manufacture of pharmaceuticals. In these instances the solvent is removed before packaging and is therefore not present in the final products ( such as acetone, light petroleum and chloroform).",
+     "options": [
+      "acids",
+      "active",
+      "agent",
+      "added"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The non-aqueous solvents are used when the active ingredients not insure complete solubility or unstable in aqueous solvents. Also, the non-aqueous solvents over an advantage over the aqueous in that it can be used for depot therapy (releasing the drugs slowly). It is essential that in choosing a suitable solvent, its toxicity, irritancy and sensitizing potential are taken into account, as well as its flammability, cost, stability and compatibility with other excipients. A far wider range of solvents are available for use as part of the manufacture of pharmaceuticals. In these instances the solvent is removed before packaging and is therefore not present in the final products ( such as acetone, light petroleum and chloroform).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "I-Solutions for Internal Use:1- Oral solutions, syrups, elixirs, spirits, and tinctures are prepared and used for the specific effects of the medicinal agents they carry. In these preparations, the medicinal agents are intended to provide systemic effects. The fact that they are administered in solution form usually means that they are soluble in aqueous systems and their absorption from the gastrointestinal tract into the systemic circulation may be expected to occur more rapidly than from suspension or solid dosage forms of the same medicinal ______.",
+     "options": [
+      "acids",
+      "added",
+      "agent",
+      "agents"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “I-Solutions for Internal Use:1- Oral solutions, syrups, elixirs, spirits, and tinctures are prepared and used for the specific effects of the medicinal agents they carry. In these preparations, the medicinal agents are intended to provide systemic effects. The fact that they are administered in solution form usually means that they are soluble in aqueous systems and their absorption from the gastrointestinal tract into the systemic circulation may be expected to occur more rapidly than from suspension or solid dosage forms of the same medicinal agent.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Example of this, the preparation of peppermint, caraway and cinnamon concentrates as follow: 2 ml of the essential oil is dissolved in 60 ml of 90% ethyl alcohol, a successive small portions of purified water are added with shaking to produce 100 ml total volume. Then after, 5 g of sterilized purified talc is added with occasional shaking for several hours and filter. Upon uses, one volume of concentrate is ______ with 39 volume of purified water. The produced solution contain less than 1.5% alcohol.",
+     "options": [
+      "dissolution",
+      "dissolved",
+      "distillation",
+      "diluted"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Example of this, the preparation of peppermint, caraway and cinnamon concentrates as follow: 2 ml of the essential oil is dissolved in 60 ml of 90% ethyl alcohol, a successive small portions of purified water are added with shaking to produce 100 ml total volume. Then after, 5 g of sterilized purified talc is added with occasional shaking for several hours and filter. Upon uses, one volume of concentrate is diluted with 39 volume of purified water. The produced solution contain less than 1.5% alcohol.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "In some cases this property may be an advantage, but the lack of selectivity can be responsible for ______ solutions containing unwanted substances such as inorganic salts and organic impurities. This is one reason why water is rarely used for the extraction of active constituents from vegetable sources. Naturally occurring water contains dissolved minerals indigenous to the region, such as calcium, magnesium, iron+3, sodium and potassium ions. Hard water contains calcium and magnesium cations.",
+     "options": [
+      "aqueous",
+      "added",
+      "agents",
+      "acids"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “In some cases this property may be an advantage, but the lack of selectivity can be responsible for aqueous solutions containing unwanted substances such as inorganic salts and organic impurities. This is one reason why water is rarely used for the extraction of active constituents from vegetable sources. Naturally occurring water contains dissolved minerals indigenous to the region, such as calcium, magnesium, iron+3, sodium and potassium ions. Hard water contains calcium and magnesium cations.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Solutions of gases in liquids are characteristic of aerosols, in which the propellant gas is dispersed or dissolved in the solvent under pressure. On actuation of the valve mechanism the propellant ejects the product from the ______. The propellant immediately evaporates, leaving the active agent in the form of tiny droplets or particles or within a foam structure.",
+     "options": [
+      "children",
+      "container",
+      "constituents",
+      "components"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Solutions of gases in liquids are characteristic of aerosols, in which the propellant gas is dispersed or dissolved in the solvent under pressure. On actuation of the valve mechanism the propellant ejects the product from the container. The propellant immediately evaporates, leaving the active agent in the form of tiny droplets or particles or within a foam structure.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "To separate a mixture of liquids, the liquid can be heated to force ______, which have different boiling points, into the gas phase. The gas is then condensed back into liquid form and collected. Repeating the process on the collected liquid to improve the purity of the product, the process which is called double distillation.",
+     "options": [
+      "children",
+      "constituents",
+      "components",
+      "contains"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “To separate a mixture of liquids, the liquid can be heated to force components, which have different boiling points, into the gas phase. The gas is then condensed back into liquid form and collected. Repeating the process on the collected liquid to improve the purity of the product, the process which is called double distillation.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "By varying the proportion of the two ______, the active constituents may be selectively dissolved and extracted. Alcohol, USP, is 94.9% to 96.0% C2H5OH by volume (i.e., v/v) when determined at 15.56°C. Dehydrated Alcohol, USP, contains not less than 99.5% C2H5OH by volume and is used when an essentially water-free alcohol is desired.",
+     "options": [
+      "acids",
+      "added",
+      "alcohol",
+      "agents"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “By varying the proportion of the two agents, the active constituents may be selectively dissolved and extracted. Alcohol, USP, is 94.9% to 96.0% C2H5OH by volume (i.e., v/v) when determined at 15.56°C. Dehydrated Alcohol, USP, contains not less than 99.5% C2H5OH by volume and is used when an essentially water-free alcohol is desired.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The product is volatile and flammable and should be stored in a tight container remote from fire. It is employed as a rubefacient externally and as a soothing rub for bedridden patients, a germicide for instruments, and a skin cleanser prior to ______. It is also used as a vehicle for topical preparations.",
+     "options": [
+      "injection",
+      "added",
+      "alcohol",
+      "acids"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The product is volatile and flammable and should be stored in a tight container remote from fire. It is employed as a rubefacient externally and as a soothing rub for bedridden patients, a germicide for instruments, and a skin cleanser prior to injection. It is also used as a vehicle for topical preparations.”",
+     "difficulty": "hard"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Solution",
+     "back": "a homogenous one-phase system consisting of two or more components. The solvent, or mixture of solvents, is phase in which the dispersion occurs, and the solute is the component which is dispersed as molecules or ions in the solvent.",
+     "kind": "definition"
+    },
+    {
+     "front": "I-Water",
+     "back": "Water is the solvent most widely used as a vehicle for pharmaceutical products, because of its physiological compatibility and lack of toxicity. It possesses a high dielectric constant, which is essential for ensuring the dissolution of a wide range of ionizable materials.",
+     "kind": "definition"
+    },
+    {
+     "front": "Hammemlis water",
+     "back": "used as astringent in after shave lotions and other cosmetic products, Camphor water is frequently prescribed in eye drops and eye washes for its slight refreshing and stimulating effects.",
+     "kind": "definition"
+    },
+    {
+     "front": "III- Aqueous acids",
+     "back": "The official undiluted organic and inorganic acids.",
+     "kind": "definition"
+    },
+    {
+     "front": "The final volume",
+     "back": "generally about 3% less than what would otherwise be expected.",
+     "kind": "definition"
+    },
+    {
+     "front": "The product",
+     "back": "volatile and flammable and should be stored in a tight container remote from fire. It is employed as a rubefacient externally and as a soothing rub for bedridden patients, a germicide for instruments, and a skin cleanser prior to injection. It is also used as a vehicle for topical preparations.",
+     "kind": "definition"
+    },
+    {
+     "front": "An understanding of the properties of solutions, the factors that affect solubility and the process of dissolution is essential because of the importance of solutions in so many areas of ______ formulation.",
+     "back": "Pharmaceutical",
+     "kind": "cloze"
+    },
+    {
+     "front": "Solution is a homogenous one-phase system consisting of two or more ______. The solvent, or mixture of solvents, is phase in which the dispersion occurs, and the solute is the component which is dispersed as molecules or ions in the solvent.",
+     "back": "Components",
+     "kind": "cloze"
+    },
+    {
+     "front": "In general the solvent is present in the greater amount, but there are several exceptions. For example, Syrup BP ______ 66.7% w/w of sucrose as the solute in 33.3% w/w of water as the solvent.",
+     "back": "Contains",
+     "kind": "cloze"
+    },
+    {
+     "front": "For most pharmaceutical ______ the solvent system is likely to be liquid, and the solute will be either a liquid or a solid. Solid dispersions, in which both solute and solvent are solids, are used for the improvement of the bioavailability of poorly soluble drugs.",
+     "back": "Solutions",
+     "kind": "cloze"
+    },
+    {
+     "front": "Solutions of gases in liquids are characteristic of aerosols, in which the propellant gas is dispersed or dissolved in the solvent under pressure. On actuation of the valve mechanism the propellant ejects the product from the container. The propellant ______ evaporates, leaving the active agent in the form of tiny droplets or particles or within a foam structure.",
+     "back": "Immediately",
+     "kind": "cloze"
+    },
+    {
+     "front": "Gas ______ in gas: dry air.",
+     "back": "Dissolved",
+     "kind": "cloze"
+    },
+    {
+     "front": "Gas dissolved in ______: carbonated water.",
+     "back": "Liquid",
+     "kind": "cloze"
+    },
+    {
+     "front": "Sweetened ______ (combinations of water and ethanol) solutions.",
+     "back": "Hydroalcoholic",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 12
+  },
+  {
+   "id": "lecture-2-non-aqueous-solvents",
+   "subject": "Pharmaceutics-I",
+   "title": "Pharmaceutics-I - Lecture 2 - Non-Aqueous Solvents",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 29,
+   "words": 2508,
+   "driveId": "1AQlqRsR7_pWUrZ8x4joXdEhOKOlCrKx4",
+   "driveUrl": "https://drive.google.com/file/d/1AQlqRsR7_pWUrZ8x4joXdEhOKOlCrKx4/view",
+   "topics": [
+    "DOSAGE FORM “I“",
+    "LIQUID DOSAGE FORMS",
+    "I- ALCOHOL, USP: ETHYL ALCOHOL, ETHANOL, C2H5OH",
+    "II- DILUTED ALCOHOL, NF",
+    "III- RUBBING ALCOHOL",
+    "IV- GLYCERIN, USP (GLYCEROL), CH2OH•CHOH•CH2OH",
+    "V- ISOPROPYL RUBBING ALCOHOL",
+    "VI-PROPYLENE GLYCOL, USP, CH3CH(OH)CH2OH"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "The non-aqueous solvents are used when the active ingredients not insure complete solubility or unstable in aqueous solvents. Also, the non-aqueous solvents over an advantage over the aqueous in that it can be used for depot therapy (releasing the drugs slowly). It is essential that in choosing a suitable solvent, its toxicity, irritancy and sensitizing potential are taken into account, as well as its flammability, cost, stability and compatibility with other excipients. A far wider range of solvents are available for use as part of the manufacture of pharmaceuticals. In these instances the solvent is removed before packaging and is therefore not present in the final products ( such as acetone, light petroleum and chloroform).",
+     "Next to water, alcohol is the most useful solvent in pharmacy. It is used as a primary solvent for many organic compounds. Together with water, it forms a hydroalcoholic mixture that dissolves both alcohol-soluble and water-soluble substances.",
+     "By varying the proportion of the two agents, the active constituents may be selectively dissolved and extracted. Alcohol, USP, is 94.9% to 96.0% C2H5OH by volume (i.e., v/v) when determined at 15.56°C. Dehydrated Alcohol, USP, contains not less than 99.5% C2H5OH by volume and is used when an essentially water-free alcohol is desired.",
+     "Alcohol is often preferred because of its miscibility with water and its ability to dissolve many water-insoluble ingredients, including drug substances, flavorants, and antimicrobial preservatives. It is also used in liquid products as an antimicrobial preservative alone or with parabens, benzoates, sorbates, and other agents.",
+     "For OTC oral products intended for children under 6 years of age, the recommended alcohol content limit is 0.5%.",
+     "For products intended for children 6 to 12 years of age, the recommended limit is 5%."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "And for products recommended for children over 12 years of age and for adults, the recommended limit is 10%.",
+       "Purified Water, USP. The final volume of such mixtures is not the sum of the individual volumes of the two components because the liquids contract upon mixing.",
+       "The final volume is generally about 3% less than what would otherwise be expected."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "The information described below may be employed to optimize the formulation of pharmaceutical solutions, remembering that the prerequisite for pharmaceutical solutions is the exclusive presence of dissolved therapeutic agent.",
+       "The reader will be aware that the majority of therapeutic agents are commercially available to the pharmaceutical scientist in a range of salt forms, each form exhibiting a different aqueous solubility. The differences in solubility may be accredited, at least in part, to the crystal properties of the salt, which, in turn, affect the energy required to dissociate solute– solute bonds.",
+       "Therefore, unless a specific salt form is specified or in the absence of a pharmaceutical approved salt of a therapeutic agent, the formulation scientist should select the salt that provides the required solubility in the dosage form."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "As defined previously, co-solvents are employed to increase the solubility of the therapeutic agent within the formulation. The main co-solvents that are used in the formulation of oral solutions are detailed below.",
+       "Glycerol (also termed glycerin) is an odorless, sweet liquid that is miscible with water and whose co-solvency properties are due to the presence of three hydroxyl groups (termed a triol). It has similar co-solvency properties to ethanol.",
+       "Propylene Glycol USP is an odorless, colorless, viscous liquid diol that contains two hydroxyl groups. It is used in pharmaceutical preparations as a co-solvent, generally as a replacement for glycerin."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Complexation refers to the interaction of a poorly soluble therapeutic agent with an organic molecule, e.g. surface-active agents, hydrophilic polymers to generate a soluble intermolecular complex.",
+       "One particular concern regarding the use of solution of drug complexes is the ability of the complex to dissociate following administration. This is particularly important in situations where the complexing agent is a hydrophilic polymer, as the high molecular weight of the drug–polymer complex would prevent drug absorption across biological membranes.",
+       "Buffers are employed within pharmaceutical solutions to control the pH of the formulated product and optimize the physicochemical performance of the product."
+      ]
+     }
+    ],
+    "revision": [
+     "And for products recommended for children over 12 years of age and for adults, the recommended limit is 10%.",
+     "Purified Water, USP. The final volume of such mixtures is not the sum of the individual volumes of the two components because the liquids contract upon mixing.",
+     "The final volume is generally about 3% less than what would otherwise be expected.",
+     "Thus, when 50 mL of each component is combined, the resulting product measures approximately 97 mL. It is for this reason that the strength of Diluted Alcohol,.",
+     "NF, is not exactly half that of the more concentrated alcohol but slightly greater, approximately 49%. Diluted alcohol is a useful hydroalcoholic solvent in various pharmaceutical processes and preparations.",
+     "Rubbing alcohol contains about 70% ethyl alcohol by volume, the remainder consisting of water, denaturants with or without color additives, perfume oils, and stabilizers. Each 100 mL must contain not less than 355 mg of sucrose octaacetate or 1.4 mg of denatonium benzoate, bitter substances that discourage accidental or abusive oral ingestion. The use of this denaturant mixture makes the separation of ethyl alcohol from the denaturants virtually impossible with ordinary distillation apparatus. This discourages the illegal removal for use as a beverage of the alcoholic content of rubbing alcohol.",
+     "The product is volatile and flammable and should be stored in a tight container remote from fire. It is employed as a rubefacient externally and as a soothing rub for bedridden patients, a germicide for instruments, and a skin cleanser prior to injection. It is also used as a vehicle for topical preparations.",
+     "Glycerin is a clear syrupy liquid with a sweet taste. It is miscible with both water and alcohol. As a solvent, it is comparable with alcohol, but because of its viscosity, solutes are slowly soluble in it unless it is rendered less viscous by heating. Glycerin has preservative qualities and is often used as a stabilizer and as an auxiliary solvent in conjunction with water or alcohol. It is used in many internal preparations."
+    ],
+    "definitions": [
+     {
+      "term": "The final volume",
+      "definition": "generally about 3% less than what would otherwise be expected."
+     },
+     {
+      "term": "The product",
+      "definition": "volatile and flammable and should be stored in a tight container remote from fire. It is employed as a rubefacient externally and as a soothing rub for bedridden patients, a germicide for instruments, and a skin cleanser prior to injection. It is also used as a vehicle for topical preparations."
+     },
+     {
+      "term": "This material",
+      "definition": "widely used for the extraction of crude drugs, but because of its own therapeutic activity it is not used for the preparation of formulations for internal use. It is, however, used as a co-solvent with alcohol in some collodions."
+     },
+     {
+      "term": "Co-solvents",
+      "definition": "primarily liquid components that are incorporated into a formulation to enhance the solubility of poorly soluble drugs to the required level. In the formulation of pharmaceutical solutions for oral administration, aqueous solutions are preferred due to the lack of toxicity of water as the vehicle."
+     },
+     {
+      "term": "Propylene Glycol USP",
+      "definition": "an odorless, colorless, viscous liquid diol that contains two hydroxyl groups. It is used in pharmaceutical preparations as a co-solvent, generally as a replacement for glycerin."
+     },
+     {
+      "term": "PEG",
+      "definition": "a polymer composed of repeating units of the monomer ethylene oxide (in parenthesis). The physical state of the polymer is dependent on the number of repeat units (n)."
+     },
+     {
+      "term": "Surfactants",
+      "definition": "chemicals that possess both hydrophilic (water-liking) and hydrophobic."
+     },
+     {
+      "term": "Complexation",
+      "definition": "the interaction of a poorly soluble therapeutic agent with an organic molecule, e.g. surface-active agents, hydrophilic polymers to generate a soluble intermolecular complex."
+     },
+     {
+      "term": "Buffers",
+      "definition": "employed within pharmaceutical solutions to control the pH of the formulated product and optimize the physicochemical performance of the product."
+     },
+     {
+      "term": "This latter property",
+      "definition": "particularly appropriate for parenteral formulations to ensure that there is no irritation or damage following injection."
+     },
+     {
+      "term": "Sweetening agents",
+      "definition": "employed in liquid formulations designed for oral administration specifically to increase the palatability of the therapeutic agent."
+     },
+     {
+      "term": "Accordingly there",
+      "definition": "a viscosity range that the formulation should exhibit to facilitate this operation. Certain liquid formulations do not require the specific addition of viscosity-enhancing agents, e.g. syrups, due to their inherent viscosity."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "The non-aqueous solvents are used when the active ingredients not insure complete solubility or unstable in aqueous solvents. Also, the non-aqueous solvents over an advantage over the aqueous in that it can be used for depot therapy (releasing the drugs slowly). It is essential that in choosing a suitable solvent, its toxicity, irritancy and sensitizing potential are taken into account, as well as its flammability, cost, stability and compatibility with other excipients. A far wider range of solvents are ______ for use as part of the manufacture of pharmaceuticals. In these instances the solvent is removed before packaging and is therefore not present in the final products ( such as acetone, light petroleum and chloroform).",
+     "options": [
+      "addition",
+      "administration",
+      "affect",
+      "available"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The non-aqueous solvents are used when the active ingredients not insure complete solubility or unstable in aqueous solvents. Also, the non-aqueous solvents over an advantage over the aqueous in that it can be used for depot therapy (releasing the drugs slowly). It is essential that in choosing a suitable solvent, its toxicity, irritancy and sensitizing potential are taken into account, as well as its flammability, cost, stability and compatibility with other excipients. A far wider range of solvents are available for use as part of the manufacture of pharmaceuticals. In these instances the solvent is removed before packaging and is therefore not present in the final products ( such as acetone, light petroleum and chloroform).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The oily nature of this material makes it unpleasant to use externally, although it is often used as a solvent for the topical ______ of drugs in emulsion formulations. At one time light liquid paraffin was widely used as the base for oily nasal drops. These are now rarely used because of the possibility of causing lipoidal pneumonia if they are inhaled into the lungs. It has a minor use in veterinary formulation as a solvent in, for example, anthelminthic drenches containing carbon tetrachloride.",
+     "options": [
+      "application",
+      "administration",
+      "affect",
+      "addition"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The oily nature of this material makes it unpleasant to use externally, although it is often used as a solvent for the topical application of drugs in emulsion formulations. At one time light liquid paraffin was widely used as the base for oily nasal drops. These are now rarely used because of the possibility of causing lipoidal pneumonia if they are inhaled into the lungs. It has a minor use in veterinary formulation as a solvent in, for example, anthelminthic drenches containing carbon tetrachloride.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Glycerin is a clear syrupy ______ with a sweet taste. It is miscible with both water and alcohol. As a solvent, it is comparable with alcohol, but because of its viscosity, solutes are slowly soluble in it unless it is rendered less viscous by heating. Glycerin has preservative qualities and is often used as a stabilizer and as an auxiliary solvent in conjunction with water or alcohol. It is used in many internal preparations.",
+     "options": [
+      "addition",
+      "liquid",
+      "affect",
+      "administration"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Glycerin is a clear syrupy liquid with a sweet taste. It is miscible with both water and alcohol. As a solvent, it is comparable with alcohol, but because of its viscosity, solutes are slowly soluble in it unless it is rendered less viscous by heating. Glycerin has preservative qualities and is often used as a stabilizer and as an auxiliary solvent in conjunction with water or alcohol. It is used in many internal preparations.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Isopropyl rubbing alcohol is about 70% by volume isopropyl alcohol, the remainder consists of water with or without color additives, stabilizers, and perfume oils. It is used externally as a rubefacient and soothing rub and as a vehicle for topical products. This preparation and a commercially available 91% isopropyl alcohol solution are ______ employed by diabetic patients in preparing needles and syringes for hypodermic injections of insulin and for disinfecting the skin.",
+     "options": [
+      "chemical",
+      "children",
+      "commonly",
+      "chosen"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Isopropyl rubbing alcohol is about 70% by volume isopropyl alcohol, the remainder consists of water with or without color additives, stabilizers, and perfume oils. It is used externally as a rubefacient and soothing rub and as a vehicle for topical products. This preparation and a commercially available 91% isopropyl alcohol solution are commonly employed by diabetic patients in preparing needles and syringes for hypodermic injections of insulin and for disinfecting the skin.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Solutions for injection, for application to mucous membranes and largevolume solutions for ophthalmic use must be made iso-osmotic with tissue fluid to avoid pain and irritation. The most widely used isotonicity modifiers are dextrose and sodium chloride. Isotonicity adjustments can only be made after the ______ of all other ingredients, because each ingredient will contribute to the overall osmotic pressure of a solution.",
+     "options": [
+      "affect",
+      "agent",
+      "agents",
+      "addition"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Solutions for injection, for application to mucous membranes and largevolume solutions for ophthalmic use must be made iso-osmotic with tissue fluid to avoid pain and irritation. The most widely used isotonicity modifiers are dextrose and sodium chloride. Isotonicity adjustments can only be made after the addition of all other ingredients, because each ingredient will contribute to the overall osmotic pressure of a solution.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The reader will be aware that the majority of therapeutic agents are commercially available to the pharmaceutical scientist in a range of salt forms, each form exhibiting a different aqueous solubility. The differences in solubility may be accredited, at least in part, to the crystal properties of the salt, which, in turn, ______ the energy required to dissociate solute– solute bonds.",
+     "options": [
+      "affect",
+      "agents",
+      "alcohol",
+      "agent"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The reader will be aware that the majority of therapeutic agents are commercially available to the pharmaceutical scientist in a range of salt forms, each form exhibiting a different aqueous solubility. The differences in solubility may be accredited, at least in part, to the crystal properties of the salt, which, in turn, affect the energy required to dissociate solute– solute bonds.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "For example, if the therapeutic ______ is poorly soluble the molecule will locate exclusively within the micelle, whereas if the drug is water-insoluble but contains polar groups, the molecule will orient within the micelle, with the polar groups at the surface of the micelle and the hydrophobic region of the molecule located within the hydrophobic core of the micelle.",
+     "options": [
+      "agents",
+      "agent",
+      "aqueous",
+      "alcohol"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “For example, if the therapeutic agent is poorly soluble the molecule will locate exclusively within the micelle, whereas if the drug is water-insoluble but contains polar groups, the molecule will orient within the micelle, with the polar groups at the surface of the micelle and the hydrophobic region of the molecule located within the hydrophobic core of the micelle.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The ______ choice of the co-solvent system for a particular formulation involves consideration of the solubility of the therapeutic agent in the vehicle, the toxicity of the vehicle and the cost of the formulation. Indeed, it should be noted that the range of concentrations of each co-solvent used in oral formulations is primarily limited by concerns regarding toxicity.",
+     "options": [
+      "administration",
+      "agents",
+      "final",
+      "alcohol"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The final choice of the co-solvent system for a particular formulation involves consideration of the solubility of the therapeutic agent in the vehicle, the toxicity of the vehicle and the cost of the formulation. Indeed, it should be noted that the range of concentrations of each co-solvent used in oral formulations is primarily limited by concerns regarding toxicity.”",
+     "difficulty": "hard"
+    }
+   ],
+   "cards": [
+    {
+     "front": "The final volume",
+     "back": "generally about 3% less than what would otherwise be expected.",
+     "kind": "definition"
+    },
+    {
+     "front": "The product",
+     "back": "volatile and flammable and should be stored in a tight container remote from fire. It is employed as a rubefacient externally and as a soothing rub for bedridden patients, a germicide for instruments, and a skin cleanser prior to injection. It is also used as a vehicle for topical preparations.",
+     "kind": "definition"
+    },
+    {
+     "front": "This material",
+     "back": "widely used for the extraction of crude drugs, but because of its own therapeutic activity it is not used for the preparation of formulations for internal use. It is, however, used as a co-solvent with alcohol in some collodions.",
+     "kind": "definition"
+    },
+    {
+     "front": "Co-solvents",
+     "back": "primarily liquid components that are incorporated into a formulation to enhance the solubility of poorly soluble drugs to the required level. In the formulation of pharmaceutical solutions for oral administration, aqueous solutions are preferred due to the lack of toxicity of water as the vehicle.",
+     "kind": "definition"
+    },
+    {
+     "front": "Propylene Glycol USP",
+     "back": "an odorless, colorless, viscous liquid diol that contains two hydroxyl groups. It is used in pharmaceutical preparations as a co-solvent, generally as a replacement for glycerin.",
+     "kind": "definition"
+    },
+    {
+     "front": "PEG",
+     "back": "a polymer composed of repeating units of the monomer ethylene oxide (in parenthesis). The physical state of the polymer is dependent on the number of repeat units (n).",
+     "kind": "definition"
+    },
+    {
+     "front": "Surfactants",
+     "back": "chemicals that possess both hydrophilic (water-liking) and hydrophobic.",
+     "kind": "definition"
+    },
+    {
+     "front": "Complexation",
+     "back": "the interaction of a poorly soluble therapeutic agent with an organic molecule, e.g. surface-active agents, hydrophilic polymers to generate a soluble intermolecular complex.",
+     "kind": "definition"
+    },
+    {
+     "front": "Buffers",
+     "back": "employed within pharmaceutical solutions to control the pH of the formulated product and optimize the physicochemical performance of the product.",
+     "kind": "definition"
+    },
+    {
+     "front": "This latter property",
+     "back": "particularly appropriate for parenteral formulations to ensure that there is no irritation or damage following injection.",
+     "kind": "definition"
+    },
+    {
+     "front": "Sweetening agents",
+     "back": "employed in liquid formulations designed for oral administration specifically to increase the palatability of the therapeutic agent.",
+     "kind": "definition"
+    },
+    {
+     "front": "Accordingly there",
+     "back": "a viscosity range that the formulation should exhibit to facilitate this operation. Certain liquid formulations do not require the specific addition of viscosity-enhancing agents, e.g. syrups, due to their inherent viscosity.",
+     "kind": "definition"
+    },
+    {
+     "front": "The non-aqueous solvents are used when the active ______ not insure complete solubility or unstable in aqueous solvents. Also, the non-aqueous solvents over an advantage over the aqueous in that it can be used for depot therapy (releasing the drugs slowly). It is essential that in choosing a suitable solvent, its toxicity, irritancy and sensitizing potential are taken into account, as well as its flammability, cost, stability and compatibility with other excipients. A far wider range of solvents are available for use as part of the manufacture of pharmaceuticals. In these instances the solvent is removed before packaging and is therefore not present in the final products ( such as acetone, light petroleum and chloroform).",
+     "back": "Ingredients",
+     "kind": "cloze"
+    },
+    {
+     "front": "Next to water, alcohol is the most useful solvent in pharmacy. It is used as a primary solvent for many organic compounds. Together with water, it forms a hydroalcoholic mixture that dissolves both alcohol-soluble and water-soluble ______.",
+     "back": "Substances",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 16
+  },
+  {
+   "id": "lecture-3",
+   "subject": "Pharmaceutics-I",
+   "title": "Pharmaceutics-I - Lecture 3",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 30,
+   "words": 2451,
+   "driveId": "1LzUijzGrU3K26lMjyZflZyDYnbDnmPZy",
+   "driveUrl": "https://drive.google.com/file/d/1LzUijzGrU3K26lMjyZflZyDYnbDnmPZy/view",
+   "topics": [
+    "C12H22O11 + H2O → C6H12O6 + C6H12O6"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Antioxidants are included in pharmaceutical solutions to enhance the stability of therapeutic agents that are susceptible to chemical degradation by oxidation. Typically antioxidants are molecules that are redox systems which exhibit higher oxidative potential than the therapeutic agent or, alternatively, are compounds that inhibit free radical-induced drug decomposition.",
+     "Typically in aqueous solution antioxidants are oxidized (and hence degraded) in preference to the therapeutic agent, thereby protecting the drug from decomposition.",
+     "Both water-soluble and water-insoluble antioxidants are commercially available, the choice of these being made according to the nature of the formulation.",
+     "Examples of antioxidants that are commonly used for aqueous formulations include:.",
+     "Sodium sulphite, sodium metabisulphite, sodium formaldehyde sulphoxylate and ascorbic acid.",
+     "Examples of antioxidants that may be used in oil-based solutions include: butylated hydroxytoluene (BHT), butylated hydroxyanisole (BHA) and propyl gallate. Typically antioxidants are employed in low concentrations (˂ 0.2% w/w) and it is usual for the concentration of antioxidant in the finished product to be markedly less than the initial concentration, due to oxidative degradation during manufacture of the dosage form."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Antioxidants may also be employed in conjunction with chelating agents, e.g.",
+       "Ethylenediamine tetraacetic acid, citric acid, that act to form complexes with heavy-metal ions, ions that are normally involved in oxidative degradation of therapeutic agents.",
+       "Preservatives are included in pharmaceutical solutions to control the microbial bioburden of the formulation. Ideally, preservatives should exhibit the following properties:."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "The reader should note that, to be classified as a solution, all components of the formulation (including the therapeutic agent) should be soluble, with no evidence of precipitation.",
+       "Syrups are highly concentrated, aqueous solutions of sugar or a sugar substitute that traditionally contain a flavouring agent, e.g. cherry syrup, cocoa syrup, orange syrup, raspberry syrup. An unflavored syrup is available that is composed of an aqueous solution containing 85% sucrose. Therapeutic agents may either be directly incorporated into these systems or may be added as the syrup is being prepared. If the former method is employed, it is important to ensure that the therapeutic agent is soluble within the syrup base.",
+       "It should also be remembered that the choice of syrup vehicle must be performed with due consideration to the physicochemical properties of the therapeutic agent. For example, cherry syrup and orange syrup are acidic and therefore the solubility of acidic or some zwitterionic therapeutic agents may be lowered and may result in precipitation of the drug substance. Under these circumstances, the physical stability of the preparation will have been compromised and the shelf-life of the product will have been exceeded. The use of acidic syrups may additionally result in reduced chemical stability for acid-labile."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "It is a disaccharide which undergoes hydrolysis to give the monosaccharides dextrose (glucose) and levulose (fructose). As a result of this reaction, the following takes place:.",
+       "The advantages of sucrose are:.",
+       "Dextrose appears in a few of official syrups in USP. It forms a saturated solution at 50 % and its solution readily supports the growth of microorganisms."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Alternatively, a wide range of synthetic flavors are available that offer advantages over their natural counterparts in terms of purity, availability, stability and solubility.",
+       "Certain flavors are also associated with a (mild) therapeutic activity. For example, many antacids contain mint due to the carminative properties of this ingredient.",
+       "Alternatively other flavors offer a taste-masking effect by eliciting a mild local anesthetic effect on the taste receptors."
+      ]
+     }
+    ],
+    "revision": [
+     "Antioxidants may also be employed in conjunction with chelating agents, e.g.",
+     "Ethylenediamine tetraacetic acid, citric acid, that act to form complexes with heavy-metal ions, ions that are normally involved in oxidative degradation of therapeutic agents.",
+     "Preservatives are included in pharmaceutical solutions to control the microbial bioburden of the formulation. Ideally, preservatives should exhibit the following properties:.",
+     "A wide range of preservatives is available for use in pharmaceutical solutions for oral use, including the following (values in parentheses relate to the typical concentration range used in oral solutions): benzoic acid and salts (0.1–0.3%), sorbic acid and its salts (0.05–0.2%) and alkyl esters of parahydroxybenzoic acid (parabens) (0.001–0.2%).",
+     "Usually a combination of two members of this series is employed in pharmaceutical solutions, typically methyl and propyl parahydroxybenzoates (in a ratio of 9:1). The combination of these two preservatives enhances the antimicrobial spectrum.",
+     "Factors affecting preservative efficacy in oral solutions.",
+     "The activity of a preservative is dependent on the correct form of the preservative being available in the formulation at the required concentration to inhibit microbial growth (termed the minimum inhibitory concentration: MIC). Unfortunately, in many solution formulations, the concentration of preservative within the formulation may be affected by the presence of other excipients and by formulation pH. Factors that directly affect the efficacy of preservatives in oral solutions include:.",
+     "Unfortunately the vast majority of drugs in solution are unpalatable and, therefore, the addition of flavors is often required to mask the taste of the drug substance. Taste-masking using flavors is a difficult task."
+    ],
+    "definitions": [
+     {
+      "term": "Colors",
+      "definition": "pharmaceutical ingredients that impart the preferred color to the formulation. When used in combination with flavors, the selected color should ‘match’ the flavor of the formulation, e.g. green with mint-flavored solutions, red for strawberry-flavored formulations."
+     },
+     {
+      "term": "Traditionally syrups",
+      "definition": "composed of sucrose (usually between 60 and 80%) and purified water."
+     },
+     {
+      "term": "Syrup USP",
+      "definition": "a self-preserved solution with a minimum chance of crystallization. It is important that the concentration of sucrose approach but not quite reach the saturated point."
+     },
+     {
+      "term": "When heat",
+      "definition": "used in the preparation of syrups, there is almost certain to be an inversion of a slight portion of the sucrose. This reaction is termed inversion because invert sugar."
+     },
+     {
+      "term": "Certain flavors",
+      "definition": "also associated with a (mild) therapeutic activity. For example, many antacids contain mint due to the carminative properties of this ingredient."
+     },
+     {
+      "term": "Four methods",
+      "definition": "used for the preparation of syrups employed in USP."
+     },
+     {
+      "term": "Saccharometers",
+      "definition": "used for the determination of the specific gravity of the syrups made by the hot method. The saccharometer may be floated in the syrup while boiling, and thus the exact concentration of sugar is determined without waiting to cool the syrup and having to heat it again to concentrates it further."
+     },
+     {
+      "term": "A low temperature",
+      "definition": "the best method of preservation for syrups. The pharmacopoeia suggests that syrups be kept at low temperature in a cool place (usually not above 25 C)."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "This method is used when fluid, extracts, tincture or other liquids are ______ to syrup to medicate it ex: Senna syrup. Syrups made in this way usually develop precipitates since alcohol is often an ingredient of the liquids thus used and the resinous and oily substances dissolved by the alcohol precipitate when mixed with the syrup. A tincture or extract with water allowing the mixture to stand to permit the separation of insoluble constituents, filtering and then dissolving the sucrose in the filtrate. This process is not permissible when the precipitated ingredients are the valuable medicinal agents.",
+     "options": [
+      "acidic",
+      "added",
+      "addition",
+      "activity"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “This method is used when fluid, extracts, tincture or other liquids are added to syrup to medicate it ex: Senna syrup. Syrups made in this way usually develop precipitates since alcohol is often an ingredient of the liquids thus used and the resinous and oily substances dissolved by the alcohol precipitate when mixed with the syrup. A tincture or extract with water allowing the mixture to stand to permit the separation of insoluble constituents, filtering and then dissolving the sucrose in the filtrate. This process is not permissible when the precipitated ingredients are the valuable medicinal agents.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "It should also be remembered that the choice of syrup vehicle must be performed with due consideration to the physicochemical properties of the therapeutic ______. For example, cherry syrup and orange syrup are acidic and therefore the solubility of acidic or some zwitterionic therapeutic agents may be lowered and may result in precipitation of the drug substance. Under these circumstances, the physical stability of the preparation will have been compromised and the shelf-life of the product will have been exceeded. The use of acidic syrups may additionally result in reduced chemical stability for acid-labile.",
+     "options": [
+      "acidic",
+      "activity",
+      "agent",
+      "addition"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “It should also be remembered that the choice of syrup vehicle must be performed with due consideration to the physicochemical properties of the therapeutic agent. For example, cherry syrup and orange syrup are acidic and therefore the solubility of acidic or some zwitterionic therapeutic agents may be lowered and may result in precipitation of the drug substance. Under these circumstances, the physical stability of the preparation will have been compromised and the shelf-life of the product will have been exceeded. The use of acidic syrups may additionally result in reduced chemical stability for acid-labile.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Syrups are highly concentrated, aqueous solutions of sugar or a sugar substitute that traditionally contain a flavouring agent, e.g. cherry syrup, cocoa syrup, orange syrup, raspberry syrup. An unflavored syrup is available that is composed of an aqueous solution containing 85% sucrose. Therapeutic ______ may either be directly incorporated into these systems or may be added as the syrup is being prepared. If the former method is employed, it is important to ensure that the therapeutic agent is soluble within the syrup base.",
+     "options": [
+      "acidic",
+      "activity",
+      "addition",
+      "agents"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Syrups are highly concentrated, aqueous solutions of sugar or a sugar substitute that traditionally contain a flavouring agent, e.g. cherry syrup, cocoa syrup, orange syrup, raspberry syrup. An unflavored syrup is available that is composed of an aqueous solution containing 85% sucrose. Therapeutic agents may either be directly incorporated into these systems or may be added as the syrup is being prepared. If the former method is employed, it is important to ensure that the therapeutic agent is soluble within the syrup base.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The speed of inversion is increased greatly by the presence of acids. The levulose formed during inversion is sweeter than sucrose, and thus the resulting syrup is sweeter than the original syrup. The levulose formed during the ______ also is responsible for the darkening of syrup. It is sensitive to heat and darkens readily, particularly in solution. If a sugar solution is excessively heated, the sweet taste is destroyed and a dark brown liquid is formed. This process is known as carameliztion.",
+     "options": [
+      "hydrolysis",
+      "activity",
+      "addition",
+      "acidic"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The speed of inversion is increased greatly by the presence of acids. The levulose formed during inversion is sweeter than sucrose, and thus the resulting syrup is sweeter than the original syrup. The levulose formed during the hydrolysis also is responsible for the darkening of syrup. It is sensitive to heat and darkens readily, particularly in solution. If a sugar solution is excessively heated, the sweet taste is destroyed and a dark brown liquid is formed. This process is known as carameliztion.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Oral solutions are administered to the gastrointestinal tract to provide systemic absorption of the therapeutic agent. Due to the resilience of the gastrointestinal environment, oral solutions may be formulated over a broad pH range. However, unless there are issues regarding the solubility or stability of the therapeutic agent, the usual pH of oral solutions is circa 7.0. Typically the following classes of ______ are used in the formulation of oral solutions:.",
+     "options": [
+      "effect",
+      "excipients",
+      "employed",
+      "efficacy"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Oral solutions are administered to the gastrointestinal tract to provide systemic absorption of the therapeutic agent. Due to the resilience of the gastrointestinal environment, oral solutions may be formulated over a broad pH range. However, unless there are issues regarding the solubility or stability of the therapeutic agent, the usual pH of oral solutions is circa 7.0. Typically the following classes of excipients are used in the formulation of oral solutions:.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The ______ of a preservative is dependent on the correct form of the preservative being available in the formulation at the required concentration to inhibit microbial growth (termed the minimum inhibitory concentration: MIC). Unfortunately, in many solution formulations, the concentration of preservative within the formulation may be affected by the presence of other excipients and by formulation pH. Factors that directly affect the efficacy of preservatives in oral solutions include:.",
+     "options": [
+      "acidic",
+      "addition",
+      "activity",
+      "alcohol"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The activity of a preservative is dependent on the correct form of the preservative being available in the formulation at the required concentration to inhibit microbial growth (termed the minimum inhibitory concentration: MIC). Unfortunately, in many solution formulations, the concentration of preservative within the formulation may be affected by the presence of other excipients and by formulation pH. Factors that directly affect the efficacy of preservatives in oral solutions include:.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Due to the inherent sweetness and moderately high viscosity of these systems, the addition of other sweetening agents and viscosity-modifying agents is not required. In addition, the high concentration of sucrose and associated unavailability of water (termed low water activity) ensures that the addition of preservatives is not required. As the concentration of sucrose is ______ from the upper limit (e.g. through dilution), the addition of preservatives may be required.",
+     "options": [
+      "range",
+      "required",
+      "result",
+      "reduced"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Due to the inherent sweetness and moderately high viscosity of these systems, the addition of other sweetening agents and viscosity-modifying agents is not required. In addition, the high concentration of sucrose and associated unavailability of water (termed low water activity) ensures that the addition of preservatives is not required. As the concentration of sucrose is reduced from the upper limit (e.g. through dilution), the addition of preservatives may be required.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "In some formulations, other non-sucrose bases may replace traditional syrup. One of the most popular is Sorbitol Solution USP, which contains 64% w/w sorbitol (a polyhydric ______), although other alternatives are available that are based on mixtures of sorbitol and glycerin. These non-sucrose bases may be mixed with traditional syrups, if required, in the formulation of oral syrups that possess a low concentration of sucrose in comparison to traditional syrups.",
+     "options": [
+      "alcohol",
+      "addition",
+      "amount",
+      "acidic"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “In some formulations, other non-sucrose bases may replace traditional syrup. One of the most popular is Sorbitol Solution USP, which contains 64% w/w sorbitol (a polyhydric alcohol), although other alternatives are available that are based on mixtures of sorbitol and glycerin. These non-sucrose bases may be mixed with traditional syrups, if required, in the formulation of oral syrups that possess a low concentration of sucrose in comparison to traditional syrups.”",
+     "difficulty": "hard"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Colors",
+     "back": "pharmaceutical ingredients that impart the preferred color to the formulation. When used in combination with flavors, the selected color should ‘match’ the flavor of the formulation, e.g. green with mint-flavored solutions, red for strawberry-flavored formulations.",
+     "kind": "definition"
+    },
+    {
+     "front": "Traditionally syrups",
+     "back": "composed of sucrose (usually between 60 and 80%) and purified water.",
+     "kind": "definition"
+    },
+    {
+     "front": "Syrup USP",
+     "back": "a self-preserved solution with a minimum chance of crystallization. It is important that the concentration of sucrose approach but not quite reach the saturated point.",
+     "kind": "definition"
+    },
+    {
+     "front": "When heat",
+     "back": "used in the preparation of syrups, there is almost certain to be an inversion of a slight portion of the sucrose. This reaction is termed inversion because invert sugar.",
+     "kind": "definition"
+    },
+    {
+     "front": "Certain flavors",
+     "back": "also associated with a (mild) therapeutic activity. For example, many antacids contain mint due to the carminative properties of this ingredient.",
+     "kind": "definition"
+    },
+    {
+     "front": "Four methods",
+     "back": "used for the preparation of syrups employed in USP.",
+     "kind": "definition"
+    },
+    {
+     "front": "Saccharometers",
+     "back": "used for the determination of the specific gravity of the syrups made by the hot method. The saccharometer may be floated in the syrup while boiling, and thus the exact concentration of sugar is determined without waiting to cool the syrup and having to heat it again to concentrates it further.",
+     "kind": "definition"
+    },
+    {
+     "front": "A low temperature",
+     "back": "the best method of preservation for syrups. The pharmacopoeia suggests that syrups be kept at low temperature in a cool place (usually not above 25 C).",
+     "kind": "definition"
+    },
+    {
+     "front": "Antioxidants are included in ______ solutions to enhance the stability of therapeutic agents that are susceptible to chemical degradation by oxidation. Typically antioxidants are molecules that are redox systems which exhibit higher oxidative potential than the therapeutic agent or, alternatively, are compounds that inhibit free radical-induced drug decomposition.",
+     "back": "Pharmaceutical",
+     "kind": "cloze"
+    },
+    {
+     "front": "Typically in aqueous solution ______ are oxidized (and hence degraded) in preference to the therapeutic agent, thereby protecting the drug from decomposition.",
+     "back": "Antioxidants",
+     "kind": "cloze"
+    },
+    {
+     "front": "Both water-soluble and water-insoluble antioxidants are commercially available, the choice of these being made according to the nature of the ______.",
+     "back": "Formulation",
+     "kind": "cloze"
+    },
+    {
+     "front": "Examples of antioxidants that are commonly used for aqueous ______ include:.",
+     "back": "Formulations",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ sulphite, sodium metabisulphite, sodium formaldehyde sulphoxylate and ascorbic acid.",
+     "back": "Sodium",
+     "kind": "cloze"
+    },
+    {
+     "front": "Examples of antioxidants that may be used in oil-based solutions include: butylated hydroxytoluene (BHT), butylated hydroxyanisole (BHA) and propyl gallate. Typically antioxidants are employed in low ______ (˂ 0.2% w/w) and it is usual for the concentration of antioxidant in the finished product to be markedly less than the initial concentration, due to oxidative degradation during manufacture of the dosage form.",
+     "back": "Concentrations",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 15
+  },
+  {
+   "id": "lecture-4",
+   "subject": "Pharmaceutics-I",
+   "title": "Pharmaceutics-I - Lecture 4",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 22,
+   "words": 1183,
+   "driveId": "101grhgvK_IBZ4STpPoKonFi9WZ15E6W7",
+   "driveUrl": "https://drive.google.com/file/d/101grhgvK_IBZ4STpPoKonFi9WZ15E6W7/view",
+   "topics": [],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "An elixir is a clear, sweetened hydroalcoholic solution that is formulated for oral use.",
+     "The concentration of alcohol required in the elixir is unique to each formulation and is sufficient to ensure that all of the other components within the formulation remain in solution.",
+     "For this purpose other polyol co-solvents may be incorporated into the formulation. The presence of alcohol in elixirs presents a possible problem in pediatric formulations and, indeed, for those adults who wish to avoid alcohol.",
+     "The typical components of an elixir are as follows:.",
+     "Generally the concentration of alcohol is greater than 10% v/v.",
+     "However, in some preparations, the concentration of alcohol may be greater than 40% v/v."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "As before, the concentration of co-solvents employed is dependent on the concentration of alcohol present, the type of co-solvent used and the solubility of the other ingredients in the alcohol/co-solvent blend. The following pharmacopoeial monographs shows the concentration of co-solvents in specific examples of the pharmaceutical elixirs. Two examples in the USP that illustrate the range of concentrations of co-solvents are Phenobarbital.",
+       "Sweetening agents. The concentration of sucrose in elixirs is less than that in syrups and accordingly elixirs require the addition of sweetening agents. The types of sweetening agents used are similar to those used in syrups, namely syrup, sorbitol solution and artificial sweeteners such as saccharin sodium.",
+       "It should be noted, however, that the high concentration of alcohol prohibits the incorporation of high concentrations of sucrose due to the limited solubility of this sweetening agent in the elixir vehicle. To obviate this problem, saccharin sodium, an agent which is used in small quantities and which exhibits the required solubility profile in the elixir, is employed."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Linctuses may also be formulated as sugar-free alternatives in which sucrose is replaced by sorbitol and the required concentration of sweetening agent.",
+       "Mouthwashes/gargles are designed for the treatment of infection and inflammation of the oral cavity. Formulations designed for this purpose employ water as the vehicle, although a co-solvent, e.g. alcohol, may be employed to solubilize the active agent.",
+       "The use of alcohol as a co-solvent may act to enhance the antimicrobial properties of the therapeutic agent."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "It is an aqueous solutions designed for application into body cavities. It is used as cleansing or antiseptic agents. Many types of douches are available such as: eye, nasal, pharyngeal and vaginal douches. Bulb syringe used to introduce these solutions into the required body parts or cavities. Douches can be present in the form of ready solution for application after dilution or in the form of compressed tablets or powder for dissolution in the required volume of water prior to application.",
+       "These are formulated as a small volume solution in an aqueous vehicle not in an oil vehicle, because the buffer capacity of the nasal mucosa is low. Formulated at pH.",
+       "These are simple solution of drugs in either water, glycerol, propylene glycol, or alcohol/water mixture for local use. The drugs incorporated in these preparations includes."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Dispersed systems consist of at least two phases: the substance that is dispersed known as the dispersed (or) internal phase, and a continuous (or) external phase.",
+       "Pharmaceutical suspensions are commonly referred to as dispersions in which the therapeutic agent is dispersed in the external phase (the vehicle).",
+       "Suspensions are a class of dispersed system in which divided solid is dispersed uniformly in a liquid dispersion medium. Dispersion can be classified according to the size of particles."
+      ]
+     }
+    ],
+    "revision": [
+     "As before, the concentration of co-solvents employed is dependent on the concentration of alcohol present, the type of co-solvent used and the solubility of the other ingredients in the alcohol/co-solvent blend. The following pharmacopoeial monographs shows the concentration of co-solvents in specific examples of the pharmaceutical elixirs. Two examples in the USP that illustrate the range of concentrations of co-solvents are Phenobarbital.",
+     "Sweetening agents. The concentration of sucrose in elixirs is less than that in syrups and accordingly elixirs require the addition of sweetening agents. The types of sweetening agents used are similar to those used in syrups, namely syrup, sorbitol solution and artificial sweeteners such as saccharin sodium.",
+     "It should be noted, however, that the high concentration of alcohol prohibits the incorporation of high concentrations of sucrose due to the limited solubility of this sweetening agent in the elixir vehicle. To obviate this problem, saccharin sodium, an agent which is used in small quantities and which exhibits the required solubility profile in the elixir, is employed.",
+     "Flavors and colors. All pharmaceutical elixirs should contain flavors and colors to increase the palatability and enhance the aesthetic qualities of the formulation. The presence of alcohol in the formulation allows the pharmaceutical scientist to use flavors and colors that may perhaps exhibit inappropriate solubility in aqueous solution. For example, it may be observed that in the two formulations cited above, essential oils were used as the flavoring agents. As before, the selected color should optimally match the chosen flavor.",
+     "Preservatives are not required in pharmaceutical elixirs that contain greater than circa.",
+     "Due to the volatile nature of some of the components of elixirs, elixirs should be packaged in tight containers and not stored at high temperatures.",
+     "Required to optimize the rheological properties of elixirs.",
+     "Linctuses are viscous preparations that contain the therapeutic agent dissolved in a vehicle composed of a high percentage of sucrose and, if required, other sweetening agents. These formulations are administered orally and are primarily employed for the treatment of cough, due to their soothing actions on the inflamed mucous membranes."
+    ],
+    "definitions": [
+     {
+      "term": "An elixir",
+      "definition": "a clear, sweetened hydroalcoholic solution that is formulated for oral use."
+     },
+     {
+      "term": "Preservatives",
+      "definition": "not required in pharmaceutical elixirs that contain greater than circa."
+     },
+     {
+      "term": "Other formulation components",
+      "definition": "frequently required to enhance the palatability and acceptability of the preparation. These include preservatives, colors, flavoring agents and non-cariogenic sweetening agents."
+     },
+     {
+      "term": "Enemas",
+      "definition": "pharmaceutical solutions that are administered rectally and are employed to ensure clearance of the bowel, usually by softening the faeces or by increasing the amount of water in the large bowel (osmotic laxatives)."
+     },
+     {
+      "term": "Pharmaceutical suspensions",
+      "definition": "commonly referred to as dispersions in which the therapeutic agent is dispersed in the external phase (the vehicle)."
+     },
+     {
+      "term": "Suspensions",
+      "definition": "a class of dispersed system in which divided solid is dispersed uniformly in a liquid dispersion medium. Dispersion can be classified according to the size of particles."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "It is an aqueous solutions designed for application into body cavities. It is used as cleansing or antiseptic ______. Many types of douches are available such as: eye, nasal, pharyngeal and vaginal douches. Bulb syringe used to introduce these solutions into the required body parts or cavities. Douches can be present in the form of ready solution for application after dilution or in the form of compressed tablets or powder for dissolution in the required volume of water prior to application.",
+     "options": [
+      "agent",
+      "alcohol",
+      "agents",
+      "application"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “It is an aqueous solutions designed for application into body cavities. It is used as cleansing or antiseptic agents. Many types of douches are available such as: eye, nasal, pharyngeal and vaginal douches. Bulb syringe used to introduce these solutions into the required body parts or cavities. Douches can be present in the form of ready solution for application after dilution or in the form of compressed tablets or powder for dissolution in the required volume of water prior to application.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "As before, the concentration of co-solvents employed is dependent on the concentration of alcohol present, the type of co-solvent used and the solubility of the other ingredients in the alcohol/co-solvent blend. The following pharmacopoeial monographs shows the concentration of co-solvents in specific examples of the pharmaceutical ______. Two examples in the USP that illustrate the range of concentrations of co-solvents are Phenobarbital.",
+     "options": [
+      "elixir",
+      "employed",
+      "enhance",
+      "elixirs"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “As before, the concentration of co-solvents employed is dependent on the concentration of alcohol present, the type of co-solvent used and the solubility of the other ingredients in the alcohol/co-solvent blend. The following pharmacopoeial monographs shows the concentration of co-solvents in specific examples of the pharmaceutical elixirs. Two examples in the USP that illustrate the range of concentrations of co-solvents are Phenobarbital.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "It should be noted, however, that the high concentration of ______ prohibits the incorporation of high concentrations of sucrose due to the limited solubility of this sweetening agent in the elixir vehicle. To obviate this problem, saccharin sodium, an agent which is used in small quantities and which exhibits the required solubility profile in the elixir, is employed.",
+     "options": [
+      "alcohol",
+      "application",
+      "aqueous",
+      "agent"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “It should be noted, however, that the high concentration of alcohol prohibits the incorporation of high concentrations of sucrose due to the limited solubility of this sweetening agent in the elixir vehicle. To obviate this problem, saccharin sodium, an agent which is used in small quantities and which exhibits the required solubility profile in the elixir, is employed.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Linctuses are viscous preparations that contain the therapeutic ______ dissolved in a vehicle composed of a high percentage of sucrose and, if required, other sweetening agents. These formulations are administered orally and are primarily employed for the treatment of cough, due to their soothing actions on the inflamed mucous membranes.",
+     "options": [
+      "application",
+      "agent",
+      "bowel",
+      "aqueous"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Linctuses are viscous preparations that contain the therapeutic agent dissolved in a vehicle composed of a high percentage of sucrose and, if required, other sweetening agents. These formulations are administered orally and are primarily employed for the treatment of cough, due to their soothing actions on the inflamed mucous membranes.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "A preparation ______ for topical application. The active ingredients are dissolved in a base consists of pyroxiline (nitrocellulose) (film former) solubilized in alcohol/ether or alcohol/acetone. Upon application, the solvent evaporated leave a tough flexible film that will seal small cuts or hold a drug in intimate contact with the skin.",
+     "options": [
+      "application",
+      "aqueous",
+      "designed",
+      "bowel"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “A preparation designed for topical application. The active ingredients are dissolved in a base consists of pyroxiline (nitrocellulose) (film former) solubilized in alcohol/ether or alcohol/acetone. Upon application, the solvent evaporated leave a tough flexible film that will seal small cuts or hold a drug in intimate contact with the skin.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Sweetening agents. The ______ of sucrose in elixirs is less than that in syrups and accordingly elixirs require the addition of sweetening agents. The types of sweetening agents used are similar to those used in syrups, namely syrup, sorbitol solution and artificial sweeteners such as saccharin sodium.",
+     "options": [
+      "cavities",
+      "co-solvent",
+      "co-solvents",
+      "concentration"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Sweetening agents. The concentration of sucrose in elixirs is less than that in syrups and accordingly elixirs require the addition of sweetening agents. The types of sweetening agents used are similar to those used in syrups, namely syrup, sorbitol solution and artificial sweeteners such as saccharin sodium.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "They are solution or mixtures of medicaments in not less than 50% by weight of glycerin, so, most of them are viscous or jelly-like consistency. They are hygroscopic solution and used mainly as a ______ in otic drops.It should be kept in a tight container.",
+     "options": [
+      "vehicle",
+      "aqueous",
+      "bowel",
+      "application"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “They are solution or mixtures of medicaments in not less than 50% by weight of glycerin, so, most of them are viscous or jelly-like consistency. They are hygroscopic solution and used mainly as a vehicle in otic drops.It should be kept in a tight container.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "They are alcoholic or hydroalcoholic solutions of volatile oils intended , mainly as flavoring agents. They are prepared by simple ______ or by maceration, in which, the leave of interest are macerated in purified water to extract water-soluble materials.",
+     "options": [
+      "small",
+      "solution",
+      "solutions",
+      "solubility"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “They are alcoholic or hydroalcoholic solutions of volatile oils intended , mainly as flavoring agents. They are prepared by simple solution or by maceration, in which, the leave of interest are macerated in purified water to extract water-soluble materials.”",
+     "difficulty": "hard"
+    }
+   ],
+   "cards": [
+    {
+     "front": "An elixir",
+     "back": "a clear, sweetened hydroalcoholic solution that is formulated for oral use.",
+     "kind": "definition"
+    },
+    {
+     "front": "Preservatives",
+     "back": "not required in pharmaceutical elixirs that contain greater than circa.",
+     "kind": "definition"
+    },
+    {
+     "front": "Other formulation components",
+     "back": "frequently required to enhance the palatability and acceptability of the preparation. These include preservatives, colors, flavoring agents and non-cariogenic sweetening agents.",
+     "kind": "definition"
+    },
+    {
+     "front": "Enemas",
+     "back": "pharmaceutical solutions that are administered rectally and are employed to ensure clearance of the bowel, usually by softening the faeces or by increasing the amount of water in the large bowel (osmotic laxatives).",
+     "kind": "definition"
+    },
+    {
+     "front": "Pharmaceutical suspensions",
+     "back": "commonly referred to as dispersions in which the therapeutic agent is dispersed in the external phase (the vehicle).",
+     "kind": "definition"
+    },
+    {
+     "front": "Suspensions",
+     "back": "a class of dispersed system in which divided solid is dispersed uniformly in a liquid dispersion medium. Dispersion can be classified according to the size of particles.",
+     "kind": "definition"
+    },
+    {
+     "front": "An elixir is a clear, sweetened hydroalcoholic solution that is ______ for oral use.",
+     "back": "Formulated",
+     "kind": "cloze"
+    },
+    {
+     "front": "The ______ of alcohol required in the elixir is unique to each formulation and is sufficient to ensure that all of the other components within the formulation remain in solution.",
+     "back": "Concentration",
+     "kind": "cloze"
+    },
+    {
+     "front": "For this purpose other polyol co-solvents may be incorporated into the formulation. The presence of alcohol in elixirs presents a possible problem in pediatric ______ and, indeed, for those adults who wish to avoid alcohol.",
+     "back": "Formulations",
+     "kind": "cloze"
+    },
+    {
+     "front": "The typical ______ of an elixir are as follows:.",
+     "back": "Components",
+     "kind": "cloze"
+    },
+    {
+     "front": "Generally the concentration of ______ is greater than 10% v/v.",
+     "back": "Alcohol",
+     "kind": "cloze"
+    },
+    {
+     "front": "However, in some ______, the concentration of alcohol may be greater than 40% v/v.",
+     "back": "Preparations",
+     "kind": "cloze"
+    },
+    {
+     "front": "As before, the concentration of co-solvents employed is dependent on the concentration of alcohol present, the type of co-solvent used and the solubility of the other ingredients in the alcohol/co-solvent blend. The following pharmacopoeial monographs shows the concentration of co-solvents in specific examples of the ______ elixirs. Two examples in the USP that illustrate the range of concentrations of co-solvents are Phenobarbital.",
+     "back": "Pharmaceutical",
+     "kind": "cloze"
+    },
+    {
+     "front": "Sweetening agents. The concentration of sucrose in elixirs is less than that in syrups and accordingly elixirs require the addition of sweetening agents. The types of sweetening agents used are similar to those used in syrups, namely syrup, sorbitol ______ and artificial sweeteners such as saccharin sodium.",
+     "back": "Solution",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 7
+  },
+  {
+   "id": "lecture-5-suspension",
+   "subject": "Pharmaceutics-I",
+   "title": "Pharmaceutics-I - Lecture 5 - Suspension",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 24,
+   "words": 2375,
+   "driveId": "1xs_LipgPegYVN_l5SL2s0WHY0UzubQMG",
+   "driveUrl": "https://drive.google.com/file/d/1xs_LipgPegYVN_l5SL2s0WHY0UzubQMG/view",
+   "topics": [
+    "F = Vu / Vo"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "The formulation of suspensions for oral administration requires consideration of both the physical properties of the therapeutic agent and the excipients required to ensure that the formulation is physically stable and suitable for administration to patients.",
+     "General formulation considerations are as follows.",
+     "Physical properties of the therapeutic agent.",
+     "The physical stability of suspensions may be enhanced by modifying (i.e.",
+     "Retarding) the rate of particle sedimentation.",
+     "According to Stokes’ law, the rate of sedimentation ( dv/dt ) is directly proportional to the square of the average diameter of the particles (termed d2)."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Therefore, as the average particle size of suspended particles is increased, there is a dramatic effect on the resultant rate of sedimentation, i.e. increasing the particle diameter two fold results in a fourfold increase in the rate of sedimentation.",
+       "This may be performed by either chemical (controlled precipitation) or physical methods (e.g. milling). It should be remembered that the energy required to reduce the average particle diameter to less than 10 µm is significant and therefore a compromise may have to be made concerning the actual particle size of therapeutic product used.",
+       "A phenomenon that may affect pharmaceutical suspensions and which influences the average particle size is crystal growth (sometimes referred to as Ostwald ripening). Small particles have a greater solubility (dissolution rate) than larger particles when dispersed in an aqueous vehicle. If there is a change (slight increase) in the storage temperature, this may enable the smaller particles to dissolve in the vehicle."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "OF THE PARTICLES OF A SUSPENSION in Cm / Second if the vehicle is water.",
+       "Flocculated suspensions show rapid sedimentation creating loose sediment.",
+       "Whereas, deflocculated suspensions show slow, but compact, sedimentation. The whole process of sedimentation can be viewed in opposite."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "The value for the flocculated suspension in the last Fig. is 0.8/0.2 = 4. That is, flocculated suspension creates four times more sediment than the deflocculated system. The degree of flocculation is a more useful parameter because it compares the suspension under investigation to a standard: the deflocculated state of the system.",
+       "Particles exist in suspension as separate entities.",
+       "Rate of sedimentation is slow, since each particle settles Rate of sedimentation is high, since particles settle as a floc, separately and particle size is minimal."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "The sedimentation volume reaches its maximum value and remains relatively constant within a certain range of zeta potential, where it changes from low positive potential to low negative potential.",
+       "When the potential becomes too negative, the sedimentation volume decreases again. A microscopic examination of bismuth subnitrate suspension showed that flocculation increases with the addition of electrolytes, and the extent of flocculation coincided with the sedimentation volume. Caking was observed at less than the maximum values of sedimentation volume.",
+       "Surfactants: Both ionic and nonionic surfactants can be used as flocculating agents. Ionic surfactants cause flocculation by neutralizing the charge on particles. Because of long structure, nonionic surfactants are adsorbed onto more than one particle, thereby, forming a loose flocculated structure."
+      ]
+     }
+    ],
+    "revision": [
+     "Therefore, as the average particle size of suspended particles is increased, there is a dramatic effect on the resultant rate of sedimentation, i.e. increasing the particle diameter two fold results in a fourfold increase in the rate of sedimentation.",
+     "This may be performed by either chemical (controlled precipitation) or physical methods (e.g. milling). It should be remembered that the energy required to reduce the average particle diameter to less than 10 µm is significant and therefore a compromise may have to be made concerning the actual particle size of therapeutic product used.",
+     "A phenomenon that may affect pharmaceutical suspensions and which influences the average particle size is crystal growth (sometimes referred to as Ostwald ripening). Small particles have a greater solubility (dissolution rate) than larger particles when dispersed in an aqueous vehicle. If there is a change (slight increase) in the storage temperature, this may enable the smaller particles to dissolve in the vehicle.",
+     "Crystallization of the dissolved drug may then occur on the surface of the larger particles, thereby increasing the average diameter of the suspended drug particles. This may therefore have implications regarding the physical stability of the suspension. One method that may be employed to reduce crystal growth is the inclusion of hydrophilic polymers within the formulation. These adsorb on to the suspended drug particles and offer a protective effect. In light of the potential problems associated with crystal growth, it is customary in formulation development to expose the suspension formulation to temperature cycling (e.g. repeated freeze–thaw cycles) and monitor changes in the average particle diameter and physical stability.",
+     "Wetting properties of the therapeutic agent.",
+     "Insoluble drug particles are hydrophobic and therefore may not be easily wetted, i.e. the vehicle will not readily form a layer around the suspended drug particle. To wet fully with an aqueous vehicle the contact angle (h), i.e. the angle at which the liquid/vapour interface meets the surface of the solid, must be low. The contact angle may be defined in terms of the interfacial tensions between the three phases.",
+     "Formulation considerations for orally administered suspension formulations.",
+     "Therefore, decreasing the interfacial tensions between the vehicle and the vapour and between the solid and the vehicle may reduce the contact angle. In practice this is achieved by the incorporation of surface-active agents into the formulation. These agents will decrease the interfacial tension by adsorbing at the vehicle/vapour interface and at the solid/liquid interface."
+    ],
+    "definitions": [
+     {
+      "term": "Rate of sedimentation",
+      "definition": "slow, since each particle settles Rate of sedimentation is high, since particles settle as a floc, separately and particle size is minimal."
+     },
+     {
+      "term": "The sediment",
+      "definition": "loosely packed and possesses a scaffold-like structure. Particles do not bond tightly to each other and a hard, dense cake does not form. The sediment is easy to redisperse, so as to reform the original suspension."
+     },
+     {
+      "term": "The suspension",
+      "definition": "somewhat unsightly, due to rapid sedimentation and the presence of an obvious, clear supernatant region. This can be minimized if the volume of sediment is made large. Ideally, volume of sediment should encompass the volume of the suspension."
+     },
+     {
+      "term": "Surfactants",
+      "definition": "Both ionic and nonionic surfactants can be used as flocculating agents. Ionic surfactants cause flocculation by neutralizing the charge on particles. Because of long structure, nonionic surfactants are adsorbed onto more than one particle, thereby, forming a loose flocculated structure."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Crystallization of the dissolved drug may then occur on the surface of the larger particles, thereby increasing the average diameter of the suspended drug particles. This may therefore have implications regarding the physical stability of the suspension. One method that may be employed to reduce crystal growth is the inclusion of hydrophilic polymers within the formulation. These adsorb on to the suspended drug particles and offer a protective effect. In light of the potential problems associated with crystal growth, it is customary in formulation development to expose the suspension formulation to temperature cycling (e.g. repeated freeze–thaw cycles) and monitor ______ in the average particle diameter and physical stability.",
+     "options": [
+      "changes",
+      "clear",
+      "compact",
+      "change"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Crystallization of the dissolved drug may then occur on the surface of the larger particles, thereby increasing the average diameter of the suspended drug particles. This may therefore have implications regarding the physical stability of the suspension. One method that may be employed to reduce crystal growth is the inclusion of hydrophilic polymers within the formulation. These adsorb on to the suspended drug particles and offer a protective effect. In light of the potential problems associated with crystal growth, it is customary in formulation development to expose the suspension formulation to temperature cycling (e.g. repeated freeze–thaw cycles) and monitor changes in the average particle diameter and physical stability.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Polymer: Linear and branched chain polymer form a gel-like network that adsorbs onto the surface of dispersed particles, holding them in a flocculated state. Moreover, hydrophilic polymers can also function as protective colloids. In this capacity, flocs are sterically prevented from adhering to one another. Loose sediment is the result. Some polymers, known as polyelectrolytes, can ionize in aqueous medium. The extent of ionization depends on the pH and the ionic strength of the dispersion medium. These polymers are able to act both electrostatically and sterically. Sodium carboxymethylcellulose was shown to function as a polyelectrolyte. Linear polymers e.g. sodium carboxymethylcellulose serve better as flocculating ______.",
+     "options": [
+      "addition",
+      "agents",
+      "agent",
+      "affect"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Polymer: Linear and branched chain polymer form a gel-like network that adsorbs onto the surface of dispersed particles, holding them in a flocculated state. Moreover, hydrophilic polymers can also function as protective colloids. In this capacity, flocs are sterically prevented from adhering to one another. Loose sediment is the result. Some polymers, known as polyelectrolytes, can ionize in aqueous medium. The extent of ionization depends on the pH and the ionic strength of the dispersion medium. These polymers are able to act both electrostatically and sterically. Sodium carboxymethylcellulose was shown to function as a polyelectrolyte. Linear polymers e.g. sodium carboxymethylcellulose serve better as flocculating agents.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The system is flocculated, but there is no sedimentation or caking. This system is also aesthetically elegant since there is no visible ______ supernatant. This type of system is said to be in flocculation equilibrium. It is possible to have F values greater than 1, when the ultimate volume of the sediment is greater than the original volume of the suspension. The particles in the suspension create such a loose network of flocs that the floc comes out of the dispersion medium. An extra vehicle should be added to cover the sediment.",
+     "options": [
+      "change",
+      "compact",
+      "clear",
+      "contact"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The system is flocculated, but there is no sedimentation or caking. This system is also aesthetically elegant since there is no visible clear supernatant. This type of system is said to be in flocculation equilibrium. It is possible to have F values greater than 1, when the ultimate volume of the sediment is greater than the original volume of the suspension. The particles in the suspension create such a loose network of flocs that the floc comes out of the dispersion medium. An extra vehicle should be added to cover the sediment.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "When the temperature goes down, the drug attempts to recrystallize on the surface of existing particles. Thus, gradually the larger particles will increase in size as the smaller particles decrease in size. Thus, a slight fluctuation of temperature may cause the particle size spectrum shift to higher values. This situation is especially true for slightly soluble drugs. This problem can be initially eliminated by using a narrow particle size range. Surface active agents or polymeric colloids can also prevent ______ growth by being adsorbed on the particle surface.",
+     "options": [
+      "change",
+      "compact",
+      "contact",
+      "crystal"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “When the temperature goes down, the drug attempts to recrystallize on the surface of existing particles. Thus, gradually the larger particles will increase in size as the smaller particles decrease in size. Thus, a slight fluctuation of temperature may cause the particle size spectrum shift to higher values. This situation is especially true for slightly soluble drugs. This problem can be initially eliminated by using a narrow particle size range. Surface active agents or polymeric colloids can also prevent crystal growth by being adsorbed on the particle surface.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Viscosity-increasing agents are cellulose derivatives (e.g., methylcellulose and hydroxypropyl methylcellulose). Other examples would be natural gums (e.g., acacia and tragacanth). The difference in density between the dispersed phase and dispersion medium can ______ the rate of settling. A difference of zero means no sedimentation. Since, the density of the dispersed phase cannot be changed, it would be necessary to increase the density of the medium. However, it is rarely possible to increase the vehicle density much above 1.3.",
+     "options": [
+      "affect",
+      "agent",
+      "angle",
+      "addition"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Viscosity-increasing agents are cellulose derivatives (e.g., methylcellulose and hydroxypropyl methylcellulose). Other examples would be natural gums (e.g., acacia and tragacanth). The difference in density between the dispersed phase and dispersion medium can affect the rate of settling. A difference of zero means no sedimentation. Since, the density of the dispersed phase cannot be changed, it would be necessary to increase the density of the medium. However, it is rarely possible to increase the vehicle density much above 1.3.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Insoluble drug particles are hydrophobic and therefore may not be easily wetted, i.e. the vehicle will not readily form a layer around the suspended drug particle. To wet fully with an ______ vehicle the contact angle (h), i.e. the angle at which the liquid/vapour interface meets the surface of the solid, must be low. The contact angle may be defined in terms of the interfacial tensions between the three phases.",
+     "options": [
+      "addition",
+      "aqueous",
+      "angle",
+      "agent"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Insoluble drug particles are hydrophobic and therefore may not be easily wetted, i.e. the vehicle will not readily form a layer around the suspended drug particle. To wet fully with an aqueous vehicle the contact angle (h), i.e. the angle at which the liquid/vapour interface meets the surface of the solid, must be low. The contact angle may be defined in terms of the interfacial tensions between the three phases.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Therefore, calcium ions are more powerful than sodium or potassium ions. However, trivalent ions are less commonly used because of their toxicity. When electrolytes are added to a positively charged deflocculated suspension, zeta potential decreases slowly. At a certain stage, upon persistent ______, it becomes zero. Beyond that limit, zeta potential becomes negative. As zeta potential decreases, the sedimentation volume increases sharply up to a point.",
+     "options": [
+      "agent",
+      "angle",
+      "addition",
+      "appearance"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Therefore, calcium ions are more powerful than sodium or potassium ions. However, trivalent ions are less commonly used because of their toxicity. When electrolytes are added to a positively charged deflocculated suspension, zeta potential decreases slowly. At a certain stage, upon persistent addition, it becomes zero. Beyond that limit, zeta potential becomes negative. As zeta potential decreases, the sedimentation volume increases sharply up to a point.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The most common categories of flocculating agents are electrolytes, surfactants and polymers. The first step in the preparation of suspension is wetting the already reduced particles, followed by the addition of suspending agents. Depending on the charge of the wetting agents and the particles, the resultant ______ could be flocculated or deflocculated. If it is deflocculated, the next step would be to add flocculating agents.",
+     "options": [
+      "decreases",
+      "deflocculated",
+      "density",
+      "dispersion"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The most common categories of flocculating agents are electrolytes, surfactants and polymers. The first step in the preparation of suspension is wetting the already reduced particles, followed by the addition of suspending agents. Depending on the charge of the wetting agents and the particles, the resultant dispersion could be flocculated or deflocculated. If it is deflocculated, the next step would be to add flocculating agents.”",
+     "difficulty": "hard"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Rate of sedimentation",
+     "back": "slow, since each particle settles Rate of sedimentation is high, since particles settle as a floc, separately and particle size is minimal.",
+     "kind": "definition"
+    },
+    {
+     "front": "The sediment",
+     "back": "loosely packed and possesses a scaffold-like structure. Particles do not bond tightly to each other and a hard, dense cake does not form. The sediment is easy to redisperse, so as to reform the original suspension.",
+     "kind": "definition"
+    },
+    {
+     "front": "The suspension",
+     "back": "somewhat unsightly, due to rapid sedimentation and the presence of an obvious, clear supernatant region. This can be minimized if the volume of sediment is made large. Ideally, volume of sediment should encompass the volume of the suspension.",
+     "kind": "definition"
+    },
+    {
+     "front": "Surfactants",
+     "back": "Both ionic and nonionic surfactants can be used as flocculating agents. Ionic surfactants cause flocculation by neutralizing the charge on particles. Because of long structure, nonionic surfactants are adsorbed onto more than one particle, thereby, forming a loose flocculated structure.",
+     "kind": "definition"
+    },
+    {
+     "front": "The formulation of suspensions for oral administration requires consideration of both the physical properties of the ______ agent and the excipients required to ensure that the formulation is physically stable and suitable for administration to patients.",
+     "back": "Therapeutic",
+     "kind": "cloze"
+    },
+    {
+     "front": "General formulation ______ are as follows.",
+     "back": "Considerations",
+     "kind": "cloze"
+    },
+    {
+     "front": "Physical ______ of the therapeutic agent.",
+     "back": "Properties",
+     "kind": "cloze"
+    },
+    {
+     "front": "The physical stability of ______ may be enhanced by modifying (i.e.",
+     "back": "Suspensions",
+     "kind": "cloze"
+    },
+    {
+     "front": "Retarding) the rate of particle ______.",
+     "back": "Sedimentation",
+     "kind": "cloze"
+    },
+    {
+     "front": "According to Stokes’ law, the rate of sedimentation ( dv/dt ) is directly proportional to the square of the average diameter of the ______ (termed d2).",
+     "back": "Particles",
+     "kind": "cloze"
+    },
+    {
+     "front": "Therefore, as the average particle size of ______ particles is increased, there is a dramatic effect on the resultant rate of sedimentation, i.e. increasing the particle diameter two fold results in a fourfold increase in the rate of sedimentation.",
+     "back": "Suspended",
+     "kind": "cloze"
+    },
+    {
+     "front": "This may be performed by either chemical (controlled precipitation) or physical methods (e.g. milling). It should be remembered that the energy required to reduce the average particle diameter to less than 10 µm is ______ and therefore a compromise may have to be made concerning the actual particle size of therapeutic product used.",
+     "back": "Significant",
+     "kind": "cloze"
+    },
+    {
+     "front": "A phenomenon that may affect pharmaceutical suspensions and which influences the average particle size is crystal growth (sometimes referred to as Ostwald ripening). Small particles have a greater solubility (dissolution rate) than larger particles when dispersed in an aqueous vehicle. If there is a change (slight increase) in the storage ______, this may enable the smaller particles to dissolve in the vehicle.",
+     "back": "Temperature",
+     "kind": "cloze"
+    },
+    {
+     "front": "Crystallization of the dissolved drug may then occur on the surface of the larger particles, thereby increasing the average diameter of the suspended drug particles. This may therefore have implications regarding the physical stability of the suspension. One method that may be employed to reduce crystal growth is the inclusion of hydrophilic polymers within the ______. These adsorb on to the suspended drug particles and offer a protective effect. In light of the potential problems associated with crystal growth, it is customary in formulation development to expose the suspension formulation to temperature cycling (e.g. repeated freeze–thaw cycles) and monitor changes in the average particle diameter and physical stability.",
+     "back": "Formulation",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 15
+  },
+  {
+   "id": "lecture-7-suspension-s-excipients-and-manufacture",
+   "subject": "Pharmaceutics-I",
+   "title": "Pharmaceutics-I - Lecture 7 - Suspension Excipients and Manufacture",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 31,
+   "words": 1495,
+   "driveId": "1tvG6_zi7rExZ0QTNwLzRwZDg76RuiEbY",
+   "driveUrl": "https://drive.google.com/file/d/1tvG6_zi7rExZ0QTNwLzRwZDg76RuiEbY/view",
+   "topics": [
+    "Lecture 7 – Dosage Forms 1",
+    "LEARNING OBJECTIVES",
+    "• Palatability",
+    "Acidic (≲ 5)",
+    "E – Preservatives: Important Notes"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Part 2: Excipients and manufacture.",
+     "Suspensions – Part 2: excipients and manufacture.",
+     "By the end of this lecture, you should be able to:.",
+     "Distinguish the excipients shared with oral solutions from those unique to suspensions.",
+     "Describe steric stabilisation, bridging and the rheology of polymer-based suspending agents.",
+     "Select preservatives, antioxidants, sweeteners and flavours, and predict excipient interactions."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Explain the roles of wetting agents, flocculating agents and suspending agents.",
+       "Compare the common suspending agents.",
+       "Outline the manufacturing routes: direct incorporation, precipitation and dry powder for reconstitution."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Steric effect and repulsion prevent close contact and caking.",
+       "Bridging (with polyvalent ions) gives controlled flocculation.",
+       "Raise the viscosity of the vehicle – they act as suspending agents."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "D – Hydrophilic polymers: EXAMPLES – Cellulose derivatives.",
+       "More soluble in cold water.",
+       "Gels on heating, reverts on cooling."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "G – Antioxidants and chelating agents.",
+       "Lower oxidation potential than the drug.",
+       "Sodium sulphite, sodium metabisulphite, sodium formaldehyde sulphoxylate, ascorbic acid."
+      ]
+     }
+    ],
+    "revision": [
+     "Explain the roles of wetting agents, flocculating agents and suspending agents.",
+     "Compare the common suspending agents.",
+     "Outline the manufacturing routes: direct incorporation, precipitation and dry powder for reconstitution.",
+     "Solution excipients + physical stabilisers.",
+     "Vehicle (purified water) and buffer.",
+     "Wetting agents: disperse hydrophobic powders.",
+     "Flocculating agents: electrolytes, surfactants, polymers.",
+     "Suspending agents: hydrophilic polymers, clays."
+    ],
+    "definitions": [
+     {
+      "term": "Buffer",
+      "definition": "controls pH e.g., citric acid / sodium citrate is the most common system."
+     },
+     {
+      "term": "Caution",
+      "definition": "excess surfactant causes foaming, bitter taste, deflocculation and binding of preservative (see section E)."
+     },
+     {
+      "term": "Higher valency",
+      "definition": "more effective (Al3+ > Ca2+ >."
+     },
+     {
+      "term": "Shear-thinning flow",
+      "definition": "thick in the bottle, pourable when shaken."
+     },
+     {
+      "term": "Viscosity",
+      "definition": "lost on heating above ~60 °C because the chains depolymerise."
+     },
+     {
+      "term": "Viscosity (anionic)",
+      "definition": "reacts with Ca2+ (gelling / bridging)."
+     },
+     {
+      "term": "Oral suspensions",
+      "definition": "non-sterile, but microbial numbers are restricted."
+     },
+     {
+      "term": "Aqueous oral",
+      "definition": "≤ 102 bacteria and ≤ 101 fungi per g or mL."
+     },
+     {
+      "term": "Non-aqueous oral",
+      "definition": "≤ 103 bacteria and ≤ 102 fungi."
+     },
+     {
+      "term": "Remedy",
+      "definition": "raise the initial concentration, or choose a preservative that binds less ii- Check that the preservative does not harm product stability."
+     },
+     {
+      "term": "Poorly soluble drug",
+      "definition": "mostly undissolved, so less taste exposure."
+     },
+     {
+      "term": "Problem",
+      "definition": "ionic by-products form. If their concentration is too high, the precipitate must be washed with an aqueous solvent."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Problem: ionic by-products form. If their concentration is too high, the precipitate must be washed with an ______ solvent.",
+     "options": [
+      "adsorb",
+      "aqueous",
+      "agents",
+      "agent"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Problem: ionic by-products form. If their concentration is too high, the precipitate must be washed with an aqueous solvent.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "With the wetting ______ or a humectant to a smooth paste, which is then diluted with the vehicle.",
+     "options": [
+      "adsorb",
+      "agents",
+      "agent",
+      "alginate"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “With the wetting agent or a humectant to a smooth paste, which is then diluted with the vehicle.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Anionic polymers (e.g. CMC, ______, xanthan) are used with di- or trivalent ions (Mg2+, Ca2+, Al3+).",
+     "options": [
+      "adsorb",
+      "agents",
+      "bacteria",
+      "alginate"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Anionic polymers (e.g. CMC, alginate, xanthan) are used with di- or trivalent ions (Mg2+, Ca2+, Al3+).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Enough to enhance repulsion at ______ range, but not so much that flocculation is prevented.",
+     "options": [
+      "close",
+      "chain",
+      "change",
+      "cellulose"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Enough to enhance repulsion at close range, but not so much that flocculation is prevented.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______: controls pH e.g., citric acid / sodium citrate is the most common system.",
+     "options": [
+      "Adsorb",
+      "Buffer",
+      "Bacteria",
+      "Agents"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Buffer: controls pH e.g., citric acid / sodium citrate is the most common system.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Recovery should be rapid, so ______ stay suspended while the dose is measured.",
+     "options": [
+      "particle",
+      "physical",
+      "particles",
+      "polymer"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Recovery should be rapid, so particles stay suspended while the dose is measured.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "No flow until a minimum stress is applied (clays, carbomer, ______ systems).",
+     "options": [
+      "adsorb",
+      "agents",
+      "bacteria",
+      "flocculated"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “No flow until a minimum stress is applied (clays, carbomer, flocculated systems).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "______ is lost on heating above ~60 °C because the chains depolymerise.",
+     "options": [
+      "Viscosity",
+      "Agents",
+      "Bacteria",
+      "Adsorb"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Viscosity is lost on heating above ~60 °C because the chains depolymerise.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Buffer",
+     "back": "controls pH e.g., citric acid / sodium citrate is the most common system.",
+     "kind": "definition"
+    },
+    {
+     "front": "Caution",
+     "back": "excess surfactant causes foaming, bitter taste, deflocculation and binding of preservative (see section E).",
+     "kind": "definition"
+    },
+    {
+     "front": "Higher valency",
+     "back": "more effective (Al3+ > Ca2+ >.",
+     "kind": "definition"
+    },
+    {
+     "front": "Shear-thinning flow",
+     "back": "thick in the bottle, pourable when shaken.",
+     "kind": "definition"
+    },
+    {
+     "front": "Viscosity",
+     "back": "lost on heating above ~60 °C because the chains depolymerise.",
+     "kind": "definition"
+    },
+    {
+     "front": "Viscosity (anionic)",
+     "back": "reacts with Ca2+ (gelling / bridging).",
+     "kind": "definition"
+    },
+    {
+     "front": "Oral suspensions",
+     "back": "non-sterile, but microbial numbers are restricted.",
+     "kind": "definition"
+    },
+    {
+     "front": "Aqueous oral",
+     "back": "≤ 102 bacteria and ≤ 101 fungi per g or mL.",
+     "kind": "definition"
+    },
+    {
+     "front": "Non-aqueous oral",
+     "back": "≤ 103 bacteria and ≤ 102 fungi.",
+     "kind": "definition"
+    },
+    {
+     "front": "Remedy",
+     "back": "raise the initial concentration, or choose a preservative that binds less ii- Check that the preservative does not harm product stability.",
+     "kind": "definition"
+    },
+    {
+     "front": "Poorly soluble drug",
+     "back": "mostly undissolved, so less taste exposure.",
+     "kind": "definition"
+    },
+    {
+     "front": "Problem",
+     "back": "ionic by-products form. If their concentration is too high, the precipitate must be washed with an aqueous solvent.",
+     "kind": "definition"
+    },
+    {
+     "front": "______ – Part 2: excipients and manufacture.",
+     "back": "Suspensions",
+     "kind": "cloze"
+    },
+    {
+     "front": "Distinguish the ______ shared with oral solutions from those unique to suspensions.",
+     "back": "Excipients",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 9
+  },
+  {
+   "id": "lecture-8-colloidal-dispersion",
+   "subject": "Pharmaceutics-I",
+   "title": "Pharmaceutics-I - Lecture 8 - Colloidal Dispersion",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 44,
+   "words": 1733,
+   "driveId": "1x5yKYc2B-MryCQUCx6k7mZ76JkkPUTkv",
+   "driveUrl": "https://drive.google.com/file/d/1x5yKYc2B-MryCQUCx6k7mZ76JkkPUTkv/view",
+   "topics": [
+    "Lecture 8 – Dosage Forms 1",
+    "COLLOIDAL DISPERSION",
+    "LEARNING OBJECTIVES",
+    "TYPES OF COLLOIDAL SYSTEMS",
+    "ASSOCIATION COLLOIDS",
+    "ASSOCIATION COLLOIDS",
+    "ASSOCIATION COLLOIDS",
+    "PREPARATION OF COLLOIDS"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "By the end of this lecture you should be able to:.",
+     "Define colloidal dispersions and place them between true solutions and coarse dispersions.",
+     "Classify colloids as lyophilic, lyophobic or association colloids.",
+     "Describe how colloids are prepared and purified.",
+     "Explain the kinetic, optical and electrical properties of colloids.",
+     "Explain colloid stability: zeta potential, DLVO theory, electrolytes and protective colloids."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Relate colloid principles to pharmaceutical uses (solubilisation, dialysis, drug delivery).",
+       "Where they fit among dispersed systems.",
+       "Dispersed systems are classified by particle size."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Anionic → NH-CH2-CH2-COO Na +.",
+       "Zwitterion → +NH2-CH2-CH2-COO - none.",
+       "Lyophobic vs lyophilic vs association colloids."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Valid only for very dilute, non-interacting solutions.",
+       "A non-diffusible charged macromolecule alters ion transfer.",
+       "Pushes the diffusible drug ion across the membrane faster."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Depend on difference in size between colloidal particles & molecular particles (impurities).",
+       "Pore size of used semi permeable membrane prevent passage of colloidal particles & permit passage of small molecules & ions.",
+       "Dialysis accelerated by an electric potential."
+      ]
+     }
+    ],
+    "revision": [
+     "Relate colloid principles to pharmaceutical uses (solubilisation, dialysis, drug delivery).",
+     "Where they fit among dispersed systems.",
+     "Dispersed systems are classified by particle size.",
+     "A heterogeneous dispersed system in which one substance is divided into minute particles of 1 nm to 1000 nm (colloidal particles), dispersed throughout a second substance, usually a liquid.",
+     "Dispersed phase = the colloidal particles.",
+     "Dispersion medium = the solvent.",
+     "A sol is a colloidal dispersion of a solid in a liquid: aquasol / hydrosol (water) or alcosol (alcohol).",
+     "Colloidal systems by phase: this lecture focuses on sols."
+    ],
+    "definitions": [
+     {
+      "term": "Explain colloid stability",
+      "definition": "zeta potential, DLVO theory, electrolytes and protective colloids."
+     },
+     {
+      "term": "A sol",
+      "definition": "a colloidal dispersion of a solid in a liquid: aquasol / hydrosol (water) or alcosol (alcohol)."
+     },
+     {
+      "term": "A sol (solvent-specific)",
+      "definition": "acacia + water → hydrophilic lyophilic sol acacia + benzene → no sol."
+     },
+     {
+      "term": "If the medium",
+      "definition": "separated from the dispersed phase, simply remixing re-forms the sol → reversible sols."
+     },
+     {
+      "term": "Particle",
+      "definition": "an aggregate of many atoms or molecules."
+     },
+     {
+      "term": "Core",
+      "definition": "non-polar drugs (hydrocarbons, fat-soluble vitamins, steroids)."
+     },
+     {
+      "term": "Dispersion",
+      "definition": "coarse particles are reduced in size."
+     },
+     {
+      "term": "Reduction",
+      "definition": "noble-metal salts + formaldehyde or pyrogallol → atoms → charged aggregates."
+     },
+     {
+      "term": "Oxidation",
+      "definition": "H₂S oxidized to sulfur atoms → sulfur sol."
+     },
+     {
+      "term": "Hydrolysis",
+      "definition": "FeCl₃ in a large volume of water → red hydrated ferric oxide sol."
+     },
+     {
+      "term": "Double decomposition",
+      "definition": "H₂S + arsenous acid → arsenous sulfide sol."
+     },
+     {
+      "term": "Arsenous sulfide sol",
+      "definition": "why excess H₂S gives a stable sol."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "A heterogeneous dispersed system in which one substance is divided into minute particles of 1 nm to 1000 nm (______ particles), dispersed throughout a second substance, usually a liquid.",
+     "options": [
+      "charge",
+      "charged",
+      "coarse",
+      "colloidal"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “A heterogeneous dispersed system in which one substance is divided into minute particles of 1 nm to 1000 nm (colloidal particles), dispersed throughout a second substance, usually a liquid.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The diffuse layer carries a ______ equal and opposite to the fixed layer, so the system is neutral overall ii- The electrical double layer.",
+     "options": [
+      "charge",
+      "coarse",
+      "colloid",
+      "charged"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The diffuse layer carries a charge equal and opposite to the fixed layer, so the system is neutral overall ii- The electrical double layer.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Electrodialysis is carried out in a three compartment vessel with electrodes in the outer compartments containing ______ and the sol in the center compartment.",
+     "options": [
+      "acacia",
+      "water",
+      "aggregate",
+      "across"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Electrodialysis is carried out in a three compartment vessel with electrodes in the outer compartments containing water and the sol in the center compartment.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "A ______ beam is scattered, so it is visible as a cone through a sol (intense for lyophobic, faint for lyophilic).",
+     "options": [
+      "layer",
+      "liquid",
+      "light",
+      "lyophilic"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “A light beam is scattered, so it is visible as a cone through a sol (intense for lyophobic, faint for lyophilic).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "A sol is a colloidal ______ of a solid in a liquid: aquasol / hydrosol (water) or alcosol (alcohol).",
+     "options": [
+      "depends",
+      "dialysis",
+      "diffuse",
+      "dispersion"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “A sol is a colloidal dispersion of a solid in a liquid: aquasol / hydrosol (water) or alcosol (alcohol).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "If the medium is separated from the ______ phase, simply remixing re-forms the sol → reversible sols.",
+     "options": [
+      "dispersed",
+      "dialysis",
+      "diffuse",
+      "depends"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “If the medium is separated from the dispersed phase, simply remixing re-forms the sol → reversible sols.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "At the isoelectric point the ______ has the least charge and solvation, so it is least stable.",
+     "options": [
+      "charged",
+      "colloid",
+      "colloids",
+      "coarse"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “At the isoelectric point the colloid has the least charge and solvation, so it is least stable.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Apply pressure (or suction) Solvent & small particles forced ______ a membrane while colloidal particles are retained.",
+     "options": [
+      "acacia",
+      "aggregate",
+      "across",
+      "arsenous"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Apply pressure (or suction) Solvent & small particles forced across a membrane while colloidal particles are retained.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Explain colloid stability",
+     "back": "zeta potential, DLVO theory, electrolytes and protective colloids.",
+     "kind": "definition"
+    },
+    {
+     "front": "A sol",
+     "back": "a colloidal dispersion of a solid in a liquid: aquasol / hydrosol (water) or alcosol (alcohol).",
+     "kind": "definition"
+    },
+    {
+     "front": "A sol (solvent-specific)",
+     "back": "acacia + water → hydrophilic lyophilic sol acacia + benzene → no sol.",
+     "kind": "definition"
+    },
+    {
+     "front": "If the medium",
+     "back": "separated from the dispersed phase, simply remixing re-forms the sol → reversible sols.",
+     "kind": "definition"
+    },
+    {
+     "front": "Particle",
+     "back": "an aggregate of many atoms or molecules.",
+     "kind": "definition"
+    },
+    {
+     "front": "Core",
+     "back": "non-polar drugs (hydrocarbons, fat-soluble vitamins, steroids).",
+     "kind": "definition"
+    },
+    {
+     "front": "Dispersion",
+     "back": "coarse particles are reduced in size.",
+     "kind": "definition"
+    },
+    {
+     "front": "Reduction",
+     "back": "noble-metal salts + formaldehyde or pyrogallol → atoms → charged aggregates.",
+     "kind": "definition"
+    },
+    {
+     "front": "Oxidation",
+     "back": "H₂S oxidized to sulfur atoms → sulfur sol.",
+     "kind": "definition"
+    },
+    {
+     "front": "Hydrolysis",
+     "back": "FeCl₃ in a large volume of water → red hydrated ferric oxide sol.",
+     "kind": "definition"
+    },
+    {
+     "front": "Double decomposition",
+     "back": "H₂S + arsenous acid → arsenous sulfide sol.",
+     "kind": "definition"
+    },
+    {
+     "front": "Arsenous sulfide sol",
+     "back": "why excess H₂S gives a stable sol.",
+     "kind": "definition"
+    },
+    {
+     "front": "Define colloidal ______ and place them between true solutions and coarse dispersions.",
+     "back": "Dispersions",
+     "kind": "cloze"
+    },
+    {
+     "front": "Classify colloids as lyophilic, lyophobic or ______ colloids.",
+     "back": "Association",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 11
+  },
+  {
+   "id": "lecture-9-part1-emulsion",
+   "subject": "Pharmaceutics-I",
+   "title": "Pharmaceutics-I - Lecture 9 - Emulsions Part 1",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 35,
+   "words": 1953,
+   "driveId": "1zt_xT7WXfbNVzT8lUaZiDYt0GnpB9w_i",
+   "driveUrl": "https://drive.google.com/file/d/1zt_xT7WXfbNVzT8lUaZiDYt0GnpB9w_i/view",
+   "topics": [
+    "Lecture 9 – Dosage Forms 1",
+    "PART 1",
+    "LEARNING OBJECTIVES",
+    "Emulsions – Part 1",
+    "HLB SYSTEM",
+    "Span 85",
+    "Span 80",
+    "Span 60"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "By the end of this lecture you should be able to:.",
+     "Classify o/w, w/o and multiple emulsions.",
+     "Explain why emulsions are thermodynamically unstable and how emulsifiers help.",
+     "Describe the advantages, disadvantages and applications of emulsions by route.",
+     "Identify the type of an emulsion by dilution, dye and conductivity tests.",
+     "Discuss what determines emulsion type:."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Phase volume, emulsifier solubility, viscosity.",
+       "The terms emulsions and creams refer to disperse systems in which one immiscible liquid phase is dispersed as droplets within a second liquid phase.",
+       "They are commonly used pharmaceutical products that are :."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "For example, the cathartic effect of oils, e.g. liquid paraffin, is enhanced following administration to the patient as droplets within an o/w emulsion.",
+       "The taste of the oil may be masked using sweetening and flavoring agents.",
+       "If the therapeutic agent is irritant when applied topically, the irritancy may be reduced by formulation of the drug within the internal phase of an o/w emulsion."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "It should be remembered that the higher the phase volume of the internal phase → greater the probability of droplet coalescence.",
+       "Interestingly, although the above description holds true for o/w emulsions, the critical value for w/o emulsions is markedly lower (about 40%).",
+       "This is due to the greater mechanical properties of hydrophilic polymer or polar surface-active agents (used to form o/w emulsions)."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Surfactants exhibiting an HLB between 9 and 16 are used to produce o/w emulsions (termed o/w emulsifying agents).",
+       "These agents form stable milky dispersions in water (HLB 9–10.5), translucent/clear dispersions in water (HLB 10.5–13) or clear solutions (HLB 13–16).",
+       "The HLB value of ionic surfactant is frequently greater than 16."
+      ]
+     }
+    ],
+    "revision": [
+     "Phase volume, emulsifier solubility, viscosity.",
+     "The terms emulsions and creams refer to disperse systems in which one immiscible liquid phase is dispersed as droplets within a second liquid phase.",
+     "They are commonly used pharmaceutical products that are :.",
+     "Used for the treatment of external disorders.",
+     "Used for total parenteral nutrition.",
+     "Rectal administration of antiepileptic agents.",
+     "Droplet size controls appearance and stability.",
+     "Typical oral emulsions (about 1–10 µm)."
+    ],
+    "definitions": [
+     {
+      "term": "Explain why emulsions",
+      "definition": "thermodynamically unstable and how emulsifiers help."
+     },
+     {
+      "term": "Emulsions",
+      "definition": "fluid → oral, parenteral and some topical use."
+     },
+     {
+      "term": "Creams",
+      "definition": "semi-solid, higher consistency → topical use."
+     },
+     {
+      "term": "Emulsions and creams",
+      "definition": "fundamentally unstable systems, which, in the absence of emulsifying agents, will separate into the two separate phases."
+     },
+     {
+      "term": "Some drugs",
+      "definition": "more readily absorbed when administered as an emulsion than as other oral comparator formulations."
+     },
+     {
+      "term": "Pharmaceutical emulsions",
+      "definition": "thermodynamically unstable and therefore must be formulated to stabilize the emulsion from separation of the two phases."
+     },
+     {
+      "term": "Sterile oil-in-water emulsions",
+      "definition": "used to deliver oily nutrients intravenously to patients, using non-toxic emulsifying agents, such as lecithin (o/w emulsifier)."
+     },
+     {
+      "term": "Emulsion",
+      "definition": "for oral or I.V. administration → o/w."
+     },
+     {
+      "term": "Phase-volume ratio",
+      "definition": "the volume of the internal phase compared with that of the external phase."
+     },
+     {
+      "term": "Internal phase volume",
+      "definition": "0 % → 100 % (schematic scale)."
+     },
+     {
+      "term": "HLB",
+      "definition": "a ratio scale that assigns a number to a surface-active agent, based on the contributions of the individual groupings on the molecule."
+     },
+     {
+      "term": "If the viscosity",
+      "definition": "high → the diffusion of the surface-active agent to the droplet surface will be reduced, as viscosity is inversely proportional to the diffusion coefficient of the surfactants."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Water, being the continuous phase, will conduct electricity Oil is the continuous phase will ______ throughout the system. Two metal electrodes, when placed in not conduct electricity. The tests such a preparation with a battery and suitable light source lamp will not glow or will only connected in series will cause the lamp to glow.",
+     "options": [
+      "coalescence",
+      "colorless",
+      "consistency",
+      "conductivity"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Water, being the continuous phase, will conduct electricity Oil is the continuous phase will conductivity throughout the system. Two metal electrodes, when placed in not conduct electricity. The tests such a preparation with a battery and suitable light source lamp will not glow or will only connected in series will cause the lamp to glow.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "There are two principal types of emulsion a) Oil in water (o/w) : oil (or internal) phase is ______ as droplets through the external aqueous phase b) Water in oil (w/o) : the internal phase is composed of water droplets and the external phase is non-aqueous.",
+     "options": [
+      "dispersed",
+      "dilution",
+      "dispersions",
+      "determine"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “There are two principal types of emulsion a) Oil in water (o/w) : oil (or internal) phase is dispersed as droplets through the external aqueous phase b) Water in oil (w/o) : the internal phase is composed of water droplets and the external phase is non-aqueous.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "If the viscosity is high → the diffusion of the surface-active ______ to the droplet surface will be reduced, as viscosity is inversely proportional to the diffusion coefficient of the surfactants.",
+     "options": [
+      "administration",
+      "agent",
+      "aqueous",
+      "agents"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “If the viscosity is high → the diffusion of the surface-active agent to the droplet surface will be reduced, as viscosity is inversely proportional to the diffusion coefficient of the surfactants.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Surface-active ______ contain both hydrophilic and lipophilic groups and therefore it is the relative contributions of these that determine whether the agent is predominantly hydrophilic or lipophilic (hydrophobic).",
+     "options": [
+      "administration",
+      "aqueous",
+      "agents",
+      "coalescence"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Surface-active agents contain both hydrophilic and lipophilic groups and therefore it is the relative contributions of these that determine whether the agent is predominantly hydrophilic or lipophilic (hydrophobic).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "B) ______ with water: o/w emulsions may be diluted with water (as this is the composition of the external phase) whereas w/o emulsions cannot be diluted with water.",
+     "options": [
+      "Determine",
+      "Dispersions",
+      "Droplet",
+      "Dilution"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “B) Dilution with water: o/w emulsions may be diluted with water (as this is the composition of the external phase) whereas w/o emulsions cannot be diluted with water.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "C) Use of dyes: oil-soluble dyes (e.g. Scarlrt red & Sudan III ) will stain the ______ phase if the emulsion is an o/w emulsion whereas water-soluble dyes.",
+     "options": [
+      "internal",
+      "increase",
+      "ionic",
+      "identify"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “C) Use of dyes: oil-soluble dyes (e.g. Scarlrt red & Sudan III ) will stain the internal phase if the emulsion is an o/w emulsion whereas water-soluble dyes.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "If the therapeutic agent is irritant when applied topically, the irritancy may be reduced by formulation of the drug within the internal phase of an o/w ______.",
+     "options": [
+      "effect",
+      "emulsion",
+      "emulsions",
+      "emulsifier"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “If the therapeutic agent is irritant when applied topically, the irritancy may be reduced by formulation of the drug within the internal phase of an o/w emulsion.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "In general, if the viscosity of one phase is preferentially increased, there is a greater chance of that phase being the ______ phase of the emulsion.",
+     "options": [
+      "effect",
+      "emulsifier",
+      "external",
+      "emulsions"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “In general, if the viscosity of one phase is preferentially increased, there is a greater chance of that phase being the external phase of the emulsion.”",
+     "difficulty": "hard"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Explain why emulsions",
+     "back": "thermodynamically unstable and how emulsifiers help.",
+     "kind": "definition"
+    },
+    {
+     "front": "Emulsions",
+     "back": "fluid → oral, parenteral and some topical use.",
+     "kind": "definition"
+    },
+    {
+     "front": "Creams",
+     "back": "semi-solid, higher consistency → topical use.",
+     "kind": "definition"
+    },
+    {
+     "front": "Emulsions and creams",
+     "back": "fundamentally unstable systems, which, in the absence of emulsifying agents, will separate into the two separate phases.",
+     "kind": "definition"
+    },
+    {
+     "front": "Some drugs",
+     "back": "more readily absorbed when administered as an emulsion than as other oral comparator formulations.",
+     "kind": "definition"
+    },
+    {
+     "front": "Pharmaceutical emulsions",
+     "back": "thermodynamically unstable and therefore must be formulated to stabilize the emulsion from separation of the two phases.",
+     "kind": "definition"
+    },
+    {
+     "front": "Sterile oil-in-water emulsions",
+     "back": "used to deliver oily nutrients intravenously to patients, using non-toxic emulsifying agents, such as lecithin (o/w emulsifier).",
+     "kind": "definition"
+    },
+    {
+     "front": "Emulsion",
+     "back": "for oral or I.V. administration → o/w.",
+     "kind": "definition"
+    },
+    {
+     "front": "Phase-volume ratio",
+     "back": "the volume of the internal phase compared with that of the external phase.",
+     "kind": "definition"
+    },
+    {
+     "front": "Internal phase volume",
+     "back": "0 % → 100 % (schematic scale).",
+     "kind": "definition"
+    },
+    {
+     "front": "HLB",
+     "back": "a ratio scale that assigns a number to a surface-active agent, based on the contributions of the individual groupings on the molecule.",
+     "kind": "definition"
+    },
+    {
+     "front": "If the viscosity",
+     "back": "high → the diffusion of the surface-active agent to the droplet surface will be reduced, as viscosity is inversely proportional to the diffusion coefficient of the surfactants.",
+     "kind": "definition"
+    },
+    {
+     "front": "Explain why emulsions are thermodynamically ______ and how emulsifiers help.",
+     "back": "Unstable",
+     "kind": "cloze"
+    },
+    {
+     "front": "Identify the type of an emulsion by dilution, dye and ______ tests.",
+     "back": "Conductivity",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 12
+  },
+  {
+   "id": "lecture-10-part2-emulsions",
+   "subject": "Pharmaceutics-I",
+   "title": "Pharmaceutics-I - Lecture 10 - Emulsions Part 2",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 37,
+   "words": 1395,
+   "driveId": "1pm9PrmTNnQIhRNf98IbqPc6wYAD_IT-n",
+   "driveUrl": "https://drive.google.com/file/d/1pm9PrmTNnQIhRNf98IbqPc6wYAD_IT-n/view",
+   "topics": [
+    "Lecture 10 – Dosage Forms 1",
+    "PART 2",
+    "THEORIES OF EMULSIFICATION",
+    "SELECTION OF TYPE AND CONC. OF EMULSIFYING AGENTS",
+    "SELECTION OF TYPE AND CONC. OF EMULSIFYING AGENTS",
+    "A- DRY GUM METHOD",
+    "B- WET GUM METHOD",
+    "CRACKING (PHASE SEPARATION)"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Emulsifiers lower interfacial tension, so droplets form and resist re-joining.",
+     "Wedge-shaped molecules form curved monolayers around droplets.",
+     "A tough, pliable film adsorbed at the interface prevents coalescence.",
+     "Each explains part of the behavior.",
+     "C) diminishing each liquid’s attraction for its own molecules. (↓ Cohesion).",
+     "The type of emulsion required (o/w or w/o) based on the route of administration of the emulsion."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "The Type and volume of the internal phase.",
+       "Once those were identified → select type and concentration of emulsifying agents.",
+       "O/W creams are generally (but not exclusively) used for the topical administration of water-soluble drugs to the skin to achieve a local effect (e.g. for the treatment of infection or inflammation)."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "When all the oil has been added, the mixture is triturated vigorously for a few minutes.",
+       "Finally, the emulsion is transferred to graduate and brought to volume with water.",
+       "The primary emulsion may not form. Possible causes are:."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "A bland, inert oil, such as arachis oil, should be added to increase the amount of oil to 10-20%, and so prevent this from happening.",
+       "Emulsions containing substances insoluble in either oil or water.",
+       "These substances must be finely powdered in a mortar, and mixed with the acacia required for the primary emulsion."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "A cationic surface-active agent (commonly used as a preservative in creams) is added to an emulsion in which the interfacial film of surface-active agents bears an anionic charge (e.g. due to sodium oleate, potassium oleate or sodium lauryl sulphate).",
+       "Similarly, if a therapeutic agent or a divalent ion bears an opposite charge to that exhibited by the interfacial film, disruption of the film will occur due to this ionic interaction.",
+       "In the flocculated state the secondary interactions (van der Waals forces) maintain the droplets at a defined distance of separation (within the secondary minimum)."
+      ]
+     }
+    ],
+    "revision": [
+     "The Type and volume of the internal phase.",
+     "Once those were identified → select type and concentration of emulsifying agents.",
+     "O/W creams are generally (but not exclusively) used for the topical administration of water-soluble drugs to the skin to achieve a local effect (e.g. for the treatment of infection or inflammation).",
+     "They are typically easily applied to the surface, are non-greasy and may be washed from the skin.",
+     "W/O creams are greasy in texture and, following application, will hydrate the skin.",
+     "Most moisturizing formulations are w/o emulsions.",
+     "Higher concentrations will result in phase inversion.",
+     "Almond oil, arachis oil, castor oil, cod-liver oil."
+    ],
+    "definitions": [
+     {
+      "term": "Any class",
+      "definition": "soaps, cationic, non-ionic, wool fat, solids."
+     },
+     {
+      "term": "When the acacia",
+      "definition": "distributed throughout the oil, water is added, all at once."
+     },
+     {
+      "term": "The mixture",
+      "definition": "triturated continuously but lightly in one direction until the mixture thickens under the pestle."
+     },
+     {
+      "term": "Then the mixture",
+      "definition": "triturated vigorously to produce a thick white cream."
+     },
+     {
+      "term": "The primary emulsion",
+      "definition": "triturated for at least 5 minutes."
+     },
+     {
+      "term": "The emulsion",
+      "definition": "transferred to a graduate and brought to volume with water."
+     },
+     {
+      "term": "Acacia and water",
+      "definition": "triturated to form a mucilage in a porcelain mortar."
+     },
+     {
+      "term": "The oil",
+      "definition": "added in small amounts with constant, rapid and light trituration."
+     },
+     {
+      "term": "Water-soluble substances",
+      "definition": "dissolved in the aqueous vehicle required for the approximate completion of the desired volume."
+     },
+     {
+      "term": "Salol and naphthol",
+      "definition": "oil-soluble substances commonly required in emulsions."
+     },
+     {
+      "term": "The oil-soluble substances",
+      "definition": "dissolved in the oil before the preparation."
+     },
+     {
+      "term": "Cracking",
+      "definition": "the complete coalescence of the internal phase, resulting in the separation of the emulsion into two layers."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Patients often believe that an ______ that shows evidence of creaming has exceeded its shelf-life. It is therefore important to understand the physicochemical basis of creaming in emulsions and, in so doing, reduce the rate of or inhibit this phenomenon.",
+     "options": [
+      "acacia",
+      "added",
+      "emulsion",
+      "agents"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Patients often believe that an emulsion that shows evidence of creaming has exceeded its shelf-life. It is therefore important to understand the physicochemical basis of creaming in emulsions and, in so doing, reduce the rate of or inhibit this phenomenon.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "A cationic surface-active agent (commonly used as a preservative in creams) is ______ to an emulsion in which the interfacial film of surface-active agents bears an anionic charge (e.g. due to sodium oleate, potassium oleate or sodium lauryl sulphate).",
+     "options": [
+      "acacia",
+      "agents",
+      "arachis",
+      "added"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “A cationic surface-active agent (commonly used as a preservative in creams) is added to an emulsion in which the interfacial film of surface-active agents bears an anionic charge (e.g. due to sodium oleate, potassium oleate or sodium lauryl sulphate).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Although flocculation may stabilize the formulation, there is also the possibility that the close location of the droplets (at the secondary minimum) would enable droplet ______ to occur if the mechanical properties of the interfacial film are compromised.",
+     "options": [
+      "coalescence",
+      "agents",
+      "arachis",
+      "acacia"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Although flocculation may stabilize the formulation, there is also the possibility that the close location of the droplets (at the secondary minimum) would enable droplet coalescence to occur if the mechanical properties of the interfacial film are compromised.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "One of the goals of the pharmaceutical scientist is to formulate an emulsion that is physically stable, i.e. where the ______ of the internal phase remain discrete, retain their diameter and are homogeneously dispersed throughout the formulation.",
+     "options": [
+      "acacia",
+      "droplets",
+      "arachis",
+      "agents"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “One of the goals of the pharmaceutical scientist is to formulate an emulsion that is physically stable, i.e. where the droplets of the internal phase remain discrete, retain their diameter and are homogeneously dispersed throughout the formulation.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "O/W ______ are generally (but not exclusively) used for the topical administration of water-soluble drugs to the skin to achieve a local effect (e.g. for the treatment of infection or inflammation).",
+     "options": [
+      "acacia",
+      "agents",
+      "creams",
+      "arachis"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “O/W creams are generally (but not exclusively) used for the topical administration of water-soluble drugs to the skin to achieve a local effect (e.g. for the treatment of infection or inflammation).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "When two or more oily liquids are present, the (i) quantity of ______ required for each is calculated, and the sum of these quantities is used for the emulsion.",
+     "options": [
+      "agents",
+      "arachis",
+      "either",
+      "acacia"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “When two or more oily liquids are present, the (i) quantity of acacia required for each is calculated, and the sum of these quantities is used for the emulsion.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "In this way they are used in a dilute state as possible because some substances have “de-emulsifying” ______, i.e. they might unstabilize the emulsion if added in concentrated solution.",
+     "options": [
+      "properties",
+      "phenomenon",
+      "primary",
+      "phase"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “In this way they are used in a dilute state as possible because some substances have “de-emulsifying” properties, i.e. they might unstabilize the emulsion if added in concentrated solution.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Microbial spoilage. Microbial growth generally leads to destabilization of the emulsion and is thought to be due to the microorganisms being able to metabolize the surface-active ______.",
+     "options": [
+      "arachis",
+      "agents",
+      "emulsions",
+      "either"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Microbial spoilage. Microbial growth generally leads to destabilization of the emulsion and is thought to be due to the microorganisms being able to metabolize the surface-active agents.”",
+     "difficulty": "hard"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Any class",
+     "back": "soaps, cationic, non-ionic, wool fat, solids.",
+     "kind": "definition"
+    },
+    {
+     "front": "When the acacia",
+     "back": "distributed throughout the oil, water is added, all at once.",
+     "kind": "definition"
+    },
+    {
+     "front": "The mixture",
+     "back": "triturated continuously but lightly in one direction until the mixture thickens under the pestle.",
+     "kind": "definition"
+    },
+    {
+     "front": "Then the mixture",
+     "back": "triturated vigorously to produce a thick white cream.",
+     "kind": "definition"
+    },
+    {
+     "front": "The primary emulsion",
+     "back": "triturated for at least 5 minutes.",
+     "kind": "definition"
+    },
+    {
+     "front": "The emulsion",
+     "back": "transferred to a graduate and brought to volume with water.",
+     "kind": "definition"
+    },
+    {
+     "front": "Acacia and water",
+     "back": "triturated to form a mucilage in a porcelain mortar.",
+     "kind": "definition"
+    },
+    {
+     "front": "The oil",
+     "back": "added in small amounts with constant, rapid and light trituration.",
+     "kind": "definition"
+    },
+    {
+     "front": "Water-soluble substances",
+     "back": "dissolved in the aqueous vehicle required for the approximate completion of the desired volume.",
+     "kind": "definition"
+    },
+    {
+     "front": "Salol and naphthol",
+     "back": "oil-soluble substances commonly required in emulsions.",
+     "kind": "definition"
+    },
+    {
+     "front": "The oil-soluble substances",
+     "back": "dissolved in the oil before the preparation.",
+     "kind": "definition"
+    },
+    {
+     "front": "Cracking",
+     "back": "the complete coalescence of the internal phase, resulting in the separation of the emulsion into two layers.",
+     "kind": "definition"
+    },
+    {
+     "front": "Emulsifiers lower ______ tension, so droplets form and resist re-joining.",
+     "back": "Interfacial",
+     "kind": "cloze"
+    },
+    {
+     "front": "Wedge-shaped ______ form curved monolayers around droplets.",
+     "back": "Molecules",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 9
+  },
+  {
+   "id": "lecture-11-part3-emultions",
+   "subject": "Pharmaceutics-I",
+   "title": "Pharmaceutics-I - Lecture 11 - Emulsions Part 3",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 40,
+   "words": 465,
+   "driveId": "1OJ-qys6joFpst_1CFwYVLPUDUONmrTIE",
+   "driveUrl": "https://drive.google.com/file/d/1OJ-qys6joFpst_1CFwYVLPUDUONmrTIE/view",
+   "topics": [
+    "Lecture 11 – Dosage Forms 1",
+    "PART 3",
+    "Span 80",
+    "(HLB 4.3)",
+    "Tween 80",
+    "(HLB 15)",
+    "Span 80",
+    "(HLB 4.3)"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Relationship between HLB range and SAA application.",
+     "Antifoaming agents w/o emulsifying agent wetting agents o/w emulsifying agents.",
+     "Sorbitan tri-oleate (Span 85) 1.8.",
+     "Sorbitan mono-oleate (Span 80) 4.3.",
+     "Sorbitan mono-stearate (Span 60) 4.7.",
+     "Sorbitan mono-laurate (Span 20) 8.6."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Tween 60 (polyoxyethylene sorbitan mono-stearate) 14.9.",
+       "Tween 80 (polyoxyethylene sorbitan mono-oleate) 15.0.",
+       "Tween 20 (Polyoxyethylene sorbitan mono-laurate) 16.7."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "The oil-soluble Span is dissolved in the oil and heated to 75°C.",
+       "Tween is added to the aqueous phase, which is heated to 70°C. At this point the oil phase is mixed with aqueous phase and the whole stirred continuously until cool.",
+       "Nonionic blends having HLB values of 10.5."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "If it is more soluble in water than in oil the water will be the continuous phase, & vice versa.",
+       "A) Hydrophilic polymers emulsifying agents.",
+       "Hydrated lyophilic colloids form multimolecular films around droplets of dispersed oil. It forms strong rigid film which produce o/w emulsion."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "I. alkali soaps and ammonium soaps such as sodium stearate (o/w).",
+       "Ii. soaps of divalent and trivalent metals such as calcium oleate (w/o).",
+       "Iii. amine soaps such as triethanolamine oleate (o/w)."
+      ]
+     }
+    ],
+    "revision": [
+     "Tween 60 (polyoxyethylene sorbitan mono-stearate) 14.9.",
+     "Tween 80 (polyoxyethylene sorbitan mono-oleate) 15.0.",
+     "Tween 20 (Polyoxyethylene sorbitan mono-laurate) 16.7.",
+     "Sodium dodecyl (lauryl) Sulphate (SLS) 40.0.",
+     "Required HLB values for a range of oil and waxes.",
+     "Cottonseed oil w/o emulsion o/w emulsion.",
+     "Liquid petrolatum (HLB req. =10.5).",
+     "Liquid petrolatum (HLB req. = 10.5) 50 g."
+    ],
+    "definitions": [
+     {
+      "term": "The oil-soluble Span",
+      "definition": "dissolved in the oil and heated to 75°C."
+     },
+     {
+      "term": "Tween",
+      "definition": "added to the aqueous phase, which is heated to 70°C. At this point the oil phase is mixed with aqueous phase and the whole stirred continuously until cool."
+     },
+     {
+      "term": "If it",
+      "definition": "more soluble in water than in oil the water will be the continuous phase, & vice versa."
+     },
+     {
+      "term": "The droplets",
+      "definition": "surrounded now by a coherent monolayer of flexible film formed by surface-active agents, which prevents coalescence between approaching droplets."
+     },
+     {
+      "term": "Concentration",
+      "definition": "decreased by these various partitioning phenomena."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "______ is added to the aqueous phase, which is heated to 70°C. At this point the oil phase is mixed with aqueous phase and the whole stirred continuously until cool.",
+     "options": [
+      "Agents",
+      "Tween",
+      "Droplets",
+      "Aqueous"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Tween is added to the aqueous phase, which is heated to 70°C. At this point the oil phase is mixed with aqueous phase and the whole stirred continuously until cool.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The droplets are surrounded now by a coherent monolayer of flexible film formed by surface-active ______, which prevents coalescence between approaching droplets.",
+     "options": [
+      "aqueous",
+      "droplets",
+      "agents",
+      "emulsion"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The droplets are surrounded now by a coherent monolayer of flexible film formed by surface-active agents, which prevents coalescence between approaching droplets.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "If it is more soluble in water than in oil the water will be the continuous ______, & vice versa.",
+     "options": [
+      "aqueous",
+      "droplets",
+      "emulsion",
+      "phase"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “If it is more soluble in water than in oil the water will be the continuous phase, & vice versa.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Hydrated lyophilic colloids form multimolecular films around ______ of dispersed oil. It forms strong rigid film which produce o/w emulsion.",
+     "options": [
+      "droplets",
+      "emulsion",
+      "liquid",
+      "aqueous"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Hydrated lyophilic colloids form multimolecular films around droplets of dispersed oil. It forms strong rigid film which produce o/w emulsion.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Also, any hydrocolloid not adsorbed at the interface serves to increase the viscosity of the continuous ______ phase.",
+     "options": [
+      "emulsion",
+      "aqueous",
+      "paraffin",
+      "liquid"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Also, any hydrocolloid not adsorbed at the interface serves to increase the viscosity of the continuous aqueous phase.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "These agents also lower interfacial tension markedly, and this contributes to stability of ______.",
+     "options": [
+      "liquid",
+      "paraffin",
+      "emulsion",
+      "polyoxyethylene"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “These agents also lower interfacial tension markedly, and this contributes to stability of emulsion.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Ii. ______ of divalent and trivalent metals such as calcium oleate (w/o).",
+     "options": [
+      "liquid",
+      "paraffin",
+      "sodium",
+      "soaps"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Ii. soaps of divalent and trivalent metals such as calcium oleate (w/o).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Iv. alkyl sulphates such as ______ lauryl sulphate, cetyl, stearic alcohol (o/w).",
+     "options": [
+      "sodium",
+      "paraffin",
+      "polyoxyethylene",
+      "liquid"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Iv. alkyl sulphates such as sodium lauryl sulphate, cetyl, stearic alcohol (o/w).”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "The oil-soluble Span",
+     "back": "dissolved in the oil and heated to 75°C.",
+     "kind": "definition"
+    },
+    {
+     "front": "Tween",
+     "back": "added to the aqueous phase, which is heated to 70°C. At this point the oil phase is mixed with aqueous phase and the whole stirred continuously until cool.",
+     "kind": "definition"
+    },
+    {
+     "front": "If it",
+     "back": "more soluble in water than in oil the water will be the continuous phase, & vice versa.",
+     "kind": "definition"
+    },
+    {
+     "front": "The droplets",
+     "back": "surrounded now by a coherent monolayer of flexible film formed by surface-active agents, which prevents coalescence between approaching droplets.",
+     "kind": "definition"
+    },
+    {
+     "front": "Concentration",
+     "back": "decreased by these various partitioning phenomena.",
+     "kind": "definition"
+    },
+    {
+     "front": "Antifoaming ______ w/o emulsifying agent wetting agents o/w emulsifying agents.",
+     "back": "Agents",
+     "kind": "cloze"
+    },
+    {
+     "front": "Tween 60 (______ sorbitan mono-stearate) 14.9.",
+     "back": "Polyoxyethylene",
+     "kind": "cloze"
+    },
+    {
+     "front": "Tween 80 (polyoxyethylene ______ mono-oleate) 15.0.",
+     "back": "Sorbitan",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ dodecyl (lauryl) Sulphate (SLS) 40.0.",
+     "back": "Sodium",
+     "kind": "cloze"
+    },
+    {
+     "front": "Cottonseed oil w/o ______ o/w emulsion.",
+     "back": "Emulsion",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ petrolatum (HLB req. = 10.5) 50 g.",
+     "back": "Liquid",
+     "kind": "cloze"
+    },
+    {
+     "front": "Tween is added to the ______ phase, which is heated to 70°C. At this point the oil phase is mixed with aqueous phase and the whole stirred continuously until cool.",
+     "back": "Aqueous",
+     "kind": "cloze"
+    },
+    {
+     "front": "Liquid ______ (HLB req. = 12).",
+     "back": "Paraffin",
+     "kind": "cloze"
+    },
+    {
+     "front": "Hydrated lyophilic colloids form multimolecular films around ______ of dispersed oil. It forms strong rigid film which produce o/w emulsion.",
+     "back": "Droplets",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 3
+  },
+  {
+   "id": "lectures-1-5-mindmaps",
+   "subject": "Pharmaceutics-I",
+   "title": "Pharmaceutics-I - Lectures 1-5 Mind Maps",
+   "kind": "sheet",
+   "category": "summaries",
+   "pages": 20,
+   "words": 3881,
+   "driveId": "17xfJGKrAcH3Cm0FuI6oHnSz2noIymsvm",
+   "driveUrl": "https://drive.google.com/file/d/17xfJGKrAcH3Cm0FuI6oHnSz2noIymsvm/view",
+   "topics": [
+    "Syrups · Elixirs · Spirits · Tinctures",
+    "Advantages / Disadvantages",
+    "Sucrose · Inversion · Caramelization",
+    "Storage · Incompatibility · Uses",
+    "Alcohol · Diluted · Rubbing",
+    "Elixirs · Linctuses",
+    "Mouthwashes · Enemas · Douches",
+    "Nasal · Otic · Irrigation"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Solution = homogeneous 1-phase system.",
+     "Disperse systems & particle size.",
+     "Syrup preservative: free water = total volume − volume of 85% syrup.",
+     "Liquid Dosage Forms (Lectures 1–5).",
+     "Introduction: Dosage Forms & Definition of Solution.",
+     "Homogeneous, one-phase system of ≥ 2 components."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Solvent: phase in which dispersion occurs (usually the greater amount).",
+       "Solute: dispersed as molecules or ions in the solvent.",
+       "Exception: Syrup BP = 66.7% w/w sucrose (solute) in 33.3% w/w water."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Used when drug is not completely soluble or is unstable in water.",
+       "Can be used for depot therapy (slow release).",
+       "Choose by: toxicity, irritancy, sensitizing potential, flammability, cost, stability, compatibility."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "High sucrose → low water activity → no preservative needed.",
+       "Sorbitol Solution USP = 64% w/w sorbitol (polyhydric alcohol) – non-sucrose base, can be mixed with syrups.",
+       "Speed ↑ greatly with acids (H+ catalyzes)."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Small volume, aqueous vehicle, not oil (nasal mucosa has low buffer capacity).",
+       "PH 6.8, isotonic with nasal secretion.",
+       "Actives: antibiotics, antihistamines, decongestants, anti-inflammatory."
+      ]
+     }
+    ],
+    "revision": [
+     "Solvent: phase in which dispersion occurs (usually the greater amount).",
+     "Solute: dispersed as molecules or ions in the solvent.",
+     "Exception: Syrup BP = 66.7% w/w sucrose (solute) in 33.3% w/w water.",
+     "In pharmacy: solvent is usually a liquid.",
+     "Solute = liquid or solid.",
+     "Types of Solutions (by state of solute / solvent).",
+     "Gas in gas dry air.",
+     "Gas in liquid carbonated water."
+    ],
+    "definitions": [
+     {
+      "term": "Syrup preservative",
+      "definition": "free water = total volume − volume of 85% syrup."
+     },
+     {
+      "term": "Introduction",
+      "definition": "Dosage Forms & Definition of Solution."
+     },
+     {
+      "term": "Introduction (solvent)",
+      "definition": "phase in which dispersion occurs (usually the greater amount)."
+     },
+     {
+      "term": "Solute",
+      "definition": "dispersed as molecules or ions in the solvent."
+     },
+     {
+      "term": "Exception",
+      "definition": "Syrup BP = 66.7% w/w sucrose (solute) in 33.3% w/w water."
+     },
+     {
+      "term": "Usually",
+      "definition": "the drug is soluble in aqueous systems."
+     },
+     {
+      "term": "Aqueous solution",
+      "definition": "homogeneous mixture from dissolving solid / liquid / gas in water."
+     },
+     {
+      "term": "Water",
+      "definition": "most widely used solvent → physiologically compatible, non-toxic."
+     },
+     {
+      "term": "Water for injection",
+      "definition": "sterilized, pyrogen-free distilled water, immediately after collection d."
+     },
+     {
+      "term": "Membrane process",
+      "definition": "feed water flows along the membrane under pressure."
+     },
+     {
+      "term": "Capacity depends on",
+      "definition": "temperature, TDS of feed, pressure, recovery."
+     },
+     {
+      "term": "Saturated solutions",
+      "definition": "lower temperature → aromatic separates → cloudiness."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "The 85% figure is the w/v conc. of the ______ unflavored syrup (the 66.7% in the intro is the w/w conc. of Syrup BP).",
+     "options": [
+      "absorption",
+      "acids",
+      "official",
+      "active"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The 85% figure is the w/v conc. of the official unflavored syrup (the 66.7% in the intro is the w/w conc. of Syrup BP).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Sweeteners: sucrose is lower than in syrups → add syrup, sorbitol solution, saccharin sodium. High ______ limits sucrose solubility → saccharin sodium.",
+     "options": [
+      "absorption",
+      "acids",
+      "active",
+      "alcohol"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Sweeteners: sucrose is lower than in syrups → add syrup, sorbitol solution, saccharin sodium. High alcohol limits sucrose solubility → saccharin sodium.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Cherry & orange syrups are acidic → can ______ acidic / zwitterionic drugs, and reduce stability of acid-labile drugs.",
+     "options": [
+      "precipitate",
+      "particle",
+      "particles",
+      "parabens"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Cherry & orange syrups are acidic → can precipitate acidic / zwitterionic drugs, and reduce stability of acid-labile drugs.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Drug is ______ directly to the syrup base or during its preparation (must be soluble in the syrup).",
+     "options": [
+      "absorption",
+      "added",
+      "active",
+      "acids"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Drug is added directly to the syrup base or during its preparation (must be soluble in the syrup).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Drug is in solution → ______ from GIT is faster than from suspensions or solid forms.",
+     "options": [
+      "acids",
+      "active",
+      "absorption",
+      "activity"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Drug is in solution → absorption from GIT is faster than from suspensions or solid forms.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Solubility in ______ solvents is hard to predict → measure it in a series of mixtures.",
+     "options": [
+      "magnesium",
+      "mainly",
+      "match",
+      "mixed"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Solubility in mixed solvents is hard to predict → measure it in a series of mixtures.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Used when fluidextracts, ______ or other liquids are added to medicate the syrup (e.g. Senna syrup).",
+     "options": [
+      "tinctures",
+      "temperature",
+      "tight",
+      "taste"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Used when fluidextracts, tinctures or other liquids are added to medicate the syrup (e.g. Senna syrup).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Sucrose is glycogenic & cariogenic → products for ______ and diabetics must be sugar-free.",
+     "options": [
+      "capacity",
+      "children",
+      "chemical",
+      "carbonate"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Sucrose is glycogenic & cariogenic → products for children and diabetics must be sugar-free.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Syrup preservative",
+     "back": "free water = total volume − volume of 85% syrup.",
+     "kind": "definition"
+    },
+    {
+     "front": "Introduction",
+     "back": "Dosage Forms & Definition of Solution.",
+     "kind": "definition"
+    },
+    {
+     "front": "Introduction (solvent)",
+     "back": "phase in which dispersion occurs (usually the greater amount).",
+     "kind": "definition"
+    },
+    {
+     "front": "Solute",
+     "back": "dispersed as molecules or ions in the solvent.",
+     "kind": "definition"
+    },
+    {
+     "front": "Exception",
+     "back": "Syrup BP = 66.7% w/w sucrose (solute) in 33.3% w/w water.",
+     "kind": "definition"
+    },
+    {
+     "front": "Usually",
+     "back": "the drug is soluble in aqueous systems.",
+     "kind": "definition"
+    },
+    {
+     "front": "Aqueous solution",
+     "back": "homogeneous mixture from dissolving solid / liquid / gas in water.",
+     "kind": "definition"
+    },
+    {
+     "front": "Water",
+     "back": "most widely used solvent → physiologically compatible, non-toxic.",
+     "kind": "definition"
+    },
+    {
+     "front": "Water for injection",
+     "back": "sterilized, pyrogen-free distilled water, immediately after collection d.",
+     "kind": "definition"
+    },
+    {
+     "front": "Membrane process",
+     "back": "feed water flows along the membrane under pressure.",
+     "kind": "definition"
+    },
+    {
+     "front": "Capacity depends on",
+     "back": "temperature, TDS of feed, pressure, recovery.",
+     "kind": "definition"
+    },
+    {
+     "front": "Saturated solutions",
+     "back": "lower temperature → aromatic separates → cloudiness.",
+     "kind": "definition"
+    },
+    {
+     "front": "Syrup ______: free water = total volume − volume of 85% syrup.",
+     "back": "Preservative",
+     "kind": "cloze"
+    },
+    {
+     "front": "Introduction: Dosage Forms & Definition of ______.",
+     "back": "Solution",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 24
+  },
+  {
+   "id": "lectures-7-10-mindmaps",
+   "subject": "Pharmaceutics-I",
+   "title": "Pharmaceutics-I - Lectures 7-10 Mind Maps",
+   "kind": "sheet",
+   "category": "summaries",
+   "pages": 18,
+   "words": 3115,
+   "driveId": "1UhAUmjpWGgLP1_VQnM3odpYpnG29tbGN",
+   "driveUrl": "https://drive.google.com/file/d/1UhAUmjpWGgLP1_VQnM3odpYpnG29tbGN/view",
+   "topics": [
+    "Lecture 7 · Suspension Excipients & Manufacture",
+    "Lecture 9 · Emulsions Part 1",
+    "Lectures 7 – 10",
+    "Lecture 8 · Colloidal Dispersion (Sols)",
+    "Key Equations",
+    "Lecture 10 · Emulsions Part 2",
+    "Lecture 7 · A · B · C",
+    "POLYMERS &"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Big Picture: Suspensions, Colloids & Emulsions (Lectures 7–10).",
+     "Polymers: steric stabilisation, bridging, rheology.",
+     "Type: phase volume, film (HLB), viscosity.",
+     "Stokes: v = d²(ρs − ρl)g / 18η (sedimentation and creaming).",
+     "Critical phase volume: o/w 74%, w/o ≈ 40%.",
+     "Lectures 7–10 (Suspensions, Colloids & Emulsions)."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Dry gum / wet gum methods.",
+       "Lecture 7 (1): Excipients – Overview, Vehicle, Wetting, Flocculating.",
+       "Hydrophobic powder: high contact angle, trapped air, floats / clumps."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Types of Colloidal Systems by Phase (slide 5).",
+       "Liquid / solid in gas.",
+       "Classification by Interaction with the Medium (slide 6)."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Zeta potential ζ: potential at the slipping plane, lower than the Nernst potential.",
+       "Electrophoresis: particles migrate to the oppositely charged electrode.",
+       "Uses: ζ, separating proteins, predicting stability of suspensions + emulsions."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "The emulsifier orients according to its solubility in each liquid, embedded more deeply in the phase where it is more soluble (e.g. soaps: hydrophilic + hydrophobic parts).",
+       "Wedge shape (molecule shape, size, solubility) decides whether oil or water globules are surrounded.",
+       "More hydrophilic emulsifier → o/w."
+      ]
+     }
+    ],
+    "revision": [
+     "Dry gum / wet gum methods.",
+     "Lecture 7 (1): Excipients – Overview, Vehicle, Wetting, Flocculating.",
+     "Hydrophobic powder: high contact angle, trapped air, floats / clumps.",
+     "Wetting agent adsorbs at the solid–liquid interface: ↓ interfacial tension + contact angle, displaces air.",
+     "Levigate the powder with wetting agent / humectant to a smooth paste, then dilute.",
+     "Goal: physically stable, easily re-dispersed on shaking, chemically + microbiologically stable, palatable.",
+     "Polysorbate 80, sorbitan esters (Span), SLS.",
+     "Excess surfactant: foaming, bitter taste, deflocculation, binds preservative."
+    ],
+    "definitions": [
+     {
+      "term": "Big Picture",
+      "definition": "Suspensions, Colloids & Emulsions (Lectures 7–10)."
+     },
+     {
+      "term": "Stokes",
+      "definition": "v = d²(ρs − ρl)g / 18η (sedimentation and creaming)."
+     },
+     {
+      "term": "Hydrophobic powder",
+      "definition": "high contact angle, trapped air, floats / clumps."
+     },
+     {
+      "term": "Hydrophobic powder (goal)",
+      "definition": "physically stable, easily re-dispersed on shaking, chemically + microbiologically stable, palatable."
+     },
+     {
+      "term": "Excess surfactant",
+      "definition": "foaming, bitter taste, deflocculation, binds preservative."
+     },
+     {
+      "term": "Buffer",
+      "definition": "citric acid / sodium citrate (most common)."
+     },
+     {
+      "term": "Electrolytes",
+      "definition": "↓ zeta potential → loose flocs."
+     },
+     {
+      "term": "Hydrophilic polymers",
+      "definition": "bridging + steric effects (section D)."
+     },
+     {
+      "term": "Thixotropy",
+      "definition": "time-dependent recovery of flow after shear stops → should be rapid."
+     },
+     {
+      "term": "Sweeteners",
+      "definition": "sucrose, liquid glucose, glycerol, sorbitol, saccharin Na, aspartame."
+     },
+     {
+      "term": "Poorly soluble drug",
+      "definition": "mostly undissolved → less taste exposure."
+     },
+     {
+      "term": "Oral suspensions",
+      "definition": "non-sterile but microbial counts are limited."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "The ______ orients according to its solubility in each liquid, embedded more deeply in the phase where it is more soluble (e.g. soaps: hydrophilic + hydrophobic parts).",
+     "options": [
+      "effect",
+      "electrode",
+      "electrolytes",
+      "emulsifier"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The emulsifier orients according to its solubility in each liquid, embedded more deeply in the phase where it is more soluble (e.g. soaps: hydrophilic + hydrophobic parts).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "O/w switches to w/o (or vice versa), often when the ______ phase-volume ratio is exceeded: o:w = 74:26 for o/w.",
+     "options": [
+      "critical",
+      "cations",
+      "change",
+      "cationic"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “O/w switches to w/o (or vice versa), often when the critical phase-volume ratio is exceeded: o:w = 74:26 for o/w.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Emulsions and ______ = disperse systems in which one immiscible liquid is dispersed as droplets in a second liquid.",
+     "options": [
+      "cationic",
+      "creams",
+      "change",
+      "cations"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Emulsions and creams = disperse systems in which one immiscible liquid is dispersed as droplets in a second liquid.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The phase whose viscosity is increased is more likely to be the ______ phase.",
+     "options": [
+      "effect",
+      "electrode",
+      "external",
+      "electrolytes"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The phase whose viscosity is increased is more likely to be the external phase.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Wedge shape (molecule shape, size, solubility) decides whether oil or water ______ are surrounded.",
+     "options": [
+      "gelatin",
+      "glucose",
+      "greater",
+      "globules"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Wedge shape (molecule shape, size, solubility) decides whether oil or water globules are surrounded.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ a visual problem, homogeneous again on shaking (patients may think shelf-life is exceeded).",
+     "options": [
+      "Mainly",
+      "Membrane",
+      "Micelles",
+      "Medium"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Mainly a visual problem, homogeneous again on shaking (patients may think shelf-life is exceeded).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The phase in which the emulsifier is more soluble becomes the ______ phase.",
+     "options": [
+      "cationic",
+      "continuous",
+      "change",
+      "cations"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The phase in which the emulsifier is more soluble becomes the continuous phase.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Liquids tend to the ______ surface area → a drop is a sphere.",
+     "options": [
+      "medium",
+      "membrane",
+      "minimum",
+      "micelles"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Liquids tend to the minimum surface area → a drop is a sphere.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Big Picture",
+     "back": "Suspensions, Colloids & Emulsions (Lectures 7–10).",
+     "kind": "definition"
+    },
+    {
+     "front": "Stokes",
+     "back": "v = d²(ρs − ρl)g / 18η (sedimentation and creaming).",
+     "kind": "definition"
+    },
+    {
+     "front": "Hydrophobic powder",
+     "back": "high contact angle, trapped air, floats / clumps.",
+     "kind": "definition"
+    },
+    {
+     "front": "Hydrophobic powder (goal)",
+     "back": "physically stable, easily re-dispersed on shaking, chemically + microbiologically stable, palatable.",
+     "kind": "definition"
+    },
+    {
+     "front": "Excess surfactant",
+     "back": "foaming, bitter taste, deflocculation, binds preservative.",
+     "kind": "definition"
+    },
+    {
+     "front": "Buffer",
+     "back": "citric acid / sodium citrate (most common).",
+     "kind": "definition"
+    },
+    {
+     "front": "Electrolytes",
+     "back": "↓ zeta potential → loose flocs.",
+     "kind": "definition"
+    },
+    {
+     "front": "Hydrophilic polymers",
+     "back": "bridging + steric effects (section D).",
+     "kind": "definition"
+    },
+    {
+     "front": "Thixotropy",
+     "back": "time-dependent recovery of flow after shear stops → should be rapid.",
+     "kind": "definition"
+    },
+    {
+     "front": "Sweeteners",
+     "back": "sucrose, liquid glucose, glycerol, sorbitol, saccharin Na, aspartame.",
+     "kind": "definition"
+    },
+    {
+     "front": "Poorly soluble drug",
+     "back": "mostly undissolved → less taste exposure.",
+     "kind": "definition"
+    },
+    {
+     "front": "Oral suspensions",
+     "back": "non-sterile but microbial counts are limited.",
+     "kind": "definition"
+    },
+    {
+     "front": "Big Picture: ______, Colloids & Emulsions (Lectures 7–10).",
+     "back": "Suspensions",
+     "kind": "cloze"
+    },
+    {
+     "front": "Type: phase volume, film (HLB), ______.",
+     "back": "Viscosity",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 19
+  },
+  {
+   "id": "lecture-1-5-essay-questions",
+   "subject": "Pharmaceutics-I",
+   "title": "Pharmaceutics-I - Lectures 1-5 Essay Questions",
+   "kind": "quiz",
+   "category": "questions",
+   "pages": 16,
+   "words": 2673,
+   "driveId": "1VPw52ZWtL63BlgNnaTcYj2HHP55HH6fm",
+   "driveUrl": "https://drive.google.com/file/d/1VPw52ZWtL63BlgNnaTcYj2HHP55HH6fm/view",
+   "topics": [
+    "LECTURE 1",
+    "Lecture 1",
+    "Pharmaceutical Solutions: Water, Aromatic Waters & Solvents",
+    "LECTURE 1",
+    "LECTURE 1",
+    "● Distillation",
+    "Lecture 2",
+    "Non-Aqueous Solvents, Solubility Enhancement & Excipients"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Q1. Why is water rarely used for the extraction of active constituents from vegetable sources?",
+     "Answer: Water possesses a high dielectric constant and lacks selectivity, causing aqueous solutions to contain unwanted substances such as inorganic salts and organic impurities.",
+     "Q2. Why is potable (tap) water unsuitable for certain pharmaceutical purposes?",
+     "Answer: Due to its potential bacterial contamination and the presence of indigenous dissolved mineral ions (calcium, magnesium, iron, sodium, potassium).",
+     "Q3. Why is freshly distilled water boiled and cooled immediately before use when preparing purified water (BP)?",
+     "Answer: To destroy any vegetative microorganisms that might be present in the water."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Q4. Why is carbon filtration required prior to the reverse osmosis (RO) membrane in RO systems?",
+       "Answer: To remove chlorine from feed water, which would otherwise damage the RO membrane.",
+       "Q5. Why is pre-filtration included in reverse osmosis systems?"
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Answer: Because the solute and solvent molecules contract upon mixing, resulting in a volume reduction of approximately 3% (50 mL + 50 mL yields ~97 mL).",
+       "Q7. Why should tap (drinking) water not be used in oral solution formulations under normal circumstances?",
+       "Answer: Due to the possibility of chemical incompatibilities within the formulation."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Glycerin is added to improve keeping qualities and retard sucrose crystallization.",
+       "Q10. Why must the preservative concentration be increased when hydrophilic polymers are present in syrups?",
+       "Answer: Because interaction between the preservative and the hydrophilic polymer decreases the concentration of free active preservative."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Delivers poorly soluble drugs without requiring excessive solvent volumes.",
+       "Formulated to mask unpleasant drug taste.",
+       "Suitable for patients with swallowing difficulties."
+      ]
+     }
+    ],
+    "revision": [
+     "Q4. Why is carbon filtration required prior to the reverse osmosis (RO) membrane in RO systems?",
+     "Answer: To remove chlorine from feed water, which would otherwise damage the RO membrane.",
+     "Q5. Why is pre-filtration included in reverse osmosis systems?",
+     "Answer: To remove suspended impurities from feed water.",
+     "Q6. Why is water for injection free from dissolved gases boiled for 10 minutes and immediately sealed before sterilization?",
+     "Answer: To remove dissolved CO2 or O2 required to dissolve special drugs that are sensitive to oxidation or degradation by these gases.",
+     "Q7. Why must aromatic waters be protected from direct sunlight, excess heat, and stored in air-tight containers?",
+     "Answer: Many aroma-bearing solutes oxidize when exposed to light, high temperatures cause loss of desirable characteristics, and prolonged storage leads to microbial growth."
+    ],
+    "definitions": [
+     {
+      "term": "Answer",
+      "definition": "Water possesses a high dielectric constant and lacks selectivity, causing aqueous solutions to contain unwanted substances such as inorganic salts and organic impurities."
+     },
+     {
+      "term": "Drugs in solution",
+      "definition": "immediately available for absorption with fast therapeutic response."
+     },
+     {
+      "term": "Liquids",
+      "definition": "bulky and difficult to transport and store."
+     },
+     {
+      "term": "Glycerin",
+      "definition": "added to improve keeping qualities and retard sucrose crystallization."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "______: High alcohol concentrations prohibit dissolving large amounts of sucrose due to its limited solubility in alcohol, whereas saccharin sodium is effective in small quantities and exhibits the required solubility.",
+     "options": [
+      "Absorption",
+      "Acidic",
+      "Answer",
+      "Across"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Answer: High alcohol concentrations prohibit dissolving large amounts of sucrose due to its limited solubility in alcohol, whereas saccharin sodium is effective in small quantities and exhibits the required solubility.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Answer: Non-aqueous solvents are used when ______ ingredients lack complete solubility or are unstable in water, or to provide depot therapy by releasing drugs slowly.",
+     "options": [
+      "absorption",
+      "acidic",
+      "across",
+      "active"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Answer: Non-aqueous solvents are used when active ingredients lack complete solubility or are unstable in water, or to provide depot therapy by releasing drugs slowly.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Answer: Metastable polymorphs are more soluble and gradually convert into the less soluble stable polymorph over time, causing drug ______ and growth of larger particles.",
+     "options": [
+      "crystallization",
+      "classification",
+      "components",
+      "chloramphenicol"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Answer: Metastable polymorphs are more soluble and gradually convert into the less soluble stable polymorph over time, causing drug crystallization and growth of larger particles.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Q6. Why is the final volume of Diluted Alcohol, NF (~49%) less than the sum of equal volumes of Alcohol, USP and ______ Water?",
+     "options": [
+      "Parenteral",
+      "Purified",
+      "Particles",
+      "Particle"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Q6. Why is the final volume of Diluted Alcohol, NF (~49%) less than the sum of equal volumes of Alcohol, USP and Purified Water?”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Answer: To remove dissolved CO2 or O2 required to dissolve special drugs that are sensitive to oxidation or ______ by these gases.",
+     "options": [
+      "deflocculated",
+      "density",
+      "degradation",
+      "dextrose"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Answer: To remove dissolved CO2 or O2 required to dissolve special drugs that are sensitive to oxidation or degradation by these gases.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Answer: Heat accelerates sucrose inversion into levulose, which is heat-sensitive and darkens readily in solution to form a dark brown caramel ______.",
+     "options": [
+      "layer",
+      "light",
+      "linctuses",
+      "liquid"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Answer: Heat accelerates sucrose inversion into levulose, which is heat-sensitive and darkens readily in solution to form a dark brown caramel liquid.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Q6. Why is water for injection free from ______ gases boiled for 10 minutes and immediately sealed before sterilization?",
+     "options": [
+      "dissolved",
+      "density",
+      "dextrose",
+      "deflocculated"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Q6. Why is water for injection free from dissolved gases boiled for 10 minutes and immediately sealed before sterilization?”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Q3. Why is freshly distilled water boiled and cooled ______ before use when preparing purified water (BP)?",
+     "options": [
+      "included",
+      "immediately",
+      "ingredients",
+      "increases"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Q3. Why is freshly distilled water boiled and cooled immediately before use when preparing purified water (BP)?”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Answer",
+     "back": "Water possesses a high dielectric constant and lacks selectivity, causing aqueous solutions to contain unwanted substances such as inorganic salts and organic impurities.",
+     "kind": "definition"
+    },
+    {
+     "front": "Drugs in solution",
+     "back": "immediately available for absorption with fast therapeutic response.",
+     "kind": "definition"
+    },
+    {
+     "front": "Liquids",
+     "back": "bulky and difficult to transport and store.",
+     "kind": "definition"
+    },
+    {
+     "front": "Glycerin",
+     "back": "added to improve keeping qualities and retard sucrose crystallization.",
+     "kind": "definition"
+    },
+    {
+     "front": "Q1. Why is water rarely used for the extraction of active ______ from vegetable sources?",
+     "back": "Constituents",
+     "kind": "cloze"
+    },
+    {
+     "front": "Answer: Water possesses a high dielectric constant and lacks selectivity, causing aqueous solutions to contain unwanted ______ such as inorganic salts and organic impurities.",
+     "back": "Substances",
+     "kind": "cloze"
+    },
+    {
+     "front": "Q2. Why is potable (tap) water unsuitable for certain ______ purposes?",
+     "back": "Pharmaceutical",
+     "kind": "cloze"
+    },
+    {
+     "front": "Answer: Due to its potential bacterial contamination and the presence of indigenous ______ mineral ions (calcium, magnesium, iron, sodium, potassium).",
+     "back": "Dissolved",
+     "kind": "cloze"
+    },
+    {
+     "front": "Q3. Why is freshly distilled water boiled and cooled ______ before use when preparing purified water (BP)?",
+     "back": "Immediately",
+     "kind": "cloze"
+    },
+    {
+     "front": "Q4. Why is carbon filtration ______ prior to the reverse osmosis (RO) membrane in RO systems?",
+     "back": "Required",
+     "kind": "cloze"
+    },
+    {
+     "front": "Answer: To ______ chlorine from feed water, which would otherwise damage the RO membrane.",
+     "back": "Remove",
+     "kind": "cloze"
+    },
+    {
+     "front": "Q5. Why is pre-filtration ______ in reverse osmosis systems?",
+     "back": "Included",
+     "kind": "cloze"
+    },
+    {
+     "front": "Answer: To remove dissolved CO2 or O2 required to dissolve special drugs that are sensitive to oxidation or ______ by these gases.",
+     "back": "Degradation",
+     "kind": "cloze"
+    },
+    {
+     "front": "Q7. Why must aromatic waters be protected from direct sunlight, excess heat, and stored in air-tight ______?",
+     "back": "Containers",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 17
+  },
+  {
+   "id": "definitions",
+   "subject": "Pharmaceutics-I",
+   "title": "Pharmaceutics-I - Definitions",
+   "kind": "sheet",
+   "category": "summaries",
+   "pages": 5,
+   "words": 1914,
+   "driveId": "1ekwNmKh-YGlJkLVVxpM6iL2RQpHxo87x",
+   "driveUrl": "https://drive.google.com/file/d/1ekwNmKh-YGlJkLVVxpM6iL2RQpHxo87x/view",
+   "topics": [
+    "Lecture 1 · Introduction & Classification",
+    "Tinctures / Fluidextracts",
+    "Glycerin (Glycerol)",
+    "Lecture 2 · Solubility Enhancement & Excipients",
+    "Lecture 4 · Disperse Systems & Suspensions"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Definitions – Write the Scientific Term.",
+     "All definitions from Lectures 1–5: read the definition, think of the term, then check the answer on the right.",
+     "A homogeneous one-phase system consisting of two or more components.",
+     "The phase (or mixture of solvents) in which the dispersion occurs.",
+     "Usually present in the greater amount.",
+     "The component of a solution that is dispersed as molecules or ions in the solvent."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "A system in which both solute and solvent are solids, used to improve the bioavailability of poorly soluble drugs.",
+       "Solutions of gases in liquids in which the propellant gas is dissolved or dispersed in the solvent under pressure and evaporates on valve actuation.",
+       "Clear, homogeneous liquid preparations containing one or more active ingredients dissolved in a suitable vehicle."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Method used to prepare a concentrated alcoholic solution of volatile oils which is diluted with purified water when needed.",
+       "Undiluted organic and inorganic acids supplied as concentrated solutions with strength expressed as % w/w (e.g. 1% acetic acid for chitosan).",
+       "Solvents other than water used when drugs are poorly soluble or unstable in water."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Compounds such as EDTA and citric acid that form complexes with heavymetal ions involved in oxidation.",
+       "Compounds included to control the microbial bioburden of a formulation.",
+       "The minimum concentration of a preservative needed to inhibit microbial growth."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Sterile, large-volume, aqueous, isotonic solutions for cleansing body cavities and wounds.",
+       "Topical preparations in which the drug is in a base of pyroxylin dissolved in alcohol/ether or alcohol/acetone, leaving a tough flexible film after evaporation.",
+       "Nitrocellulose used as the film former in collodions."
+      ]
+     }
+    ],
+    "revision": [
+     "A system in which both solute and solvent are solids, used to improve the bioavailability of poorly soluble drugs.",
+     "Solutions of gases in liquids in which the propellant gas is dissolved or dispersed in the solvent under pressure and evaporates on valve actuation.",
+     "Clear, homogeneous liquid preparations containing one or more active ingredients dissolved in a suitable vehicle.",
+     "Liquid preparations with two or more phases.",
+     "A liquid preparation in which a solid drug is suspended in a liquid vehicle.",
+     "A liquid preparation in which a liquid drug is dispersed in a liquid vehicle.",
+     "A liquid preparation in which finely divided particles are suspended in a liquid vehicle.",
+     "Drugs dissolved in an aqueous vehicle (a type of monophasic liquid dosage form)."
+    ],
+    "definitions": [
+     {
+      "term": "Syrup that",
+      "definition": "preserved by its own high sucrose concentration, approaching but not reaching saturation."
+     },
+     {
+      "term": "Syrups that",
+      "definition": "free from sucrose, formulated for children and diabetic patients."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Solutions of gases in liquids in which the propellant gas is dissolved or ______ in the solvent under pressure and evaporates on valve actuation.",
+     "options": [
+      "dextrose",
+      "dispersion",
+      "dissolved",
+      "dispersed"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Solutions of gases in liquids in which the propellant gas is dissolved or dispersed in the solvent under pressure and evaporates on valve actuation.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Topical preparations in which the drug is in a base of pyroxylin ______ in alcohol/ether or alcohol/acetone, leaving a tough flexible film after evaporation.",
+     "options": [
+      "dissolved",
+      "agents",
+      "alcohol",
+      "added"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Topical preparations in which the drug is in a base of pyroxylin dissolved in alcohol/ether or alcohol/acetone, leaving a tough flexible film after evaporation.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "A membrane separation process in which feed water flows along the membrane surface under pressure, ______ water permeates and concentrate is discharged.",
+     "options": [
+      "particle",
+      "purified",
+      "phase",
+      "particles"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “A membrane separation process in which feed water flows along the membrane surface under pressure, purified water permeates and concentrate is discharged.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Method of preparing ______ water in which plant portions are placed with purified water in a still and the distillate is collected.",
+     "options": [
+      "added",
+      "agents",
+      "aromatic",
+      "alcohol"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Method of preparing aromatic water in which plant portions are placed with purified water in a still and the distillate is collected.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ in which aromatics are agitated with purified water for 15 min, set aside 12 h and filtered through wet filter paper.",
+     "options": [
+      "Mainly",
+      "Materials",
+      "Medium",
+      "Method"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Method in which aromatics are agitated with purified water for 15 min, set aside 12 h and filtered through wet filter paper.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The least stable polymorph of a drug, which is the most ______ and may convert to a more stable form.",
+     "options": [
+      "soluble",
+      "slowly",
+      "solid",
+      "sediment"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The least stable polymorph of a drug, which is the most soluble and may convert to a more stable form.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "A system in which both solute and solvent are solids, used to improve the bioavailability of ______ soluble drugs.",
+     "options": [
+      "particle",
+      "poorly",
+      "phase",
+      "particles"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “A system in which both solute and solvent are solids, used to improve the bioavailability of poorly soluble drugs.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Method used to prepare a ______ alcoholic solution of volatile oils which is diluted with purified water when needed.",
+     "options": [
+      "components",
+      "compounds",
+      "concentrated",
+      "concentration"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Method used to prepare a concentrated alcoholic solution of volatile oils which is diluted with purified water when needed.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Syrup that",
+     "back": "preserved by its own high sucrose concentration, approaching but not reaching saturation.",
+     "kind": "definition"
+    },
+    {
+     "front": "Syrups that",
+     "back": "free from sucrose, formulated for children and diabetic patients.",
+     "kind": "definition"
+    },
+    {
+     "front": "A ______ one-phase system consisting of two or more components.",
+     "back": "Homogeneous",
+     "kind": "cloze"
+    },
+    {
+     "front": "The phase (or mixture of solvents) in which the ______ occurs.",
+     "back": "Dispersion",
+     "kind": "cloze"
+    },
+    {
+     "front": "Usually present in the greater ______.",
+     "back": "Amount",
+     "kind": "cloze"
+    },
+    {
+     "front": "The component of a solution that is ______ as molecules or ions in the solvent.",
+     "back": "Dispersed",
+     "kind": "cloze"
+    },
+    {
+     "front": "A system in which both solute and solvent are solids, used to improve the bioavailability of poorly ______ drugs.",
+     "back": "Soluble",
+     "kind": "cloze"
+    },
+    {
+     "front": "Solutions of gases in liquids in which the propellant gas is ______ or dispersed in the solvent under pressure and evaporates on valve actuation.",
+     "back": "Dissolved",
+     "kind": "cloze"
+    },
+    {
+     "front": "Clear, homogeneous liquid ______ containing one or more active ingredients dissolved in a suitable vehicle.",
+     "back": "Preparations",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ preparations with two or more phases.",
+     "back": "Liquid",
+     "kind": "cloze"
+    },
+    {
+     "front": "A liquid ______ in which a solid drug is suspended in a liquid vehicle.",
+     "back": "Preparation",
+     "kind": "cloze"
+    },
+    {
+     "front": "A liquid preparation in which a liquid drug is dispersed in a liquid ______.",
+     "back": "Vehicle",
+     "kind": "cloze"
+    },
+    {
+     "front": "A liquid preparation in which finely divided particles are ______ in a liquid vehicle.",
+     "back": "Suspended",
+     "kind": "cloze"
+    },
+    {
+     "front": "Drugs dissolved in an ______ vehicle (a type of monophasic liquid dosage form).",
+     "back": "Aqueous",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 12
+  },
+  {
+   "id": "practical-calculations-studyguide",
+   "subject": "Pharmaceutics-I",
+   "title": "Pharmaceutics-I - Practical Calculations Study Guide",
+   "kind": "sheet",
+   "category": "summaries",
+   "pages": 13,
+   "words": 1329,
+   "driveId": "1sRtJeSYgO24phYUqUy62RyGrnj1XEjb4",
+   "driveUrl": "https://drive.google.com/file/d/1sRtJeSYgO24phYUqUy62RyGrnj1XEjb4/view",
+   "topics": [
+    "Dose & Quantity Calculations",
+    "Paediatric Dose Calculations",
+    "Percentage & Ratio Strength",
+    "Roman Numerals",
+    "Metric System, Units Count & Factor",
+    "Apothecary, Avoirdupois & Household Systems",
+    "M U S T K N OW",
+    "WAT C H O UT"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "PRACTICAL NOTES — ASSIGNMENT RULES SUMMARY.",
+     "A structured study guide to the assignment rules.",
+     "H OW T O U S E I T.",
+     "Every rule, formula, conversion, worked example and abbreviation of the original six-page summary is kept, and nothing has been added to the science. What changes is the order and the emphasis:.",
+     "Read the rule first, then the formula card, then the worked example. The gold boxes hold the points that cost marks in the practical exam.",
+     "Each section states the rule, isolates the formula, then follows the original example line by line."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "The original reference to the Practical Notes page numbers is printed at the foot of every page, so any line here can be traced back to the manual.",
+       "The four things on every page.",
+       "Total drug = dose × doses."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "One unit = capsule, tablet or mL.",
+       "Source: Practical Notes pp. 12–14, 42.",
+       "Reducing or enlarging a formula: the factor."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Drops mL × (drops per mL).",
+       "Drug amount from a concentration.",
+       "VO L U M E T O G IVE."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Read the BSA (m²) where the line crosses the middle column.",
+       "B S A E XA M P L E.",
+       "Nomogram from the Practical Notes."
+      ]
+     }
+    ],
+    "revision": [
+     "The original reference to the Practical Notes page numbers is printed at the foot of every page, so any line here can be traced back to the manual.",
+     "The four things on every page.",
+     "Total drug = dose × doses.",
+     "Given, formula, substitution and answer, from the original numbers.",
+     "Conversions and fixed values to carry into the exam.",
+     "Where the original summary warns of a common calculation error.",
+     "Only I, X, C may subtract: I before V or X.",
+     "X before L or C."
+    ],
+    "definitions": [
+     {
+      "term": "The next letter",
+      "definition": "the same or smaller → add."
+     },
+     {
+      "term": "Add or subtract",
+      "definition": "first convert everything to the same unit, then add as decimals."
+     },
+     {
+      "term": "The grain",
+      "definition": "the common unit of both systems, so convert through grains."
+     },
+     {
+      "term": "If the dose",
+      "definition": "written “per day”, divide by the number of doses."
+     },
+     {
+      "term": "The price",
+      "definition": "given per pound, so the quantity is first turned into grams, then into pounds."
+     },
+     {
+      "term": "Watch out",
+      "definition": "per dose, or for the whole batch?"
+     },
+     {
+      "term": "The quantity",
+      "definition": "the strength of one unit, so it multiplies by the number of units."
+     },
+     {
+      "term": "What volume",
+      "definition": "one dose, and how much drug is in the whole bottle?"
+     },
+     {
+      "term": "The strength",
+      "definition": "given and I need the volume for a dose."
+     },
+     {
+      "term": "The dose",
+      "definition": "written per kg and the patient’s weight is in lb."
+     },
+     {
+      "term": "The solvent",
+      "definition": "(100 − x) % of the total, so total = solvent ÷ (1."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Every rule, formula, conversion, worked example and abbreviation of the original six-page summary is kept, and nothing has been ______ to the science. What changes is the order and the emphasis:.",
+     "options": [
+      "added",
+      "amount",
+      "answer",
+      "adult"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Every rule, formula, conversion, worked example and abbreviation of the original six-page summary is kept, and nothing has been added to the science. What changes is the order and the emphasis:.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The original reference to the Practical Notes page numbers is printed at the foot of ______ page, so any line here can be traced back to the manual.",
+     "options": [
+      "adult",
+      "every",
+      "answer",
+      "amount"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The original reference to the Practical Notes page numbers is printed at the foot of every page, so any line here can be traced back to the manual.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Use SG to turn a volume into a weight when the ______ is w/w. Alcohol solution, SG 0.82: 200 mL =.",
+     "options": [
+      "scruple",
+      "smaller",
+      "strength",
+      "solvent"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Use SG to turn a volume into a weight when the strength is w/w. Alcohol solution, SG 0.82: 200 mL =.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The price is ______ per pound, so the quantity is first turned into grams, then into pounds.",
+     "options": [
+      "adult",
+      "amount",
+      "answer",
+      "given"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The price is given per pound, so the quantity is first turned into grams, then into pounds.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The quantity is the strength of one unit, so it multiplies by the ______ of units.",
+     "options": [
+      "number",
+      "amount",
+      "answer",
+      "adult"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The quantity is the strength of one unit, so it multiplies by the number of units.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "What ______ is one dose, and how much drug is in the whole bottle?",
+     "options": [
+      "adult",
+      "volume",
+      "answer",
+      "amount"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “What volume is one dose, and how much drug is in the whole bottle?”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The grain is the common unit of both systems, so ______ through grains.",
+     "options": [
+      "adult",
+      "amount",
+      "convert",
+      "answer"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The grain is the common unit of both systems, so convert through grains.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "If the dose is written “per day”, divide by the number of ______.",
+     "options": [
+      "adult",
+      "amount",
+      "answer",
+      "doses"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “If the dose is written “per day”, divide by the number of doses.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "The next letter",
+     "back": "the same or smaller → add.",
+     "kind": "definition"
+    },
+    {
+     "front": "Add or subtract",
+     "back": "first convert everything to the same unit, then add as decimals.",
+     "kind": "definition"
+    },
+    {
+     "front": "The grain",
+     "back": "the common unit of both systems, so convert through grains.",
+     "kind": "definition"
+    },
+    {
+     "front": "If the dose",
+     "back": "written “per day”, divide by the number of doses.",
+     "kind": "definition"
+    },
+    {
+     "front": "The price",
+     "back": "given per pound, so the quantity is first turned into grams, then into pounds.",
+     "kind": "definition"
+    },
+    {
+     "front": "Watch out",
+     "back": "per dose, or for the whole batch?",
+     "kind": "definition"
+    },
+    {
+     "front": "The quantity",
+     "back": "the strength of one unit, so it multiplies by the number of units.",
+     "kind": "definition"
+    },
+    {
+     "front": "What volume",
+     "back": "one dose, and how much drug is in the whole bottle?",
+     "kind": "definition"
+    },
+    {
+     "front": "The strength",
+     "back": "given and I need the volume for a dose.",
+     "kind": "definition"
+    },
+    {
+     "front": "The dose",
+     "back": "written per kg and the patient’s weight is in lb.",
+     "kind": "definition"
+    },
+    {
+     "front": "The solvent",
+     "back": "(100 − x) % of the total, so total = solvent ÷ (1.",
+     "kind": "definition"
+    },
+    {
+     "front": "______ NOTES — ASSIGNMENT RULES SUMMARY.",
+     "back": "Practical",
+     "kind": "cloze"
+    },
+    {
+     "front": "Every rule, formula, conversion, worked example and abbreviation of the ______ six-page summary is kept, and nothing has been added to the science. What changes is the order and the emphasis:.",
+     "back": "Original",
+     "kind": "cloze"
+    },
+    {
+     "front": "Read the rule first, then the ______ card, then the worked example. The gold boxes hold the points that cost marks in the practical exam.",
+     "back": "Formula",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 8
   },
   {
    "id": "bank-pharmacognosy-ii-herbs-mcq-booklet",

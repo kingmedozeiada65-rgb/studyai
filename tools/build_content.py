@@ -78,7 +78,26 @@ MANIFEST = {
     "Herbs Chemical tests": ("Pharmacognosy-II", "Pharmacognosy-II - Herbs Chemical Tests", "sheet", "1FYBA2aC-m8zbteijQEeO9658ZzM4jfxW"),
     "Pharmacognosy-II - Practical Manual": ("Pharmacognosy-II", "Pharmacognosy-II - Practical Manual", "practical", "1c0lyVpnZZvbXSc9EAvG_TjtpBRkvAcFb"),
     "Cogno-II Practical Sheet Revision": ("Pharmacognosy-II", "Pharmacognosy-II - Practical Sheet Revision", "practical", "1phpqpE4qZHQhwNeDH5EdKvIWr6JNkRJA"),
+    # Semester 4: Pharmaceutics-I
+    "Lecture 1 - Introduction to Liquid Dosage Forms": ("Pharmaceutics-I", "Pharmaceutics-I - Lecture 1 - Liquid Dosage Forms", "lecture", "1Wz4Yuk4usfZFGjw3mM7X_A7Q1NKBngOX"),
+    "Lecture 2 - Non-Aqueous Solvents": ("Pharmaceutics-I", "Pharmaceutics-I - Lecture 2 - Non-Aqueous Solvents", "lecture", "1AQlqRsR7_pWUrZ8x4joXdEhOKOlCrKx4"),
+    "Lecture 3": ("Pharmaceutics-I", "Pharmaceutics-I - Lecture 3", "lecture", "1LzUijzGrU3K26lMjyZflZyDYnbDnmPZy"),
+    "Lecture 4": ("Pharmaceutics-I", "Pharmaceutics-I - Lecture 4", "lecture", "101grhgvK_IBZ4STpPoKonFi9WZ15E6W7"),
+    "Lecture 5 - Suspension": ("Pharmaceutics-I", "Pharmaceutics-I - Lecture 5 - Suspension", "lecture", "1xs_LipgPegYVN_l5SL2s0WHY0UzubQMG"),
+    "Lecture 7 - Suspension’s Excipients and manufacture": ("Pharmaceutics-I", "Pharmaceutics-I - Lecture 7 - Suspension Excipients and Manufacture", "lecture", "1tvG6_zi7rExZ0QTNwLzRwZDg76RuiEbY"),
+    "Lecture 8 - Colloidal Dispersion": ("Pharmaceutics-I", "Pharmaceutics-I - Lecture 8 - Colloidal Dispersion", "lecture", "1x5yKYc2B-MryCQUCx6k7mZ76JkkPUTkv"),
+    "Lecture 9 - Part1 Emulsion": ("Pharmaceutics-I", "Pharmaceutics-I - Lecture 9 - Emulsions Part 1", "lecture", "1zt_xT7WXfbNVzT8lUaZiDYt0GnpB9w_i"),
+    "Lecture 10 - Part2 Emulsions": ("Pharmaceutics-I", "Pharmaceutics-I - Lecture 10 - Emulsions Part 2", "lecture", "1pm9PrmTNnQIhRNf98IbqPc6wYAD_IT-n"),
+    "Lecture 11 - Part3 Emultions": ("Pharmaceutics-I", "Pharmaceutics-I - Lecture 11 - Emulsions Part 3", "lecture", "1OJ-qys6joFpst_1CFwYVLPUDUONmrTIE"),
+    "Lectures 1-5 - MindMaps": ("Pharmaceutics-I", "Pharmaceutics-I - Lectures 1-5 Mind Maps", "sheet", "17xfJGKrAcH3Cm0FuI6oHnSz2noIymsvm"),
+    "Lectures 7-10 - MindMaps": ("Pharmaceutics-I", "Pharmaceutics-I - Lectures 7-10 Mind Maps", "sheet", "1UhAUmjpWGgLP1_VQnM3odpYpnG29tbGN"),
+    "Lecture 1-5 - Essay Questions": ("Pharmaceutics-I", "Pharmaceutics-I - Lectures 1-5 Essay Questions", "quiz", "1VPw52ZWtL63BlgNnaTcYj2HHP55HH6fm"),
+    "Definitions": ("Pharmaceutics-I", "Pharmaceutics-I - Definitions", "sheet", "1ekwNmKh-YGlJkLVVxpM6iL2RQpHxo87x"),
+    "Practical Calculations- StudyGuide": ("Pharmaceutics-I", "Pharmaceutics-I - Practical Calculations Study Guide", "sheet", "1sRtJeSYgO24phYUqUy62RyGrnj1XEjb4"),
+    "Practical Notes - Solved": ("Pharmaceutics-I", "Pharmaceutics-I - Practical Notes Solved", "practical", "1a_8rRvOOntCSLFZjYtJHo3clPlhl3qUo"),
+    "Pharmaceutics I - Practical Notes": ("Pharmaceutics-I", "Pharmaceutics-I - Practical Notes", "practical", "1tZA0nGWGwVWXmYXcre2KAocQV2o_MHfi"),
 }
+
 
 
 
@@ -434,8 +453,11 @@ def main():
         words = sum(len(p.split()) for p in points)
         pages = 0
         pdf = os.path.join("/downloads", stem + ".pdf")
-        if not os.path.exists(pdf) and os.path.exists(os.path.join("/downloads", stem)):
-            pdf = os.path.join("/downloads", stem)
+        for candidate in (stem, stem + " ", stem + " .pdf"):
+            path = os.path.join("/downloads", candidate)
+            if not os.path.exists(pdf) and os.path.exists(path):
+                pdf = path
+                break
         if os.path.exists(pdf):
             try:
                 info = subprocess.run(["pdfinfo", pdf], capture_output=True, text=True).stdout
