@@ -21,7 +21,7 @@ export default {
    "code": "PHG",
    "accent": "#2FA98C",
    "lectures": 2,
-   "ready": 0
+   "ready": 2
   },
   {
    "name": "Organic Chemistry",
@@ -163,23 +163,23 @@ export default {
      "prompt": "Thrombosis: formation of a solid mass of ______ elements and fibrin within any part of the cardiovascular system. The mass is a thrombus.",
      "options": [
       "accumulation",
-      "arterial",
+      "blood",
       "arteries",
-      "blood"
+      "arterial"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Thrombosis: formation of a solid mass of blood elements and fibrin within any part of the cardiovascular system. The mass is a thrombus.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Venous ______ is the most common type.",
      "options": [
-      "thrombus",
+      "accumulation",
       "arterial",
-      "arteries",
-      "accumulation"
+      "thrombus",
+      "arteries"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Venous thrombus is the most common type.”",
      "difficulty": "easy"
     },
@@ -187,23 +187,23 @@ export default {
      "prompt": "______ has 5 causes: OP in blood ↓, OP in tissue ↑, HP in blood ↑, lymphatic obstruction, ↑ permeability.",
      "options": [
       "Accumulation",
-      "Edema",
+      "Arterial",
       "Arteries",
-      "Arterial"
+      "Edema"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Edema has 5 causes: OP in blood ↓, OP in tissue ↑, HP in blood ↑, lymphatic obstruction, ↑ permeability.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Ischemia: deficient ______ blood supply to an organ or tissue due to partial or complete occlusion of its artery.",
      "options": [
-      "accumulation",
-      "arteries",
       "arterial",
-      "collaterals"
+      "arteries",
+      "collaterals",
+      "accumulation"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Ischemia: deficient arterial blood supply to an organ or tissue due to partial or complete occlusion of its artery.”",
      "difficulty": "medium"
     },
@@ -211,23 +211,23 @@ export default {
      "prompt": "Hyperemia: increase in blood flow in an organ or tissue due to dilatation of ______ or arterioles.",
      "options": [
       "accumulation",
-      "collaterals",
+      "arteries",
       "congestion",
-      "arteries"
+      "collaterals"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Hyperemia: increase in blood flow in an organ or tissue due to dilatation of arteries or arterioles.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______: an area of coagulative necrosis (liquefactive in the brain) caused by sudden ischemia.",
      "options": [
-      "Infarct",
+      "Increased",
       "Injury",
-      "Ischemia",
-      "Increased"
+      "Infarct",
+      "Ischemia"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Infarct: an area of coagulative necrosis (liquefactive in the brain) caused by sudden ischemia.”",
      "difficulty": "medium"
     },
@@ -235,23 +235,23 @@ export default {
      "prompt": "______: passive hyperemia due to engorgement of veins and venules by blood.",
      "options": [
       "Accumulation",
-      "Congestion",
+      "Collaterals",
       "Endothelial",
-      "Collaterals"
+      "Congestion"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Congestion: passive hyperemia due to engorgement of veins and venules by blood.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Edema: ______ of fluid in interstitial tissue, serous cavities or lung alveoli.",
      "options": [
-      "collaterals",
-      "endothelial",
       "accumulation",
-      "fluid"
+      "endothelial",
+      "fluid",
+      "collaterals"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Edema: accumulation of fluid in interstitial tissue, serous cavities or lung alveoli.”",
      "difficulty": "easy"
     }
@@ -432,23 +432,23 @@ export default {
      "prompt": "Source: Lecture 1 – ______ disturbances, Prof. Marwa Mosaad (slides 3–10: normal circulation, hyperaemia & congestion, lt/rt ventricular failure, systemic venous congestion, oedema). Thrombosis and everything after it are outside this map.",
      "options": [
       "Arterioles",
-      "Blood",
+      "Circulatory",
       "Capillaries",
-      "Circulatory"
+      "Blood"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Source: Lecture 1 – Circulatory disturbances, Prof. Marwa Mosaad (slides 3–10: normal circulation, hyperaemia & congestion, lt/rt ventricular failure, systemic venous congestion, oedema). Thrombosis and everything after it are outside this map.”",
      "difficulty": "hard"
     },
     {
      "prompt": "SELF-TEST — ______ answer is on the slides above cover the page and answer from memory.",
      "options": [
-      "every",
+      "arterioles",
       "blood",
-      "capillaries",
-      "arterioles"
+      "every",
+      "capillaries"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “SELF-TEST — every answer is on the slides above cover the page and answer from memory.”",
      "difficulty": "medium"
     },
@@ -456,23 +456,23 @@ export default {
      "prompt": "Which generalized oedema is most ______ in the face & eye lids, and which as ascites?",
      "options": [
       "arterioles",
-      "obvious",
+      "blood",
       "capillaries",
-      "blood"
+      "obvious"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Which generalized oedema is most obvious in the face & eye lids, and which as ascites?”",
      "difficulty": "medium"
     },
     {
      "prompt": "Congestion: is passive hyperaemia due to engorgement of veins and venules by ______.",
      "options": [
-      "arterioles",
-      "capillaries",
       "blood",
-      "congestion"
+      "capillaries",
+      "congestion",
+      "arterioles"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Congestion: is passive hyperaemia due to engorgement of veins and venules by blood.”",
      "difficulty": "medium"
     },
@@ -480,23 +480,23 @@ export default {
      "prompt": "Define hyperaemia and ______. Which one is active and which is passive?",
      "options": [
       "arterioles",
-      "capillaries",
+      "congestion",
       "failure",
-      "congestion"
+      "capillaries"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Define hyperaemia and congestion. Which one is active and which is passive?”",
      "difficulty": "easy"
     },
     {
      "prompt": "Physiological: in skeletal & cardiac muscles in ______ artery muscular exercise, in GIT after eating.",
      "options": [
-      "pulmonary",
+      "arterioles",
       "capillaries",
-      "failure",
-      "arterioles"
+      "pulmonary",
+      "failure"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Physiological: in skeletal & cardiac muscles in pulmonary artery muscular exercise, in GIT after eating.”",
      "difficulty": "medium"
     },
@@ -504,23 +504,23 @@ export default {
      "prompt": "Name the two types of venous congestion and the side of heart ______ behind each.",
      "options": [
       "arterioles",
-      "failure",
+      "capillaries",
       "heart",
-      "capillaries"
+      "failure"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Name the two types of venous congestion and the side of heart failure behind each.”",
      "difficulty": "medium"
     },
     {
      "prompt": "If the right ventricle fails → ______ venous lymphatic obstruction as in elephantiasis.",
      "options": [
-      "arterioles",
-      "capillaries",
       "systemic",
-      "heart"
+      "capillaries",
+      "heart",
+      "arterioles"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “If the right ventricle fails → systemic venous lymphatic obstruction as in elephantiasis.”",
      "difficulty": "medium"
     }
@@ -1241,23 +1241,23 @@ export default {
      "prompt": "______ of lung tissue due to the presence of intra-alveolar inflammatory exudate of infective origin.",
      "options": [
       "Blood",
-      "Consolidation",
+      "Children",
       "Exudate",
-      "Children"
+      "Consolidation"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Consolidation of lung tissue due to the presence of intra-alveolar inflammatory exudate of infective origin.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Systemic effect: exotoxin spreads in the ______ → injury to different organs.",
      "options": [
-      "children",
-      "exudate",
       "blood",
-      "inflammation"
+      "exudate",
+      "inflammation",
+      "children"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Systemic effect: exotoxin spreads in the blood → injury to different organs.”",
      "difficulty": "easy"
     },
@@ -1265,23 +1265,23 @@ export default {
      "prompt": "Microscopic: bronchi, bronchioles and adjacent alveoli full of suppurative ______.",
      "options": [
       "children",
-      "inflammation",
+      "exudate",
       "multiple",
-      "exudate"
+      "inflammation"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Microscopic: bronchi, bronchioles and adjacent alveoli full of suppurative exudate.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Diffuse suppurative ______ of the tonsil and surrounding tissue.",
      "options": [
-      "inflammation",
+      "children",
       "multiple",
-      "pseudomembrane",
-      "children"
+      "inflammation",
+      "pseudomembrane"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Diffuse suppurative inflammation of the tonsil and surrounding tissue.”",
      "difficulty": "easy"
     },
@@ -1289,23 +1289,23 @@ export default {
      "prompt": "Local effect: ______ in the upper respiratory tract (URT).",
      "options": [
       "children",
-      "pseudomembrane",
+      "multiple",
       "spread",
-      "multiple"
+      "pseudomembrane"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Local effect: pseudomembrane in the upper respiratory tract (URT).”",
      "difficulty": "easy"
     },
     {
      "prompt": "Acute ______ = Group A betahemolytic streptococci (most common).",
      "options": [
-      "children",
-      "multiple",
       "tonsillitis",
-      "spread"
+      "multiple",
+      "spread",
+      "children"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Acute tonsillitis = Group A betahemolytic streptococci (most common).”",
      "difficulty": "easy"
     },
@@ -1313,23 +1313,23 @@ export default {
      "prompt": "Yellowish dots on the ______ = acute follicular tonsillitis.",
      "options": [
       "children",
-      "multiple",
+      "tonsil",
       "spread",
-      "tonsil"
+      "multiple"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Yellowish dots on the tonsil = acute follicular tonsillitis.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Diphtheria = C. diphtheriae, droplet, ______, incubation 1–7 days.",
      "options": [
-      "children",
+      "multiple",
       "spread",
-      "suppurative",
-      "multiple"
+      "children",
+      "suppurative"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Diphtheria = C. diphtheriae, droplet, children, incubation 1–7 days.”",
      "difficulty": "easy"
     }
@@ -1396,8 +1396,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Abscess in the ______ and surrounding tissue. Unilateral.",
-     "back": "Tonsil",
+     "front": "Abscess in the tonsil and surrounding ______. Unilateral.",
+     "back": "Tissue",
      "kind": "cloze"
     },
     {
@@ -1496,11 +1496,11 @@ export default {
      "prompt": "Greater curvature / non-antral ______ are more likely duodenum and jejunum due to excess gastrin secretion by a tumor.",
      "options": [
       "blood",
-      "cancer",
       "ulcers",
-      "colon"
+      "colon",
+      "cancer"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Greater curvature / non-antral ulcers are more likely duodenum and jejunum due to excess gastrin secretion by a tumor.”",
      "difficulty": "medium"
     },
@@ -1509,34 +1509,34 @@ export default {
      "options": [
       "blood",
       "cancer",
-      "colon",
-      "common"
+      "common",
+      "colon"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “It is the most common cause of esophagitis.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Esophageal squamous ______ is prone to acid.",
      "options": [
-      "epithelium",
+      "blood",
       "cancer",
       "colon",
-      "blood"
+      "epithelium"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Esophageal squamous epithelium is prone to acid.”",
      "difficulty": "easy"
     },
     {
      "prompt": "______ ulcer pain occurs about 3 hours after meals and may wake the patient from sleep.",
      "options": [
-      "Blood",
       "Duodenal",
+      "Cancer",
       "Colon",
-      "Cancer"
+      "Blood"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Duodenal ulcer pain occurs about 3 hours after meals and may wake the patient from sleep.”",
      "difficulty": "medium"
     },
@@ -1544,11 +1544,11 @@ export default {
      "prompt": "Duodenal ulcer → pain relieved by food, and pain may occur 3 ______ after meals.",
      "options": [
       "blood",
-      "cancer",
       "hours",
-      "colon"
+      "colon",
+      "cancer"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Duodenal ulcer → pain relieved by food, and pain may occur 3 hours after meals.”",
      "difficulty": "medium"
     },
@@ -1557,34 +1557,34 @@ export default {
      "options": [
       "blood",
       "cancer",
-      "colon",
-      "occur"
+      "occur",
+      "colon"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Weight gain may occur in duodenal ulcer because eating relieves pain.”",
      "difficulty": "easy"
     },
     {
      "prompt": "H. pylori damages the mucosa, while ______ reduce its protective mechanisms.",
      "options": [
-      "Nsaids",
+      "Blood",
       "Cancer",
       "Colon",
-      "Blood"
+      "Nsaids"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “H. pylori damages the mucosa, while NSAIDs reduce its protective mechanisms.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Peptic ______: chronic erosion of GI epithelium due to acid-.",
      "options": [
-      "blood",
       "ulcer",
+      "cancer",
       "colon",
-      "cancer"
+      "blood"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Peptic ulcer: chronic erosion of GI epithelium due to acid-.”",
      "difficulty": "easy"
     }
@@ -1749,24 +1749,24 @@ export default {
     {
      "prompt": "LV free wall rupture is the most common type of ______ rupture.",
      "options": [
-      "angina",
+      "myocardial",
       "blood",
       "coronary",
-      "myocardial"
+      "angina"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “LV free wall rupture is the most common type of myocardial rupture.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Atherosclerosis is the major cause of reduced coronary ______ flow.",
      "options": [
+      "angina",
       "blood",
-      "coronary",
       "death",
-      "angina"
+      "coronary"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Atherosclerosis is the major cause of reduced coronary blood flow.”",
      "difficulty": "easy"
     },
@@ -1774,11 +1774,11 @@ export default {
      "prompt": "IHD is an imbalance between cardiac blood supply ______.",
      "options": [
       "angina",
+      "coronary",
       "ischemia",
-      "death",
-      "coronary"
+      "death"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “IHD is an imbalance between cardiac blood supply ischemia.”",
      "difficulty": "easy"
     },
@@ -1787,34 +1787,34 @@ export default {
      "options": [
       "Coronary",
       "Death",
-      "Angina",
-      "Decreased"
+      "Decreased",
+      "Angina"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Angina pain is relieved by rest or sublingual nitroglycerine.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Angina is transient ischemia without myocyte ______.",
      "options": [
-      "coronary",
+      "death",
       "decreased",
       "dysfunction",
-      "death"
+      "coronary"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Angina is transient ischemia without myocyte death.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Sudden occlusion of big ______ artery → VF.",
      "options": [
+      "decreased",
       "coronary",
-      "dysfunction",
       "failure",
-      "decreased"
+      "dysfunction"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Sudden occlusion of big coronary artery → VF.”",
      "difficulty": "easy"
     },
@@ -1822,11 +1822,11 @@ export default {
      "prompt": "______ blood and oxygen supply to the myocardium.",
      "options": [
       "Dysfunction",
+      "Failure",
       "Decreased",
-      "Myocyte",
-      "Failure"
+      "Myocyte"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Decreased blood and oxygen supply to the myocardium.”",
      "difficulty": "easy"
     },
@@ -1835,10 +1835,10 @@ export default {
      "options": [
       "dysfunction",
       "failure",
-      "myocyte",
-      "necrosis"
+      "necrosis",
+      "myocyte"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Transient myocardial ischemia insufficient to cause myocyte death.”",
      "difficulty": "easy"
     }
@@ -2671,12 +2671,12 @@ export default {
     {
      "prompt": "The ______ dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.",
      "options": [
-      "adult",
+      "aspirin",
       "bottle",
-      "calculate",
-      "aspirin"
+      "adult",
+      "calculate"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “The adult dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.”",
      "difficulty": "hard"
     },
@@ -2684,23 +2684,23 @@ export default {
      "prompt": "They do not react with each other in ______ (no free acid, so no eﬀervescence, and no precipitate forms). Each simply dissolves in the vehicle, so plain dissolution is enough and no special compounding technique is needed.",
      "options": [
       "sodium",
-      "solution",
+      "strength",
       "substance",
-      "strength"
+      "solution"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “They do not react with each other in solution (no free acid, so no eﬀervescence, and no precipitate forms). Each simply dissolves in the vehicle, so plain dissolution is enough and no special compounding technique is needed.”",
      "difficulty": "hard"
     },
     {
      "prompt": "A sulpha drug suspension ______ 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?",
      "options": [
-      "calculate",
-      "chemical",
       "contains",
-      "child"
+      "chemical",
+      "child",
+      "calculate"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “A sulpha drug suspension contains 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?”",
      "difficulty": "hard"
     },
@@ -2708,23 +2708,23 @@ export default {
      "prompt": "How many grams of a chemical are left in a 1-oz. (avoir.) ______ after enough of it has been used to make 2000 tablets, each containing 1/200 gr of the chemical?",
      "options": [
       "aspirin",
-      "calculate",
+      "bottle",
       "chemical",
-      "bottle"
+      "calculate"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “How many grams of a chemical are left in a 1-oz. (avoir.) bottle after enough of it has been used to make 2000 tablets, each containing 1/200 gr of the chemical?”",
      "difficulty": "hard"
     },
     {
      "prompt": "The dose of mitocin injection is 20 mg per day. Using the nomogram, determine the daily dose for a ______ who weighs 144 lb and measures 68 inches in height.",
      "options": [
-      "patient",
+      "pharmacist",
       "phenyl",
-      "potassium",
-      "pharmacist"
+      "patient",
+      "potassium"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “The dose of mitocin injection is 20 mg per day. Using the nomogram, determine the daily dose for a patient who weighs 144 lb and measures 68 inches in height.”",
      "difficulty": "hard"
     },
@@ -2732,23 +2732,23 @@ export default {
      "prompt": "The contents of two containers of ______ are weighed: 10℥, 5ʒ, 15 gr and 1 lb, 2℥, 2ʒ, 18 gr, respectively. What is the combined weight of the contents?",
      "options": [
       "Calculate",
-      "Aspirin",
+      "Chemical",
       "Child",
-      "Chemical"
+      "Aspirin"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “The contents of two containers of Aspirin are weighed: 10℥, 5ʒ, 15 gr and 1 lb, 2℥, 2ʒ, 18 gr, respectively. What is the combined weight of the contents?”",
      "difficulty": "hard"
     },
     {
      "prompt": "If the adult dose of a drug is 100 mg, what would be the dose for a ______ with a BSA of 0.7 square meters?",
      "options": [
-      "calculate",
-      "chemical",
       "child",
-      "citrate"
+      "chemical",
+      "citrate",
+      "calculate"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “If the adult dose of a drug is 100 mg, what would be the dose for a child with a BSA of 0.7 square meters?”",
      "difficulty": "hard"
     },
@@ -2756,11 +2756,11 @@ export default {
      "prompt": "An alcoholic solution of a ______ has a specific gravity of 0.82. What is the ratio strength.",
      "options": [
       "calculate",
-      "citrate",
+      "chemical",
       "elixir",
-      "chemical"
+      "citrate"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “An alcoholic solution of a chemical has a specific gravity of 0.82. What is the ratio strength.”",
      "difficulty": "medium"
     }
@@ -2855,104 +2855,389 @@ export default {
     "Key Drugs",
     "Unorganized Drugs – Revision Summary | Page 2"
    ],
-   "ready": false,
+   "ready": true,
    "summary": {
     "keyPoints": [
-     "Unorganized drugs are mixtures of chemical substances or decomposition products present naturally in the drugs.",
-     "All unorganized drugs do not contain any cell structure.",
-     "Aloe gel & aloe juice.",
-     "Gum acacia & gum tragacanth.",
-     "Resins, oleo resins, oleo-gum resins.",
-     "Opium obtained by incision from the fully grown but unripe capsule of Papaver somniferum family Papaveraceae."
+     "Unorganized drugs are mixtures of chemical substances or decomposition products present naturally in the drug, and they contain no cell structure.",
+     "They are of plant or animal origin, obtained physiologically or pathologically, and identified by physical properties and chemical tests.",
+     "The lecture classifies them into dried latex, dried extracts, dried juice, gums, resins and resin combinations, fats and oils, saccharine substances and waxes.",
+     "Opium is the dried latex of Papaver somniferum: alkaloids combined with meconic acid, morphine 10-20% and codeine.",
+     "Aloe juice owes its laxative action to anthraquinones, while aloe gel is a cosmetic emollient rich in polysaccharides, minerals and vitamins.",
+     "Gum acacia and gum tragacanth are both obtained pathologically by incision of the trunk and are told apart by N/50 iodine and the oxidase enzyme test."
     ],
     "sections": [
      {
-      "title": "Key ideas 1",
+      "title": "What makes a drug unorganized",
       "points": [
-       "Alkaloids, which are combined with meconic acid, Morphine (10-20%),.",
-       "Codeine: (5 X LESS potent than morphine): Codeine depresses the cough center in the brain.",
-       "Heroin: It is 5 X more potent as morphine."
+       "Unorganized drugs are mixtures of chemical substances or decomposition products present naturally in the drugs.",
+       "All unorganized drugs do not contain any cell structure.",
+       "Origin: plants or animals. Obtained physiologically or pathologically. Identified by physical properties and chemical tests."
       ]
      },
      {
-      "title": "Key ideas 2",
+      "title": "Classification and examples",
       "points": [
-       "Contains polysaccharides, minerals and vitamins.",
-       "Used in cosmetics and as an emollient.",
-       "Rich in mucilage, which is tested with Ruthenium red reagent."
+       "Dried latex: opium. Dried extracts: agar and gelatin. Dried juice: aloe gel and aloe juice.",
+       "Gums: gum acacia and gum tragacanth. Resins and resin combinations: resins, oleo resins, oleo-gum resins.",
+       "Fats and oils: olive oil and almond oil. Saccharine substances: honey. Waxes: beeswax."
       ]
      },
      {
-      "title": "Key ideas 3",
+      "title": "Opium",
       "points": [
-       "Iodine → shows reddish particles.",
-       "Prepared from animals by boiling bones and cartilages with water to extract proteins.",
-       "Picric acid test, Biuret's test and ammonia test."
+       "Obtained by incision from the fully grown but unripe capsule of Papaver somniferum, family Papaveraceae.",
+       "Contains alkaloids combined with meconic acid, morphine 10-20% and codeine.",
+       "Morphine is the most powerful analgesic. Codeine is 5 times less potent than morphine and depresses the cough centre in the brain. Heroin is 5 times more potent than morphine."
       ]
      },
      {
-      "title": "Key ideas 4",
+      "title": "Aloe, agar and gelatin",
       "points": [
-       "Using N/50 I₂ solution.(+ with G. Tragacanth show minute scattered blue points).",
-       "Oxidase enzyme test. (+ with G. acacia).",
-       "Resin e.g. Colophony – its main resin acid is abietic acid."
+       "Aloe juice contains anthraquinones and is used as a laxative. Aloe gel contains polysaccharides, minerals and vitamins, and is used in cosmetics and as an emollient.",
+       "Agar is obtained from red algae and is rich in mucilage, which is tested with ruthenium red reagent.",
+       "Agar uses: bulk laxative, emulsifying and suspending agent, suppositories, surgical lubricant.",
+       "Gelatin is prepared from animals by boiling bones and cartilages with water to extract proteins, and differs from agar by the picric acid test, biuret test and ammonia test."
+      ]
+     },
+     {
+      "title": "Gums and resins",
+      "points": [
+       "Gum acacia and gum tragacanth are natural drugs obtained from large trees pathologically, by incision of the trunk.",
+       "They are differentiated using N/50 iodine solution, where gum tragacanth shows minute scattered blue points, and by the oxidase enzyme test, which is positive with gum acacia.",
+       "Colophony is a resin whose main resin acid is abietic acid. Turpentine oil is a resin combination rich in alpha-pinene and beta-pinene.",
+       "Myrrh is an oleo-gum-resin: a volatile oil with the characteristic odour of myrrh containing terpenes, sesquiterpenes and eugenol, used for sore throats, gingivitis and mild inflammatory skin problems."
       ]
      }
     ],
     "revision": [
-     "Alkaloids, which are combined with meconic acid, Morphine (10-20%),.",
-     "Codeine: (5 X LESS potent than morphine): Codeine depresses the cough center in the brain.",
-     "Heroin: It is 5 X more potent as morphine.",
-     "The solution + FeCl3 → Deep purple colour.",
-     "Contains polysaccharides, minerals and vitamins.",
-     "Used in cosmetics and as an emollient.",
-     "Rich in mucilage, which is tested with Ruthenium red reagent.",
-     "Bulk laxative, emulsifying and suspending agent, suppositories, surgical lubricant."
+     "No cell structure, plant or animal origin, physiological or pathological, identified by physical properties and chemical tests.",
+     "Meconic acid test: solution plus FeCl3 gives a deep purple colour.",
+     "Aloe special test: modified Borntrager's test.",
+     "Agar distinguishes itself with BaCl2, and iodine shows reddish particles, which is how agar powder is told apart from acacia and tragacanth powders.",
+     "Picric acid, biuret and ammonia tests separate gelatin from agar.",
+     "Oxidase enzyme test is positive with gum acacia; N/50 iodine gives minute scattered blue points with gum tragacanth."
     ],
     "definitions": [
      {
       "term": "Unorganized drugs",
-      "definition": "mixtures of chemical substances or decomposition products present naturally in the drugs."
+      "definition": "Mixtures of chemical substances or decomposition products present naturally in the drugs, containing no cell structure."
      },
      {
-      "term": "Codeine",
-      "definition": "(5 X LESS potent than morphine): Codeine depresses the cough center in the brain."
+      "term": "Meconic acid test",
+      "definition": "The solution plus FeCl3 gives a deep purple colour; used to identify opium."
      },
      {
-      "term": "Heroin",
-      "definition": "It is 5 X more potent as morphine."
+      "term": "Modified Borntrager's test",
+      "definition": "The special test given for aloe in the lecture."
+     },
+     {
+      "term": "Ruthenium red reagent",
+      "definition": "Tests the mucilage that agar is rich in."
+     },
+     {
+      "term": "Colophony",
+      "definition": "A resin whose main resin acid is abietic acid."
+     },
+     {
+      "term": "Myrrh",
+      "definition": "An oleo-gum-resin whose volatile oil contains terpenes, sesquiterpenes and eugenol, used for sore throats, gingivitis and mild inflammatory skin problems."
      }
     ]
    },
-   "mcqs": [],
+   "mcqs": [
+    {
+     "prompt": "Unorganized drugs are best described as:",
+     "options": [
+      "Mixtures of chemical substances or decomposition products present naturally in the drug",
+      "Drugs made of intact organized cells",
+      "Synthetic compounds prepared in a laboratory",
+      "Fresh plant tissues used without drying"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: unorganized drugs are mixtures of chemical substances or decomposition products present naturally in the drugs, and they contain no cell structure.",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Which pair is classified in the lecture as dried extracts?",
+     "options": [
+      "Agar and gelatin",
+      "Opium and codeine",
+      "Gum acacia and gum tragacanth",
+      "Olive oil and almond oil"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: dried extracts are agar and gelatin; opium is a dried latex.",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Opium is obtained by incision from:",
+     "options": [
+      "The fully grown but unripe capsule of Papaver somniferum",
+      "The dried juice of Aloe species",
+      "The trunk of large trees, pathologically",
+      "Red algae"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: obtained by incision from the fully grown but unripe capsule of Papaver somniferum, family Papaveraceae.",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The morphine content of opium given in the lecture is:",
+     "options": [
+      "10-20%",
+      "1-2%",
+      "40-50%",
+      "Traces only"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: alkaloids combined with meconic acid, morphine 10-20%, and codeine.",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Compared with morphine, codeine is:",
+     "options": [
+      "5 times less potent and depresses the cough centre",
+      "5 times more potent and a strong analgesic",
+      "Equal in potency and used for anaesthesia",
+      "Devoid of any central effect"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: codeine is 5 times less potent than morphine and depresses the cough centre in the brain.",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The special test for meconic acid in opium gives:",
+     "options": [
+      "A deep purple colour with FeCl3",
+      "Minute scattered blue points with N/50 iodine",
+      "Reddish particles with iodine",
+      "A positive biuret test"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: the solution plus FeCl3 gives a deep purple colour.",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Aloe juice is used as a laxative because it contains:",
+     "options": [
+      "Anthraquinones",
+      "Polysaccharides, minerals and vitamins",
+      "Mucilage",
+      "Abietic acid"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: aloe juice contains anthraquinones and is used as a laxative; the gel is the cosmetic emollient.",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Agar is obtained from:",
+     "options": [
+      "Red algae",
+      "Boiling bones and cartilages of animals",
+      "The unripe capsule of Papaver somniferum",
+      "Incision of the trunk of large trees"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: agar is obtained from red algae; gelatin comes from animals.",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Which reagent tests the mucilage that agar is rich in?",
+     "options": [
+      "Ruthenium red reagent",
+      "FeCl3",
+      "N/50 iodine",
+      "Picric acid"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: agar is rich in mucilage, which is tested with ruthenium red reagent.",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Gelatin is distinguished from agar by:",
+     "options": [
+      "The picric acid test, biuret test and ammonia test",
+      "N/50 iodine and the oxidase enzyme test",
+      "FeCl3 and the modified Borntrager's test",
+      "BaCl2 alone"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: gelatin differs from agar by the picric acid test, biuret test and ammonia test.",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "With N/50 iodine solution, gum tragacanth shows:",
+     "options": [
+      "Minute scattered blue points",
+      "A deep purple colour",
+      "A positive oxidase reaction",
+      "Reddish particles"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: using N/50 iodine solution, gum tragacanth shows minute scattered blue points, while the oxidase enzyme test is positive with gum acacia.",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The main resin acid of colophony is:",
+     "options": [
+      "Abietic acid",
+      "Meconic acid",
+      "Eugenol",
+      "Alpha-pinene"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: colophony is a resin whose main resin acid is abietic acid.",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Turpentine oil, a resin combination, is rich in:",
+     "options": [
+      "Alpha-pinene and beta-pinene",
+      "Terpenes, sesquiterpenes and eugenol",
+      "Anthraquinones",
+      "Mucilage"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: turpentine oil is rich in alpha-pinene and beta-pinene.",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Myrrh is classified as:",
+     "options": [
+      "An oleo-gum-resin",
+      "A dried latex",
+      "A dried extract",
+      "A wax"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: myrrh is an oleo-gum-resin, used for sore throats, gingivitis and mild inflammatory skin problems.",
+     "difficulty": "easy"
+    }
+   ],
    "cards": [
     {
      "front": "Unorganized drugs",
-     "back": "mixtures of chemical substances or decomposition products present naturally in the drugs.",
+     "back": "Mixtures of chemical substances or decomposition products present naturally in the drug, with no cell structure.",
      "kind": "definition"
     },
     {
-     "front": "Codeine",
-     "back": "(5 X LESS potent than morphine): Codeine depresses the cough center in the brain.",
+     "front": "How unorganized drugs are obtained",
+     "back": "Physiologically or pathologically; origin is plants or animals.",
      "kind": "definition"
     },
     {
-     "front": "Heroin",
-     "back": "It is 5 X more potent as morphine.",
+     "front": "How unorganized drugs are identified",
+     "back": "By physical properties and chemical tests.",
      "kind": "definition"
     },
     {
-     "front": "Alkaloids, which are combined with meconic acid, ______ (10-20%),.",
-     "back": "Morphine",
-     "kind": "cloze"
+     "front": "Dried latex example",
+     "back": "Opium.",
+     "kind": "definition"
     },
     {
-     "front": "Oleo-gum-______ e.g. Myrrh-volatile oil having the characteristic odor of myrrh containing terpenes, sesquiterpenes and eugenol.",
-     "back": "Resins",
-     "kind": "cloze"
+     "front": "Dried extracts examples",
+     "back": "Agar and gelatin.",
+     "kind": "definition"
+    },
+    {
+     "front": "Dried juice examples",
+     "back": "Aloe gel and aloe juice.",
+     "kind": "definition"
+    },
+    {
+     "front": "Source of opium",
+     "back": "By incision from the fully grown but unripe capsule of Papaver somniferum, family Papaveraceae.",
+     "kind": "definition"
+    },
+    {
+     "front": "What opium contains",
+     "back": "Alkaloids combined with meconic acid, morphine 10-20%, and codeine.",
+     "kind": "definition"
+    },
+    {
+     "front": "Codeine compared with morphine",
+     "back": "5 times less potent, and it depresses the cough centre in the brain.",
+     "kind": "definition"
+    },
+    {
+     "front": "Heroin compared with morphine",
+     "back": "5 times more potent.",
+     "kind": "definition"
+    },
+    {
+     "front": "Meconic acid test",
+     "back": "The solution plus FeCl3 gives a deep purple colour.",
+     "kind": "definition"
+    },
+    {
+     "front": "Aloe juice: content and use",
+     "back": "Anthraquinones; used as a laxative.",
+     "kind": "definition"
+    },
+    {
+     "front": "Aloe gel: content and use",
+     "back": "Polysaccharides, minerals and vitamins; used in cosmetics and as an emollient.",
+     "kind": "definition"
+    },
+    {
+     "front": "Special test for aloe",
+     "back": "Modified Borntrager's test.",
+     "kind": "definition"
+    },
+    {
+     "front": "Agar source and content",
+     "back": "Obtained from red algae; rich in mucilage.",
+     "kind": "definition"
+    },
+    {
+     "front": "Agar mucilage test",
+     "back": "Ruthenium red reagent.",
+     "kind": "definition"
+    },
+    {
+     "front": "Agar uses",
+     "back": "Bulk laxative, emulsifying and suspending agent, suppositories, surgical lubricant.",
+     "kind": "definition"
+    },
+    {
+     "front": "Gelatin source",
+     "back": "Prepared from animals by boiling bones and cartilages with water to extract proteins.",
+     "kind": "definition"
+    },
+    {
+     "front": "Tests that separate gelatin from agar",
+     "back": "Picric acid test, biuret test and ammonia test.",
+     "kind": "definition"
+    },
+    {
+     "front": "Gum acacia and gum tragacanth: how obtained",
+     "back": "From large trees, pathologically, by incision of the trunk.",
+     "kind": "definition"
+    },
+    {
+     "front": "Telling acacia from tragacanth",
+     "back": "N/50 iodine gives minute scattered blue points with gum tragacanth; the oxidase enzyme test is positive with gum acacia.",
+     "kind": "definition"
+    },
+    {
+     "front": "Colophony",
+     "back": "A resin whose main resin acid is abietic acid.",
+     "kind": "definition"
+    },
+    {
+     "front": "Turpentine oil",
+     "back": "A resin combination rich in alpha-pinene and beta-pinene.",
+     "kind": "definition"
+    },
+    {
+     "front": "Myrrh",
+     "back": "An oleo-gum-resin; its volatile oil contains terpenes, sesquiterpenes and eugenol, and it is used for sore throats, gingivitis and mild inflammatory skin problems.",
+     "kind": "definition"
     }
    ],
-   "readingMinutes": 2
+   "readingMinutes": 2,
+   "curated": true
   },
   {
    "id": "pharmacognosy-anomalous-roots-specimen-index",
@@ -2967,107 +3252,339 @@ export default {
     "LECTURE 7",
     "SLIDES 20–24"
    ],
-   "ready": false,
+   "ready": true,
    "summary": {
     "keyPoints": [
-     "Anomalous Structure of Roots — Comparison.",
-     "Mostly parenchyma, little sieve tissue.",
-     "Stellate cambium, little xylem, wide phloem, wide medullary rays, well-developed pith.",
-     "Abnormal at one place → external ridge (keel).",
-     "Parenchymatous medullary rays → wedged wood.",
-     "Keel and irregularly wedged xylem."
+     "Lecture 7 covers five specimens with anomalous root structure: aconite, senega, gentian, jalap and ipecacuanha.",
+     "Each specimen is compared on six attributes: cambium, xylem, phloem, medullary rays, pith and key feature.",
+     "Aconite keeps a stellate cambium, little secondary xylem, a very wide phloem and a well-developed parenchymatous pith.",
+     "Senega is recognised by an external ridge, the keel, together with irregularly wedged xylem and one (rarely two or more) parenchymatous medullary ray.",
+     "Gentian has well-developed xylem as the main part of the root, with several abnormal islands of interxylary phloem.",
+     "Jalap is the tertiary cambium specimen, and ipecacuanha is the small dense xylem with a weak phloem and starchy phelloderm."
     ],
     "sections": [
      {
-      "title": "Key ideas 1",
+      "title": "Aconite",
       "points": [
-       "Well developed, main part of root.",
-       "Mostly parenchyma with scattered vessel groups."
+       "Cambium retains stellate, star-like form. Little secondary xylem.",
+       "Phloem is very wide, mostly parenchyma with little sieve tissue. Medullary rays are wide.",
+       "Pith is well-developed parenchymatous. Key feature: stellate cambium, little xylem, wide phloem, wide medullary rays, well-developed pith."
       ]
      },
      {
-      "title": "Key ideas 2",
+      "title": "Senega",
       "points": [
-       "Several abnormal islands of interxylary phloem.",
-       "Well-developed xylem and interxylary phloem."
+       "Xylem is irregularly wedged wood. Phloem is abnormal at one place, forming an external ridge, the keel.",
+       "One (rarely two or more) parenchymatous medullary ray produces the wedged wood. Cambium and pith are not mentioned for this specimen.",
+       "Key feature: keel and irregularly wedged xylem."
       ]
      },
      {
-      "title": "Key ideas 3",
+      "title": "Gentian",
       "points": [
-       "Tertiary cambia in the xylem as circles, curves or concentric rings.",
-       "Only parenchyma produced on both sides of tertiary cambia."
+       "Xylem is well developed and forms the main part of the root, mostly parenchyma with scattered vessel groups.",
+       "Phloem shows several abnormal islands of interxylary phloem. Cambium, medullary rays and pith are not mentioned.",
+       "Key feature: well-developed xylem and interxylary phloem."
       ]
      },
      {
-      "title": "Key ideas 4",
+      "title": "Jalap",
       "points": [
-       "Tertiary cambia as circles and curves.",
-       "Weakly developed, narrow-wedged ring around xylem."
+       "Cambium appears as tertiary cambia in the xylem, as circles, curves or concentric rings.",
+       "Xylem is wide and parenchymatous with few vessels enclosed. Phloem is only parenchyma, produced on both sides of the tertiary cambia.",
+       "Key feature: tertiary cambia as circles and curves."
+      ]
+     },
+     {
+      "title": "Ipecacuanha",
+      "points": [
+       "Xylem is small and dense. Phloem is weakly developed, a narrow-wedged ring around the xylem.",
+       "Key feature: small dense xylem, weak phloem, starchy phelloderm. Cambium, medullary rays and pith are not mentioned.",
+       "Where the index says an attribute is not mentioned, the lecture did not cover it for that specimen; that is not a claim that the structure is absent."
       ]
      }
     ],
     "revision": [
-     "Well developed, main part of root.",
-     "Mostly parenchyma with scattered vessel groups.",
-     "Several abnormal islands of interxylary phloem.",
-     "Well-developed xylem and interxylary phloem.",
-     "Tertiary cambia in the xylem as circles, curves or concentric rings.",
-     "Only parenchyma produced on both sides of tertiary cambia.",
-     "Tertiary cambia as circles and curves.",
-     "Weakly developed, narrow-wedged ring around xylem."
+     "Aconite: stellate cambium, little xylem, wide phloem, wide medullary rays, well-developed pith.",
+     "Senega: keel and irregularly wedged xylem, from one parenchymatous medullary ray.",
+     "Gentian: well-developed xylem plus several islands of interxylary phloem.",
+     "Jalap: tertiary cambia as circles and curves, with parenchyma on both sides.",
+     "Ipecacuanha: small dense xylem, weak phloem, starchy phelloderm.",
+     "Pith is only described for aconite in this index, as a well-developed parenchymatous pith."
     ],
-    "definitions": []
+    "definitions": [
+     {
+      "term": "Keel",
+      "definition": "The external ridge formed where the phloem is abnormal at one place, as in senega."
+     },
+     {
+      "term": "Stellate cambium",
+      "definition": "A cambium that retains a star-like form, the key cambium feature of aconite."
+     },
+     {
+      "term": "Interxylary phloem",
+      "definition": "Phloem occurring as several abnormal islands within the xylem, as in gentian."
+     },
+     {
+      "term": "Tertiary cambia",
+      "definition": "Cambia appearing in the xylem as circles, curves or concentric rings, the key feature of jalap."
+     },
+     {
+      "term": "Phelloderm",
+      "definition": "In ipecacuanha it is starchy, part of that specimen's key feature alongside small dense xylem and weak phloem."
+     }
+    ]
    },
    "mcqs": [
     {
-     "prompt": "Stellate cambium, little xylem, wide ______, wide medullary rays, well-developed pith.",
+     "prompt": "Which specimen retains a stellate, star-like cambium?",
      "options": [
-      "cambia",
-      "phloem",
-      "tertiary",
-      "parenchyma"
+      "Aconite",
+      "Senega",
+      "Gentian",
+      "Jalap"
      ],
-     "answer": 1,
-     "explanation": "From the lecture: “Stellate cambium, little xylem, wide phloem, wide medullary rays, well-developed pith.”",
+     "answer": 0,
+     "explanation": "From the lecture: aconite retains a stellate form (star-like) cambium.",
      "difficulty": "easy"
     },
     {
-     "prompt": "Tertiary ______ in the xylem as circles, curves or concentric rings.",
+     "prompt": "The external ridge described in senega is called the:",
      "options": [
-      "parenchyma",
-      "tertiary",
-      "cambia",
-      "xylem"
+      "Keel",
+      "Phelloderm",
+      "Pith",
+      "Sieve tissue"
      ],
-     "answer": 2,
-     "explanation": "From the lecture: “Tertiary cambia in the xylem as circles, curves or concentric rings.”",
+     "answer": 0,
+     "explanation": "From the lecture: phloem abnormal at one place leads to an external ridge, the keel, in senega.",
      "difficulty": "easy"
+    },
+    {
+     "prompt": "Several abnormal islands of interxylary phloem are the key phloem feature of:",
+     "options": [
+      "Gentian",
+      "Aconite",
+      "Ipecacuanha",
+      "Senega"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: gentian shows several abnormal islands of interxylary phloem.",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "In jalap, the cambium appears as:",
+     "options": [
+      "Tertiary cambia as circles, curves or concentric rings",
+      "A stellate star-like band",
+      "A narrow-wedged ring around the xylem",
+      "An external ridge or keel"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: tertiary cambia in the xylem as circles, curves or concentric rings.",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Which specimen has a small, dense xylem with a weakly developed phloem?",
+     "options": [
+      "Ipecacuanha",
+      "Jalap",
+      "Gentian",
+      "Aconite"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: ipecacuanha has small dense xylem and a narrow-wedged phloem ring around it.",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "One (rarely two or more) parenchymatous medullary ray producing wedged wood belongs to:",
+     "options": [
+      "Senega",
+      "Aconite",
+      "Gentian",
+      "Ipecacuanha"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: senega has one, rarely two or more, parenchymatous medullary rays producing wedged wood.",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Which specimen is described as having starchy phelloderm?",
+     "options": [
+      "Ipecacuanha",
+      "Senega",
+      "Gentian",
+      "Jalap"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: ipecacuanha key feature is small dense xylem, weak phloem, starchy phelloderm.",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Aconite's phloem is described as:",
+     "options": [
+      "Very wide, mostly parenchyma with little sieve tissue",
+      "A narrow-wedged ring around the xylem",
+      "Islands inside the xylem",
+      "Parenchyma only, on both sides of tertiary cambia"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: aconite phloem is very wide, mostly parenchyma, little sieve tissue.",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Gentian's xylem is described as:",
+     "options": [
+      "Well developed, the main part of the root, mostly parenchyma with scattered vessel groups",
+      "Irregularly wedged wood",
+      "Small and dense",
+      "Wide and parenchymatous with few vessels"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: gentian xylem is well developed and is the main part of the root, mostly parenchyma with scattered vessel groups.",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "How many specimens and attributes does the comparison cover?",
+     "options": [
+      "5 specimens and 6 attributes",
+      "6 specimens and 5 attributes",
+      "5 specimens and 5 attributes",
+      "4 specimens and 6 attributes"
+     ],
+     "answer": 0,
+     "explanation": "From the index: 5 specimens, aconite to ipecacuanha, compared on 6 attributes from cambium to key feature.",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "In the index, 'not mentioned in the lecture' for an attribute means:",
+     "options": [
+      "The lecture did not cover that attribute for that specimen",
+      "The structure is absent from the root",
+      "The specimen is not a root",
+      "The attribute is identical in all specimens"
+     ],
+     "answer": 0,
+     "explanation": "From the index: not mentioned means the attribute was not covered for that specimen.",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Pith is described for which specimen?",
+     "options": [
+      "Aconite, as a well-developed parenchymatous pith",
+      "Senega, as a small pith",
+      "Gentian, as scattered pith",
+      "Jalap, as a starchy pith"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: aconite has a well-developed parenchymatous pith; for the others pith is not mentioned.",
+     "difficulty": "hard"
     }
    ],
    "cards": [
     {
-     "front": "Stellate cambium, little xylem, wide ______, wide medullary rays, well-developed pith.",
-     "back": "Phloem",
-     "kind": "cloze"
+     "front": "Aconite key feature",
+     "back": "Stellate cambium, little xylem, wide phloem, wide medullary rays, well-developed pith.",
+     "kind": "definition"
     },
     {
-     "front": "Mostly ______ with scattered vessel groups.",
-     "back": "Parenchyma",
-     "kind": "cloze"
+     "front": "Senega key feature",
+     "back": "Keel and irregularly wedged xylem.",
+     "kind": "definition"
     },
     {
-     "front": "______ cambia in the xylem as circles, curves or concentric rings.",
-     "back": "Tertiary",
-     "kind": "cloze"
+     "front": "Gentian key feature",
+     "back": "Well-developed xylem and interxylary phloem.",
+     "kind": "definition"
     },
     {
-     "front": "Only parenchyma produced on both sides of tertiary ______.",
-     "back": "Cambia",
-     "kind": "cloze"
+     "front": "Jalap key feature",
+     "back": "Tertiary cambia as circles and curves.",
+     "kind": "definition"
+    },
+    {
+     "front": "Ipecacuanha key feature",
+     "back": "Small dense xylem, weak phloem, starchy phelloderm.",
+     "kind": "definition"
+    },
+    {
+     "front": "Aconite cambium",
+     "back": "Retains stellate, star-like, form.",
+     "kind": "definition"
+    },
+    {
+     "front": "Aconite xylem and phloem",
+     "back": "Little secondary xylem; phloem very wide, mostly parenchyma with little sieve tissue.",
+     "kind": "definition"
+    },
+    {
+     "front": "Aconite medullary rays and pith",
+     "back": "Wide medullary rays; well-developed parenchymatous pith.",
+     "kind": "definition"
+    },
+    {
+     "front": "Senega xylem",
+     "back": "Irregularly wedged wood.",
+     "kind": "definition"
+    },
+    {
+     "front": "Senega phloem",
+     "back": "Abnormal at one place, forming an external ridge called the keel.",
+     "kind": "definition"
+    },
+    {
+     "front": "Senega medullary rays",
+     "back": "One, rarely two or more, parenchymatous ray producing the wedged wood.",
+     "kind": "definition"
+    },
+    {
+     "front": "Gentian xylem",
+     "back": "Well developed, the main part of the root, mostly parenchyma with scattered vessel groups.",
+     "kind": "definition"
+    },
+    {
+     "front": "Gentian phloem",
+     "back": "Several abnormal islands of interxylary phloem.",
+     "kind": "definition"
+    },
+    {
+     "front": "Jalap cambium",
+     "back": "Tertiary cambia in the xylem as circles, curves or concentric rings.",
+     "kind": "definition"
+    },
+    {
+     "front": "Jalap xylem and phloem",
+     "back": "Wide parenchymatous xylem with few vessels; phloem is only parenchyma produced on both sides of the tertiary cambia.",
+     "kind": "definition"
+    },
+    {
+     "front": "Ipecacuanha xylem",
+     "back": "Small and dense.",
+     "kind": "definition"
+    },
+    {
+     "front": "Ipecacuanha phloem",
+     "back": "Weakly developed, a narrow-wedged ring around the xylem.",
+     "kind": "definition"
+    },
+    {
+     "front": "Specimens compared in lecture 7",
+     "back": "Aconite, senega, gentian, jalap and ipecacuanha.",
+     "kind": "definition"
+    },
+    {
+     "front": "Attributes compared",
+     "back": "Cambium, xylem, phloem, medullary rays, pith and key feature.",
+     "kind": "definition"
+    },
+    {
+     "front": "Which specimens have pith described?",
+     "back": "Only aconite, as a well-developed parenchymatous pith; for the others the index says not mentioned.",
+     "kind": "definition"
     }
    ],
-   "readingMinutes": 2
+   "readingMinutes": 2,
+   "curated": true
   },
   {
    "id": "organic-chemistry-lecture-6-practice-questions",

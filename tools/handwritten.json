@@ -1,0 +1,716 @@
+{
+ "pharmacognosy-unorganized-drugs-summary": {
+  "summary": {
+   "keyPoints": [
+    "Unorganized drugs are mixtures of chemical substances or decomposition products present naturally in the drug, and they contain no cell structure.",
+    "They are of plant or animal origin, obtained physiologically or pathologically, and identified by physical properties and chemical tests.",
+    "The lecture classifies them into dried latex, dried extracts, dried juice, gums, resins and resin combinations, fats and oils, saccharine substances and waxes.",
+    "Opium is the dried latex of Papaver somniferum: alkaloids combined with meconic acid, morphine 10-20% and codeine.",
+    "Aloe juice owes its laxative action to anthraquinones, while aloe gel is a cosmetic emollient rich in polysaccharides, minerals and vitamins.",
+    "Gum acacia and gum tragacanth are both obtained pathologically by incision of the trunk and are told apart by N/50 iodine and the oxidase enzyme test."
+   ],
+   "sections": [
+    {
+     "title": "What makes a drug unorganized",
+     "points": [
+      "Unorganized drugs are mixtures of chemical substances or decomposition products present naturally in the drugs.",
+      "All unorganized drugs do not contain any cell structure.",
+      "Origin: plants or animals. Obtained physiologically or pathologically. Identified by physical properties and chemical tests."
+     ]
+    },
+    {
+     "title": "Classification and examples",
+     "points": [
+      "Dried latex: opium. Dried extracts: agar and gelatin. Dried juice: aloe gel and aloe juice.",
+      "Gums: gum acacia and gum tragacanth. Resins and resin combinations: resins, oleo resins, oleo-gum resins.",
+      "Fats and oils: olive oil and almond oil. Saccharine substances: honey. Waxes: beeswax."
+     ]
+    },
+    {
+     "title": "Opium",
+     "points": [
+      "Obtained by incision from the fully grown but unripe capsule of Papaver somniferum, family Papaveraceae.",
+      "Contains alkaloids combined with meconic acid, morphine 10-20% and codeine.",
+      "Morphine is the most powerful analgesic. Codeine is 5 times less potent than morphine and depresses the cough centre in the brain. Heroin is 5 times more potent than morphine."
+     ]
+    },
+    {
+     "title": "Aloe, agar and gelatin",
+     "points": [
+      "Aloe juice contains anthraquinones and is used as a laxative. Aloe gel contains polysaccharides, minerals and vitamins, and is used in cosmetics and as an emollient.",
+      "Agar is obtained from red algae and is rich in mucilage, which is tested with ruthenium red reagent.",
+      "Agar uses: bulk laxative, emulsifying and suspending agent, suppositories, surgical lubricant.",
+      "Gelatin is prepared from animals by boiling bones and cartilages with water to extract proteins, and differs from agar by the picric acid test, biuret test and ammonia test."
+     ]
+    },
+    {
+     "title": "Gums and resins",
+     "points": [
+      "Gum acacia and gum tragacanth are natural drugs obtained from large trees pathologically, by incision of the trunk.",
+      "They are differentiated using N/50 iodine solution, where gum tragacanth shows minute scattered blue points, and by the oxidase enzyme test, which is positive with gum acacia.",
+      "Colophony is a resin whose main resin acid is abietic acid. Turpentine oil is a resin combination rich in alpha-pinene and beta-pinene.",
+      "Myrrh is an oleo-gum-resin: a volatile oil with the characteristic odour of myrrh containing terpenes, sesquiterpenes and eugenol, used for sore throats, gingivitis and mild inflammatory skin problems."
+     ]
+    }
+   ],
+   "revision": [
+    "No cell structure, plant or animal origin, physiological or pathological, identified by physical properties and chemical tests.",
+    "Meconic acid test: solution plus FeCl3 gives a deep purple colour.",
+    "Aloe special test: modified Borntrager's test.",
+    "Agar distinguishes itself with BaCl2, and iodine shows reddish particles, which is how agar powder is told apart from acacia and tragacanth powders.",
+    "Picric acid, biuret and ammonia tests separate gelatin from agar.",
+    "Oxidase enzyme test is positive with gum acacia; N/50 iodine gives minute scattered blue points with gum tragacanth."
+   ],
+   "definitions": [
+    {
+     "term": "Unorganized drugs",
+     "definition": "Mixtures of chemical substances or decomposition products present naturally in the drugs, containing no cell structure."
+    },
+    {
+     "term": "Meconic acid test",
+     "definition": "The solution plus FeCl3 gives a deep purple colour; used to identify opium."
+    },
+    {
+     "term": "Modified Borntrager's test",
+     "definition": "The special test given for aloe in the lecture."
+    },
+    {
+     "term": "Ruthenium red reagent",
+     "definition": "Tests the mucilage that agar is rich in."
+    },
+    {
+     "term": "Colophony",
+     "definition": "A resin whose main resin acid is abietic acid."
+    },
+    {
+     "term": "Myrrh",
+     "definition": "An oleo-gum-resin whose volatile oil contains terpenes, sesquiterpenes and eugenol, used for sore throats, gingivitis and mild inflammatory skin problems."
+    }
+   ]
+  },
+  "mcqs": [
+   {
+    "prompt": "Unorganized drugs are best described as:",
+    "options": [
+     "Mixtures of chemical substances or decomposition products present naturally in the drug",
+     "Drugs made of intact organized cells",
+     "Synthetic compounds prepared in a laboratory",
+     "Fresh plant tissues used without drying"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: unorganized drugs are mixtures of chemical substances or decomposition products present naturally in the drugs, and they contain no cell structure.",
+    "difficulty": "easy"
+   },
+   {
+    "prompt": "Which pair is classified in the lecture as dried extracts?",
+    "options": [
+     "Agar and gelatin",
+     "Opium and codeine",
+     "Gum acacia and gum tragacanth",
+     "Olive oil and almond oil"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: dried extracts are agar and gelatin; opium is a dried latex.",
+    "difficulty": "easy"
+   },
+   {
+    "prompt": "Opium is obtained by incision from:",
+    "options": [
+     "The fully grown but unripe capsule of Papaver somniferum",
+     "The dried juice of Aloe species",
+     "The trunk of large trees, pathologically",
+     "Red algae"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: obtained by incision from the fully grown but unripe capsule of Papaver somniferum, family Papaveraceae.",
+    "difficulty": "medium"
+   },
+   {
+    "prompt": "The morphine content of opium given in the lecture is:",
+    "options": [
+     "10-20%",
+     "1-2%",
+     "40-50%",
+     "Traces only"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: alkaloids combined with meconic acid, morphine 10-20%, and codeine.",
+    "difficulty": "medium"
+   },
+   {
+    "prompt": "Compared with morphine, codeine is:",
+    "options": [
+     "5 times less potent and depresses the cough centre",
+     "5 times more potent and a strong analgesic",
+     "Equal in potency and used for anaesthesia",
+     "Devoid of any central effect"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: codeine is 5 times less potent than morphine and depresses the cough centre in the brain.",
+    "difficulty": "medium"
+   },
+   {
+    "prompt": "The special test for meconic acid in opium gives:",
+    "options": [
+     "A deep purple colour with FeCl3",
+     "Minute scattered blue points with N/50 iodine",
+     "Reddish particles with iodine",
+     "A positive biuret test"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: the solution plus FeCl3 gives a deep purple colour.",
+    "difficulty": "medium"
+   },
+   {
+    "prompt": "Aloe juice is used as a laxative because it contains:",
+    "options": [
+     "Anthraquinones",
+     "Polysaccharides, minerals and vitamins",
+     "Mucilage",
+     "Abietic acid"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: aloe juice contains anthraquinones and is used as a laxative; the gel is the cosmetic emollient.",
+    "difficulty": "medium"
+   },
+   {
+    "prompt": "Agar is obtained from:",
+    "options": [
+     "Red algae",
+     "Boiling bones and cartilages of animals",
+     "The unripe capsule of Papaver somniferum",
+     "Incision of the trunk of large trees"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: agar is obtained from red algae; gelatin comes from animals.",
+    "difficulty": "easy"
+   },
+   {
+    "prompt": "Which reagent tests the mucilage that agar is rich in?",
+    "options": [
+     "Ruthenium red reagent",
+     "FeCl3",
+     "N/50 iodine",
+     "Picric acid"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: agar is rich in mucilage, which is tested with ruthenium red reagent.",
+    "difficulty": "medium"
+   },
+   {
+    "prompt": "Gelatin is distinguished from agar by:",
+    "options": [
+     "The picric acid test, biuret test and ammonia test",
+     "N/50 iodine and the oxidase enzyme test",
+     "FeCl3 and the modified Borntrager's test",
+     "BaCl2 alone"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: gelatin differs from agar by the picric acid test, biuret test and ammonia test.",
+    "difficulty": "medium"
+   },
+   {
+    "prompt": "With N/50 iodine solution, gum tragacanth shows:",
+    "options": [
+     "Minute scattered blue points",
+     "A deep purple colour",
+     "A positive oxidase reaction",
+     "Reddish particles"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: using N/50 iodine solution, gum tragacanth shows minute scattered blue points, while the oxidase enzyme test is positive with gum acacia.",
+    "difficulty": "hard"
+   },
+   {
+    "prompt": "The main resin acid of colophony is:",
+    "options": [
+     "Abietic acid",
+     "Meconic acid",
+     "Eugenol",
+     "Alpha-pinene"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: colophony is a resin whose main resin acid is abietic acid.",
+    "difficulty": "medium"
+   },
+   {
+    "prompt": "Turpentine oil, a resin combination, is rich in:",
+    "options": [
+     "Alpha-pinene and beta-pinene",
+     "Terpenes, sesquiterpenes and eugenol",
+     "Anthraquinones",
+     "Mucilage"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: turpentine oil is rich in alpha-pinene and beta-pinene.",
+    "difficulty": "medium"
+   },
+   {
+    "prompt": "Myrrh is classified as:",
+    "options": [
+     "An oleo-gum-resin",
+     "A dried latex",
+     "A dried extract",
+     "A wax"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: myrrh is an oleo-gum-resin, used for sore throats, gingivitis and mild inflammatory skin problems.",
+    "difficulty": "easy"
+   }
+  ],
+  "cards": [
+   {
+    "front": "Unorganized drugs",
+    "back": "Mixtures of chemical substances or decomposition products present naturally in the drug, with no cell structure.",
+    "kind": "definition"
+   },
+   {
+    "front": "How unorganized drugs are obtained",
+    "back": "Physiologically or pathologically; origin is plants or animals.",
+    "kind": "definition"
+   },
+   {
+    "front": "How unorganized drugs are identified",
+    "back": "By physical properties and chemical tests.",
+    "kind": "definition"
+   },
+   {
+    "front": "Dried latex example",
+    "back": "Opium.",
+    "kind": "definition"
+   },
+   {
+    "front": "Dried extracts examples",
+    "back": "Agar and gelatin.",
+    "kind": "definition"
+   },
+   {
+    "front": "Dried juice examples",
+    "back": "Aloe gel and aloe juice.",
+    "kind": "definition"
+   },
+   {
+    "front": "Source of opium",
+    "back": "By incision from the fully grown but unripe capsule of Papaver somniferum, family Papaveraceae.",
+    "kind": "definition"
+   },
+   {
+    "front": "What opium contains",
+    "back": "Alkaloids combined with meconic acid, morphine 10-20%, and codeine.",
+    "kind": "definition"
+   },
+   {
+    "front": "Codeine compared with morphine",
+    "back": "5 times less potent, and it depresses the cough centre in the brain.",
+    "kind": "definition"
+   },
+   {
+    "front": "Heroin compared with morphine",
+    "back": "5 times more potent.",
+    "kind": "definition"
+   },
+   {
+    "front": "Meconic acid test",
+    "back": "The solution plus FeCl3 gives a deep purple colour.",
+    "kind": "definition"
+   },
+   {
+    "front": "Aloe juice: content and use",
+    "back": "Anthraquinones; used as a laxative.",
+    "kind": "definition"
+   },
+   {
+    "front": "Aloe gel: content and use",
+    "back": "Polysaccharides, minerals and vitamins; used in cosmetics and as an emollient.",
+    "kind": "definition"
+   },
+   {
+    "front": "Special test for aloe",
+    "back": "Modified Borntrager's test.",
+    "kind": "definition"
+   },
+   {
+    "front": "Agar source and content",
+    "back": "Obtained from red algae; rich in mucilage.",
+    "kind": "definition"
+   },
+   {
+    "front": "Agar mucilage test",
+    "back": "Ruthenium red reagent.",
+    "kind": "definition"
+   },
+   {
+    "front": "Agar uses",
+    "back": "Bulk laxative, emulsifying and suspending agent, suppositories, surgical lubricant.",
+    "kind": "definition"
+   },
+   {
+    "front": "Gelatin source",
+    "back": "Prepared from animals by boiling bones and cartilages with water to extract proteins.",
+    "kind": "definition"
+   },
+   {
+    "front": "Tests that separate gelatin from agar",
+    "back": "Picric acid test, biuret test and ammonia test.",
+    "kind": "definition"
+   },
+   {
+    "front": "Gum acacia and gum tragacanth: how obtained",
+    "back": "From large trees, pathologically, by incision of the trunk.",
+    "kind": "definition"
+   },
+   {
+    "front": "Telling acacia from tragacanth",
+    "back": "N/50 iodine gives minute scattered blue points with gum tragacanth; the oxidase enzyme test is positive with gum acacia.",
+    "kind": "definition"
+   },
+   {
+    "front": "Colophony",
+    "back": "A resin whose main resin acid is abietic acid.",
+    "kind": "definition"
+   },
+   {
+    "front": "Turpentine oil",
+    "back": "A resin combination rich in alpha-pinene and beta-pinene.",
+    "kind": "definition"
+   },
+   {
+    "front": "Myrrh",
+    "back": "An oleo-gum-resin; its volatile oil contains terpenes, sesquiterpenes and eugenol, and it is used for sore throats, gingivitis and mild inflammatory skin problems.",
+    "kind": "definition"
+   }
+  ]
+ },
+ "pharmacognosy-anomalous-roots-specimen-index": {
+  "summary": {
+   "keyPoints": [
+    "Lecture 7 covers five specimens with anomalous root structure: aconite, senega, gentian, jalap and ipecacuanha.",
+    "Each specimen is compared on six attributes: cambium, xylem, phloem, medullary rays, pith and key feature.",
+    "Aconite keeps a stellate cambium, little secondary xylem, a very wide phloem and a well-developed parenchymatous pith.",
+    "Senega is recognised by an external ridge, the keel, together with irregularly wedged xylem and one (rarely two or more) parenchymatous medullary ray.",
+    "Gentian has well-developed xylem as the main part of the root, with several abnormal islands of interxylary phloem.",
+    "Jalap is the tertiary cambium specimen, and ipecacuanha is the small dense xylem with a weak phloem and starchy phelloderm."
+   ],
+   "sections": [
+    {
+     "title": "Aconite",
+     "points": [
+      "Cambium retains stellate, star-like form. Little secondary xylem.",
+      "Phloem is very wide, mostly parenchyma with little sieve tissue. Medullary rays are wide.",
+      "Pith is well-developed parenchymatous. Key feature: stellate cambium, little xylem, wide phloem, wide medullary rays, well-developed pith."
+     ]
+    },
+    {
+     "title": "Senega",
+     "points": [
+      "Xylem is irregularly wedged wood. Phloem is abnormal at one place, forming an external ridge, the keel.",
+      "One (rarely two or more) parenchymatous medullary ray produces the wedged wood. Cambium and pith are not mentioned for this specimen.",
+      "Key feature: keel and irregularly wedged xylem."
+     ]
+    },
+    {
+     "title": "Gentian",
+     "points": [
+      "Xylem is well developed and forms the main part of the root, mostly parenchyma with scattered vessel groups.",
+      "Phloem shows several abnormal islands of interxylary phloem. Cambium, medullary rays and pith are not mentioned.",
+      "Key feature: well-developed xylem and interxylary phloem."
+     ]
+    },
+    {
+     "title": "Jalap",
+     "points": [
+      "Cambium appears as tertiary cambia in the xylem, as circles, curves or concentric rings.",
+      "Xylem is wide and parenchymatous with few vessels enclosed. Phloem is only parenchyma, produced on both sides of the tertiary cambia.",
+      "Key feature: tertiary cambia as circles and curves."
+     ]
+    },
+    {
+     "title": "Ipecacuanha",
+     "points": [
+      "Xylem is small and dense. Phloem is weakly developed, a narrow-wedged ring around the xylem.",
+      "Key feature: small dense xylem, weak phloem, starchy phelloderm. Cambium, medullary rays and pith are not mentioned.",
+      "Where the index says an attribute is not mentioned, the lecture did not cover it for that specimen; that is not a claim that the structure is absent."
+     ]
+    }
+   ],
+   "revision": [
+    "Aconite: stellate cambium, little xylem, wide phloem, wide medullary rays, well-developed pith.",
+    "Senega: keel and irregularly wedged xylem, from one parenchymatous medullary ray.",
+    "Gentian: well-developed xylem plus several islands of interxylary phloem.",
+    "Jalap: tertiary cambia as circles and curves, with parenchyma on both sides.",
+    "Ipecacuanha: small dense xylem, weak phloem, starchy phelloderm.",
+    "Pith is only described for aconite in this index, as a well-developed parenchymatous pith."
+   ],
+   "definitions": [
+    {
+     "term": "Keel",
+     "definition": "The external ridge formed where the phloem is abnormal at one place, as in senega."
+    },
+    {
+     "term": "Stellate cambium",
+     "definition": "A cambium that retains a star-like form, the key cambium feature of aconite."
+    },
+    {
+     "term": "Interxylary phloem",
+     "definition": "Phloem occurring as several abnormal islands within the xylem, as in gentian."
+    },
+    {
+     "term": "Tertiary cambia",
+     "definition": "Cambia appearing in the xylem as circles, curves or concentric rings, the key feature of jalap."
+    },
+    {
+     "term": "Phelloderm",
+     "definition": "In ipecacuanha it is starchy, part of that specimen's key feature alongside small dense xylem and weak phloem."
+    }
+   ]
+  },
+  "mcqs": [
+   {
+    "prompt": "Which specimen retains a stellate, star-like cambium?",
+    "options": [
+     "Aconite",
+     "Senega",
+     "Gentian",
+     "Jalap"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: aconite retains a stellate form (star-like) cambium.",
+    "difficulty": "easy"
+   },
+   {
+    "prompt": "The external ridge described in senega is called the:",
+    "options": [
+     "Keel",
+     "Phelloderm",
+     "Pith",
+     "Sieve tissue"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: phloem abnormal at one place leads to an external ridge, the keel, in senega.",
+    "difficulty": "easy"
+   },
+   {
+    "prompt": "Several abnormal islands of interxylary phloem are the key phloem feature of:",
+    "options": [
+     "Gentian",
+     "Aconite",
+     "Ipecacuanha",
+     "Senega"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: gentian shows several abnormal islands of interxylary phloem.",
+    "difficulty": "medium"
+   },
+   {
+    "prompt": "In jalap, the cambium appears as:",
+    "options": [
+     "Tertiary cambia as circles, curves or concentric rings",
+     "A stellate star-like band",
+     "A narrow-wedged ring around the xylem",
+     "An external ridge or keel"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: tertiary cambia in the xylem as circles, curves or concentric rings.",
+    "difficulty": "medium"
+   },
+   {
+    "prompt": "Which specimen has a small, dense xylem with a weakly developed phloem?",
+    "options": [
+     "Ipecacuanha",
+     "Jalap",
+     "Gentian",
+     "Aconite"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: ipecacuanha has small dense xylem and a narrow-wedged phloem ring around it.",
+    "difficulty": "medium"
+   },
+   {
+    "prompt": "One (rarely two or more) parenchymatous medullary ray producing wedged wood belongs to:",
+    "options": [
+     "Senega",
+     "Aconite",
+     "Gentian",
+     "Ipecacuanha"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: senega has one, rarely two or more, parenchymatous medullary rays producing wedged wood.",
+    "difficulty": "medium"
+   },
+   {
+    "prompt": "Which specimen is described as having starchy phelloderm?",
+    "options": [
+     "Ipecacuanha",
+     "Senega",
+     "Gentian",
+     "Jalap"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: ipecacuanha key feature is small dense xylem, weak phloem, starchy phelloderm.",
+    "difficulty": "hard"
+   },
+   {
+    "prompt": "Aconite's phloem is described as:",
+    "options": [
+     "Very wide, mostly parenchyma with little sieve tissue",
+     "A narrow-wedged ring around the xylem",
+     "Islands inside the xylem",
+     "Parenchyma only, on both sides of tertiary cambia"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: aconite phloem is very wide, mostly parenchyma, little sieve tissue.",
+    "difficulty": "medium"
+   },
+   {
+    "prompt": "Gentian's xylem is described as:",
+    "options": [
+     "Well developed, the main part of the root, mostly parenchyma with scattered vessel groups",
+     "Irregularly wedged wood",
+     "Small and dense",
+     "Wide and parenchymatous with few vessels"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: gentian xylem is well developed and is the main part of the root, mostly parenchyma with scattered vessel groups.",
+    "difficulty": "medium"
+   },
+   {
+    "prompt": "How many specimens and attributes does the comparison cover?",
+    "options": [
+     "5 specimens and 6 attributes",
+     "6 specimens and 5 attributes",
+     "5 specimens and 5 attributes",
+     "4 specimens and 6 attributes"
+    ],
+    "answer": 0,
+    "explanation": "From the index: 5 specimens, aconite to ipecacuanha, compared on 6 attributes from cambium to key feature.",
+    "difficulty": "easy"
+   },
+   {
+    "prompt": "In the index, 'not mentioned in the lecture' for an attribute means:",
+    "options": [
+     "The lecture did not cover that attribute for that specimen",
+     "The structure is absent from the root",
+     "The specimen is not a root",
+     "The attribute is identical in all specimens"
+    ],
+    "answer": 0,
+    "explanation": "From the index: not mentioned means the attribute was not covered for that specimen.",
+    "difficulty": "hard"
+   },
+   {
+    "prompt": "Pith is described for which specimen?",
+    "options": [
+     "Aconite, as a well-developed parenchymatous pith",
+     "Senega, as a small pith",
+     "Gentian, as scattered pith",
+     "Jalap, as a starchy pith"
+    ],
+    "answer": 0,
+    "explanation": "From the lecture: aconite has a well-developed parenchymatous pith; for the others pith is not mentioned.",
+    "difficulty": "hard"
+   }
+  ],
+  "cards": [
+   {
+    "front": "Aconite key feature",
+    "back": "Stellate cambium, little xylem, wide phloem, wide medullary rays, well-developed pith.",
+    "kind": "definition"
+   },
+   {
+    "front": "Senega key feature",
+    "back": "Keel and irregularly wedged xylem.",
+    "kind": "definition"
+   },
+   {
+    "front": "Gentian key feature",
+    "back": "Well-developed xylem and interxylary phloem.",
+    "kind": "definition"
+   },
+   {
+    "front": "Jalap key feature",
+    "back": "Tertiary cambia as circles and curves.",
+    "kind": "definition"
+   },
+   {
+    "front": "Ipecacuanha key feature",
+    "back": "Small dense xylem, weak phloem, starchy phelloderm.",
+    "kind": "definition"
+   },
+   {
+    "front": "Aconite cambium",
+    "back": "Retains stellate, star-like, form.",
+    "kind": "definition"
+   },
+   {
+    "front": "Aconite xylem and phloem",
+    "back": "Little secondary xylem; phloem very wide, mostly parenchyma with little sieve tissue.",
+    "kind": "definition"
+   },
+   {
+    "front": "Aconite medullary rays and pith",
+    "back": "Wide medullary rays; well-developed parenchymatous pith.",
+    "kind": "definition"
+   },
+   {
+    "front": "Senega xylem",
+    "back": "Irregularly wedged wood.",
+    "kind": "definition"
+   },
+   {
+    "front": "Senega phloem",
+    "back": "Abnormal at one place, forming an external ridge called the keel.",
+    "kind": "definition"
+   },
+   {
+    "front": "Senega medullary rays",
+    "back": "One, rarely two or more, parenchymatous ray producing the wedged wood.",
+    "kind": "definition"
+   },
+   {
+    "front": "Gentian xylem",
+    "back": "Well developed, the main part of the root, mostly parenchyma with scattered vessel groups.",
+    "kind": "definition"
+   },
+   {
+    "front": "Gentian phloem",
+    "back": "Several abnormal islands of interxylary phloem.",
+    "kind": "definition"
+   },
+   {
+    "front": "Jalap cambium",
+    "back": "Tertiary cambia in the xylem as circles, curves or concentric rings.",
+    "kind": "definition"
+   },
+   {
+    "front": "Jalap xylem and phloem",
+    "back": "Wide parenchymatous xylem with few vessels; phloem is only parenchyma produced on both sides of the tertiary cambia.",
+    "kind": "definition"
+   },
+   {
+    "front": "Ipecacuanha xylem",
+    "back": "Small and dense.",
+    "kind": "definition"
+   },
+   {
+    "front": "Ipecacuanha phloem",
+    "back": "Weakly developed, a narrow-wedged ring around the xylem.",
+    "kind": "definition"
+   },
+   {
+    "front": "Specimens compared in lecture 7",
+    "back": "Aconite, senega, gentian, jalap and ipecacuanha.",
+    "kind": "definition"
+   },
+   {
+    "front": "Attributes compared",
+    "back": "Cambium, xylem, phloem, medullary rays, pith and key feature.",
+    "kind": "definition"
+   },
+   {
+    "front": "Which specimens have pith described?",
+    "back": "Only aconite, as a well-developed parenchymatous pith; for the others the index says not mentioned.",
+    "kind": "definition"
+   }
+  ]
+ }
+}

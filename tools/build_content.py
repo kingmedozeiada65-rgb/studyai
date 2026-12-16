@@ -40,6 +40,19 @@ MANIFEST = {
     "Analytical Chemistry - Labs 6-7 - Practical Reports": ("Analytical Chemistry", "Labs 6-7 - Practical Reports", "practical", "1HPKl2v52pyAlwkdCm87aGaTKi96POzdO"),
 }
 
+HANDWRITTEN_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "handwritten.json")
+
+
+def handwritten_sets():
+    """Decks written by hand for files whose extracted text is too thin for the
+    generator. They follow the same shape, so the app cannot tell them apart
+    except by the curated flag."""
+    if not os.path.exists(HANDWRITTEN_PATH):
+        return {}
+    with open(HANDWRITTEN_PATH, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
 SUBJECT_META = {
     "Pathology": {"code": "PAT", "accent": "#8175E8"},
     "Dosage Forms and Pharmaceutics": {"code": "PHM", "accent": "#3D7BFF"},
@@ -334,6 +347,7 @@ def summarise(points, terms):
 def main():
     text_dir = sys.argv[1] if len(sys.argv) > 1 else "/tmp/raw"
     subjects, lectures = {}, []
+    handwritten = handwritten_sets()
     for stem, (subject, title, kind, drive_id) in MANIFEST.items():
         path = os.path.join(text_dir, stem + ".txt")
         if not os.path.exists(path):
@@ -371,6 +385,14 @@ def main():
             entry["cards"] = build_cards(points, defs, terms, term_counts=counts)
             entry["readingMinutes"] = max(2, round(words / 160))
             entry["ready"] = len(entry["mcqs"]) >= 4 and len(entry["cards"]) >= 6
+        hand = handwritten.get(entry["id"])
+        if hand:
+            entry["summary"] = hand["summary"]
+            entry["mcqs"] = hand["mcqs"]
+            entry["cards"] = hand["cards"]
+            entry["readingMinutes"] = max(2, round(words / 160))
+            entry["ready"] = True
+            entry["curated"] = True
         lectures.append(entry)
         s = subjects.setdefault(subject, {"name": subject, "code": SUBJECT_META[subject]["code"], "accent": SUBJECT_META[subject]["accent"], "lectures": 0, "ready": 0})
         s["lectures"] += 1
