@@ -21,7 +21,7 @@ export default {
    "code": "PHG",
    "accent": "#2FA98C",
    "lectures": 2,
-   "ready": 2
+   "ready": 0
   },
   {
    "name": "Organic Chemistry",
@@ -121,7 +121,7 @@ export default {
       "definition": "accumulation of fluid in interstitial tissue, serous cavities or lung alveoli."
      },
      {
-      "term": "Generalized",
+      "term": "Edema (generalized)",
       "definition": "large areas or the whole body."
      },
      {
@@ -162,97 +162,97 @@ export default {
     {
      "prompt": "Thrombosis: formation of a solid mass of ______ elements and fibrin within any part of the cardiovascular system. The mass is a thrombus.",
      "options": [
-      "abnormal",
       "accumulation",
-      "arterial",
-      "blood"
+      "blood",
+      "arteries",
+      "arterial"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Thrombosis: formation of a solid mass of blood elements and fibrin within any part of the cardiovascular system. The mass is a thrombus.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Venous ______ is the most common type.",
      "options": [
-      "thrombus",
       "accumulation",
       "arterial",
-      "abnormal"
+      "thrombus",
+      "arteries"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Venous thrombus is the most common type.”",
      "difficulty": "easy"
     },
     {
-     "prompt": "Embolism: ______ of an insoluble material (solid, liquid or gaseous) in the bloodstream until it becomes impacted in a small blood vessel.",
-     "options": [
-      "collaterals",
-      "circulation",
-      "congestion",
-      "complete"
-     ],
-     "answer": 1,
-     "explanation": "From the lecture: “Embolism: circulation of an insoluble material (solid, liquid or gaseous) in the bloodstream until it becomes impacted in a small blood vessel.”",
-     "difficulty": "medium"
-    },
-    {
      "prompt": "______ has 5 causes: OP in blood ↓, OP in tissue ↑, HP in blood ↑, lymphatic obstruction, ↑ permeability.",
      "options": [
-      "Abnormal",
       "Accumulation",
-      "Edema",
-      "Arterial"
+      "Arterial",
+      "Arteries",
+      "Edema"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Edema has 5 causes: OP in blood ↓, OP in tissue ↑, HP in blood ↑, lymphatic obstruction, ↑ permeability.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Ischemia: deficient ______ blood supply to an organ or tissue due to partial or complete occlusion of its artery.",
      "options": [
-      "abnormal",
-      "accumulation",
+      "arterial",
       "arteries",
-      "arterial"
+      "collaterals",
+      "accumulation"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Ischemia: deficient arterial blood supply to an organ or tissue due to partial or complete occlusion of its artery.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Hyperemia: increase in blood flow in an organ or tissue due to dilatation of ______ or arterioles.",
      "options": [
-      "arteries",
       "accumulation",
-      "collaterals",
-      "abnormal"
+      "arteries",
+      "congestion",
+      "collaterals"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Hyperemia: increase in blood flow in an organ or tissue due to dilatation of arteries or arterioles.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______: an area of coagulative necrosis (liquefactive in the brain) caused by sudden ischemia.",
      "options": [
-      "Impaired",
-      "Infarct",
+      "Increased",
       "Injury",
-      "Increased"
+      "Infarct",
+      "Ischemia"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Infarct: an area of coagulative necrosis (liquefactive in the brain) caused by sudden ischemia.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______: passive hyperemia due to engorgement of veins and venules by blood.",
      "options": [
-      "Abnormal",
       "Accumulation",
-      "Congestion",
-      "Collaterals"
+      "Collaterals",
+      "Endothelial",
+      "Congestion"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Congestion: passive hyperemia due to engorgement of veins and venules by blood.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Edema: ______ of fluid in interstitial tissue, serous cavities or lung alveoli.",
+     "options": [
+      "accumulation",
+      "endothelial",
+      "fluid",
+      "collaterals"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Edema: accumulation of fluid in interstitial tissue, serous cavities or lung alveoli.”",
      "difficulty": "easy"
     }
    ],
@@ -273,7 +273,7 @@ export default {
      "kind": "definition"
     },
     {
-     "front": "Generalized",
+     "front": "Edema (generalized)",
      "back": "large areas or the whole body.",
      "kind": "definition"
     },
@@ -318,13 +318,13 @@ export default {
      "kind": "definition"
     },
     {
-     "front": "Hyperemia: increase in blood flow in an organ or tissue due to ______ of arteries or arterioles.",
-     "back": "Dilatation",
+     "front": "Hyperemia: increase in blood flow in an organ or tissue due to dilatation of ______ or arterioles.",
+     "back": "Arteries",
      "kind": "cloze"
     },
     {
-     "front": "Congestion: passive hyperemia due to ______ of veins and venules by blood.",
-     "back": "Engorgement",
+     "front": "Edema: ______ of fluid in interstitial tissue, serous cavities or lung alveoli.",
+     "back": "Accumulation",
      "kind": "cloze"
     }
    ],
@@ -336,7 +336,7 @@ export default {
    "title": "Lecture 1 - Mind Map",
    "kind": "summary",
    "pages": 1,
-   "words": 516,
+   "words": 488,
    "driveId": "1b1IaK9NkFnTLgs-730VYenMu9lxpax7k",
    "driveUrl": "https://drive.google.com/file/d/1b1IaK9NkFnTLgs-730VYenMu9lxpax7k/view",
    "topics": [
@@ -357,44 +357,44 @@ export default {
       "title": "Key ideas 1",
       "points": [
        "If OP ↓ in bl., OP ↑ in ts., HP ↑ in bl., flow → erythema congestion → lung congestion lymphatics blocked or capillary permeability ↑.",
-       "Hyperemia: is an increase in blood flow in an.",
-       "The lungs show the picture of cvs followed by pulmonary."
+       "The lungs show the picture of cvs followed by pulmonary.",
+       "Accumulation of fluids in interstitial tissue, arterioles i.e. active hyperaemia."
       ]
      },
      {
       "title": "Key ideas 2",
       "points": [
-       "Types of oedema congestion → cyanosis & hypoxia.",
-       "Congestion: is passive hyperaemia due to engorgement of veins and venules by blood.",
-       "A. Localized: acute inflammation especially allergic."
+       "A. Localized: acute inflammation especially allergic.",
+       "If the right ventricle fails → systemic venous lymphatic obstruction as in elephantiasis.",
+       "Congestion (CVC) all over the body."
       ]
      },
      {
       "title": "Key ideas 3",
       "points": [
-       "Systemic: bl. accumulates in veins all over the tissues: systemic capillaries pressure.",
-       "Nutritional: ↓ Ptn. intake or absorption / ↑ Ptn. loss.",
-       "Oedema of lower limbs due to increased venous."
+       "Oedema of lower limbs due to increased venous.",
+       "Hepatic: ↓ Ptn. synthesis as in cirrhosis → most pressure.",
+       "Obvious as ascites body (generalized venous congestion), as in Rt side HF."
       ]
      },
      {
       "title": "Key ideas 4",
       "points": [
-       "Passive hyperaemia = venous congestion.",
-       "SELF-TEST — every answer is on the slides above cover the page and answer from memory.",
-       "Define hyperaemia and congestion. Which one is active and which is passive?"
+       "Define paroxysmal nocturnal dyspnea and orthopnea.",
+       "What does congestion give? (two words).",
+       "Through which intermediate step does lt side HF lead to rt side HF?"
       ]
      }
     ],
     "revision": [
      "If OP ↓ in bl., OP ↑ in ts., HP ↑ in bl., flow → erythema congestion → lung congestion lymphatics blocked or capillary permeability ↑.",
-     "Hyperemia: is an increase in blood flow in an.",
      "The lungs show the picture of cvs followed by pulmonary.",
-     "Definition: accumulation of fluids in interstitial tissue, arterioles i.e. active hyperaemia.",
+     "Accumulation of fluids in interstitial tissue, arterioles i.e. active hyperaemia.",
      "Serous cavities or lung alveoli.",
      "Physiological: in skeletal & cardiac muscles in pulmonary artery muscular exercise, in GIT after eating.",
      "Pathological: in acute inflammation (dilatation lung capillaries of arteries & arterioles).",
-     "Lymphatic obstr. — e.g. elephantiasis pulmonary veins."
+     "Lymphatic obstr. — e.g. elephantiasis pulmonary veins.",
+     "If it persists → pulmonary hypertension → rt side HF."
     ],
     "definitions": [
      {
@@ -402,19 +402,11 @@ export default {
       "definition": "causal map: from normal blood flow to oedema."
      },
      {
-      "term": "Hyperemia",
-      "definition": "is an increase in blood flow in an."
-     },
-     {
-      "term": "Definition",
-      "definition": "accumulation of fluids in interstitial tissue, arterioles i.e. active hyperaemia."
-     },
-     {
-      "term": "Physiological",
+      "term": "Circulatory Disturbances (physiological)",
       "definition": "in skeletal & cardiac muscles in pulmonary artery muscular exercise, in GIT after eating."
      },
      {
-      "term": "Pathological",
+      "term": "Circulatory Disturbances (pathological)",
       "definition": "in acute inflammation (dilatation lung capillaries of arteries & arterioles)."
      },
      {
@@ -422,24 +414,12 @@ export default {
       "definition": "is passive hyperaemia due to engorgement of veins and venules by blood."
      },
      {
-      "term": "Systemic",
+      "term": "Congestion (systemic)",
       "definition": "bl. accumulates in veins all over the tissues: systemic capillaries pressure."
      },
      {
-      "term": "Nutritional",
-      "definition": "↓ Ptn. intake or absorption / ↑ Ptn. loss."
-     },
-     {
-      "term": "Hepatic",
-      "definition": "↓ Ptn. synthesis as in cirrhosis → most pressure."
-     },
-     {
-      "term": "Renal",
+      "term": "Congestion (renal)",
       "definition": "glomerular diseases → most obvious in face in lt side HF (lung congestion)."
-     },
-     {
-      "term": "SELF",
-      "definition": "TEST — every answer is on the slides above cover the page and answer from memory."
      },
      {
       "term": "Which generalized oedema",
@@ -451,97 +431,97 @@ export default {
     {
      "prompt": "Source: Lecture 1 – ______ disturbances, Prof. Marwa Mosaad (slides 3–10: normal circulation, hyperaemia & congestion, lt/rt ventricular failure, systemic venous congestion, oedema). Thrombosis and everything after it are outside this map.",
      "options": [
-      "Capillaries",
-      "Cardiac",
       "Circulatory",
-      "Congestion"
+      "Blood",
+      "Capillaries",
+      "Arterioles"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Source: Lecture 1 – Circulatory disturbances, Prof. Marwa Mosaad (slides 3–10: normal circulation, hyperaemia & congestion, lt/rt ventricular failure, systemic venous congestion, oedema). Thrombosis and everything after it are outside this map.”",
      "difficulty": "hard"
     },
     {
      "prompt": "SELF-TEST — ______ answer is on the slides above cover the page and answer from memory.",
      "options": [
-      "accumulates",
-      "active",
-      "acute",
-      "every"
+      "arterioles",
+      "every",
+      "capillaries",
+      "blood"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “SELF-TEST — every answer is on the slides above cover the page and answer from memory.”",
      "difficulty": "medium"
     },
     {
-     "prompt": "Which generalized oedema is most obvious in the face & eye lids, and which as ______?",
+     "prompt": "Which generalized oedema is most ______ in the face & eye lids, and which as ascites?",
      "options": [
-      "ascites",
-      "active",
-      "acute",
-      "accumulates"
+      "arterioles",
+      "blood",
+      "obvious",
+      "capillaries"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Which generalized oedema is most obvious in the face & eye lids, and which as ascites?”",
      "difficulty": "medium"
     },
     {
      "prompt": "Congestion: is passive hyperaemia due to engorgement of veins and venules by ______.",
      "options": [
-      "accumulates",
-      "blood",
-      "acute",
-      "active"
+      "arterioles",
+      "capillaries",
+      "congestion",
+      "blood"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Congestion: is passive hyperaemia due to engorgement of veins and venules by blood.”",
      "difficulty": "medium"
     },
     {
-     "prompt": "Define hyperaemia and congestion. Which one is ______ and which is passive?",
+     "prompt": "Define hyperaemia and ______. Which one is active and which is passive?",
      "options": [
-      "accumulates",
-      "acute",
-      "active",
-      "answer"
+      "congestion",
+      "capillaries",
+      "failure",
+      "arterioles"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Define hyperaemia and congestion. Which one is active and which is passive?”",
      "difficulty": "easy"
     },
     {
-     "prompt": "Every term, ______, type, symptom and example here comes from the lecture slides 3–10 map stops before thrombosis.",
+     "prompt": "Physiological: in skeletal & cardiac muscles in ______ artery muscular exercise, in GIT after eating.",
      "options": [
-      "accumulates",
-      "acute",
-      "answer",
-      "definition"
+      "arterioles",
+      "pulmonary",
+      "failure",
+      "capillaries"
      ],
-     "answer": 3,
-     "explanation": "From the lecture: “Every term, definition, type, symptom and example here comes from the lecture slides 3–10 map stops before thrombosis.”",
-     "difficulty": "medium"
-    },
-    {
-     "prompt": "Physiological: in skeletal & ______ muscles in pulmonary artery muscular exercise, in GIT after eating.",
-     "options": [
-      "cardiac",
-      "acute",
-      "answer",
-      "accumulates"
-     ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Physiological: in skeletal & cardiac muscles in pulmonary artery muscular exercise, in GIT after eating.”",
      "difficulty": "medium"
     },
     {
-     "prompt": "Name the two types of venous ______ and the side of heart failure behind each.",
+     "prompt": "Name the two types of venous congestion and the side of heart ______ behind each.",
      "options": [
-      "accumulates",
-      "congestion",
-      "answer",
-      "acute"
+      "arterioles",
+      "capillaries",
+      "failure",
+      "heart"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Name the two types of venous congestion and the side of heart failure behind each.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "If the right ventricle fails → ______ venous lymphatic obstruction as in elephantiasis.",
+     "options": [
+      "arterioles",
+      "capillaries",
+      "heart",
+      "systemic"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “If the right ventricle fails → systemic venous lymphatic obstruction as in elephantiasis.”",
      "difficulty": "medium"
     }
    ],
@@ -552,22 +532,12 @@ export default {
      "kind": "definition"
     },
     {
-     "front": "Hyperemia",
-     "back": "is an increase in blood flow in an.",
-     "kind": "definition"
-    },
-    {
-     "front": "Definition",
-     "back": "accumulation of fluids in interstitial tissue, arterioles i.e. active hyperaemia.",
-     "kind": "definition"
-    },
-    {
-     "front": "Physiological",
+     "front": "Circulatory Disturbances (physiological)",
      "back": "in skeletal & cardiac muscles in pulmonary artery muscular exercise, in GIT after eating.",
      "kind": "definition"
     },
     {
-     "front": "Pathological",
+     "front": "Circulatory Disturbances (pathological)",
      "back": "in acute inflammation (dilatation lung capillaries of arteries & arterioles).",
      "kind": "definition"
     },
@@ -577,28 +547,13 @@ export default {
      "kind": "definition"
     },
     {
-     "front": "Systemic",
+     "front": "Congestion (systemic)",
      "back": "bl. accumulates in veins all over the tissues: systemic capillaries pressure.",
      "kind": "definition"
     },
     {
-     "front": "Nutritional",
-     "back": "↓ Ptn. intake or absorption / ↑ Ptn. loss.",
-     "kind": "definition"
-    },
-    {
-     "front": "Hepatic",
-     "back": "↓ Ptn. synthesis as in cirrhosis → most pressure.",
-     "kind": "definition"
-    },
-    {
-     "front": "Renal",
+     "front": "Congestion (renal)",
      "back": "glomerular diseases → most obvious in face in lt side HF (lung congestion).",
-     "kind": "definition"
-    },
-    {
-     "front": "SELF",
-     "back": "TEST — every answer is on the slides above cover the page and answer from memory.",
      "kind": "definition"
     },
     {
@@ -607,13 +562,38 @@ export default {
      "kind": "definition"
     },
     {
-     "front": "Circulatory ______ — causal map: from normal blood flow to oedema.",
-     "back": "Disturbances",
+     "front": "______ Disturbances — causal map: from normal blood flow to oedema.",
+     "back": "Circulatory",
      "kind": "cloze"
     },
     {
-     "front": "Every term, definition, type, symptom and example here comes from the lecture slides 3–10 map stops before ______.",
-     "back": "Thrombosis",
+     "front": "______ slide 5 — the circuit.",
+     "back": "Oedema",
+     "kind": "cloze"
+    },
+    {
+     "front": "If arteries or ______ dilate → ↑ blood.",
+     "back": "Arterioles",
+     "kind": "cloze"
+    },
+    {
+     "front": "If the left ventricle fails → ______ venous.",
+     "back": "Pulmonary",
+     "kind": "cloze"
+    },
+    {
+     "front": "Accumulation of fluids in interstitial tissue, arterioles i.e. active ______.",
+     "back": "Hyperaemia",
+     "kind": "cloze"
+    },
+    {
+     "front": "Pathological: in acute inflammation (dilatation lung ______ of arteries & arterioles).",
+     "back": "Capillaries",
+     "kind": "cloze"
+    },
+    {
+     "front": "Congestion: is ______ hyperaemia due to engorgement of veins and venules by blood.",
+     "back": "Passive",
      "kind": "cloze"
     }
    ],
@@ -625,7 +605,7 @@ export default {
    "title": "Lecture 2 - Pathology of Blood",
    "kind": "lecture",
    "pages": 1,
-   "words": 316,
+   "words": 313,
    "driveId": "1xgwpNiTgrEgaROfKfE6K13OOgsjMQ2Mk",
    "driveUrl": "https://drive.google.com/file/d/1xgwpNiTgrEgaROfKfE6K13OOgsjMQ2Mk/view",
    "topics": [
@@ -644,7 +624,7 @@ export default {
      "Adolescent growth, menstruation, pregnancy, lactation, cancer.",
      "Vegan or limited diet, malnutrition.",
      "High gastric pH, gastric/bariatric surgery, vitamin C deficiency.",
-     "Definition: Reduced oxygen-carrying capacity of blood due to fewer RBCs or lower hemoglobin (Hb) concentration.",
+     "Reduced oxygen-carrying capacity of blood due to fewer RBCs or lower hemoglobin (Hb) concentration.",
      "Iron handling: Diet → stomach → duodenal absorption → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone marrow (RBC synthesis).",
      "Severe: Koilonychia (spoon-shaped nails), cheilosis (cracks at mouth corners), smooth atrophic tongue."
     ],
@@ -661,7 +641,7 @@ export default {
       "title": "Key ideas 2",
       "points": [
        "B12 deficiency = anemia + possible neurologic signs.",
-       "Definition: Marked reactive neutrophilia with a left shift.",
+       "Marked reactive neutrophilia with a left shift.",
        "Leukocytes = WBCs. Leukopenia = ↓ WBC count."
       ]
      },
@@ -694,16 +674,8 @@ export default {
     ],
     "definitions": [
      {
-      "term": "Definition",
-      "definition": "Reduced oxygen-carrying capacity of blood due to fewer RBCs or lower hemoglobin (Hb) concentration."
-     },
-     {
       "term": "Iron handling",
       "definition": "Diet → stomach → duodenal absorption → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone marrow (RBC synthesis)."
-     },
-     {
-      "term": "Severe",
-      "definition": "Koilonychia (spoon-shaped nails), cheilosis (cracks at mouth corners), smooth atrophic tongue."
      },
      {
       "term": "MCV",
@@ -714,24 +686,12 @@ export default {
       "definition": "Mean corpuscular hemoglobin (average Hb per RBC)."
      },
      {
-      "term": "Clinical",
-      "definition": "Weakness from anemia, sore beefy tongue, CNS defects. Subacute combined degeneration of the spinal cord."
-     },
-     {
       "term": "Severe granulocyte loss",
       "definition": "Agranulocytosis. Clinical: Infection risk, chills, fever, fatigue, ulcers."
      },
      {
       "term": "Leukocytosis",
       "definition": "↑ WBC count. Neutrophilia: ↑ neutrophils (a granulocyte)."
-     },
-     {
-      "term": "Pathogenesis in the lecture",
-      "definition": "Neoplastic myeloblasts proliferate in marrow → replace normal hematopoietic elements."
-     },
-     {
-      "term": "When total WBC count",
-      "definition": "high, the rise can reflect malignant myeloblasts rather than functioning WBCs."
      }
     ]
    },
@@ -739,114 +699,104 @@ export default {
     {
      "prompt": "When total WBC ______ is high, the rise can reflect malignant myeloblasts rather than functioning WBCs.",
      "options": [
-      "cancer",
-      "capacity",
-      "cells",
-      "count"
+      "anemia",
+      "blood",
+      "count",
+      "deficiency"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “When total WBC count is high, the rise can reflect malignant myeloblasts rather than functioning WBCs.”",
      "difficulty": "medium"
     },
     {
-     "prompt": "Iron handling: Diet → stomach → duodenal ______ → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone marrow (RBC synthesis).",
+     "prompt": "Iron handling: Diet → stomach → duodenal absorption → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone ______ (RBC synthesis).",
      "options": [
-      "absorption",
       "anemia",
-      "average",
-      "agranulocytosis"
+      "blood",
+      "deficiency",
+      "marrow"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Iron handling: Diet → stomach → duodenal absorption → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone marrow (RBC synthesis).”",
-     "difficulty": "medium"
-    },
-    {
-     "prompt": "Slide 5 lists ______ as >80 fL, which conflicts with the normocytic range. Verify with the lecturer.",
-     "options": [
-      "malignant",
-      "microcytic",
-      "marrow",
-      "marked"
-     ],
-     "answer": 1,
-     "explanation": "From the lecture: “Slide 5 lists microcytic as >80 fL, which conflicts with the normocytic range. Verify with the lecturer.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Clinical: Weakness from ______, sore beefy tongue, CNS defects. Subacute combined degeneration of the spinal cord.",
      "options": [
-      "agranulocytosis",
-      "average",
       "anemia",
+      "deficiency",
+      "granulocyte",
       "blood"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Clinical: Weakness from anemia, sore beefy tongue, CNS defects. Subacute combined degeneration of the spinal cord.”",
      "difficulty": "medium"
     },
     {
-     "prompt": "Definition: Reduced oxygen-carrying capacity of ______ due to fewer RBCs or lower hemoglobin (Hb) concentration.",
+     "prompt": "Reduced oxygen-carrying capacity of ______ due to fewer RBCs or lower hemoglobin (Hb) concentration.",
      "options": [
-      "average",
-      "cancer",
-      "capacity",
-      "blood"
+      "deficiency",
+      "blood",
+      "infection",
+      "granulocyte"
      ],
-     "answer": 3,
-     "explanation": "From the lecture: “Definition: Reduced oxygen-carrying capacity of blood due to fewer RBCs or lower hemoglobin (Hb) concentration.”",
-     "difficulty": "medium"
-    },
-    {
-     "prompt": "Pathogenesis in the lecture: Neoplastic myeloblasts proliferate in ______ → replace normal hematopoietic elements.",
-     "options": [
-      "marrow",
-      "marked",
-      "myeloblasts",
-      "malignant"
-     ],
-     "answer": 0,
-     "explanation": "From the lecture: “Pathogenesis in the lecture: Neoplastic myeloblasts proliferate in marrow → replace normal hematopoietic elements.”",
+     "answer": 1,
+     "explanation": "From the lecture: “Reduced oxygen-carrying capacity of blood due to fewer RBCs or lower hemoglobin (Hb) concentration.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______: Koilonychia (spoon-shaped nails), cheilosis (cracks at mouth corners), smooth atrophic tongue.",
      "options": [
-      "Agranulocytosis",
+      "Deficiency",
+      "Granulocyte",
       "Severe",
-      "Cancer",
-      "Average"
+      "Infection"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Severe: Koilonychia (spoon-shaped nails), cheilosis (cracks at mouth corners), smooth atrophic tongue.”",
      "difficulty": "easy"
     },
     {
-     "prompt": "Severe granulocyte loss: ______. Clinical: Infection risk, chills, fever, fatigue, ulcers.",
+     "prompt": "Severe ______ loss: Agranulocytosis. Clinical: Infection risk, chills, fever, fatigue, ulcers.",
      "options": [
-      "Average",
-      "Cancer",
-      "Agranulocytosis",
-      "Capacity"
+      "deficiency",
+      "infection",
+      "neutrophilia",
+      "granulocyte"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Severe granulocyte loss: Agranulocytosis. Clinical: Infection risk, chills, fever, fatigue, ulcers.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Bacterial ______. A marked reactive rise may be a leukemoid reaction.",
+     "options": [
+      "infection",
+      "neutrophilia",
+      "reactive",
+      "deficiency"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Bacterial infection. A marked reactive rise may be a leukemoid reaction.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Leukocytosis: ↑ WBC count. ______: ↑ neutrophils (a granulocyte).",
+     "options": [
+      "Deficiency",
+      "Neutrophilia",
+      "Shift",
+      "Reactive"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Leukocytosis: ↑ WBC count. Neutrophilia: ↑ neutrophils (a granulocyte).”",
      "difficulty": "easy"
     }
    ],
    "cards": [
     {
-     "front": "Definition",
-     "back": "Reduced oxygen-carrying capacity of blood due to fewer RBCs or lower hemoglobin (Hb) concentration.",
-     "kind": "definition"
-    },
-    {
      "front": "Iron handling",
      "back": "Diet → stomach → duodenal absorption → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone marrow (RBC synthesis).",
-     "kind": "definition"
-    },
-    {
-     "front": "Severe",
-     "back": "Koilonychia (spoon-shaped nails), cheilosis (cracks at mouth corners), smooth atrophic tongue.",
      "kind": "definition"
     },
     {
@@ -860,11 +810,6 @@ export default {
      "kind": "definition"
     },
     {
-     "front": "Clinical",
-     "back": "Weakness from anemia, sore beefy tongue, CNS defects. Subacute combined degeneration of the spinal cord.",
-     "kind": "definition"
-    },
-    {
      "front": "Severe granulocyte loss",
      "back": "Agranulocytosis. Clinical: Infection risk, chills, fever, fatigue, ulcers.",
      "kind": "definition"
@@ -875,33 +820,43 @@ export default {
      "kind": "definition"
     },
     {
-     "front": "Pathogenesis in the lecture",
-     "back": "Neoplastic myeloblasts proliferate in marrow → replace normal hematopoietic elements.",
-     "kind": "definition"
-    },
-    {
-     "front": "When total WBC count",
-     "back": "high, the rise can reflect malignant myeloblasts rather than functioning WBCs.",
-     "kind": "definition"
-    },
-    {
-     "front": "Adolescent growth, menstruation, pregnancy, lactation, ______.",
-     "back": "Cancer",
-     "kind": "cloze"
-    },
-    {
      "front": "High gastric pH, gastric/bariatric surgery, vitamin C ______.",
      "back": "Deficiency",
      "kind": "cloze"
     },
     {
-     "front": "Definition: Reduced oxygen-carrying capacity of blood due to fewer RBCs or lower ______ (Hb) concentration.",
-     "back": "Hemoglobin",
+     "front": "Iron handling: Diet → stomach → duodenal absorption → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone ______ (RBC synthesis).",
+     "back": "Marrow",
      "kind": "cloze"
     },
     {
-     "front": "Iron handling: Diet → stomach → duodenal ______ → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone marrow (RBC synthesis).",
-     "back": "Absorption",
+     "front": "______: Koilonychia (spoon-shaped nails), cheilosis (cracks at mouth corners), smooth atrophic tongue.",
+     "back": "Severe",
+     "kind": "cloze"
+    },
+    {
+     "front": "Vitamin B12 deficiency → macrocytic megaloblastic ______.",
+     "back": "Anemia",
+     "kind": "cloze"
+    },
+    {
+     "front": "Marked reactive ______ with a left shift.",
+     "back": "Neutrophilia",
+     "kind": "cloze"
+    },
+    {
+     "front": "Causes: Severe ______, trauma, bone marrow infiltration.",
+     "back": "Infection",
+     "kind": "cloze"
+    },
+    {
+     "front": "Severe ______ loss: Agranulocytosis. Clinical: Infection risk, chills, fever, fatigue, ulcers.",
+     "back": "Granulocyte",
+     "kind": "cloze"
+    },
+    {
+     "front": "Bacterial infection. A marked ______ rise may be a leukemoid reaction.",
+     "back": "Reactive",
      "kind": "cloze"
     }
    ],
@@ -913,7 +868,7 @@ export default {
    "title": "Lecture 3 - CVS Part 1",
    "kind": "lecture",
    "pages": 1,
-   "words": 360,
+   "words": 344,
    "driveId": "13_PUxjJSfLFbkk2jL6n8IBGIgAWhs3PG",
    "driveUrl": "https://drive.google.com/file/d/13_PUxjJSfLFbkk2jL6n8IBGIgAWhs3PG/view",
    "topics": [
@@ -948,25 +903,25 @@ export default {
      {
       "title": "Key ideas 2",
       "points": [
-       "Lumen narrowing → ischemia. Complete occlusion → infarction, e.g. after thrombosis or hemorrhage into the plaque.",
        "Chronic pyelonephritis, chronic glomerulonephritis, diabetes, some renal tumors.",
-       "Conn’s syndrome (primary hyperaldosteronism), Cushing’s syndrome, pheochromocytoma (catecholaminesecreting tumor)."
+       "Conn’s syndrome (primary hyperaldosteronism), Cushing’s syndrome, pheochromocytoma (catecholaminesecreting tumor).",
+       "Raised intracranial pressure from trauma, tumors or hemorrhage."
       ]
      },
      {
       "title": "Key ideas 3",
       "points": [
-       "Exact mechanism uncertain. High dietary sodium may contribute in genetically predisposed people.",
        "Proposed pathway: Genetic changes affecting aldosterone metabolism → ↑ aldosterone → salt and water retention → plasma volume expansion.",
-       "Environment: Stress, obesity, smoking, inactivity and high salt intake."
+       "Environment: Stress, obesity, smoking, inactivity and high salt intake.",
+       "Often young adults in the lecture. Rapid progression."
       ]
      },
      {
       "title": "Key ideas 4",
       "points": [
-       "Fibrinoid necrosis: Arterioles / smallest arteries.",
        "Homogeneous granular eosinophilic walls from plasma leakage into necrotic tissue.",
-       "Benign vs Malignant: Exam Comparison."
+       "Benign vs Malignant: Exam Comparison.",
+       "Malignant → onion-skin + fibrinoid necrosis."
       ]
      }
     ],
@@ -982,24 +937,12 @@ export default {
     ],
     "definitions": [
      {
-      "term": "Lipid",
-      "definition": "laden macrophages and SMCs → plaque."
-     },
-     {
       "term": "Associated disease",
       "definition": "Coronary artery disease and carotid atherosclerotic disease / stroke."
      },
      {
-      "term": "Secondary",
-      "definition": "≈5%, identifiable underlying disease, often renal."
-     },
-     {
       "term": "Proposed pathway",
       "definition": "Genetic changes affecting aldosterone metabolism → ↑ aldosterone → salt and water retention → plasma volume expansion."
-     },
-     {
-      "term": "Environment",
-      "definition": "Stress, obesity, smoking, inactivity and high salt intake."
      },
      {
       "term": "Heart",
@@ -1017,122 +960,107 @@ export default {
      "options": [
       "aldosterone",
       "arteries",
-      "benign",
-      "arterioles"
+      "disease",
+      "cells"
      ],
      "answer": 1,
      "explanation": "From the lecture: “Atheromatous plaques in the intima of large and medium arteries thicken and stiffen the wall and protrude into the lumen.”",
      "difficulty": "medium"
     },
     {
-     "prompt": "Small arteries / ______: Hyaline arteriolosclerosis, especially in kidneys. Homogeneous pink wall thickening, loss of wall detail and lumen narrowing.",
+     "prompt": "Small arteries / arterioles: Hyaline ______, especially in kidneys. Homogeneous pink wall thickening, loss of wall detail and lumen narrowing.",
      "options": [
       "aldosterone",
+      "fibrinoid",
       "arteriolosclerosis",
-      "arterioles",
-      "benign"
+      "macrophages"
      ],
      "answer": 2,
      "explanation": "From the lecture: “Small arteries / arterioles: Hyaline arteriolosclerosis, especially in kidneys. Homogeneous pink wall thickening, loss of wall detail and lumen narrowing.”",
      "difficulty": "medium"
     },
     {
-     "prompt": "Proposed pathway: Genetic changes affecting aldosterone metabolism → ↑ aldosterone → salt and water retention → ______ volume expansion.",
-     "options": [
-      "plaque",
-      "platelet",
-      "pressure",
-      "plasma"
-     ],
-     "answer": 3,
-     "explanation": "From the lecture: “Proposed pathway: Genetic changes affecting aldosterone metabolism → ↑ aldosterone → salt and water retention → plasma volume expansion.”",
-     "difficulty": "medium"
-    },
-    {
-     "prompt": "Macrophage free radicals oxidize LDL → ______ toxicity → exposed connective tissue → platelet adhesion and microthrombi.",
-     "options": [
-      "endothelial",
-      "arteriolosclerosis",
-      "benign",
-      "aldosterone"
-     ],
-     "answer": 0,
-     "explanation": "From the lecture: “Macrophage free radicals oxidize LDL → endothelial toxicity → exposed connective tissue → platelet adhesion and microthrombi.”",
-     "difficulty": "medium"
-    },
-    {
-     "prompt": "Lumen narrowing → ischemia. Complete occlusion → infarction, e.g. after thrombosis or ______ into the plaque.",
-     "options": [
-      "aldosterone",
-      "hemorrhage",
-      "benign",
-      "arteriolosclerosis"
-     ],
-     "answer": 1,
-     "explanation": "From the lecture: “Lumen narrowing → ischemia. Complete occlusion → infarction, e.g. after thrombosis or hemorrhage into the plaque.”",
-     "difficulty": "medium"
-    },
-    {
      "prompt": "Platelet mitogens → smooth muscle ______ migrate media → intima and proliferate.",
      "options": [
       "aldosterone",
-      "benign",
-      "cells",
-      "chronic"
+      "disease",
+      "fibrinoid",
+      "cells"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Platelet mitogens → smooth muscle cells migrate media → intima and proliferate.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Primary / essential / idiopathic: ≈95%, no specific cause, ______ >40 years.",
      "options": [
-      "aldosterone",
-      "benign",
-      "chronic",
-      "often"
+      "often",
+      "disease",
+      "fibrinoid",
+      "aldosterone"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Primary / essential / idiopathic: ≈95%, no specific cause, often >40 years.”",
      "difficulty": "easy"
     },
     {
-     "prompt": "Dyslipidemia (important under 45 in lecture), hypertension, ______, smoking, inactivity, stress.",
+     "prompt": "Hyperplastic arteriolosclerosis: Concentric onion-skin thickening narrows the ______.",
      "options": [
-      "diabetes",
-      "benign",
-      "chronic",
+      "aldosterone",
+      "lumen",
+      "fibrinoid",
+      "disease"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Hyperplastic arteriolosclerosis: Concentric onion-skin thickening narrows the lumen.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "______/SMCs release PDGF, TNF, FGF and IL-1.",
+     "options": [
+      "Aldosterone",
+      "Disease",
+      "Macrophages",
+      "Fibrinoid"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Macrophages/SMCs release PDGF, TNF, FGF and IL-1.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Secondary: ≈5%, identifiable underlying ______, often renal.",
+     "options": [
+      "aldosterone",
+      "fibrinoid",
+      "intima",
+      "disease"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Secondary: ≈5%, identifiable underlying disease, often renal.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Monocytes enter the ______ and become macrophages.",
+     "options": [
+      "intima",
+      "fibrinoid",
+      "malignant",
       "aldosterone"
      ],
      "answer": 0,
-     "explanation": "From the lecture: “Dyslipidemia (important under 45 in lecture), hypertension, diabetes, smoking, inactivity, stress.”",
+     "explanation": "From the lecture: “Monocytes enter the intima and become macrophages.”",
      "difficulty": "easy"
     }
    ],
    "cards": [
-    {
-     "front": "Lipid",
-     "back": "laden macrophages and SMCs → plaque.",
-     "kind": "definition"
-    },
     {
      "front": "Associated disease",
      "back": "Coronary artery disease and carotid atherosclerotic disease / stroke.",
      "kind": "definition"
     },
     {
-     "front": "Secondary",
-     "back": "≈5%, identifiable underlying disease, often renal.",
-     "kind": "definition"
-    },
-    {
      "front": "Proposed pathway",
      "back": "Genetic changes affecting aldosterone metabolism → ↑ aldosterone → salt and water retention → plasma volume expansion.",
-     "kind": "definition"
-    },
-    {
-     "front": "Environment",
-     "back": "Stress, obesity, smoking, inactivity and high salt intake.",
      "kind": "definition"
     },
     {
@@ -1151,13 +1079,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Macrophage free radicals oxidize LDL → ______ toxicity → exposed connective tissue → platelet adhesion and microthrombi.",
-     "back": "Endothelial",
-     "kind": "cloze"
-    },
-    {
-     "front": "______ mitogens → smooth muscle cells migrate media → intima and proliferate.",
-     "back": "Platelet",
+     "front": "Platelet mitogens → smooth muscle cells migrate media → ______ and proliferate.",
+     "back": "Intima",
      "kind": "cloze"
     },
     {
@@ -1166,18 +1089,33 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Lipid-laden macrophages and SMCs → ______.",
-     "back": "Plaque",
-     "kind": "cloze"
-    },
-    {
      "front": "Associated ______: Coronary artery disease and carotid atherosclerotic disease / stroke.",
      "back": "Disease",
      "kind": "cloze"
     },
     {
-     "front": "Dyslipidemia (important under 45 in lecture), hypertension, diabetes, smoking, ______, stress.",
-     "back": "Inactivity",
+     "front": "Proposed pathway: Genetic changes affecting ______ metabolism → ↑ aldosterone → salt and water retention → plasma volume expansion.",
+     "back": "Aldosterone",
+     "kind": "cloze"
+    },
+    {
+     "front": "Hyperplastic ______: Concentric onion-skin thickening narrows the lumen.",
+     "back": "Arteriolosclerosis",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ necrosis: Arterioles / smallest arteries.",
+     "back": "Fibrinoid",
+     "kind": "cloze"
+    },
+    {
+     "front": "Malignant → ______ + fibrinoid necrosis.",
+     "back": "Onion-skin",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ HTN → onion-skin + fibrinoid necrosis.",
+     "back": "Malignant",
      "kind": "cloze"
     }
    ],
@@ -1189,7 +1127,7 @@ export default {
    "title": "Respiratory System - Revision Sheet",
    "kind": "sheet",
    "pages": 1,
-   "words": 411,
+   "words": 403,
    "driveId": "1POwz0f0riOLM39MlHdytxT3XNYomREgp",
    "driveUrl": "https://drive.google.com/file/d/1POwz0f0riOLM39MlHdytxT3XNYomREgp/view",
    "topics": [
@@ -1223,25 +1161,25 @@ export default {
      {
       "title": "Key ideas 2",
       "points": [
-       "Definition / cause: increased irritability of the tracheobronchial tree to various stimuli → paroxysmal contraction of the bronchial airways.",
        "First two decades of life.",
-       "IgE is bound to FcεRI receptors on mast cells."
+       "IgE is bound to FcεRI receptors on mast cells.",
+       "The antigen enters and binds more than one IgE."
       ]
      },
      {
       "title": "Key ideas 3",
       "points": [
-       "Microscopic: bronchi, bronchioles and adjacent alveoli full of suppurative exudate.",
-       "Definition: fibrinous inflammation affecting an entire lobe of the lung.",
-       "Spread to surrounding structures: pleura → empyema."
+       "Fibrinous inflammation affecting an entire lobe of the lung.",
+       "Spread to surrounding structures: pleura → empyema.",
+       "Healing by fibrosis (lung fibrosis)."
       ]
      },
      {
       "title": "Key ideas 4",
       "points": [
-       "Acute tonsillitis = Group A betahemolytic streptococci (most common).",
        "Diphtheria toxaemia: toxic myocarditis, renal tubular necrosis, suprarenal hemorrhage.",
-       "Yellowish dots on the tonsil = acute follicular tonsillitis."
+       "Yellowish dots on the tonsil = acute follicular tonsillitis.",
+       "Adult papilloma = single + precancerous."
       ]
      }
     ],
@@ -1249,11 +1187,11 @@ export default {
      "Local effect: pseudomembrane in the upper respiratory tract (URT).",
      "Systemic effect: exotoxin spreads in the blood → injury to different organs.",
      "Spread of infection to surrounding tissues.",
-     "Epithelial necrosis + Fibrinopurulent exudate →.",
      "Laryngeal obstruction: due to edema of the larynx.",
      "Tumours of Larynx – Papilloma.",
      "Arises from the vocal cord.",
-     "Suffocation: a detached piece of pseudomembrane blocks the airway."
+     "Suffocation: a detached piece of pseudomembrane blocks the airway.",
+     "May be fatal unless tracheostomy is done."
     ],
     "definitions": [
      {
@@ -1277,10 +1215,6 @@ export default {
       "definition": "bound to FcεRI receptors on mast cells."
      },
      {
-      "term": "Definition",
-      "definition": "consolidation of lung tissue due to the presence of intra-alveolar inflammatory exudate of infective origin."
-     },
-     {
       "term": "Age",
       "definition": "extremes of life – infancy and old age."
      },
@@ -1293,7 +1227,7 @@ export default {
       "definition": "multiple patches of consolidation, multilobar, bilateral basal."
      },
      {
-      "term": "Microscopic",
+      "term": "Gross (microscopic)",
       "definition": "bronchi, bronchioles and adjacent alveoli full of suppurative exudate."
      },
      {
@@ -1304,99 +1238,99 @@ export default {
    },
    "mcqs": [
     {
-     "prompt": "______ / cause: increased irritability of the tracheobronchial tree to various stimuli → paroxysmal contraction of the bronchial airways.",
+     "prompt": "______ of lung tissue due to the presence of intra-alveolar inflammatory exudate of infective origin.",
      "options": [
-      "Decades",
-      "Deviation",
-      "Definition",
-      "Diphtheria"
+      "Blood",
+      "Consolidation",
+      "Exudate",
+      "Children"
      ],
-     "answer": 2,
-     "explanation": "From the lecture: “Definition / cause: increased irritability of the tracheobronchial tree to various stimuli → paroxysmal contraction of the bronchial airways.”",
-     "difficulty": "medium"
-    },
-    {
-     "prompt": "Definition: ______ of lung tissue due to the presence of intra-alveolar inflammatory exudate of infective origin.",
-     "options": [
-      "abscess",
-      "acute",
-      "adult",
-      "consolidation"
-     ],
-     "answer": 3,
-     "explanation": "From the lecture: “Definition: consolidation of lung tissue due to the presence of intra-alveolar inflammatory exudate of infective origin.”",
-     "difficulty": "medium"
-    },
-    {
-     "prompt": "______ (consolidation): the lung becomes firm, like liver in shape and cut surface.",
-     "options": [
-      "Hepatization",
-      "Acute",
-      "Adult",
-      "Abscess"
-     ],
-     "answer": 0,
-     "explanation": "From the lecture: “Hepatization (consolidation): the lung becomes firm, like liver in shape and cut surface.”",
+     "answer": 1,
+     "explanation": "From the lecture: “Consolidation of lung tissue due to the presence of intra-alveolar inflammatory exudate of infective origin.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Systemic effect: exotoxin spreads in the ______ → injury to different organs.",
      "options": [
-      "abscess",
+      "children",
+      "exudate",
       "blood",
-      "adult",
-      "acute"
+      "inflammation"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Systemic effect: exotoxin spreads in the blood → injury to different organs.”",
      "difficulty": "easy"
     },
     {
-     "prompt": "Extrinsic ______ = IgE, first two decades, positive family history, high IgE.",
+     "prompt": "Microscopic: bronchi, bronchioles and adjacent alveoli full of suppurative ______.",
      "options": [
-      "abscess",
-      "acute",
-      "asthma",
-      "adult"
-     ],
-     "answer": 2,
-     "explanation": "From the lecture: “Extrinsic asthma = IgE, first two decades, positive family history, high IgE.”",
-     "difficulty": "easy"
-    },
-    {
-     "prompt": "Microscopic: bronchi, bronchioles and adjacent ______ full of suppurative exudate.",
-     "options": [
-      "abscess",
-      "acute",
-      "adult",
-      "alveoli"
+      "children",
+      "inflammation",
+      "multiple",
+      "exudate"
      ],
      "answer": 3,
      "explanation": "From the lecture: “Microscopic: bronchi, bronchioles and adjacent alveoli full of suppurative exudate.”",
      "difficulty": "easy"
     },
     {
-     "prompt": "Definition: fibrinous inflammation affecting an ______ lobe of the lung.",
+     "prompt": "Diffuse suppurative ______ of the tonsil and surrounding tissue.",
      "options": [
-      "entire",
-      "epithelial",
-      "exudate",
-      "effect"
+      "inflammation",
+      "multiple",
+      "pseudomembrane",
+      "children"
      ],
      "answer": 0,
-     "explanation": "From the lecture: “Definition: fibrinous inflammation affecting an entire lobe of the lung.”",
+     "explanation": "From the lecture: “Diffuse suppurative inflammation of the tonsil and surrounding tissue.”",
      "difficulty": "easy"
     },
     {
-     "prompt": "Diffuse suppurative ______ of the tonsil and surrounding tissue.",
+     "prompt": "Local effect: ______ in the upper respiratory tract (URT).",
      "options": [
-      "infection",
-      "inflammation",
-      "inflammatory",
-      "infective"
+      "children",
+      "pseudomembrane",
+      "spread",
+      "multiple"
      ],
      "answer": 1,
-     "explanation": "From the lecture: “Diffuse suppurative inflammation of the tonsil and surrounding tissue.”",
+     "explanation": "From the lecture: “Local effect: pseudomembrane in the upper respiratory tract (URT).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Acute ______ = Group A betahemolytic streptococci (most common).",
+     "options": [
+      "children",
+      "multiple",
+      "tonsillitis",
+      "spread"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Acute tonsillitis = Group A betahemolytic streptococci (most common).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Yellowish dots on the ______ = acute follicular tonsillitis.",
+     "options": [
+      "children",
+      "multiple",
+      "spread",
+      "tonsil"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Yellowish dots on the tonsil = acute follicular tonsillitis.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Diphtheria = C. diphtheriae, droplet, ______, incubation 1–7 days.",
+     "options": [
+      "children",
+      "spread",
+      "suppurative",
+      "multiple"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Diphtheria = C. diphtheriae, droplet, children, incubation 1–7 days.”",
      "difficulty": "easy"
     }
    ],
@@ -1427,11 +1361,6 @@ export default {
      "kind": "definition"
     },
     {
-     "front": "Definition",
-     "back": "consolidation of lung tissue due to the presence of intra-alveolar inflammatory exudate of infective origin.",
-     "kind": "definition"
-    },
-    {
      "front": "Age",
      "back": "extremes of life – infancy and old age.",
      "kind": "definition"
@@ -1447,7 +1376,7 @@ export default {
      "kind": "definition"
     },
     {
-     "front": "Microscopic",
+     "front": "Gross (microscopic)",
      "back": "bronchi, bronchioles and adjacent alveoli full of suppurative exudate.",
      "kind": "definition"
     },
@@ -1467,8 +1396,13 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Abscess in the tonsil and surrounding tissue. ______.",
-     "back": "Unilateral",
+     "front": "Abscess in the ______ and surrounding tissue. Unilateral.",
+     "back": "Tonsil",
+     "kind": "cloze"
+    },
+    {
+     "front": "Local effect: ______ in the upper respiratory tract (URT).",
+     "back": "Pseudomembrane",
      "kind": "cloze"
     }
    ],
@@ -1480,7 +1414,7 @@ export default {
    "title": "GIT - Revision Sheet",
    "kind": "sheet",
    "pages": 1,
-   "words": 456,
+   "words": 422,
    "driveId": "1i3W8b89GDBh6vLNHhh3tslnT1lvw7-8g",
    "driveUrl": "https://drive.google.com/file/d/1i3W8b89GDBh6vLNHhh3tslnT1lvw7-8g/view",
    "topics": [
@@ -1496,19 +1430,19 @@ export default {
    "summary": {
     "keyPoints": [
      "Gastroesophageal Reflux Disease (GERD) :‫أول جزء‬.",
-     "GERD: reflux of gastric or duodenal contents into the.",
      "Esophageal squamous epithelium is prone to acid.",
      "It is the most common cause of esophagitis.",
      "Linear ulcers in the distal esophagus.",
-     "Endoscopy may be normal in 50–60% of symptomatic patients."
+     "Endoscopy may be normal in 50–60% of symptomatic patients.",
+     "Decreased lower esophageal sphincter (LES) tone."
     ],
     "sections": [
      {
       "title": "Key ideas 1",
       "points": [
-       "Decreased lower esophageal sphincter (LES) tone.",
        "Barrett’s esophagus: replacement of squamous.",
-       "Epithelium by columnar epithelium, which may."
+       "Epithelium by columnar epithelium, which may.",
+       "Chest pain (may mimic myocardial infarction)."
       ]
      },
      {
@@ -1522,213 +1456,158 @@ export default {
      {
       "title": "Key ideas 3",
       "points": [
+       "Ulcers in greater curvature or non-antral regions are more likely NSAID-related.",
        "Duodenal ulcer → pain relieved by food, and pain may occur 3 hours after meals.",
-       "Right- vs Left-Sided Colon Cancer.",
-       "Colon cancer: primary epithelial malignancy arising in the."
+       "Right- vs Left-Sided Colon Cancer."
       ]
      },
      {
       "title": "Key ideas 4",
       "points": [
-       "Why Low Fiber and Beef Increase Risk?",
        "Prolonged intestinal transit time → increased contact with toxic oxidative byproducts.",
-       "Increases liver bile acid synthesis, which may be converted into carcinogens."
+       "Increases liver bile acid synthesis, which may be converted into carcinogens.",
+       "Followed by chemotherapy ± radiotherapy."
       ]
      }
     ],
     "revision": [
-     "Decreased lower esophageal sphincter (LES) tone.",
      "Barrett’s esophagus: replacement of squamous.",
      "Epithelium by columnar epithelium, which may.",
      "Chest pain (may mimic myocardial infarction).",
      "Heartburn + regurgitation is enough for the clinical.",
      "Surgery to reduce hiatal hernia.",
      "Peptic ulcer: chronic erosion of GI epithelium due to acid-.",
-     "Zollinger-Ellison syndrome: multiple ulcers in stomach,."
+     "Zollinger-Ellison syndrome: multiple ulcers in stomach,.",
+     "Duodenal : Gastric ulcers = 4 : 1."
     ],
     "definitions": [
-     {
-      "term": "GERD",
-      "definition": "reflux of gastric or duodenal contents into the."
-     },
-     {
-      "term": "Peptic ulcer",
-      "definition": "chronic erosion of GI epithelium due to acid-."
-     },
-     {
-      "term": "Zollinger",
-      "definition": "Ellison syndrome: multiple ulcers in stomach,."
-     },
      {
       "term": "Melena",
       "definition": "black, tarry, foul-smelling stool due to digested blood."
      },
      {
-      "term": "Colon cancer",
-      "definition": "primary epithelial malignancy arising in the."
-     },
-     {
-      "term": "Right",
-      "definition": "sided → anemia. Left-sided → change in bowel."
-     },
-     {
-      "term": "Left",
-      "definition": "sided cancer → change in bowel."
+      "term": "Peptic ulcer",
+      "definition": "main causes = H. pylori and NSAIDs."
      }
     ]
    },
    "mcqs": [
     {
-     "prompt": "Greater ______ / non-antral ulcers are more likely duodenum and jejunum due to excess gastrin secretion by a tumor.",
+     "prompt": "Greater curvature / non-antral ______ are more likely duodenum and jejunum due to excess gastrin secretion by a tumor.",
      "options": [
+      "ulcers",
       "cancer",
-      "change",
-      "curvature",
-      "chronic"
+      "colon",
+      "blood"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Greater curvature / non-antral ulcers are more likely duodenum and jejunum due to excess gastrin secretion by a tumor.”",
      "difficulty": "medium"
     },
     {
-     "prompt": "Ulcers in ______ curvature or non-antral regions are more likely NSAID-related.",
-     "options": [
-      "anemia",
-      "bacteria",
-      "barrett",
-      "greater"
-     ],
-     "answer": 3,
-     "explanation": "From the lecture: “Ulcers in greater curvature or non-antral regions are more likely NSAID-related.”",
-     "difficulty": "easy"
-    },
-    {
      "prompt": "It is the most ______ cause of esophagitis.",
      "options": [
+      "blood",
       "common",
-      "change",
-      "chronic",
+      "colon",
       "cancer"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “It is the most common cause of esophagitis.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Esophageal squamous ______ is prone to acid.",
      "options": [
-      "epithelial",
+      "blood",
+      "cancer",
       "epithelium",
-      "esophagitis",
-      "esophageal"
+      "colon"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Esophageal squamous epithelium is prone to acid.”",
      "difficulty": "easy"
     },
     {
      "prompt": "______ ulcer pain occurs about 3 hours after meals and may wake the patient from sleep.",
      "options": [
-      "Anemia",
-      "Bacteria",
-      "Duodenal",
-      "Barrett"
+      "Blood",
+      "Cancer",
+      "Colon",
+      "Duodenal"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Duodenal ulcer pain occurs about 3 hours after meals and may wake the patient from sleep.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Duodenal ulcer → pain relieved by food, and pain may occur 3 ______ after meals.",
      "options": [
-      "anemia",
-      "bacteria",
-      "barrett",
-      "hours"
+      "hours",
+      "cancer",
+      "colon",
+      "blood"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Duodenal ulcer → pain relieved by food, and pain may occur 3 hours after meals.”",
      "difficulty": "medium"
     },
     {
-     "prompt": "Alcohol, smoking and ______ may aggravate the disease and impair healing.",
-     "options": [
-      "corticosteroids",
-      "bacteria",
-      "barrett",
-      "anemia"
-     ],
-     "answer": 0,
-     "explanation": "From the lecture: “Alcohol, smoking and corticosteroids may aggravate the disease and impair healing.”",
-     "difficulty": "easy"
-    },
-    {
      "prompt": "Weight gain may ______ in duodenal ulcer because eating relieves pain.",
      "options": [
-      "anemia",
+      "blood",
       "occur",
-      "barrett",
-      "bacteria"
+      "colon",
+      "cancer"
      ],
      "answer": 1,
      "explanation": "From the lecture: “Weight gain may occur in duodenal ulcer because eating relieves pain.”",
      "difficulty": "easy"
+    },
+    {
+     "prompt": "H. pylori damages the mucosa, while ______ reduce its protective mechanisms.",
+     "options": [
+      "Blood",
+      "Cancer",
+      "Nsaids",
+      "Colon"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “H. pylori damages the mucosa, while NSAIDs reduce its protective mechanisms.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Peptic ______: chronic erosion of GI epithelium due to acid-.",
+     "options": [
+      "blood",
+      "cancer",
+      "colon",
+      "ulcer"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Peptic ulcer: chronic erosion of GI epithelium due to acid-.”",
+     "difficulty": "easy"
     }
    ],
    "cards": [
-    {
-     "front": "GERD",
-     "back": "reflux of gastric or duodenal contents into the.",
-     "kind": "definition"
-    },
-    {
-     "front": "Peptic ulcer",
-     "back": "chronic erosion of GI epithelium due to acid-.",
-     "kind": "definition"
-    },
-    {
-     "front": "Zollinger",
-     "back": "Ellison syndrome: multiple ulcers in stomach,.",
-     "kind": "definition"
-    },
     {
      "front": "Melena",
      "back": "black, tarry, foul-smelling stool due to digested blood.",
      "kind": "definition"
     },
     {
-     "front": "Colon cancer",
-     "back": "primary epithelial malignancy arising in the.",
+     "front": "Peptic ulcer",
+     "back": "main causes = H. pylori and NSAIDs.",
      "kind": "definition"
     },
     {
-     "front": "Right",
-     "back": "sided → anemia. Left-sided → change in bowel.",
-     "kind": "definition"
-    },
-    {
-     "front": "Left",
-     "back": "sided cancer → change in bowel.",
-     "kind": "definition"
-    },
-    {
-     "front": "Gastroesophageal Reflux ______ (GERD) :‫أول جزء‬.",
-     "back": "Disease",
+     "front": "Esophageal squamous ______ is prone to acid.",
+     "back": "Epithelium",
      "kind": "cloze"
     },
     {
-     "front": "GERD: reflux of gastric or ______ contents into the.",
-     "back": "Duodenal",
-     "kind": "cloze"
-    },
-    {
-     "front": "______ squamous epithelium is prone to acid.",
-     "back": "Esophageal",
-     "kind": "cloze"
-    },
-    {
-     "front": "It is the most common cause of ______.",
-     "back": "Esophagitis",
+     "front": "It is the most ______ cause of esophagitis.",
+     "back": "Common",
      "kind": "cloze"
     },
     {
@@ -1737,13 +1616,38 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Endoscopy may be normal in 50–60% of symptomatic ______.",
-     "back": "Patients",
+     "front": "Zollinger-Ellison syndrome: multiple ______ in stomach,.",
+     "back": "Ulcers",
      "kind": "cloze"
     },
     {
-     "front": "______ by columnar epithelium, which may.",
-     "back": "Epithelium",
+     "front": "______ : Gastric ulcers = 4 : 1.",
+     "back": "Duodenal",
+     "kind": "cloze"
+    },
+    {
+     "front": "Stop ______ and corticosteroids when possible.",
+     "back": "Nsaids",
+     "kind": "cloze"
+    },
+    {
+     "front": "Urease protects bacteria from ______ acid.",
+     "back": "Gastric",
+     "kind": "cloze"
+    },
+    {
+     "front": "H. ______ damages the mucosa, while NSAIDs reduce its protective mechanisms.",
+     "back": "Pylori",
+     "kind": "cloze"
+    },
+    {
+     "front": "Right-sided → anemia. ______ → change in bowel.",
+     "back": "Left-sided",
+     "kind": "cloze"
+    },
+    {
+     "front": "Colon ______ sites: sigmoid and rectum.",
+     "back": "Cancer",
      "kind": "cloze"
     }
    ],
@@ -1755,7 +1659,7 @@ export default {
    "title": "CVS Part II - Revision Sheet",
    "kind": "sheet",
    "pages": 1,
-   "words": 267,
+   "words": 254,
    "driveId": "1SJD7-rhZPuec3bpZdqyr661a8Aa2Uebl",
    "driveUrl": "https://drive.google.com/file/d/1SJD7-rhZPuec3bpZdqyr661a8Aa2Uebl/view",
    "topics": [
@@ -1779,8 +1683,8 @@ export default {
       "title": "Key ideas 1",
       "points": [
        "Right = Rest of the body.",
-       "Definition: Necrosis of heart muscles resulting from.",
-       "IHD is an imbalance between cardiac blood supply ischemia."
+       "IHD is an imbalance between cardiac blood supply ischemia.",
+       "Decreased blood and oxygen supply to the myocardium."
       ]
      },
      {
@@ -1788,7 +1692,7 @@ export default {
       "points": [
        "B. Increased myocardial oxygen demand.",
        "Hypertension due to myocardial hypertrophy.",
-       "Pain relieved by rest or."
+       "C. Decreased oxygen-carrying capacity of blood."
       ]
      },
      {
@@ -1802,30 +1706,26 @@ export default {
      {
       "title": "Key ideas 4",
       "points": [
+       "IHD = Imbalance between oxygen supply and demand.",
        "Atherosclerosis is the major cause of reduced coronary blood flow.",
-       "Angina is transient ischemia without myocyte death.",
-       "Angina pain is relieved by rest or sublingual nitroglycerine."
+       "Angina is transient ischemia without myocyte death."
       ]
      }
     ],
     "revision": [
      "Right = Rest of the body.",
-     "Definition: Necrosis of heart muscles resulting from.",
      "IHD is an imbalance between cardiac blood supply ischemia.",
      "Decreased blood and oxygen supply to the myocardium.",
      "Continued deficiency leads to myocyte necrosis.",
      "Vasospasm and platelet aggregation may also contribute.",
      "A. Decreased coronary blood flow.",
-     "Coronary embolism from aortic valve."
+     "Coronary embolism from aortic valve.",
+     "B. Increased myocardial oxygen demand."
     ],
     "definitions": [
      {
       "term": "Heart failure",
       "definition": "Failure of the ventricular myocardium to maintain adequate circulation for the needs of the body."
-     },
-     {
-      "term": "Definition",
-      "definition": "Necrosis of heart muscles resulting from."
      },
      {
       "term": "IHD",
@@ -1834,10 +1734,6 @@ export default {
      {
       "term": "Arrhythmia",
       "definition": "the most common complication of acute MI according to the lecture."
-     },
-     {
-      "term": "LV free wall rupture",
-      "definition": "the most common type of myocardial rupture."
      },
      {
       "term": "Atherosclerosis",
@@ -1851,99 +1747,99 @@ export default {
    },
    "mcqs": [
     {
-     "prompt": "Arrhythmia is the most ______ complication of acute MI according to the lecture.",
-     "options": [
-      "changes",
-      "congestion",
-      "common",
-      "coronary"
-     ],
-     "answer": 2,
-     "explanation": "From the lecture: “Arrhythmia is the most common complication of acute MI according to the lecture.”",
-     "difficulty": "medium"
-    },
-    {
      "prompt": "LV free wall rupture is the most common type of ______ rupture.",
      "options": [
-      "adequate",
-      "angina",
+      "myocardial",
       "blood",
-      "myocardial"
+      "coronary",
+      "angina"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “LV free wall rupture is the most common type of myocardial rupture.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Atherosclerosis is the major cause of reduced coronary ______ flow.",
      "options": [
-      "blood",
       "angina",
-      "changes",
-      "adequate"
+      "blood",
+      "death",
+      "coronary"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Atherosclerosis is the major cause of reduced coronary blood flow.”",
      "difficulty": "easy"
     },
     {
-     "prompt": "IHD is an ______ between cardiac blood supply ischemia.",
+     "prompt": "IHD is an imbalance between cardiac blood supply ______.",
      "options": [
-      "impaired",
-      "imbalance",
-      "ischemic",
-      "ischemia"
+      "angina",
+      "coronary",
+      "ischemia",
+      "death"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “IHD is an imbalance between cardiac blood supply ischemia.”",
      "difficulty": "easy"
     },
     {
      "prompt": "______ pain is relieved by rest or sublingual nitroglycerine.",
      "options": [
-      "Adequate",
-      "Changes",
-      "Angina",
-      "Congestion"
+      "Coronary",
+      "Death",
+      "Decreased",
+      "Angina"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Angina pain is relieved by rest or sublingual nitroglycerine.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Angina is transient ischemia without myocyte ______.",
      "options": [
+      "death",
       "decreased",
-      "definition",
-      "demand",
-      "death"
+      "dysfunction",
+      "coronary"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Angina is transient ischemia without myocyte death.”",
      "difficulty": "easy"
     },
     {
-     "prompt": "Heart failure: Failure of the ventricular myocardium to maintain ______ circulation for the needs of the body.",
+     "prompt": "Sudden occlusion of big ______ artery → VF.",
      "options": [
-      "adequate",
-      "congestion",
+      "decreased",
       "coronary",
-      "changes"
-     ],
-     "answer": 0,
-     "explanation": "From the lecture: “Heart failure: Failure of the ventricular myocardium to maintain adequate circulation for the needs of the body.”",
-     "difficulty": "medium"
-    },
-    {
-     "prompt": "______: Transient myocardial ischemia insufficient to cause myocyte death.",
-     "options": [
-      "Decreased",
-      "Definition",
-      "Diastolic",
-      "Demand"
+      "failure",
+      "dysfunction"
      ],
      "answer": 1,
-     "explanation": "From the lecture: “Definition: Transient myocardial ischemia insufficient to cause myocyte death.”",
+     "explanation": "From the lecture: “Sudden occlusion of big coronary artery → VF.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "______ blood and oxygen supply to the myocardium.",
+     "options": [
+      "Dysfunction",
+      "Failure",
+      "Decreased",
+      "Myocyte"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Decreased blood and oxygen supply to the myocardium.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Transient myocardial ischemia insufficient to cause ______ death.",
+     "options": [
+      "dysfunction",
+      "failure",
+      "necrosis",
+      "myocyte"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Transient myocardial ischemia insufficient to cause myocyte death.”",
      "difficulty": "easy"
     }
    ],
@@ -1951,11 +1847,6 @@ export default {
     {
      "front": "Heart failure",
      "back": "Failure of the ventricular myocardium to maintain adequate circulation for the needs of the body.",
-     "kind": "definition"
-    },
-    {
-     "front": "Definition",
-     "back": "Necrosis of heart muscles resulting from.",
      "kind": "definition"
     },
     {
@@ -1969,11 +1860,6 @@ export default {
      "kind": "definition"
     },
     {
-     "front": "LV free wall rupture",
-     "back": "the most common type of myocardial rupture.",
-     "kind": "definition"
-    },
-    {
      "front": "Atherosclerosis",
      "back": "the major cause of reduced coronary blood flow.",
      "kind": "definition"
@@ -1984,8 +1870,8 @@ export default {
      "kind": "definition"
     },
     {
-     "front": "Heart failure: Failure of the ______ myocardium to maintain adequate circulation for the needs of the body.",
-     "back": "Ventricular",
+     "front": "Heart ______: Failure of the ventricular myocardium to maintain adequate circulation for the needs of the body.",
+     "back": "Failure",
      "kind": "cloze"
     },
     {
@@ -1994,28 +1880,38 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Definition: ______ of heart muscles resulting from.",
+     "front": "IHD is an imbalance between cardiac blood supply ______.",
+     "back": "Ischemia",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ blood and oxygen supply to the myocardium.",
+     "back": "Decreased",
+     "kind": "cloze"
+    },
+    {
+     "front": "Continued deficiency leads to myocyte ______.",
      "back": "Necrosis",
      "kind": "cloze"
     },
     {
-     "front": "IHD is an ______ between cardiac blood supply ischemia.",
-     "back": "Imbalance",
+     "front": "C. Decreased ______-carrying capacity of blood.",
+     "back": "Oxygen",
      "kind": "cloze"
     },
     {
-     "front": "Decreased blood and oxygen supply to the ______.",
-     "back": "Myocardium",
+     "front": "Transient ______ ischemia insufficient to cause myocyte death.",
+     "back": "Myocardial",
      "kind": "cloze"
     },
     {
-     "front": "Continued deficiency leads to ______ necrosis.",
-     "back": "Myocyte",
+     "front": "Sudden death. ‫ وقد يؤدي إىل‬Contractile ______.",
+     "back": "Dysfunction",
      "kind": "cloze"
     },
     {
-     "front": "C. ______ oxygen-carrying capacity of blood.",
-     "back": "Decreased",
+     "front": "IHD = Imbalance between oxygen ______ and demand.",
+     "back": "Supply",
      "kind": "cloze"
     }
    ],
@@ -2063,7 +1959,7 @@ export default {
    "title": "Blood - Practical Slides",
    "kind": "practical",
    "pages": 10,
-   "words": 123,
+   "words": 122,
    "driveId": "1T3FqYMn_yWALJLT9sBPhaT0gq3tTV8Qy",
    "driveUrl": "https://drive.google.com/file/d/1T3FqYMn_yWALJLT9sBPhaT0gq3tTV8Qy/view",
    "topics": [
@@ -2093,7 +1989,7 @@ export default {
    "title": "Pharmaceutics I - Practical Notes",
    "kind": "practical",
    "pages": 67,
-   "words": 5405,
+   "words": 5337,
    "driveId": "1UYgijvtXfOy1nfR7_kaQ1O9KDCO6eo29",
    "driveUrl": "https://drive.google.com/file/d/1UYgijvtXfOy1nfR7_kaQ1O9KDCO6eo29/view",
    "topics": [
@@ -2128,8 +2024,8 @@ export default {
      {
       "title": "Key ideas 2",
       "points": [
+       "Simple syrup – sweetening agent.",
        "Citric acid reacts with sodium bicarbonate to give sodium citrate (antiemetic) and carbon dioxide.",
-       "A vitamin capsule contains 6.25 mcg of vitamin B12. How many capsules can be prepared from.",
        "Aspirin tablets contain 325 mg of aspirin. How many tablets may be prepared from 5 kg of aspirin?"
       ]
      },
@@ -2144,9 +2040,9 @@ export default {
      {
       "title": "Key ideas 4",
       "points": [
-       "Triturate until a smooth paste is formed.",
-       "Transfer to a measuring cylinder.",
-       "Adjust the volume to 60 ml."
+       "Weigh 8 g Magnesium sulphate and 4 g Light magnesium carbonate on the balance.",
+       "Transfer the peppermint water to the mortar portion-wise.",
+       "Triturate until a smooth paste is formed."
       ]
      }
     ],
@@ -2162,52 +2058,52 @@ export default {
     ],
     "definitions": [
      {
-      "term": "Section 1",
-      "definition": "Laboratory Orientation, Prescription Labels & Simple Mixtures."
-     },
-     {
-      "term": "Section 2",
-      "definition": "Reducing/Enlarging Formulas, Metric System & Effervescent Solutions."
-     },
-     {
-      "term": "Section 3",
-      "definition": "Common Systems, Nasal Preparations, Mouthwashes & Gargles."
-     },
-     {
-      "term": "Section 6",
-      "definition": "Reducing/Enlarging Formulas, Aromatic Waters & Paints."
-     },
-     {
-      "term": "Section 7",
-      "definition": "Pediatric Dose Calculations, Suspensions & Lotions."
-     },
-     {
-      "term": "Section 8",
-      "definition": "Precipitate-Forming & Slightly Soluble Mixtures, and Suspensions."
-     },
-     {
-      "term": "Only water-soluble fluid wastes",
-      "definition": "poured into the sink, unless otherwise instructed."
-     },
-     {
       "term": "If no instructions",
       "definition": "written and the medication is for internal use, write “To be taken as directed.” If for external use, write “To be used as directed.”."
      },
      {
-      "term": "Roman numerals",
-      "definition": "a system for writing numbers using seven letters from the Roman alphabet: Ⅰ, Ⅴ,."
-     },
-     {
-      "term": "If the second letter",
-      "definition": "≤ the first letter → “addition”."
-     },
-     {
-      "term": "Subtractors",
-      "definition": "each is used to subtract only from the two characters of next higher value than itself:."
-     },
-     {
       "term": "A letter",
       "definition": "not repeated more than 3 times."
+     },
+     {
+      "term": "Subtraction",
+      "definition": "from one higher letter, not from the addition of numbers."
+     },
+     {
+      "term": "Mixtures",
+      "definition": "compound liquid preparations for internal administration, intended to be divided by the patient into doses."
+     },
+     {
+      "term": "Drops",
+      "definition": "a mixture is designated “the drops” when ordered in doses of less than one teaspoonful."
+     },
+     {
+      "term": "Draughts",
+      "definition": "a liquid medicine usually ordered to contain one to three doses in one bottle."
+     },
+     {
+      "term": "A mixture",
+      "definition": "composed of: the active ingredient, a flavoring/sweetening agent, and a vehicle."
+     },
+     {
+      "term": "Two separate solutions",
+      "definition": "prepared and mixed by the patient directly before use."
+     },
+     {
+      "term": "Avoirdupois system",
+      "definition": "a common (non-metric) system for measuring weight."
+     },
+     {
+      "term": "Fiat",
+      "definition": "Atropine tab. To Disp. xxiv tablets."
+     },
+     {
+      "term": "Aspirin",
+      "definition": "gr iiss = 2.5 gr per capsule × 40 capsules = 100 gr."
+     },
+     {
+      "term": "Nasal solutions",
+      "definition": "usually aqueous solutions administered to the nasal passages as drops or sprays."
      }
     ]
    },
@@ -2215,12 +2111,12 @@ export default {
     {
      "prompt": "Glycerin of ______ acid is an admixture of glyceryl borate and glycerin, mixed while hot, because glyceryl borate is too viscid to be used alone – so it is used together with glycerin for use as a throat paint.",
      "options": [
+      "balance",
+      "benzoate",
       "boric",
-      "based",
-      "beaker",
-      "balance"
+      "borate"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Glycerin of boric acid is an admixture of glyceryl borate and glycerin, mixed while hot, because glyceryl borate is too viscid to be used alone – so it is used together with glycerin for use as a throat paint.”",
      "difficulty": "hard"
     },
@@ -2228,71 +2124,71 @@ export default {
      "prompt": "The ______ dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.",
      "options": [
       "acacia",
-      "adult",
+      "acidic",
       "action",
-      "acidic"
+      "adult"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “The adult dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.”",
      "difficulty": "hard"
     },
     {
-     "prompt": "When a formula specifies a total amount, we may determine how much of each ingredient is needed to obtain a ______ total amount by using a factor, then multiplying the quantity of each ingredient by the factor:.",
+     "prompt": "When a formula specifies a total amount, we may ______ how much of each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor:.",
      "options": [
-      "daily",
-      "decimal",
-      "desired",
-      "denomination"
+      "determine",
+      "dilution",
+      "directed",
+      "daily"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “When a formula specifies a total amount, we may determine how much of each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor:.”",
      "difficulty": "hard"
     },
     {
-     "prompt": "When a formula specifies a total amount, we may ______ how much each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor.",
+     "prompt": "When a ______ specifies a total amount, we may determine how much each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor.",
      "options": [
-      "daily",
-      "decimal",
-      "denomination",
-      "determine"
+      "factor",
+      "formula",
+      "final",
+      "filter"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “When a formula specifies a total amount, we may determine how much each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor.”",
      "difficulty": "hard"
     },
     {
      "prompt": "A sulpha drug suspension ______ 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?",
      "options": [
-      "contains",
+      "calamine",
       "calculate",
-      "calculated",
-      "calamine"
+      "contains",
+      "calculated"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “A sulpha drug suspension contains 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?”",
      "difficulty": "hard"
     },
     {
-     "prompt": "At temperatures above 150°C, glycerin instead forms Acrolein (CH2=CHCHO) – a ______ liquid, b.p. 52°C, with an extremely unpleasant smell resembling burning fats – so the evaporation step is kept at or below 150°C.",
+     "prompt": "At temperatures above 150°C, glycerin instead forms Acrolein (CH2=CHCHO) – a colorless liquid, b.p. 52°C, with an extremely unpleasant smell resembling burning fats – so the ______ step is kept at or below 150°C.",
      "options": [
-      "calamine",
-      "colorless",
-      "calculated",
-      "calculate"
+      "effect",
+      "elixir",
+      "emulsion",
+      "evaporation"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “At temperatures above 150°C, glycerin instead forms Acrolein (CH2=CHCHO) – a colorless liquid, b.p. 52°C, with an extremely unpleasant smell resembling burning fats – so the evaporation step is kept at or below 150°C.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The nomogram is used to determine BSA (in m²) from weight and height: the BSA is read where a straight line connecting the height and weight of the ______ intersects the surface-area column.",
      "options": [
-      "calamine",
-      "calculate",
       "child",
-      "calculated"
+      "calculate",
+      "calculated",
+      "calamine"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “The nomogram is used to determine BSA (in m²) from weight and height: the BSA is read where a straight line connecting the height and weight of the child intersects the surface-area column.”",
      "difficulty": "hard"
     },
@@ -2300,69 +2196,19 @@ export default {
      "prompt": "The term “percent” and its sign (%) mean “by the hundred” or “in a hundred” percentage ______ “rate per hundred.” So 50 percent (or 50%) and a percentage of 50 are equivalent expressions.",
      "options": [
       "magnesium",
-      "meals",
+      "means",
       "measure",
-      "means"
+      "meals"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “The term “percent” and its sign (%) mean “by the hundred” or “in a hundred” percentage means “rate per hundred.” So 50 percent (or 50%) and a percentage of 50 are equivalent expressions.”",
      "difficulty": "hard"
     }
    ],
    "cards": [
     {
-     "front": "Section 1",
-     "back": "Laboratory Orientation, Prescription Labels & Simple Mixtures.",
-     "kind": "definition"
-    },
-    {
-     "front": "Section 2",
-     "back": "Reducing/Enlarging Formulas, Metric System & Effervescent Solutions.",
-     "kind": "definition"
-    },
-    {
-     "front": "Section 3",
-     "back": "Common Systems, Nasal Preparations, Mouthwashes & Gargles.",
-     "kind": "definition"
-    },
-    {
-     "front": "Section 6",
-     "back": "Reducing/Enlarging Formulas, Aromatic Waters & Paints.",
-     "kind": "definition"
-    },
-    {
-     "front": "Section 7",
-     "back": "Pediatric Dose Calculations, Suspensions & Lotions.",
-     "kind": "definition"
-    },
-    {
-     "front": "Section 8",
-     "back": "Precipitate-Forming & Slightly Soluble Mixtures, and Suspensions.",
-     "kind": "definition"
-    },
-    {
-     "front": "Only water-soluble fluid wastes",
-     "back": "poured into the sink, unless otherwise instructed.",
-     "kind": "definition"
-    },
-    {
      "front": "If no instructions",
      "back": "written and the medication is for internal use, write “To be taken as directed.” If for external use, write “To be used as directed.”.",
-     "kind": "definition"
-    },
-    {
-     "front": "Roman numerals",
-     "back": "a system for writing numbers using seven letters from the Roman alphabet: Ⅰ, Ⅴ,.",
-     "kind": "definition"
-    },
-    {
-     "front": "If the second letter",
-     "back": "≤ the first letter → “addition”.",
-     "kind": "definition"
-    },
-    {
-     "front": "Subtractors",
-     "back": "each is used to subtract only from the two characters of next higher value than itself:.",
      "kind": "definition"
     },
     {
@@ -2371,17 +2217,67 @@ export default {
      "kind": "definition"
     },
     {
+     "front": "Subtraction",
+     "back": "from one higher letter, not from the addition of numbers.",
+     "kind": "definition"
+    },
+    {
+     "front": "Mixtures",
+     "back": "compound liquid preparations for internal administration, intended to be divided by the patient into doses.",
+     "kind": "definition"
+    },
+    {
+     "front": "Drops",
+     "back": "a mixture is designated “the drops” when ordered in doses of less than one teaspoonful.",
+     "kind": "definition"
+    },
+    {
+     "front": "Draughts",
+     "back": "a liquid medicine usually ordered to contain one to three doses in one bottle.",
+     "kind": "definition"
+    },
+    {
+     "front": "A mixture",
+     "back": "composed of: the active ingredient, a flavoring/sweetening agent, and a vehicle.",
+     "kind": "definition"
+    },
+    {
+     "front": "Two separate solutions",
+     "back": "prepared and mixed by the patient directly before use.",
+     "kind": "definition"
+    },
+    {
+     "front": "Avoirdupois system",
+     "back": "a common (non-metric) system for measuring weight.",
+     "kind": "definition"
+    },
+    {
+     "front": "Fiat",
+     "back": "Atropine tab. To Disp. xxiv tablets.",
+     "kind": "definition"
+    },
+    {
+     "front": "Aspirin",
+     "back": "gr iiss = 2.5 gr per capsule × 40 capsules = 100 gr.",
+     "kind": "definition"
+    },
+    {
+     "front": "Nasal solutions",
+     "back": "usually aqueous solutions administered to the nasal passages as drops or sprays.",
+     "kind": "definition"
+    },
+    {
      "front": "Section 1: Laboratory Orientation, ______ Labels & Simple Mixtures.",
      "back": "Prescription",
      "kind": "cloze"
     },
     {
-     "front": "Section 2: Reducing/Enlarging Formulas, Metric System & ______ Solutions.",
-     "back": "Effervescent",
+     "front": "Section 2: Reducing/Enlarging Formulas, Metric System & Effervescent ______.",
+     "back": "Solutions",
      "kind": "cloze"
     }
    ],
-   "readingMinutes": 34
+   "readingMinutes": 33
   },
   {
    "id": "dosage-forms-i-practical-master-revision-sheet",
@@ -2389,7 +2285,7 @@ export default {
    "title": "Practical Master Revision Sheet",
    "kind": "sheet",
    "pages": 17,
-   "words": 5896,
+   "words": 5657,
    "driveId": "1FfjLxtTH-kqZMNDIhYEN72tCamEc0LfM",
    "driveUrl": "https://drive.google.com/file/d/1FfjLxtTH-kqZMNDIhYEN72tCamEc0LfM/view",
    "topics": [
@@ -2424,25 +2320,25 @@ export default {
      {
       "title": "Key ideas 2",
       "points": [
-       "Add 3 drops of mentha oil and levigate well.",
-       "Add 30 ml water portion-wise (2 ml at a time), triturating.",
-       "Rinse the mortar with 10 ml water, add the rinsings, adjust to 50 ml."
+       "Special modification. Peppermint oil is not soluble in water, so it cannot simply be stirred in. Talc acts as a distributing (levigating) agent: the oil coats the powder, the water extracts the oil from it, and the talc is then removed by filtration. This is why the preparation is filtered at all — the filter keeps the talc back, not the drug.",
+       "Peppermint water is itself a vehicle: the white mixture is made up to volume with it instead of plain water.",
+       "G mercurochrome in a beaker."
       ]
      },
      {
       "title": "Key ideas 3",
       "points": [
-       "Add 20 ml water portion-wise, triturating.",
        "Transfer to a cylinder and adjust to 50 ml.",
-       "Special modification. The only preparation in the whole sheet where a named suspending agent is prescribed: gum tragacanth, added with the powder before the bulk of the water. No glycerin, no paste stage, no second solid."
+       "Special modification. The only preparation in the whole sheet where a named suspending agent is prescribed: gum tragacanth, added with the powder before the bulk of the water. No glycerin, no paste stage, no second solid.",
+       "The suspending agent is used as a 1% solution of gum tragacanth, and it is measured as 25% of the final volume — 12.5 ml of the gum solution in 50 ml."
       ]
      },
      {
       "title": "Key ideas 4",
       "points": [
-       "The prescription is written entirely in apothecary symbols (f℥ss, f℥ii), so convert before you touch the ratio. Same label as castor, different word for the use.",
        "A laxative is the gentler word. Paraffin oil is not absorbed, so it softens the stool rather than emptying the bowel.",
-       "Same bottle, two numbers. Both are draughts, both are labelled white with the shake instruction, both take 5 g of gum. What changes is the row of the ratio table — fixed 4:2:1 against mineral 3:2:1 — and that pulls every other number with it."
+       "Same bottle, two numbers. Both are draughts, both are labelled white with the shake instruction, both take 5 g of gum. What changes is the row of the ratio table — fixed 4:2:1 against mineral 3:2:1 — and that pulls every other number with it.",
+       "The castor bottle here takes 50 ml of dilution water and the paraffin bottle 35 ml."
       ]
      }
     ],
@@ -2458,20 +2354,12 @@ export default {
     ],
     "definitions": [
      {
-      "term": "Ss is the only fraction",
-      "definition": "ʒi ss = half a drachm = 2 g."
-     },
-     {
       "term": "Take thou",
       "definition": "the list of ingredients and their quantities, written in the apothecary system."
      },
      {
       "term": "Quantity sufficient",
       "definition": "as much as the method needs."
-     },
-     {
-      "term": "Read the Sig out loud",
-      "definition": "\"Fʒi t.d.s. p.c.\" = one fluid drachm, three times daily, after meals → the label says \"One teaspoonful to be taken three times daily after meals.\" The label never repeats the Latin."
      },
      {
       "term": "Simple mixture",
@@ -2482,10 +2370,6 @@ export default {
       "definition": "30 ml. Peppermint water F℥i = 30 ml, white mixture F℥i = 30 ml, paraffin oil F℥ss = 15 ml."
      },
      {
-      "term": "THE EQUIPMENT BEHIND EVERY PROCEDURE",
-      "definition": "images taken from the source slides."
-     },
-     {
       "term": "How this sheet",
       "definition": "organised. Each part gives the shared principle once, then every preparation in that family as a card: prescription, calculations, procedure, use, label and the one thing that makes it different. Part 5 is the identification table for exam questions that give you only the ingredients."
      },
@@ -2494,16 +2378,28 @@ export default {
       "definition": "aqueous. A few are hydroalcoholic (alcohol + water), and those are prepared in the opposite order: the drug dissolves in the alcohol first, then the water goes into the alcohol."
      },
      {
-      "term": "Because everything",
-      "definition": "dissolved, three things follow and they separate solutions from every other family:."
-     },
-     {
       "term": "Peppermint water",
       "definition": "a vehicle in its own right, and the vehicle of the white mixture."
      },
      {
-      "term": "THE MAIN PRINCIPLE OF PREPARATION",
-      "definition": "rebuilt from the two flowcharts in the source slides."
+      "term": "GENERAL METHOD",
+      "definition": "THE SIX STEPS SHARED BY ALL EIGHT."
+     },
+     {
+      "term": "Source note",
+      "definition": "the procedure diagram in the slide prints \"adjust vol to 60 ml\" for each bottle, while the prescription × 3 gives 45 ml and the ¾-water calculation uses 45 ml."
+     },
+     {
+      "term": "Q Why",
+      "definition": "there two bottles instead of one?"
+     },
+     {
+      "term": "Ear drops",
+      "definition": "an aqueous solution that becomes viscous only at the end. The one thing they share with every solution: filter while the liquid is still thin."
+     },
+     {
+      "term": "Order of addition",
+      "definition": "the move that identifies it solids in 40 ml water → filter → cardamom tincture → 60 ml."
      }
     ]
    },
@@ -2512,64 +2408,40 @@ export default {
      "prompt": "Special modification. Peppermint oil is not soluble in water, so it cannot simply be stirred in. Talc acts as a distributing (levigating) ______: the oil coats the powder, the water extracts the oil from it, and the talc is then removed by filtration. This is why the preparation is filtered at all — the filter keeps the talc back, not the drug.",
      "options": [
       "acacia",
-      "acidic",
-      "added",
-      "agent"
+      "agent",
+      "addition",
+      "added"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Special modification. Peppermint oil is not soluble in water, so it cannot simply be stirred in. Talc acts as a distributing (levigating) agent: the oil coats the powder, the water extracts the oil from it, and the talc is then removed by filtration. This is why the preparation is filtered at all — the filter keeps the talc back, not the drug.”",
      "difficulty": "hard"
     },
     {
-     "prompt": "How this sheet is organised. Each part gives the shared principle once, then every preparation in that family as a card: prescription, ______, procedure, use, label and the one thing that makes it different. Part 5 is the identification table for exam questions that give you only the ingredients.",
+     "prompt": "How this sheet is organised. Each part gives the shared principle once, then every preparation in that family as a card: prescription, calculations, procedure, use, label and the one thing that makes it ______. Part 5 is the identification table for exam questions that give you only the ingredients.",
      "options": [
-      "calculations",
-      "calculated",
-      "calculation",
-      "calamine"
+      "daily",
+      "diagram",
+      "different",
+      "dilute"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “How this sheet is organised. Each part gives the shared principle once, then every preparation in that family as a card: prescription, calculations, procedure, use, label and the one thing that makes it different. Part 5 is the identification table for exam questions that give you only the ingredients.”",
      "difficulty": "hard"
     },
     {
      "prompt": "A liquid preparation in which an insoluble solid is dispersed throughout a vehicle — it is not dissolved. The liquid looks uniform while it is being shaken and separates on standing. Three preparations in this sheet: the white mixture, the kaolin suspension and the ______ lotion (the suspension type).",
      "options": [
-      "calculated",
-      "calamine",
+      "calculation",
       "carbonate",
-      "calculation"
+      "cardamom",
+      "calamine"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “A liquid preparation in which an insoluble solid is dispersed throughout a vehicle — it is not dissolved. The liquid looks uniform while it is being shaken and separates on standing. Three preparations in this sheet: the white mixture, the kaolin suspension and the calamine lotion (the suspension type).”",
      "difficulty": "hard"
     },
     {
-     "prompt": "A suspended solid settles to the bottom on standing. If the bottle is not shaken, the first spoonfuls are weak liquid and the last ones are ______ solid drug — an overdose. The label tells the patient to redisperse it so that every dose is the same.",
-     "options": [
-      "acacia",
-      "acidic",
-      "almost",
-      "added"
-     ],
-     "answer": 2,
-     "explanation": "From the lecture: “A suspended solid settles to the bottom on standing. If the bottle is not shaken, the first spoonfuls are weak liquid and the last ones are almost solid drug — an overdose. The label tells the patient to redisperse it so that every dose is the same.”",
-     "difficulty": "hard"
-    },
-    {
-     "prompt": "A preparation in which the drug is completely dissolved in a vehicle, so the liquid is clear and uniform. Eight of the thirteen preparations in this sheet ______ here: simple mixture, effervescent solution, mouthwash, simple syrup, peppermint water, mercurochrome paint, iodine tincture, sodium bicarbonate ear drops.",
-     "options": [
-      "beaker",
-      "bicarbonate",
-      "borax",
-      "belong"
-     ],
-     "answer": 3,
-     "explanation": "From the lecture: “A preparation in which the drug is completely dissolved in a vehicle, so the liquid is clear and uniform. Eight of the thirteen preparations in this sheet belong here: simple mixture, effervescent solution, mouthwash, simple syrup, peppermint water, mercurochrome paint, iodine tincture, sodium bicarbonate ear drops.”",
-     "difficulty": "hard"
-    },
-    {
-     "prompt": "Same ______, two numbers. Both are draughts, both are labelled white with the shake instruction, both take 5 g of gum. What changes is the row of the ratio table — fixed 4:2:1 against mineral 3:2:1 — and that pulls every other number with it.",
+     "prompt": "A suspended solid settles to the bottom on standing. If the ______ is not shaken, the first spoonfuls are weak liquid and the last ones are almost solid drug — an overdose. The label tells the patient to redisperse it so that every dose is the same.",
      "options": [
       "bottle",
       "bicarbonate",
@@ -2577,6 +2449,30 @@ export default {
       "beaker"
      ],
      "answer": 0,
+     "explanation": "From the lecture: “A suspended solid settles to the bottom on standing. If the bottle is not shaken, the first spoonfuls are weak liquid and the last ones are almost solid drug — an overdose. The label tells the patient to redisperse it so that every dose is the same.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "A preparation in which the drug is completely dissolved in a vehicle, so the liquid is clear and uniform. Eight of the thirteen preparations in this sheet belong here: simple mixture, effervescent solution, mouthwash, simple syrup, peppermint water, mercurochrome paint, iodine tincture, sodium ______ ear drops.",
+     "options": [
+      "acacia",
+      "bicarbonate",
+      "addition",
+      "added"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “A preparation in which the drug is completely dissolved in a vehicle, so the liquid is clear and uniform. Eight of the thirteen preparations in this sheet belong here: simple mixture, effervescent solution, mouthwash, simple syrup, peppermint water, mercurochrome paint, iodine tincture, sodium bicarbonate ear drops.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Same bottle, two numbers. Both are draughts, both are labelled white with the shake instruction, both take 5 g of gum. What changes is the row of the ratio table — fixed 4:2:1 against mineral 3:2:1 — and that pulls ______ other number with it.",
+     "options": [
+      "eight",
+      "emulsion",
+      "every",
+      "external"
+     ],
+     "answer": 2,
      "explanation": "From the lecture: “Same bottle, two numbers. Both are draughts, both are labelled white with the shake instruction, both take 5 g of gum. What changes is the row of the ratio table — fixed 4:2:1 against mineral 3:2:1 — and that pulls every other number with it.”",
      "difficulty": "hard"
     },
@@ -2584,33 +2480,28 @@ export default {
      "prompt": "A solution is filtered while it is thin, never shaken, and its water is always what is left after the other liquids. The only things that change are the order the liquids go in and whether the drug dissolves in water or in ______.",
      "options": [
       "acacia",
-      "alcohol",
       "added",
-      "acidic"
+      "addition",
+      "alcohol"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “A solution is filtered while it is thin, never shaken, and its water is always what is left after the other liquids. The only things that change are the order the liquids go in and whether the drug dissolves in water or in alcohol.”",
      "difficulty": "hard"
     },
     {
      "prompt": "A liquid preparation in which one liquid is dispersed as tiny droplets through another liquid it will not mix with — here oil through water. A third substance, the emulsifying agent (gum ______), coats the droplets so they stay apart.",
      "options": [
-      "acidic",
-      "added",
       "acacia",
-      "addition"
+      "addition",
+      "adjust",
+      "added"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “A liquid preparation in which one liquid is dispersed as tiny droplets through another liquid it will not mix with — here oil through water. A third substance, the emulsifying agent (gum acacia), coats the droplets so they stay apart.”",
      "difficulty": "hard"
     }
    ],
    "cards": [
-    {
-     "front": "Ss is the only fraction",
-     "back": "ʒi ss = half a drachm = 2 g.",
-     "kind": "definition"
-    },
     {
      "front": "Take thou",
      "back": "the list of ingredients and their quantities, written in the apothecary system.",
@@ -2619,11 +2510,6 @@ export default {
     {
      "front": "Quantity sufficient",
      "back": "as much as the method needs.",
-     "kind": "definition"
-    },
-    {
-     "front": "Read the Sig out loud",
-     "back": "\"Fʒi t.d.s. p.c.\" = one fluid drachm, three times daily, after meals → the label says \"One teaspoonful to be taken three times daily after meals.\" The label never repeats the Latin.",
      "kind": "definition"
     },
     {
@@ -2637,11 +2523,6 @@ export default {
      "kind": "definition"
     },
     {
-     "front": "THE EQUIPMENT BEHIND EVERY PROCEDURE",
-     "back": "images taken from the source slides.",
-     "kind": "definition"
-    },
-    {
      "front": "How this sheet",
      "back": "organised. Each part gives the shared principle once, then every preparation in that family as a card: prescription, calculations, procedure, use, label and the one thing that makes it different. Part 5 is the identification table for exam questions that give you only the ingredients.",
      "kind": "definition"
@@ -2652,18 +2533,33 @@ export default {
      "kind": "definition"
     },
     {
-     "front": "Because everything",
-     "back": "dissolved, three things follow and they separate solutions from every other family:.",
-     "kind": "definition"
-    },
-    {
      "front": "Peppermint water",
      "back": "a vehicle in its own right, and the vehicle of the white mixture.",
      "kind": "definition"
     },
     {
-     "front": "THE MAIN PRINCIPLE OF PREPARATION",
-     "back": "rebuilt from the two flowcharts in the source slides.",
+     "front": "GENERAL METHOD",
+     "back": "THE SIX STEPS SHARED BY ALL EIGHT.",
+     "kind": "definition"
+    },
+    {
+     "front": "Source note",
+     "back": "the procedure diagram in the slide prints \"adjust vol to 60 ml\" for each bottle, while the prescription × 3 gives 45 ml and the ¾-water calculation uses 45 ml.",
+     "kind": "definition"
+    },
+    {
+     "front": "Q Why",
+     "back": "there two bottles instead of one?",
+     "kind": "definition"
+    },
+    {
+     "front": "Ear drops",
+     "back": "an aqueous solution that becomes viscous only at the end. The one thing they share with every solution: filter while the liquid is still thin.",
+     "kind": "definition"
+    },
+    {
+     "front": "Order of addition",
+     "back": "the move that identifies it solids in 40 ml water → filter → cardamom tincture → 60 ml.",
      "kind": "definition"
     },
     {
@@ -2672,12 +2568,12 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "______ (the title on the label).",
-     "back": "English",
+     "front": "Red does not mean \"dangerous\". It means not to be ______, which is why ear drops are red even though they go into the body.",
+     "back": "Swallowed",
      "kind": "cloze"
     }
    ],
-   "readingMinutes": 37
+   "readingMinutes": 35
   },
   {
    "id": "dosage-forms-and-pharmaceutics-surfactants-and-emulsions-quiz-with-answers",
@@ -2697,7 +2593,7 @@ export default {
    "title": "Pharmaceutics I - Solved Assignments",
    "kind": "sheet",
    "pages": 9,
-   "words": 920,
+   "words": 886,
    "driveId": "1bVYB_0s8Af6ZQWAu7-BRyyeJjfxb4e-A",
    "driveUrl": "https://drive.google.com/file/d/1bVYB_0s8Af6ZQWAu7-BRyyeJjfxb4e-A/view",
    "topics": [
@@ -2725,8 +2621,8 @@ export default {
       "title": "Key ideas 1",
       "points": [
        "Xviii lxiv lxxii cxxvi xcix xxxvii xlviii mcmlxxxiv lxxxiv.",
-       "Write iv, ix, xix, xliv and xcix as Arabic numbers, then explain, for each, whether the “addition” or.",
-       "Explain, in your own words, why potassium citrate and potassium bicarbonate can be combined in the same simple mixture without a special compounding technique."
+       "Explain, in your own words, why potassium citrate and potassium bicarbonate can be combined in the same simple mixture without a special compounding technique.",
+       "Both are freely water-soluble potassium salts with a common ion (K+)."
       ]
      },
      {
@@ -2748,42 +2644,26 @@ export default {
      {
       "title": "Key ideas 4",
       "points": [
+       "If the adult dose of a drug is 100 mg, what would be the dose for a child with a BSA of 0.7 square meters?",
        "BSA method: child dose = (child BSA ÷ 1.73) x adult dose.",
-       "The dose of mitocin injection is 20 mg per day. Using the nomogram, determine the daily dose for a patient who weighs 144 lb and measures 68 inches in height.",
-       "If the usual adult dose of a drug is 325 mg, what is the dose in milligrams for a child 6 years old?"
+       "The dose of mitocin injection is 20 mg per day. Using the nomogram, determine the daily dose for a patient who weighs 144 lb and measures 68 inches in height."
       ]
      }
     ],
     "revision": [
      "Xviii lxiv lxxii cxxvi xcix xxxvii xlviii mcmlxxxiv lxxxiv.",
-     "Write iv, ix, xix, xliv and xcix as Arabic numbers, then explain, for each, whether the “addition” or.",
      "Explain, in your own words, why potassium citrate and potassium bicarbonate can be combined in the same simple mixture without a special compounding technique.",
      "Both are freely water-soluble potassium salts with a common ion (K+).",
      "They do not react with each other in solution (no free acid, so no eﬀervescence, and no precipitate forms). Each simply dissolves in the vehicle, so plain dissolution is enough and no special compounding technique is needed.",
      "Add ¾ of the water, 30 ml.",
      "Filter using wetted cotton (if necessary) to obtain a clear solution.",
-     "Add syrup of lemon (6 ml)."
+     "Add syrup of lemon (6 ml).",
+     "Complete to 45 ml with water (bottle 1)."
     ],
     "definitions": [
      {
-      "term": "Compound tincture of cardamom",
-      "definition": "carminative, due to its volatile oil content."
-     },
-     {
-      "term": "Both are freely water",
-      "definition": "soluble potassium salts with a common ion (K+)."
-     },
-     {
-      "term": "A cough-syrup formula contains",
-      "definition": "Phenyl propanolamine 640 gr, Dextromethorphan 512 gr,."
-     },
-     {
       "term": "BSA method",
       "definition": "child dose = (child BSA ÷ 1.73) x adult dose."
-     },
-     {
-      "term": "The dose of mitocin injection",
-      "definition": "20 mg per day. Using the nomogram, determine the daily dose for a patient who weighs 144 lb and measures 68 inches in height."
      }
     ]
    },
@@ -2791,84 +2671,72 @@ export default {
     {
      "prompt": "The ______ dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.",
      "options": [
-      "agent",
-      "alkaloids",
       "adult",
-      "antiemetic"
+      "bottle",
+      "calculate",
+      "aspirin"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “The adult dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.”",
      "difficulty": "hard"
     },
     {
-     "prompt": "They do not react with each other in solution (no free acid, so no eﬀervescence, and no precipitate forms). Each simply dissolves in the vehicle, so plain dissolution is ______ and no special compounding technique is needed.",
+     "prompt": "They do not react with each other in ______ (no free acid, so no eﬀervescence, and no precipitate forms). Each simply dissolves in the vehicle, so plain dissolution is enough and no special compounding technique is needed.",
      "options": [
-      "elixir",
-      "explain",
-      "express",
-      "enough"
+      "sodium",
+      "solution",
+      "substance",
+      "strength"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “They do not react with each other in solution (no free acid, so no eﬀervescence, and no precipitate forms). Each simply dissolves in the vehicle, so plain dissolution is enough and no special compounding technique is needed.”",
      "difficulty": "hard"
     },
     {
      "prompt": "A sulpha drug suspension ______ 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?",
      "options": [
-      "contains",
+      "calculate",
       "chemical",
-      "child",
-      "calculate"
+      "contains",
+      "child"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “A sulpha drug suspension contains 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?”",
      "difficulty": "hard"
     },
     {
-     "prompt": "Belladonna leaf contains 0.3% of alkaloids. If 10 g of leaf are used to prepare 100 mL of belladonna tincture, how many milligrams of alkaloids are ______ in this volume of the tincture?",
+     "prompt": "How many grams of a chemical are left in a 1-oz. (avoir.) ______ after enough of it has been used to make 2000 tablets, each containing 1/200 gr of the chemical?",
      "options": [
+      "aspirin",
       "calculate",
-      "contained",
-      "child",
-      "chemical"
+      "chemical",
+      "bottle"
      ],
-     "answer": 1,
-     "explanation": "From the lecture: “Belladonna leaf contains 0.3% of alkaloids. If 10 g of leaf are used to prepare 100 mL of belladonna tincture, how many milligrams of alkaloids are contained in this volume of the tincture?”",
-     "difficulty": "hard"
-    },
-    {
-     "prompt": "How many grams of a chemical are left in a 1-oz. (______.) bottle after enough of it has been used to make 2000 tablets, each containing 1/200 gr of the chemical?",
-     "options": [
-      "agent",
-      "alkaloids",
-      "avoir",
-      "antiemetic"
-     ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “How many grams of a chemical are left in a 1-oz. (avoir.) bottle after enough of it has been used to make 2000 tablets, each containing 1/200 gr of the chemical?”",
      "difficulty": "hard"
     },
     {
-     "prompt": "The dose of mitocin injection is 20 mg per day. Using the nomogram, determine the ______ dose for a patient who weighs 144 lb and measures 68 inches in height.",
+     "prompt": "The dose of mitocin injection is 20 mg per day. Using the nomogram, determine the daily dose for a ______ who weighs 144 lb and measures 68 inches in height.",
      "options": [
-      "agent",
-      "alkaloids",
-      "antiemetic",
-      "daily"
+      "patient",
+      "phenyl",
+      "potassium",
+      "pharmacist"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “The dose of mitocin injection is 20 mg per day. Using the nomogram, determine the daily dose for a patient who weighs 144 lb and measures 68 inches in height.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The contents of two containers of ______ are weighed: 10℥, 5ʒ, 15 gr and 1 lb, 2℥, 2ʒ, 18 gr, respectively. What is the combined weight of the contents?",
      "options": [
+      "Calculate",
       "Aspirin",
-      "Alkaloids",
-      "Antiemetic",
-      "Agent"
+      "Child",
+      "Chemical"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “The contents of two containers of Aspirin are weighed: 10℥, 5ʒ, 15 gr and 1 lb, 2℥, 2ʒ, 18 gr, respectively. What is the combined weight of the contents?”",
      "difficulty": "hard"
     },
@@ -2876,39 +2744,31 @@ export default {
      "prompt": "If the adult dose of a drug is 100 mg, what would be the dose for a ______ with a BSA of 0.7 square meters?",
      "options": [
       "calculate",
+      "chemical",
       "child",
-      "citrate",
-      "chemical"
+      "citrate"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “If the adult dose of a drug is 100 mg, what would be the dose for a child with a BSA of 0.7 square meters?”",
      "difficulty": "hard"
+    },
+    {
+     "prompt": "An alcoholic solution of a ______ has a specific gravity of 0.82. What is the ratio strength.",
+     "options": [
+      "calculate",
+      "citrate",
+      "elixir",
+      "chemical"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “An alcoholic solution of a chemical has a specific gravity of 0.82. What is the ratio strength.”",
+     "difficulty": "medium"
     }
    ],
    "cards": [
     {
-     "front": "Compound tincture of cardamom",
-     "back": "carminative, due to its volatile oil content.",
-     "kind": "definition"
-    },
-    {
-     "front": "Both are freely water",
-     "back": "soluble potassium salts with a common ion (K+).",
-     "kind": "definition"
-    },
-    {
-     "front": "A cough-syrup formula contains",
-     "back": "Phenyl propanolamine 640 gr, Dextromethorphan 512 gr,.",
-     "kind": "definition"
-    },
-    {
      "front": "BSA method",
      "back": "child dose = (child BSA ÷ 1.73) x adult dose.",
-     "kind": "definition"
-    },
-    {
-     "front": "The dose of mitocin injection",
-     "back": "20 mg per day. Using the nomogram, determine the daily dose for a patient who weighs 144 lb and measures 68 inches in height.",
      "kind": "definition"
     },
     {
@@ -2922,38 +2782,58 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Write iv, ix, xix, xliv and xcix as Arabic numbers, then ______, for each, whether the “addition” or.",
-     "back": "Explain",
-     "kind": "cloze"
-    },
-    {
-     "front": "Explain, in your own words, why potassium citrate and potassium ______ can be combined in the same simple mixture without a special compounding technique.",
-     "back": "Bicarbonate",
-     "kind": "cloze"
-    },
-    {
-     "front": "Both are freely water-soluble ______ salts with a common ion (K+).",
+     "front": "Explain, in your own words, why ______ citrate and potassium bicarbonate can be combined in the same simple mixture without a special compounding technique.",
      "back": "Potassium",
      "kind": "cloze"
     },
     {
-     "front": "They do not react with each other in solution (no free acid, so no eﬀervescence, and no precipitate forms). Each simply dissolves in the vehicle, so plain dissolution is enough and no special compounding ______ is needed.",
-     "back": "Technique",
-     "kind": "cloze"
-    },
-    {
-     "front": "Filter using wetted cotton (if necessary) to obtain a clear ______.",
+     "front": "They do not react with each other in ______ (no free acid, so no eﬀervescence, and no precipitate forms). Each simply dissolves in the vehicle, so plain dissolution is enough and no special compounding technique is needed.",
      "back": "Solution",
      "kind": "cloze"
     },
     {
-     "front": "______ to 45 ml with water (bottle 1).",
-     "back": "Complete",
+     "front": "Complete to 45 ml with water (______ 1).",
+     "back": "Bottle",
      "kind": "cloze"
     },
     {
-     "front": "Complete to 45 ml with water (______ 2).",
-     "back": "Bottle",
+     "front": "Antiemetic, due to the sodium ______ formed.",
+     "back": "Citrate",
+     "kind": "cloze"
+    },
+    {
+     "front": "Citric acid reacts with ______ bicarbonate to give sodium citrate (antiemetic) and carbon dioxide.",
+     "back": "Sodium",
+     "kind": "cloze"
+    },
+    {
+     "front": "Aspirin ______ contain 325 mg of aspirin. How many tablets may be prepared from 5 kg of aspirin?",
+     "back": "Tablets",
+     "kind": "cloze"
+    },
+    {
+     "front": "If an injectable solution contains 25 mcg of a drug ______ in each 0.5 ml, how many ml will be required to provide a patient with 0.25 mg of the drug substance?",
+     "back": "Substance",
+     "kind": "cloze"
+    },
+    {
+     "front": "An intravenous solution ______ 500 mcg of a drug substance in each ml. How many mg of the drug would a patient receive from the intravenous infusion of a liter of the solution?",
+     "back": "Contains",
+     "kind": "cloze"
+    },
+    {
+     "front": "A ______ had 1 gallon of phenobarbital elixir.",
+     "back": "Pharmacist",
+     "kind": "cloze"
+    },
+    {
+     "front": "Oss, f℥ss, and f℥xii. What volume, in fluidounces, of the ______ was left?",
+     "back": "Elixir",
+     "kind": "cloze"
+    },
+    {
+     "front": "How many grams of a ______ are left in a 1-oz. (avoir.) bottle after enough of it has been used to make 2000 tablets, each containing 1/200 gr of the chemical?",
+     "back": "Chemical",
      "kind": "cloze"
     }
    ],
@@ -2975,7 +2855,7 @@ export default {
     "Key Drugs",
     "Unorganized Drugs – Revision Summary | Page 2"
    ],
-   "ready": true,
+   "ready": false,
    "summary": {
     "keyPoints": [
      "Unorganized drugs are mixtures of chemical substances or decomposition products present naturally in the drugs.",
@@ -3041,111 +2921,10 @@ export default {
      {
       "term": "Heroin",
       "definition": "It is 5 X more potent as morphine."
-     },
-     {
-      "term": "Oleo",
-      "definition": "gum-resins e.g. Myrrh-volatile oil having the characteristic odor of myrrh containing terpenes, sesquiterpenes and eugenol."
      }
     ]
    },
-   "mcqs": [
-    {
-     "prompt": "______ drugs are mixtures of chemical substances or decomposition products present naturally in the drugs.",
-     "options": [
-      "Acacia",
-      "Codeine",
-      "Unorganized",
-      "Incision"
-     ],
-     "answer": 2,
-     "explanation": "From the lecture: “Unorganized drugs are mixtures of chemical substances or decomposition products present naturally in the drugs.”",
-     "difficulty": "medium"
-    },
-    {
-     "prompt": "Alkaloids, which are combined with meconic acid, ______ (10-20%),.",
-     "options": [
-      "Acacia",
-      "Codeine",
-      "Incision",
-      "Morphine"
-     ],
-     "answer": 3,
-     "explanation": "From the lecture: “Alkaloids, which are combined with meconic acid, Morphine (10-20%),.”",
-     "difficulty": "easy"
-    },
-    {
-     "prompt": "Heroin: It is 5 X more ______ as morphine.",
-     "options": [
-      "potent",
-      "codeine",
-      "incision",
-      "acacia"
-     ],
-     "answer": 0,
-     "explanation": "From the lecture: “Heroin: It is 5 X more potent as morphine.”",
-     "difficulty": "easy"
-    },
-    {
-     "prompt": "Opium obtained by ______ from the fully grown but unripe capsule of Papaver somniferum family Papaveraceae.",
-     "options": [
-      "acacia",
-      "incision",
-      "obtained",
-      "codeine"
-     ],
-     "answer": 1,
-     "explanation": "From the lecture: “Opium obtained by incision from the fully grown but unripe capsule of Papaver somniferum family Papaveraceae.”",
-     "difficulty": "medium"
-    },
-    {
-     "prompt": "Oleo-gum-______ e.g. Myrrh-volatile oil having the characteristic odor of myrrh containing terpenes, sesquiterpenes and eugenol.",
-     "options": [
-      "acacia",
-      "codeine",
-      "resins",
-      "obtained"
-     ],
-     "answer": 2,
-     "explanation": "From the lecture: “Oleo-gum-resins e.g. Myrrh-volatile oil having the characteristic odor of myrrh containing terpenes, sesquiterpenes and eugenol.”",
-     "difficulty": "medium"
-    },
-    {
-     "prompt": "Natural drugs ______ from large trees pathologically, by incision of the trunk.",
-     "options": [
-      "acacia",
-      "codeine",
-      "pinene",
-      "obtained"
-     ],
-     "answer": 3,
-     "explanation": "From the lecture: “Natural drugs obtained from large trees pathologically, by incision of the trunk.”",
-     "difficulty": "easy"
-    },
-    {
-     "prompt": "Using N/50 I₂ ______.(+ with G. Tragacanth show minute scattered blue points).",
-     "options": [
-      "solution",
-      "codeine",
-      "pinene",
-      "acacia"
-     ],
-     "answer": 0,
-     "explanation": "From the lecture: “Using N/50 I₂ solution.(+ with G. Tragacanth show minute scattered blue points).”",
-     "difficulty": "easy"
-    },
-    {
-     "prompt": "______ combination e.g. Turpentine oil – rich in α-pinene and β-pinene.",
-     "options": [
-      "Acacia",
-      "Resin",
-      "Pinene",
-      "Codeine"
-     ],
-     "answer": 1,
-     "explanation": "From the lecture: “Resin combination e.g. Turpentine oil – rich in α-pinene and β-pinene.”",
-     "difficulty": "easy"
-    }
-   ],
+   "mcqs": [],
    "cards": [
     {
      "front": "Unorganized drugs",
@@ -3163,53 +2942,8 @@ export default {
      "kind": "definition"
     },
     {
-     "front": "Oleo",
-     "back": "gum-resins e.g. Myrrh-volatile oil having the characteristic odor of myrrh containing terpenes, sesquiterpenes and eugenol.",
-     "kind": "definition"
-    },
-    {
-     "front": "______ drugs are mixtures of chemical substances or decomposition products present naturally in the drugs.",
-     "back": "Unorganized",
-     "kind": "cloze"
-    },
-    {
-     "front": "Opium obtained by ______ from the fully grown but unripe capsule of Papaver somniferum family Papaveraceae.",
-     "back": "Incision",
-     "kind": "cloze"
-    },
-    {
      "front": "Alkaloids, which are combined with meconic acid, ______ (10-20%),.",
      "back": "Morphine",
-     "kind": "cloze"
-    },
-    {
-     "front": "Codeine: (5 X LESS ______ than morphine): Codeine depresses the cough center in the brain.",
-     "back": "Potent",
-     "kind": "cloze"
-    },
-    {
-     "front": "The ______ + FeCl3 → Deep purple colour.",
-     "back": "Solution",
-     "kind": "cloze"
-    },
-    {
-     "front": "Natural drugs ______ from large trees pathologically, by incision of the trunk.",
-     "back": "Obtained",
-     "kind": "cloze"
-    },
-    {
-     "front": "Using N/50 I₂ solution.(+ with G. ______ show minute scattered blue points).",
-     "back": "Tragacanth",
-     "kind": "cloze"
-    },
-    {
-     "front": "Oxidase enzyme test. (+ with G. ______).",
-     "back": "Acacia",
-     "kind": "cloze"
-    },
-    {
-     "front": "Resin combination e.g. Turpentine oil – rich in α-______ and β-pinene.",
-     "back": "Pinene",
      "kind": "cloze"
     },
     {
@@ -3233,7 +2967,7 @@ export default {
     "LECTURE 7",
     "SLIDES 20–24"
    ],
-   "ready": true,
+   "ready": false,
    "summary": {
     "keyPoints": [
      "Anomalous Structure of Roots — Comparison.",
@@ -3287,95 +3021,39 @@ export default {
    },
    "mcqs": [
     {
-     "prompt": "Stellate cambium, little xylem, wide phloem, wide medullary rays, well-______ pith.",
+     "prompt": "Stellate cambium, little xylem, wide ______, wide medullary rays, well-developed pith.",
      "options": [
-      "abnormal",
-      "cambia",
-      "circles",
-      "developed"
+      "phloem",
+      "parenchyma",
+      "tertiary",
+      "cambia"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Stellate cambium, little xylem, wide phloem, wide medullary rays, well-developed pith.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Tertiary ______ in the xylem as circles, curves or concentric rings.",
      "options": [
-      "cambia",
-      "circles",
-      "curves",
-      "abnormal"
-     ],
-     "answer": 0,
-     "explanation": "From the lecture: “Tertiary cambia in the xylem as circles, curves or concentric rings.”",
-     "difficulty": "easy"
-    },
-    {
-     "prompt": "Only ______ produced on both sides of tertiary cambia.",
-     "options": [
-      "abnormal",
       "parenchyma",
-      "curves",
-      "circles"
+      "cambia",
+      "xylem",
+      "tertiary"
      ],
      "answer": 1,
-     "explanation": "From the lecture: “Only parenchyma produced on both sides of tertiary cambia.”",
-     "difficulty": "easy"
-    },
-    {
-     "prompt": "______ at one place → external ridge (keel).",
-     "options": [
-      "Circles",
-      "Curves",
-      "Abnormal",
-      "Interxylary"
-     ],
-     "answer": 2,
-     "explanation": "From the lecture: “Abnormal at one place → external ridge (keel).”",
-     "difficulty": "easy"
-    },
-    {
-     "prompt": "Small dense xylem, weak ______, starchy phelloderm.",
-     "options": [
-      "circles",
-      "curves",
-      "interxylary",
-      "phloem"
-     ],
-     "answer": 3,
-     "explanation": "From the lecture: “Small dense xylem, weak phloem, starchy phelloderm.”",
+     "explanation": "From the lecture: “Tertiary cambia in the xylem as circles, curves or concentric rings.”",
      "difficulty": "easy"
     }
    ],
    "cards": [
     {
-     "front": "Stellate cambium, little xylem, wide phloem, wide medullary rays, ______ pith.",
-     "back": "Well-developed",
-     "kind": "cloze"
-    },
-    {
-     "front": "______ at one place → external ridge (keel).",
-     "back": "Abnormal",
-     "kind": "cloze"
-    },
-    {
-     "front": "Parenchymatous ______ rays → wedged wood.",
-     "back": "Medullary",
-     "kind": "cloze"
-    },
-    {
-     "front": "Well ______, main part of root.",
-     "back": "Developed",
+     "front": "Stellate cambium, little xylem, wide ______, wide medullary rays, well-developed pith.",
+     "back": "Phloem",
      "kind": "cloze"
     },
     {
      "front": "Mostly ______ with scattered vessel groups.",
      "back": "Parenchyma",
-     "kind": "cloze"
-    },
-    {
-     "front": "Several abnormal islands of ______ phloem.",
-     "back": "Interxylary",
      "kind": "cloze"
     },
     {
@@ -3386,21 +3064,6 @@ export default {
     {
      "front": "Only parenchyma produced on both sides of tertiary ______.",
      "back": "Cambia",
-     "kind": "cloze"
-    },
-    {
-     "front": "Tertiary cambia as ______ and curves.",
-     "back": "Circles",
-     "kind": "cloze"
-    },
-    {
-     "front": "Weakly developed, narrow-______ ring around xylem.",
-     "back": "Wedged",
-     "kind": "cloze"
-    },
-    {
-     "front": "Small dense xylem, weak ______, starchy phelloderm.",
-     "back": "Phloem",
      "kind": "cloze"
     }
    ],

@@ -53,6 +53,12 @@ STOP = set("""a about above after again against all am an and any are as at be b
 
 ARABIC = re.compile(r"[\u0600-\u06FF]")
 
+# a point that stops on one of these was cut off by a page or table break
+DANGLING = set("""the a an of in on at to for with and or but by from as that which who whose is are was were be been being into than then their its his her our your this these those not no such very more most less least""".split())
+
+# words that make a useless card front
+GENERIC_TERMS = set("""definition definitions section sections type types note notes example examples cause causes features feature summary source term terms meaning point points key keys table chapter lecture slide slides drug drugs name names process steps uses use side effects""".split())
+
 
 def clean_lines(raw):
     raw = raw.replace("\f", "\n").replace("\u00ad", "")
@@ -112,10 +118,18 @@ def make_points(lines):
                 continue
             if "|" in seg or seg.count("·") > 0:
                 continue
+            seg = re.sub(r"^(?:Definition|Def|Note|N\.B\.?|Important)\s*[:\-]\s*", "", seg)
+            if not seg:
+                continue
             if seg[0].islower():
                 seg = seg[0].upper() + seg[1:]
             if not seg.endswith((".", "!", "?")):
                 seg += "."
+            last_word = re.sub(r"[.!?]+$", "", seg).split()[-1].lower()
+            if last_word in DANGLING:
+                continue
+            if seg.count("→") and not re.search(r"→[^.]+[.!?]$", seg):
+                continue
             points.append(seg)
     seen, uniq = set(), []
     for p in points:
@@ -125,6 +139,17 @@ def make_points(lines):
         seen.add(k)
         uniq.append(p)
     return uniq, headings
+
+
+def term_counts(points):
+    c = Counter()
+    for p in points:
+        for w in re.findall(r"\b[A-Za-z][A-Za-z-]{4,}\b", p):
+            lw = w.lower()
+            if lw in STOP:
+                continue
+            c[lw] += 1
+    return c
 
 
 def terms_from(points):
@@ -153,12 +178,21 @@ def score(point, terms, idx, total):
 DEF_PATTERNS = [
     re.compile(r"^(?:The\s+)?([A-Z][A-Za-z0-9\- ]{2,42}?)\s*:\s*(.{25,300})$"),
     re.compile(r"^(?:The\s+)?([A-Z][A-Za-z0-9\- ]{2,42}?)\s+(?:is|are|refers to|means|is defined as|are defined as)\s+(.{25,300})$"),
-    re.compile(r"^([A-Z][A-Za-z0-9\- ]{2,42}?)\s*[–—-]\s*(.{25,300})$"),
+    re.compile(r"^([A-Z][A-Za-z0-9 ]{2,42}?)\s+[–—]\s+(.{25,300})$"),
 ]
 
 
+ADJECTIVAL = re.compile(r"^[A-Za-z-]+(ed|al|ous|ic|ized|ised|ary|ive|ant|ent|lar)$", re.I)
+SUBTYPES = set("""physiological pathological acute chronic severe mild moderate primary secondary localized generalised generalized diffuse focal right left early late complete incomplete direct indirect local systemic""".split())
+VERBISH = re.compile(r"\b(is|are|was|were|be|been|contains|contain|has|have|can|will|should|must|poured|written)\b", re.I)
+
+
 def definitions(points, limit=12):
+    """Definition cards. A short fragment that only makes sense under the term
+    before it ("Generalized: large areas") is folded into that term instead of
+    shipping as a broken card."""
     out, seen = [], set()
+    last_term = None
     for p in points:
         for pat in DEF_PATTERNS:
             m = pat.match(p)
@@ -166,20 +200,50 @@ def definitions(points, limit=12):
                 continue
             term = m.group(1).strip(" ,.")
             body = m.group(2).strip()
-            if len(term.split()) > 5 or term.lower() in STOP or term.lower() in seen:
+            if len(term.split()) > 3 or term.lower() in STOP or term.lower() in GENERIC_TERMS:
+                continue
+            if VERBISH.search(term):
+                continue
+            if re.match(r"^\d", term):
                 continue
             if len(body.split()) < 6:
                 continue
+            body_stripped = re.sub(r"[.!?]+$", "", body).strip()
+            if re.search(r"[-,:;]$", body_stripped) or ",." in body or " is the only " in term.lower():
+                continue
+            if re.match(r"^(section|chapter|part|unit|figure|table|page)\b", term, re.I):
+                continue
+            if re.search(r"\d$", term):
+                continue
+            single = len(term.split()) == 1
+            subtype = bool(ADJECTIVAL.match(term) or term.lower() in SUBTYPES)
+            if subtype and not body[:1].islower():
+                break
+            fragment = bool(single and subtype and body[:1].islower() and len(body.split()) >= 4)
+            if single and subtype and not fragment:
+                break
+            if fragment:
+                if not last_term:
+                    break
+                label = "%s (%s)" % (last_term, term.lower())
+                if label.lower() in seen:
+                    break
+                seen.add(label.lower())
+                out.append({"term": label, "definition": body[:300]})
+                break
+            if term.lower() in seen:
+                break
             seen.add(term.lower())
             out.append({"term": term, "definition": body[:300]})
+            last_term = term
             break
         if len(out) >= limit:
             break
     return out
 
 
-def build_mcqs(points, terms, seed, limit=8):
-    pool = sorted(t for t in terms if 5 <= len(t) <= 20)
+def build_mcqs(points, terms, seed, limit=8, counts=None):
+    pool = sorted(t for t in terms if 5 <= len(t) <= 20 and t not in GENERIC_TERMS and (not counts or counts.get(t, 0) >= 3))
     rng, mcqs, used = seed, [], set()
     ranked = sorted(points, key=lambda x: (0 if re.search(r"\b(is|are|refers to|means|defined as)\b", x, re.I) else 1, -len(x.split())))
     for p in ranked:
@@ -219,7 +283,7 @@ def build_mcqs(points, terms, seed, limit=8):
     return mcqs
 
 
-def build_cards(points, defs, terms, limit=14):
+def build_cards(points, defs, terms, limit=14, term_counts=None):
     cards = [{"front": d["term"], "back": d["definition"], "kind": "definition"} for d in defs]
     used = {d["term"].lower() for d in defs}
     for p in points:
@@ -228,6 +292,10 @@ def build_cards(points, defs, terms, limit=14):
         low = p.lower()
         for t in sorted(terms, key=len, reverse=True):
             if not (6 <= len(t) <= 20) or t in used:
+                continue
+            if term_counts and term_counts.get(t, 0) < 3:
+                continue
+            if t in GENERIC_TERMS:
                 continue
             m = re.search(r"\b%s\b" % re.escape(t), low, re.I)
             if not m:
@@ -294,14 +362,15 @@ def main():
             "ready": len(points) >= 12,
         }
         if entry["ready"]:
+            counts = term_counts(points)
             terms = terms_from(points)
             defs = definitions(points)
             key_points, sections, revision = summarise(points, terms)
             entry["summary"] = {"keyPoints": key_points, "sections": sections, "revision": revision, "definitions": defs}
-            entry["mcqs"] = build_mcqs(points, terms, seed=abs(hash(stem)) % 9973)
-            entry["cards"] = build_cards(points, defs, terms)
+            entry["mcqs"] = build_mcqs(points, terms, seed=abs(hash(stem)) % 9973, counts=counts)
+            entry["cards"] = build_cards(points, defs, terms, term_counts=counts)
             entry["readingMinutes"] = max(2, round(words / 160))
-            entry["ready"] = bool(entry["mcqs"]) and bool(entry["cards"])
+            entry["ready"] = len(entry["mcqs"]) >= 5 and len(entry["cards"]) >= 8
         lectures.append(entry)
         s = subjects.setdefault(subject, {"name": subject, "code": SUBJECT_META[subject]["code"], "accent": SUBJECT_META[subject]["accent"], "lectures": 0, "ready": 0})
         s["lectures"] += 1
