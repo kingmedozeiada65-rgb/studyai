@@ -792,7 +792,8 @@ export function renderUpload(v) {
           </div>
           <div class="field">
             <label for="file">Text file (.txt, .md)</label>
-            <input class="input" id="file" name="file" type="file" accept=".txt,.md,text/plain,text/markdown" data-act="file-input" />
+            <input id="file" name="file" type="file" accept=".txt,.md,text/plain,text/markdown" data-act="file-input" style="display:none" />
+            <label class="filebtn" for="file">${icon('upload', 'ic ic--sm')} <span data-file-label>Choose a .txt or .md file</span></label>
           </div>
           <div class="divider">or paste the text</div>
           <div class="field">
@@ -801,6 +802,16 @@ export function renderUpload(v) {
           ${v.error ? `<div class="note" style="background:var(--red-soft);color:var(--red)">${esc(v.error)}</div>` : ''}
           <button class="btn btn--block" type="submit">${icon('spark', 'ic ic--sm')} Generate summary, MCQs and cards</button>
           <p class="small" style="text-align:center">Runs entirely on this device. Your text is never uploaded.</p>
-        </form>`}
+        </form>
+        <details class="help">
+          <summary>${icon('doc', 'ic ic--sm')} How to add a lecture, including scanned PDFs</summary>
+          <div class="stack--sm" style="margin-top:12px">
+            <p class="small">StudyAI needs text. A PDF with a real text layer can be opened, copied and pasted. A scanned PDF, or a deck that is just pictures of slides, has no text to copy, and no study set can be built from it.</p>
+            <div class="help__step"><span class="help__num">1</span><div><div class="h3" style="font-size:14px">Get the text out of a scanned PDF</div><p class="small">In Google Drive, right-click the PDF, then Open with, then Google Docs. Drive reads the scanned pages and gives you a document with the text in it. If the file is too big to convert, convert it in parts.</p></div></div>
+            <div class="help__step"><span class="help__num">2</span><div><div class="h3" style="font-size:14px">Copy it here</div><p class="small">Select the text in that Google Doc and paste it in the box above, or save it as a .txt file and choose the file. Give the lecture a title and pick the subject.</p></div></div>
+            <div class="help__step"><span class="help__num">3</span><div><div class="h3" style="font-size:14px">Press generate</div><p class="small">The summary, questions and cards are built on your phone in a second or two. Nothing is sent anywhere.</p></div></div>
+            <p class="small" style="margin-top:6px">What works best: whole sentences and clear lines such as “Thrombosis: formation of a solid mass of blood elements and fibrin”. Bullet fragments and table cells still work, but they produce fewer usable cards.</p>
+          </div>
+        </details>`}
   </main>`;
 }

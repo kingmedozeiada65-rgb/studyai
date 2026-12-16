@@ -303,6 +303,14 @@ document.addEventListener('click', async (event) => {
   }
 });
 
+document.addEventListener('change', (event) => {
+  const el = event.target.closest('[data-act="file-input"]');
+  if (!el) return;
+  const label = el.closest('.field')?.querySelector('[data-file-label]');
+  const name = el.files && el.files[0] ? el.files[0].name : '';
+  if (label) label.textContent = name || 'Choose a .txt or .md file';
+});
+
 document.addEventListener('input', (event) => {
   const el = event.target.closest('[data-act]');
   if (!el) return;
