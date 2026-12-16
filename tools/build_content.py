@@ -96,7 +96,71 @@ MANIFEST = {
     "Practical Calculations- StudyGuide": ("Pharmaceutics-I", "Pharmaceutics-I - Practical Calculations Study Guide", "sheet", "1sRtJeSYgO24phYUqUy62RyGrnj1XEjb4"),
     "Practical Notes - Solved": ("Pharmaceutics-I", "Pharmaceutics-I - Practical Notes Solved", "practical", "1a_8rRvOOntCSLFZjYtJHo3clPlhl3qUo"),
     "Pharmaceutics I - Practical Notes": ("Pharmaceutics-I", "Pharmaceutics-I - Practical Notes", "practical", "1tZA0nGWGwVWXmYXcre2KAocQV2o_MHfi"),
+    # Semester 4: Organic Chemistry-III, Analytical Chemistry-III, Scientific Writing
+    'Lecture 1,2 - Introduction to Spetroscopy': ('Organic Chemistry-III', 'Organic-III - Lectures 1-2 - Introduction to Spectroscopy', 'lecture', '1JvXYyxO2njIcQVIrQLCITXmuQb-gzVVt'),
+    'lecture 3,4 - NMR Spectroscopy': ('Organic Chemistry-III', 'Organic-III - Lectures 3-4 - NMR Spectroscopy', 'lecture', '1aO5omlKBYhm_LeyBz-VMgL-o823F3zOT'),
+    'lecture 5 - C13 NMR Spectroscopy': ('Organic Chemistry-III', 'Organic-III - Lecture 5 - 13C NMR Spectroscopy', 'lecture', '1hhRY2lOAljqr4smroXBGzmFVdBzboTtW'),
+    'lecture 5 - Mass Spectroscopy': ('Organic Chemistry-III', 'Organic-III - Lecture 5 - Mass Spectroscopy', 'lecture', '1wilTXckWpammjIyV5Boe5I0V3ZVy8l3Z'),
+    'Lecture 6 - Nomenclature of Monoheterocyclic Compounds': ('Organic Chemistry-III', 'Organic-III - Lecture 6 - Monoheterocyclic Nomenclature', 'lecture', '1PWBhY6tfFc253n5gLdOO6ky6jUTsRjIm'),
+    'Lecture 7 - Nomenclature of Fused heterocyclic compounds': ('Organic Chemistry-III', 'Organic-III - Lecture 7 - Fused Heterocyclic Nomenclature', 'lecture', '1QXkdZ1P6aN2W6dIpUJ6zjW6VNgkawRQG'),
+    'Lecture 8 - Five Membered Rings': ('Organic Chemistry-III', 'Organic-III - Lecture 8 - Five Membered Rings', 'lecture', '12jpfrYf-fLRTnGsN67cfjx3AFFdj28Eo'),
+    'Lecture 9 - Six membered Rings': ('Organic Chemistry-III', 'Organic-III - Lecture 9 - Six Membered Rings', 'lecture', '1Ti0lAFNVSi3YBEg6IxghpoRXcyJcQntj'),
+    'Lecture 10 - Carbohydrates': ('Organic Chemistry-III', 'Organic-III - Lecture 10 - Carbohydrates', 'lecture', '1wpUckcv6E8L6VDTJuWdWE6w2rii_JfQy'),
+    'Pyrrole vs Furan vs Thiophene': ('Organic Chemistry-III', 'Organic-III - Pyrrole vs Furan vs Thiophene', 'sheet', '1E13YjKJjhX48pqBhp1XH0G_BjXr-EewX'),
+    'Spectroscopy Tables One Page': ('Organic Chemistry-III', 'Organic-III - Spectroscopy Tables', 'sheet', '1uHAJI4_yqAc2XWfmuL3L7Ic6FtpdxaGb'),
+    'Heterocyclic Nomenclature Revision': ('Organic Chemistry-III', 'Organic-III - Heterocyclic Nomenclature Revision', 'sheet', '1Q8D0TitNYWg7gb8xv15NpDzT-Q-IV1FX'),
+    'IR Lab Exercises': ('Organic Chemistry-III', 'Organic-III - IR Lab Exercises', 'practical', '1-MNnawTj4bJL6lUtQBqaeTds4RgPM6eb'),
+    'NMR Lab Exercises': ('Organic Chemistry-III', 'Organic-III - NMR Lab Exercises', 'practical', '1hDOZGxpt6A8shG83mKsJj5NadXb_K_Vq'),
+    'Organic-III - Practical Notes': ('Organic Chemistry-III', 'Organic-III - Practical Notes', 'practical', '1uPFi91LQP5Y7ncWlqVOcjXi8qe1A3o8p'),
+    'Organic-III - Practical Sheet': ('Organic Chemistry-III', 'Organic-III - Practical Sheet', 'practical', '1HzWDo-BdvbaEfmpdXdnqj9zIjKP7IWQe'),
+    'Tutorial 1 - Hetero': ('Organic Chemistry-III', 'Organic-III - Heterocycle Tutorial 1', 'quiz', '1Xgcq5szTuycYaHHJHp_6-gHzzD6O4lJU'),
+    'Hetero Tutorial 1 - Solved': ('Organic Chemistry-III', 'Organic-III - Heterocycle Tutorial 1 Solved', 'quiz', '1zEZgkuseHHfY6C3BdN_cOYVff0I3XmCy'),
+    'Tutorial 2 - Hetero': ('Organic Chemistry-III', 'Organic-III - Heterocycle Tutorial 2', 'quiz', '1WfjmHlogWqBQdUD4bdr_h3wBqBvHfOq1'),
+    'Hetero Tutorial 2 - Solved': ('Organic Chemistry-III', 'Organic-III - Heterocycle Tutorial 2 Solved', 'quiz', '1nE3JJ3BaThvKhjzxng8NcE0W7hsfl2nV'),
+    'Final Revision Hetero': ('Organic Chemistry-III', 'Organic-III - Heterocycle Final Revision', 'quiz', '17L-tncT40C-3mLSy64_cBkevVHPCnQ8F'),
+    'Final Revision Hetero Solved': ('Organic Chemistry-III', 'Organic-III - Heterocycle Final Revision Solved', 'quiz', '13SGIpFExeXMfdHePr9pCno7opzyA1l9r'),
+    'Assignment - Spectroscopy': ('Organic Chemistry-III', 'Organic-III - Spectroscopy Assignment', 'quiz', '1HxDOqAG8KuknbthL0D3FW36FWv1gP1It'),
+    'Tutorial 1 - IR Spectroscopy': ('Organic Chemistry-III', 'Organic-III - Tutorial 1 - IR Spectroscopy', 'quiz', '1dosbXWcjmL_7i8TkONDhjzh0Cc9Jovvp'),
+    'Tutorial 2 - NMR Spectroscopy': ('Organic Chemistry-III', 'Organic-III - Tutorial 2 - NMR Spectroscopy', 'quiz', '1VY203kXpzPZVB9e0k2KNh4PaRyxgz-Qg'),
+    'Tutorial 3 - spectroscopy': ('Organic Chemistry-III', 'Organic-III - Tutorial 3 - Spectroscopy', 'quiz', '1KX9tb-mF8Ko_psx0FgAunB3JW4nuYWBf'),
+    'Tutorial 3 - Solved': ('Organic Chemistry-III', 'Organic-III - Tutorial 3 Solved', 'quiz', '1UU4btcmV9s0qWeS6YA1M9Ylt4uONprFb'),
+    'Final Revision Spectroscopy': ('Organic Chemistry-III', 'Organic-III - Spectroscopy Final Revision', 'quiz', '17iZpKNCQNwiV9clxuVu5IsgVvzvdZLCy'),
+    'Final Revision Spectroscopy - Solved': ('Organic Chemistry-III', 'Organic-III - Spectroscopy Final Revision Solved', 'quiz', '18jWvn8xD7QTri4-IUXQpfpWYLiR5lJa8'),
+    'Tutorial 1 - Solved': ('Organic Chemistry-III', 'Organic-III - Tutorial 1 Solved', 'quiz', '1UabjnpIGqxACahRbvmSdtNYzcloxP30a'),
+    'Tutorial 2 - Solved': ('Organic Chemistry-III', 'Organic-III - Tutorial 2 Solved', 'quiz', '1zgB0ZtS5mI4_FP5x2t8h58TzeuckP6uv'),
+    'Lecture 1 - Redox pt.1': ('Analytical Chemistry-III', 'Analytical-III - Lecture 1 - Redox Part 1', 'lecture', '13eBizAi4Sh6dVcePzpC2CC1xJHyX5PAS'),
+    'Lecture 2 - Redox pt.2': ('Analytical Chemistry-III', 'Analytical-III - Lecture 2 - Redox Part 2', 'lecture', '1T82lbv1WXTSYfrITqOnpJqgGz6edVj0W'),
+    'Lecture 3 - Redox pt.3': ('Analytical Chemistry-III', 'Analytical-III - Lecture 3 - Redox Part 3', 'lecture', '19hA8ayIuzzSnmL170w5QkVXsmppIJ3Hc'),
+    'Lecture 4 - Redox pt.4': ('Analytical Chemistry-III', 'Analytical-III - Lecture 4 - Redox Part 4', 'lecture', '11585wDE9o-QXzWaiMNslYlPQ75viiI8E'),
+    'Lecture 5 - Conductometry': ('Analytical Chemistry-III', 'Analytical-III - Lecture 5 - Conductometry', 'lecture', '1heAVweXq1w-Hyv6rN2j_IPwcPcy-CYR2'),
+    'Lecture 6 - Potentiometry': ('Analytical Chemistry-III', 'Analytical-III - Lecture 6 - Potentiometry', 'lecture', '1elsFWDLg0dP1t4dxNsjjPqZdmuCRyYW4'),
+    'Lecture 7 - Voltammetry': ('Analytical Chemistry-III', 'Analytical-III - Lecture 7 - Voltammetry', 'lecture', '14Xnojn6hAOPadmiY6VwA6YLnftYyf3qZ'),
+    'Lecture 8 - Water Analysis': ('Analytical Chemistry-III', 'Analytical-III - Lecture 8 - Water Analysis', 'lecture', '1_X8U9G_uanh_mq88RJk6vfsDVb6WT2dh'),
+    'Lecture 9': ('Analytical Chemistry-III', 'Analytical-III - Lecture 9', 'lecture', '1koGDY2u-zvVweTumjItVtw6I_TpIHJC0'),
+    'Lecture 10': ('Analytical Chemistry-III', 'Analytical-III - Lecture 10', 'lecture', '155ozkhFyJAAM1tTQsqHiJnuVfSUeDHwz'),
+    'Analytical - Practical Notes': ('Analytical Chemistry-III', 'Analytical-III - Practical Notes', 'practical', '1eVQ8wzodjxr0OQ1Ooq2nVxGp-FDjSYbs'),
+    'Graphs Study Guide': ('Analytical Chemistry-III', 'Analytical-III - Graphs Study Guide', 'sheet', '1AIEI5O3Enni7k8UCz5BlfTXmW6YnWLa1'),
+    'Lecture 1': ('Scientific Writing & communication Skills', 'Scientific Writing - Lecture 1', 'lecture', '1_8JYmFLc6Qp2ckXoX9D-Z8aWg24ULSyy'),
+    'Lecture 2': ('Scientific Writing & communication Skills', 'Scientific Writing - Lecture 2', 'lecture', '1jDvKMw2apfTPPhxr8ysaOjFNYRA9nUAU'),
+    'Lecture 3 - Abstract & Introduction': ('Scientific Writing & communication Skills', 'Scientific Writing - Lecture 3 - Abstract and Introduction', 'lecture', '1NviyLuduQvDXjSYLS_c_TYsfI7XnW0O1'),
+    'Lecture 4 - Methods, Results, Tables & Figure': ('Scientific Writing & communication Skills', 'Scientific Writing - Lecture 4 - Methods, Results, Tables and Figures', 'lecture', '1FLyf5pdhoQMNb5RHoR6zpyNkqD4Y5hhW'),
+    'Lecture 5 - Discussion, Conclusion, References & Finishing the Paper': ('Scientific Writing & communication Skills', 'Scientific Writing - Lecture 5 - Discussion, Conclusion and References', 'lecture', '1lwsEclQPBgX9yRAkN_8Ml38PMo-lQMme'),
+    'Lecture 6': ('Scientific Writing & communication Skills', 'Scientific Writing - Lecture 6', 'lecture', '1aeE-y2N7gltzRK1bL8Mj4qvOTI9ozO3W'),
+    'Lecture 7': ('Scientific Writing & communication Skills', 'Scientific Writing - Lecture 7', 'lecture', '1qV2S8WRuun1A8pc95AN5IRrVUHevAGMy'),
+    'Lecture 8 - Communication Skills': ('Scientific Writing & communication Skills', 'Scientific Writing - Lecture 8 - Communication Skills', 'lecture', '113m0drSLJT7u0LYINAkCst0rEJv0c7nE'),
+    'Lecture 9 - Communication Skills': ('Scientific Writing & communication Skills', 'Scientific Writing - Lecture 9 - Communication Skills', 'lecture', '1ziPSGQ4CwG3KjLqvEElwZC9lcT69DUU2'),
+    'Lecture 1-5 - Mindmaps': ('Scientific Writing & communication Skills', 'Scientific Writing - Lectures 1-5 Mind Maps', 'sheet', '1ZgXHsSXrrYmqvcp9jZUocLuEnbkouu2g'),
+    'Tutorial 1 - SW': ('Scientific Writing & communication Skills', 'Scientific Writing - Tutorial 1', 'practical', '1wy0-f6qFKzTJ5PiRlQAsRYmSz2eD0Qgu'),
+    'Tutorial 2 - SW': ('Scientific Writing & communication Skills', 'Scientific Writing - Tutorial 2', 'practical', '1ebeY7YjptySnDlw9QrmIFPL6r2i_c9ne'),
+    'Tutorial 3 - SW': ('Scientific Writing & communication Skills', 'Scientific Writing - Tutorial 3', 'practical', '1TavZe_mRT3yqz-_9v68mBD9NdhirVPRa'),
+    'Tutorial 4 - SW': ('Scientific Writing & communication Skills', 'Scientific Writing - Tutorial 4', 'practical', '1OpY7fO1U2jwZTI0evIQ0i5pTS7cewzKJ'),
+    'Tutorial 5 - SW': ('Scientific Writing & communication Skills', 'Scientific Writing - Tutorial 5', 'practical', '1gCFnTkHPg_MI43kXJ3D_TC4ApJD4Dlsv'),
+    'Tutorial 6 - SW': ('Scientific Writing & communication Skills', 'Scientific Writing - Tutorial 6', 'practical', '1qF5Ee5KqC62bXxROfjFnf_Jyja7c-UKQ'),
+    'Tutorial 7 - SW': ('Scientific Writing & communication Skills', 'Scientific Writing - Tutorial 7', 'practical', '13z0iUHkbbGZbfeDt5ceIpch-815UhDs7'),
+    'Tutorial 8 - SW': ('Scientific Writing & communication Skills', 'Scientific Writing - Tutorial 8', 'practical', '1074GA9HY_vJJUsFTVrzXr3FQ_j2qyk75'),
+    'Tutorial 9 - SW': ('Scientific Writing & communication Skills', 'Scientific Writing - Tutorial 9', 'practical', '1aWrdWM-XCbIsQ5sZmic8YkYBgaydI6EI'),
 }
+
 
 
 
@@ -139,6 +203,8 @@ CATEGORY = {
 }
 
 SUBJECT_META = {
+    "Organic Chemistry-III": {"code": "OR3", "accent": "#E2884A"},
+    "Analytical Chemistry-III": {"code": "AN3", "accent": "#C45C7C"},
     "Pharmacognosy-II": {"code": "PG2", "accent": "#2FA98C"},
     "Physiology & Pathophysiology": {"code": "PHP", "accent": "#C45C7C"},
     "Pharmaceutics-I": {"code": "PH1", "accent": "#3D7BFF"},
@@ -478,7 +544,9 @@ def main():
             "topics": headings[:8],
             "ready": len(points) >= 8,
         }
-        signature = " ".join(points[:6]).lower()[:240]
+        # long enough to tell two lectures apart, short enough to catch the same
+        # document uploaded twice under different names
+        signature = re.sub(r"\s+", " ", " ".join(points[2:20]).lower())[:800]
         if signature and signature in seen_signatures:
             continue
         if signature:

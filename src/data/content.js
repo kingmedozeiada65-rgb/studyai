@@ -55,15 +55,29 @@ export default {
    "name": "Pharmaceutics-I",
    "code": "PH1",
    "accent": "#3D7BFF",
-   "lectures": 16,
-   "ready": 16
+   "lectures": 17,
+   "ready": 17
+  },
+  {
+   "name": "Organic Chemistry-III",
+   "code": "OR3",
+   "accent": "#E2884A",
+   "lectures": 30,
+   "ready": 19
+  },
+  {
+   "name": "Analytical Chemistry-III",
+   "code": "AN3",
+   "accent": "#C45C7C",
+   "lectures": 12,
+   "ready": 12
   },
   {
    "name": "Scientific Writing & communication Skills",
    "code": "SWC",
    "accent": "#E2884A",
-   "lectures": 1,
-   "ready": 1
+   "lectures": 20,
+   "ready": 18
   }
  ],
  "lectures": [
@@ -191,12 +205,12 @@ export default {
     {
      "prompt": "Thrombosis: formation of a solid mass of ______ elements and fibrin within any part of the cardiovascular system. The mass is a thrombus.",
      "options": [
-      "accumulation",
-      "arterial",
       "blood",
-      "arteries"
+      "arterial",
+      "arteries",
+      "accumulation"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Thrombosis: formation of a solid mass of blood elements and fibrin within any part of the cardiovascular system. The mass is a thrombus.”",
      "difficulty": "medium"
     },
@@ -204,23 +218,23 @@ export default {
      "prompt": "Venous ______ is the most common type.",
      "options": [
       "accumulation",
-      "arterial",
+      "thrombus",
       "arteries",
-      "thrombus"
+      "arterial"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Venous thrombus is the most common type.”",
      "difficulty": "easy"
     },
     {
      "prompt": "______ has 5 causes: OP in blood ↓, OP in tissue ↑, HP in blood ↑, lymphatic obstruction, ↑ permeability.",
      "options": [
-      "Edema",
+      "Accumulation",
       "Arterial",
-      "Arteries",
-      "Accumulation"
+      "Edema",
+      "Arteries"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Edema has 5 causes: OP in blood ↓, OP in tissue ↑, HP in blood ↑, lymphatic obstruction, ↑ permeability.”",
      "difficulty": "medium"
     },
@@ -228,23 +242,23 @@ export default {
      "prompt": "Ischemia: deficient ______ blood supply to an organ or tissue due to partial or complete occlusion of its artery.",
      "options": [
       "accumulation",
-      "arterial",
+      "arteries",
       "collaterals",
-      "arteries"
+      "arterial"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Ischemia: deficient arterial blood supply to an organ or tissue due to partial or complete occlusion of its artery.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Hyperemia: increase in blood flow in an organ or tissue due to dilatation of ______ or arterioles.",
      "options": [
-      "accumulation",
-      "collaterals",
       "arteries",
-      "congestion"
+      "collaterals",
+      "congestion",
+      "accumulation"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Hyperemia: increase in blood flow in an organ or tissue due to dilatation of arteries or arterioles.”",
      "difficulty": "medium"
     },
@@ -252,23 +266,23 @@ export default {
      "prompt": "______: an area of coagulative necrosis (liquefactive in the brain) caused by sudden ischemia.",
      "options": [
       "Increased",
-      "Injury",
+      "Infarct",
       "Ischemia",
-      "Infarct"
+      "Injury"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Infarct: an area of coagulative necrosis (liquefactive in the brain) caused by sudden ischemia.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______: passive hyperemia due to engorgement of veins and venules by blood.",
      "options": [
-      "Congestion",
+      "Accumulation",
       "Collaterals",
-      "Endothelial",
-      "Accumulation"
+      "Congestion",
+      "Endothelial"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Congestion: passive hyperemia due to engorgement of veins and venules by blood.”",
      "difficulty": "easy"
     },
@@ -276,11 +290,11 @@ export default {
      "prompt": "Edema: ______ of fluid in interstitial tissue, serous cavities or lung alveoli.",
      "options": [
       "collaterals",
-      "accumulation",
+      "endothelial",
       "fluid",
-      "endothelial"
+      "accumulation"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Edema: accumulation of fluid in interstitial tissue, serous cavities or lung alveoli.”",
      "difficulty": "easy"
     }
@@ -462,11 +476,11 @@ export default {
      "prompt": "Source: Lecture 1 – ______ disturbances, Prof. Marwa Mosaad (slides 3–10: normal circulation, hyperaemia & congestion, lt/rt ventricular failure, systemic venous congestion, oedema). Thrombosis and everything after it are outside this map.",
      "options": [
       "Arterioles",
-      "Blood",
       "Circulatory",
-      "Capillaries"
+      "Capillaries",
+      "Blood"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Source: Lecture 1 – Circulatory disturbances, Prof. Marwa Mosaad (slides 3–10: normal circulation, hyperaemia & congestion, lt/rt ventricular failure, systemic venous congestion, oedema). Thrombosis and everything after it are outside this map.”",
      "difficulty": "hard"
     },
@@ -475,34 +489,34 @@ export default {
      "options": [
       "arterioles",
       "blood",
-      "capillaries",
-      "every"
+      "every",
+      "capillaries"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “SELF-TEST — every answer is on the slides above cover the page and answer from memory.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Which generalized oedema is most ______ in the face & eye lids, and which as ascites?",
      "options": [
-      "obvious",
+      "arterioles",
       "blood",
       "capillaries",
-      "arterioles"
+      "obvious"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Which generalized oedema is most obvious in the face & eye lids, and which as ascites?”",
      "difficulty": "medium"
     },
     {
      "prompt": "Congestion: is passive hyperaemia due to engorgement of veins and venules by ______.",
      "options": [
-      "arterioles",
       "blood",
+      "capillaries",
       "congestion",
-      "capillaries"
+      "arterioles"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Congestion: is passive hyperaemia due to engorgement of veins and venules by blood.”",
      "difficulty": "medium"
     },
@@ -510,11 +524,11 @@ export default {
      "prompt": "Define hyperaemia and ______. Which one is active and which is passive?",
      "options": [
       "arterioles",
-      "capillaries",
       "congestion",
-      "failure"
+      "failure",
+      "capillaries"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Define hyperaemia and congestion. Which one is active and which is passive?”",
      "difficulty": "easy"
     },
@@ -523,34 +537,34 @@ export default {
      "options": [
       "arterioles",
       "capillaries",
-      "failure",
-      "pulmonary"
+      "pulmonary",
+      "failure"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Physiological: in skeletal & cardiac muscles in pulmonary artery muscular exercise, in GIT after eating.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Name the two types of venous congestion and the side of heart ______ behind each.",
      "options": [
-      "failure",
+      "arterioles",
       "capillaries",
       "heart",
-      "arterioles"
+      "failure"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Name the two types of venous congestion and the side of heart failure behind each.”",
      "difficulty": "medium"
     },
     {
      "prompt": "If the right ventricle fails → ______ venous lymphatic obstruction as in elephantiasis.",
      "options": [
-      "arterioles",
       "systemic",
+      "capillaries",
       "heart",
-      "capillaries"
+      "arterioles"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “If the right ventricle fails → systemic venous lymphatic obstruction as in elephantiasis.”",
      "difficulty": "medium"
     }
@@ -730,12 +744,12 @@ export default {
     {
      "prompt": "When total WBC ______ is high, the rise can reflect malignant myeloblasts rather than functioning WBCs.",
      "options": [
-      "cancer",
-      "capacity",
       "count",
-      "cells"
+      "capacity",
+      "cells",
+      "cancer"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “When total WBC count is high, the rise can reflect malignant myeloblasts rather than functioning WBCs.”",
      "difficulty": "medium"
     },
@@ -743,23 +757,23 @@ export default {
      "prompt": "Dietary ______ is rare (lecture).",
      "options": [
       "absorption",
-      "agranulocytosis",
+      "deficiency",
       "anemia",
-      "deficiency"
+      "agranulocytosis"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Dietary deficiency is rare (lecture).”",
      "difficulty": "easy"
     },
     {
      "prompt": "Iron handling: Diet → stomach → duodenal ______ → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone marrow (RBC synthesis).",
      "options": [
-      "absorption",
+      "agranulocytosis",
       "anemia",
-      "average",
-      "agranulocytosis"
+      "absorption",
+      "average"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Iron handling: Diet → stomach → duodenal absorption → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone marrow (RBC synthesis).”",
      "difficulty": "medium"
     },
@@ -767,23 +781,23 @@ export default {
      "prompt": "Slide 5 lists ______ as >80 fL, which conflicts with the normocytic range. Verify with the lecturer.",
      "options": [
       "malignant",
-      "microcytic",
+      "marked",
       "marrow",
-      "marked"
+      "microcytic"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Slide 5 lists microcytic as >80 fL, which conflicts with the normocytic range. Verify with the lecturer.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Clinical: Weakness from ______, sore beefy tongue, CNS defects. Subacute combined degeneration of the spinal cord.",
      "options": [
-      "agranulocytosis",
-      "average",
       "anemia",
-      "blood"
+      "average",
+      "blood",
+      "agranulocytosis"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Clinical: Weakness from anemia, sore beefy tongue, CNS defects. Subacute combined degeneration of the spinal cord.”",
      "difficulty": "medium"
     },
@@ -791,23 +805,23 @@ export default {
      "prompt": "Reduced oxygen-carrying capacity of ______ due to fewer RBCs or lower hemoglobin (Hb) concentration.",
      "options": [
       "average",
-      "cancer",
+      "blood",
       "capacity",
-      "blood"
+      "cancer"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Reduced oxygen-carrying capacity of blood due to fewer RBCs or lower hemoglobin (Hb) concentration.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Pathogenesis in the lecture: Neoplastic myeloblasts proliferate in ______ → replace normal hematopoietic elements.",
      "options": [
-      "marrow",
+      "malignant",
       "marked",
-      "myeloblasts",
-      "malignant"
+      "marrow",
+      "myeloblasts"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Pathogenesis in the lecture: Neoplastic myeloblasts proliferate in marrow → replace normal hematopoietic elements.”",
      "difficulty": "medium"
     },
@@ -815,11 +829,11 @@ export default {
      "prompt": "______: Koilonychia (spoon-shaped nails), cheilosis (cracks at mouth corners), smooth atrophic tongue.",
      "options": [
       "Agranulocytosis",
-      "Severe",
+      "Average",
       "Cancer",
-      "Average"
+      "Severe"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Severe: Koilonychia (spoon-shaped nails), cheilosis (cracks at mouth corners), smooth atrophic tongue.”",
      "difficulty": "easy"
     }
@@ -991,11 +1005,11 @@ export default {
      "prompt": "Atheromatous plaques in the intima of large and medium ______ thicken and stiffen the wall and protrude into the lumen.",
      "options": [
       "aldosterone",
-      "arterioles",
       "arteries",
-      "benign"
+      "benign",
+      "arterioles"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Atheromatous plaques in the intima of large and medium arteries thicken and stiffen the wall and protrude into the lumen.”",
      "difficulty": "medium"
     },
@@ -1004,34 +1018,34 @@ export default {
      "options": [
       "aldosterone",
       "arteriolosclerosis",
-      "benign",
-      "arterioles"
+      "arterioles",
+      "benign"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Small arteries / arterioles: Hyaline arteriolosclerosis, especially in kidneys. Homogeneous pink wall thickening, loss of wall detail and lumen narrowing.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Proposed pathway: Genetic changes affecting aldosterone metabolism → ↑ aldosterone → salt and water retention → ______ volume expansion.",
      "options": [
-      "plasma",
+      "plaque",
       "platelet",
       "pressure",
-      "plaque"
+      "plasma"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Proposed pathway: Genetic changes affecting aldosterone metabolism → ↑ aldosterone → salt and water retention → plasma volume expansion.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Macrophage free radicals oxidize LDL → ______ toxicity → exposed connective tissue → platelet adhesion and microthrombi.",
      "options": [
-      "aldosterone",
       "endothelial",
+      "arteriolosclerosis",
       "benign",
-      "arteriolosclerosis"
+      "aldosterone"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Macrophage free radicals oxidize LDL → endothelial toxicity → exposed connective tissue → platelet adhesion and microthrombi.”",
      "difficulty": "medium"
     },
@@ -1039,11 +1053,11 @@ export default {
      "prompt": "Platelet mitogens → smooth muscle ______ migrate media → intima and proliferate.",
      "options": [
       "aldosterone",
-      "benign",
       "cells",
-      "chronic"
+      "chronic",
+      "benign"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Platelet mitogens → smooth muscle cells migrate media → intima and proliferate.”",
      "difficulty": "easy"
     },
@@ -1052,34 +1066,34 @@ export default {
      "options": [
       "aldosterone",
       "benign",
-      "chronic",
-      "often"
+      "often",
+      "chronic"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Primary / essential / idiopathic: ≈95%, no specific cause, often >40 years.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Dyslipidemia (important under 45 in lecture), hypertension, ______, smoking, inactivity, stress.",
      "options": [
-      "diabetes",
+      "aldosterone",
       "benign",
       "chronic",
-      "aldosterone"
+      "diabetes"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Dyslipidemia (important under 45 in lecture), hypertension, diabetes, smoking, inactivity, stress.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Endothelial injury → oxidized LDL → foam cells → ______.",
      "options": [
-      "platelet",
       "plaque",
+      "pressure",
       "primary",
-      "pressure"
+      "platelet"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Endothelial injury → oxidized LDL → foam cells → plaque.”",
      "difficulty": "easy"
     }
@@ -1273,12 +1287,12 @@ export default {
     {
      "prompt": "______ of lung tissue due to the presence of intra-alveolar inflammatory exudate of infective origin.",
      "options": [
+      "Blood",
       "Consolidation",
-      "Children",
       "Exudate",
-      "Blood"
+      "Children"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Consolidation of lung tissue due to the presence of intra-alveolar inflammatory exudate of infective origin.”",
      "difficulty": "medium"
     },
@@ -1286,11 +1300,11 @@ export default {
      "prompt": "Systemic effect: exotoxin spreads in the ______ → injury to different organs.",
      "options": [
       "children",
+      "exudate",
       "blood",
-      "inflammation",
-      "exudate"
+      "inflammation"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Systemic effect: exotoxin spreads in the blood → injury to different organs.”",
      "difficulty": "easy"
     },
@@ -1299,34 +1313,34 @@ export default {
      "options": [
       "children",
       "inflammation",
-      "exudate",
-      "multiple"
+      "multiple",
+      "exudate"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Microscopic: bronchi, bronchioles and adjacent alveoli full of suppurative exudate.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Diffuse suppurative ______ of the tonsil and surrounding tissue.",
      "options": [
-      "children",
+      "inflammation",
       "multiple",
       "pseudomembrane",
-      "inflammation"
+      "children"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Diffuse suppurative inflammation of the tonsil and surrounding tissue.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Local effect: ______ in the upper respiratory tract (URT).",
      "options": [
+      "children",
       "pseudomembrane",
-      "multiple",
       "spread",
-      "children"
+      "multiple"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Local effect: pseudomembrane in the upper respiratory tract (URT).”",
      "difficulty": "easy"
     },
@@ -1334,11 +1348,11 @@ export default {
      "prompt": "Acute ______ = Group A betahemolytic streptococci (most common).",
      "options": [
       "children",
+      "multiple",
       "tonsillitis",
-      "spread",
-      "multiple"
+      "spread"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Acute tonsillitis = Group A betahemolytic streptococci (most common).”",
      "difficulty": "easy"
     },
@@ -1347,22 +1361,22 @@ export default {
      "options": [
       "children",
       "multiple",
-      "tonsil",
-      "spread"
+      "spread",
+      "tonsil"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Yellowish dots on the tonsil = acute follicular tonsillitis.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Diphtheria = C. diphtheriae, droplet, ______, incubation 1–7 days.",
      "options": [
-      "multiple",
+      "children",
       "spread",
       "suppurative",
-      "children"
+      "multiple"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Diphtheria = C. diphtheriae, droplet, children, incubation 1–7 days.”",
      "difficulty": "easy"
     }
@@ -1429,8 +1443,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Abscess in the ______ and surrounding tissue. Unilateral.",
-     "back": "Tonsil",
+     "front": "Abscess in the tonsil and surrounding ______. Unilateral.",
+     "back": "Tissue",
      "kind": "cloze"
     },
     {
@@ -1530,23 +1544,23 @@ export default {
      "prompt": "Greater curvature / non-antral ______ are more likely duodenum and jejunum due to excess gastrin secretion by a tumor.",
      "options": [
       "blood",
-      "cancer",
+      "ulcers",
       "colon",
-      "ulcers"
+      "cancer"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Greater curvature / non-antral ulcers are more likely duodenum and jejunum due to excess gastrin secretion by a tumor.”",
      "difficulty": "medium"
     },
     {
      "prompt": "It is the most ______ cause of esophagitis.",
      "options": [
-      "common",
+      "blood",
       "cancer",
-      "colon",
-      "blood"
+      "common",
+      "colon"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “It is the most common cause of esophagitis.”",
      "difficulty": "easy"
     },
@@ -1554,23 +1568,23 @@ export default {
      "prompt": "Esophageal squamous ______ is prone to acid.",
      "options": [
       "blood",
-      "epithelium",
+      "cancer",
       "colon",
-      "cancer"
+      "epithelium"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Esophageal squamous epithelium is prone to acid.”",
      "difficulty": "easy"
     },
     {
      "prompt": "______ ulcer pain occurs about 3 hours after meals and may wake the patient from sleep.",
      "options": [
-      "Blood",
-      "Cancer",
       "Duodenal",
-      "Colon"
+      "Cancer",
+      "Colon",
+      "Blood"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Duodenal ulcer pain occurs about 3 hours after meals and may wake the patient from sleep.”",
      "difficulty": "medium"
     },
@@ -1578,23 +1592,23 @@ export default {
      "prompt": "Duodenal ulcer → pain relieved by food, and pain may occur 3 ______ after meals.",
      "options": [
       "blood",
-      "cancer",
+      "hours",
       "colon",
-      "hours"
+      "cancer"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Duodenal ulcer → pain relieved by food, and pain may occur 3 hours after meals.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Weight gain may ______ in duodenal ulcer because eating relieves pain.",
      "options": [
-      "occur",
+      "blood",
       "cancer",
-      "colon",
-      "blood"
+      "occur",
+      "colon"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Weight gain may occur in duodenal ulcer because eating relieves pain.”",
      "difficulty": "easy"
     },
@@ -1602,23 +1616,23 @@ export default {
      "prompt": "H. pylori damages the mucosa, while ______ reduce its protective mechanisms.",
      "options": [
       "Blood",
-      "Nsaids",
+      "Cancer",
       "Colon",
-      "Cancer"
+      "Nsaids"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “H. pylori damages the mucosa, while NSAIDs reduce its protective mechanisms.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Peptic ______: chronic erosion of GI epithelium due to acid-.",
      "options": [
-      "blood",
-      "cancer",
       "ulcer",
-      "colon"
+      "cancer",
+      "colon",
+      "blood"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Peptic ulcer: chronic erosion of GI epithelium due to acid-.”",
      "difficulty": "easy"
     }
@@ -2014,12 +2028,12 @@ export default {
     {
      "prompt": "______: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.",
      "options": [
-      "Areas",
       "Comment",
+      "Congestion",
       "Diagnosis",
-      "Congestion"
+      "Areas"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.”",
      "difficulty": "hard"
     },
@@ -2027,11 +2041,11 @@ export default {
      "prompt": "Comment: the left ventricle of the heart is opened to multiple polypoid ______ bulky vegetations on the mitral valve ranging in size from ….to …..cm.",
      "options": [
       "areas",
-      "congestion",
       "large",
-      "diagnosis"
+      "diagnosis",
+      "congestion"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Comment: the left ventricle of the heart is opened to multiple polypoid large bulky vegetations on the mitral valve ranging in size from ….to …..cm.”",
      "difficulty": "hard"
     },
@@ -2040,34 +2054,34 @@ export default {
      "options": [
       "areas",
       "congestion",
-      "diagnosis",
-      "mural"
+      "mural",
+      "diagnosis"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Comment: the left ventricle shows a large mural thrombus irregular in shape measuring ….x…cm with rough surface. The underlying myocardium shows irregular whitish area of fibrosis (blue arrow) indicating that the thrombus was on top of healed myocardial infarction.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Diagnosis: chronic venous ______ of the liver.",
      "options": [
-      "congestion",
+      "areas",
       "diagnosis",
       "endocaritis",
-      "areas"
+      "congestion"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Diagnosis: chronic venous congestion of the liver.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Centrilobular zone: congested CV and ______ sinusoids.",
      "options": [
-      "areas",
       "liver",
+      "diagnosis",
       "endocaritis",
-      "diagnosis"
+      "areas"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Centrilobular zone: congested CV and liver sinusoids.”",
      "difficulty": "easy"
     },
@@ -2075,11 +2089,11 @@ export default {
      "prompt": "______: Infective endocaritis (vegetations on mitral valve).",
      "options": [
       "Areas",
-      "Endocaritis",
       "Diagnosis",
-      "Infective"
+      "Infective",
+      "Endocaritis"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Diagnosis: Infective endocaritis (vegetations on mitral valve).”",
      "difficulty": "easy"
     },
@@ -2088,22 +2102,22 @@ export default {
      "options": [
       "areas",
       "infective",
-      "irregular",
-      "endocaritis"
+      "endocaritis",
+      "irregular"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Infective endocaritis (vegetations on mitral valve).”",
      "difficulty": "easy"
     },
     {
      "prompt": "Mural ______ of left ventricle.",
      "options": [
-      "thrombus",
+      "areas",
       "infective",
       "irregular",
-      "areas"
+      "thrombus"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Mural thrombus of left ventricle.”",
      "difficulty": "easy"
     }
@@ -2366,23 +2380,23 @@ export default {
      "prompt": "______: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.",
      "options": [
       "Areas",
-      "Congestion",
+      "Comment",
       "Describe",
-      "Comment"
+      "Congestion"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Comment: the left ventricular wall is thickened > 2cm due to ______. This is typical for hypertensive heart disease.",
      "options": [
-      "hypertrophy",
+      "areas",
       "congestion",
-      "describe",
-      "areas"
+      "hypertrophy",
+      "describe"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Comment: the left ventricular wall is thickened > 2cm due to hypertrophy. This is typical for hypertensive heart disease.”",
      "difficulty": "medium"
     },
@@ -2390,23 +2404,23 @@ export default {
      "prompt": "______ gross &microscopic picture of CVC of liver.",
      "options": [
       "Areas",
-      "Describe",
+      "Congestion",
       "Gross",
-      "Congestion"
+      "Describe"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Describe gross &microscopic picture of CVC of liver.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Describe ______ picture of CVC of lung.",
      "options": [
-      "areas",
-      "congestion",
       "microscopic",
-      "gross"
+      "congestion",
+      "gross",
+      "areas"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Describe microscopic picture of CVC of lung.”",
      "difficulty": "easy"
     },
@@ -2414,23 +2428,23 @@ export default {
      "prompt": "Describe ______ picture of left ventricular hypertrophy.",
      "options": [
       "areas",
-      "congestion",
+      "gross",
       "liver",
-      "gross"
+      "congestion"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Describe gross picture of left ventricular hypertrophy.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Diagnosis: chronic venous ______ of the liver.",
      "options": [
-      "congestion",
+      "areas",
       "liver",
-      "picture",
-      "areas"
+      "congestion",
+      "picture"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Diagnosis: chronic venous congestion of the liver.”",
      "difficulty": "easy"
     },
@@ -2438,11 +2452,11 @@ export default {
      "prompt": "Centrilobular zone: congested CV and ______ sinusoids.",
      "options": [
       "areas",
-      "liver",
+      "picture",
       "ventricular",
-      "picture"
+      "liver"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Centrilobular zone: congested CV and liver sinusoids.”",
      "difficulty": "easy"
     }
@@ -2602,34 +2616,34 @@ export default {
      "options": [
       "balance",
       "benzoate",
-      "boric",
-      "borate"
+      "borate",
+      "boric"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Glycerin of boric acid is an admixture of glyceryl borate and glycerin, mixed while hot, because glyceryl borate is too viscid to be used alone – so it is used together with glycerin for use as a throat paint.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The ______ dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.",
      "options": [
-      "acacia",
+      "adult",
       "acidic",
       "action",
-      "adult"
+      "acacia"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “The adult dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.”",
      "difficulty": "hard"
     },
     {
      "prompt": "When a formula specifies a total amount, we may ______ how much of each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor:.",
      "options": [
+      "daily",
       "determine",
-      "dilution",
       "directed",
-      "daily"
+      "dilution"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “When a formula specifies a total amount, we may determine how much of each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor:.”",
      "difficulty": "hard"
     },
@@ -2637,11 +2651,11 @@ export default {
      "prompt": "When a ______ specifies a total amount, we may determine how much each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor.",
      "options": [
       "factor",
+      "filter",
       "formula",
-      "final",
-      "filter"
+      "final"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “When a formula specifies a total amount, we may determine how much each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor.”",
      "difficulty": "hard"
     },
@@ -2650,34 +2664,34 @@ export default {
      "options": [
       "calamine",
       "calculate",
-      "contains",
-      "calculated"
+      "calculated",
+      "contains"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “A sulpha drug suspension contains 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?”",
      "difficulty": "hard"
     },
     {
      "prompt": "At temperatures above 150°C, glycerin instead forms Acrolein (CH2=CHCHO) – a colorless liquid, b.p. 52°C, with an extremely unpleasant smell resembling burning fats – so the ______ step is kept at or below 150°C.",
      "options": [
-      "effect",
+      "evaporation",
       "elixir",
       "emulsion",
-      "evaporation"
+      "effect"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “At temperatures above 150°C, glycerin instead forms Acrolein (CH2=CHCHO) – a colorless liquid, b.p. 52°C, with an extremely unpleasant smell resembling burning fats – so the evaporation step is kept at or below 150°C.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The nomogram is used to determine BSA (in m²) from weight and height: the BSA is read where a straight line connecting the height and weight of the ______ intersects the surface-area column.",
      "options": [
+      "calamine",
       "child",
-      "calculate",
       "calculated",
-      "calamine"
+      "calculate"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “The nomogram is used to determine BSA (in m²) from weight and height: the BSA is read where a straight line connecting the height and weight of the child intersects the surface-area column.”",
      "difficulty": "hard"
     },
@@ -2685,11 +2699,11 @@ export default {
      "prompt": "The term “percent” and its sign (%) mean “by the hundred” or “in a hundred” percentage ______ “rate per hundred.” So 50 percent (or 50%) and a percentage of 50 are equivalent expressions.",
      "options": [
       "magnesium",
+      "meals",
       "means",
-      "measure",
-      "meals"
+      "measure"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “The term “percent” and its sign (%) mean “by the hundred” or “in a hundred” percentage means “rate per hundred.” So 50 percent (or 50%) and a percentage of 50 are equivalent expressions.”",
      "difficulty": "hard"
     }
@@ -2897,12 +2911,12 @@ export default {
     {
      "prompt": "Special modification. Peppermint oil is not soluble in water, so it cannot simply be stirred in. Talc acts as a distributing (levigating) ______: the oil coats the powder, the water extracts the oil from it, and the talc is then removed by filtration. This is why the preparation is filtered at all — the filter keeps the talc back, not the drug.",
      "options": [
+      "acacia",
       "agent",
-      "added",
       "addition",
-      "acacia"
+      "added"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Special modification. Peppermint oil is not soluble in water, so it cannot simply be stirred in. Talc acts as a distributing (levigating) agent: the oil coats the powder, the water extracts the oil from it, and the talc is then removed by filtration. This is why the preparation is filtered at all — the filter keeps the talc back, not the drug.”",
      "difficulty": "hard"
     },
@@ -2910,11 +2924,11 @@ export default {
      "prompt": "How this sheet is organised. Each part gives the shared principle once, then every preparation in that family as a card: prescription, calculations, procedure, use, label and the one thing that makes it ______. Part 5 is the identification table for exam questions that give you only the ingredients.",
      "options": [
       "daily",
+      "diagram",
       "different",
-      "dilute",
-      "diagram"
+      "dilute"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “How this sheet is organised. Each part gives the shared principle once, then every preparation in that family as a card: prescription, calculations, procedure, use, label and the one thing that makes it different. Part 5 is the identification table for exam questions that give you only the ingredients.”",
      "difficulty": "hard"
     },
@@ -2923,34 +2937,34 @@ export default {
      "options": [
       "calculation",
       "carbonate",
-      "calamine",
-      "cardamom"
+      "cardamom",
+      "calamine"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “A liquid preparation in which an insoluble solid is dispersed throughout a vehicle — it is not dissolved. The liquid looks uniform while it is being shaken and separates on standing. Three preparations in this sheet: the white mixture, the kaolin suspension and the calamine lotion (the suspension type).”",
      "difficulty": "hard"
     },
     {
      "prompt": "A suspended solid settles to the bottom on standing. If the ______ is not shaken, the first spoonfuls are weak liquid and the last ones are almost solid drug — an overdose. The label tells the patient to redisperse it so that every dose is the same.",
      "options": [
-      "beaker",
+      "bottle",
       "bicarbonate",
       "borax",
-      "bottle"
+      "beaker"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “A suspended solid settles to the bottom on standing. If the bottle is not shaken, the first spoonfuls are weak liquid and the last ones are almost solid drug — an overdose. The label tells the patient to redisperse it so that every dose is the same.”",
      "difficulty": "hard"
     },
     {
      "prompt": "A preparation in which the drug is completely dissolved in a vehicle, so the liquid is clear and uniform. Eight of the thirteen preparations in this sheet belong here: simple mixture, effervescent solution, mouthwash, simple syrup, peppermint water, mercurochrome paint, iodine tincture, sodium ______ ear drops.",
      "options": [
+      "acacia",
       "bicarbonate",
-      "added",
       "addition",
-      "acacia"
+      "added"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “A preparation in which the drug is completely dissolved in a vehicle, so the liquid is clear and uniform. Eight of the thirteen preparations in this sheet belong here: simple mixture, effervescent solution, mouthwash, simple syrup, peppermint water, mercurochrome paint, iodine tincture, sodium bicarbonate ear drops.”",
      "difficulty": "hard"
     },
@@ -2958,11 +2972,11 @@ export default {
      "prompt": "Same bottle, two numbers. Both are draughts, both are labelled white with the shake instruction, both take 5 g of gum. What changes is the row of the ratio table — fixed 4:2:1 against mineral 3:2:1 — and that pulls ______ other number with it.",
      "options": [
       "eight",
+      "emulsion",
       "every",
-      "external",
-      "emulsion"
+      "external"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Same bottle, two numbers. Both are draughts, both are labelled white with the shake instruction, both take 5 g of gum. What changes is the row of the ratio table — fixed 4:2:1 against mineral 3:2:1 — and that pulls every other number with it.”",
      "difficulty": "hard"
     },
@@ -2971,22 +2985,22 @@ export default {
      "options": [
       "acacia",
       "added",
-      "alcohol",
-      "addition"
+      "addition",
+      "alcohol"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “A solution is filtered while it is thin, never shaken, and its water is always what is left after the other liquids. The only things that change are the order the liquids go in and whether the drug dissolves in water or in alcohol.”",
      "difficulty": "hard"
     },
     {
      "prompt": "A liquid preparation in which one liquid is dispersed as tiny droplets through another liquid it will not mix with — here oil through water. A third substance, the emulsifying agent (gum ______), coats the droplets so they stay apart.",
      "options": [
-      "added",
+      "acacia",
       "addition",
       "adjust",
-      "acacia"
+      "added"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “A liquid preparation in which one liquid is dispersed as tiny droplets through another liquid it will not mix with — here oil through water. A third substance, the emulsifying agent (gum acacia), coats the droplets so they stay apart.”",
      "difficulty": "hard"
     }
@@ -3163,12 +3177,12 @@ export default {
     {
      "prompt": "The ______ dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.",
      "options": [
-      "aspirin",
       "adult",
+      "bottle",
       "calculate",
-      "bottle"
+      "aspirin"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “The adult dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.”",
      "difficulty": "hard"
     },
@@ -3176,11 +3190,11 @@ export default {
      "prompt": "They do not react with each other in ______ (no free acid, so no eﬀervescence, and no precipitate forms). Each simply dissolves in the vehicle, so plain dissolution is enough and no special compounding technique is needed.",
      "options": [
       "sodium",
-      "strength",
       "solution",
-      "substance"
+      "substance",
+      "strength"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “They do not react with each other in solution (no free acid, so no eﬀervescence, and no precipitate forms). Each simply dissolves in the vehicle, so plain dissolution is enough and no special compounding technique is needed.”",
      "difficulty": "hard"
     },
@@ -3189,34 +3203,34 @@ export default {
      "options": [
       "calculate",
       "chemical",
-      "child",
-      "contains"
+      "contains",
+      "child"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “A sulpha drug suspension contains 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?”",
      "difficulty": "hard"
     },
     {
      "prompt": "How many grams of a chemical are left in a 1-oz. (avoir.) ______ after enough of it has been used to make 2000 tablets, each containing 1/200 gr of the chemical?",
      "options": [
-      "bottle",
+      "aspirin",
       "calculate",
       "chemical",
-      "aspirin"
+      "bottle"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “How many grams of a chemical are left in a 1-oz. (avoir.) bottle after enough of it has been used to make 2000 tablets, each containing 1/200 gr of the chemical?”",
      "difficulty": "hard"
     },
     {
      "prompt": "The dose of mitocin injection is 20 mg per day. Using the nomogram, determine the daily dose for a ______ who weighs 144 lb and measures 68 inches in height.",
      "options": [
-      "pharmacist",
       "patient",
+      "phenyl",
       "potassium",
-      "phenyl"
+      "pharmacist"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “The dose of mitocin injection is 20 mg per day. Using the nomogram, determine the daily dose for a patient who weighs 144 lb and measures 68 inches in height.”",
      "difficulty": "hard"
     },
@@ -3224,11 +3238,11 @@ export default {
      "prompt": "The contents of two containers of ______ are weighed: 10℥, 5ʒ, 15 gr and 1 lb, 2℥, 2ʒ, 18 gr, respectively. What is the combined weight of the contents?",
      "options": [
       "Calculate",
-      "Chemical",
       "Aspirin",
-      "Child"
+      "Child",
+      "Chemical"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “The contents of two containers of Aspirin are weighed: 10℥, 5ʒ, 15 gr and 1 lb, 2℥, 2ʒ, 18 gr, respectively. What is the combined weight of the contents?”",
      "difficulty": "hard"
     },
@@ -3237,22 +3251,22 @@ export default {
      "options": [
       "calculate",
       "chemical",
-      "citrate",
-      "child"
+      "child",
+      "citrate"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “If the adult dose of a drug is 100 mg, what would be the dose for a child with a BSA of 0.7 square meters?”",
      "difficulty": "hard"
     },
     {
      "prompt": "An alcoholic solution of a ______ has a specific gravity of 0.82. What is the ratio strength.",
      "options": [
-      "chemical",
+      "calculate",
       "citrate",
       "elixir",
-      "calculate"
+      "chemical"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “An alcoholic solution of a chemical has a specific gravity of 0.82. What is the ratio strength.”",
      "difficulty": "medium"
     }
@@ -4278,24 +4292,24 @@ export default {
     {
      "prompt": "Hyperemia: is an increase in ______ flow in an organ or tissue due to dilatation of arteries or arterioles i.e. active hyperaemia.",
      "options": [
-      "congestion",
+      "blood",
       "explain",
       "failure",
-      "blood"
+      "congestion"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Hyperemia: is an increase in blood flow in an organ or tissue due to dilatation of arteries or arterioles i.e. active hyperaemia.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______: is passive hyperaemia due to engorgement of veins and venules by blood.",
      "options": [
+      "Explain",
       "Congestion",
-      "Failure",
       "Organ",
-      "Explain"
+      "Failure"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Congestion: is passive hyperaemia due to engorgement of veins and venules by blood.”",
      "difficulty": "medium"
     },
@@ -4303,11 +4317,11 @@ export default {
      "prompt": "Vital process in which there’s formation of a ______ mass made up of blood elements and fibrin within any part of the CVS.",
      "options": [
       "explain",
+      "failure",
       "solid",
-      "organ",
-      "failure"
+      "organ"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Vital process in which there’s formation of a solid mass made up of blood elements and fibrin within any part of the CVS.”",
      "difficulty": "medium"
     },
@@ -4316,34 +4330,34 @@ export default {
      "options": [
       "explain",
       "failure",
-      "organ",
-      "pressure"
+      "pressure",
+      "organ"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Deficient arterial blood supply to an organ or tissue due to partial or complete occlusion of its artery.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Right Ventricular ______ the lungs: Show the picture of cvs followed by pulmonary edema.",
      "options": [
-      "Explain",
+      "Failure",
       "Pressure",
       "Pulmonary",
-      "Failure"
+      "Explain"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Right Ventricular Failure the lungs: Show the picture of cvs followed by pulmonary edema.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Signs: Pale face, cold skin, rapid pulse, sweating, shallow respiration and low blood ______.",
      "options": [
+      "explain",
       "pressure",
-      "pulmonary",
       "tissue",
-      "explain"
+      "pulmonary"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Signs: Pale face, cold skin, rapid pulse, sweating, shallow respiration and low blood pressure.”",
      "difficulty": "medium"
     },
@@ -4351,11 +4365,11 @@ export default {
      "prompt": "List causes of systemic and pulmonary venous congestion and ______ their clinical picture.",
      "options": [
       "pulmonary",
+      "tissue",
       "explain",
-      "veins",
-      "tissue"
+      "veins"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “List causes of systemic and pulmonary venous congestion and explain their clinical picture.”",
      "difficulty": "medium"
     },
@@ -4364,10 +4378,10 @@ export default {
      "options": [
       "pulmonary",
       "veins",
-      "tissue",
-      "venous"
+      "venous",
+      "tissue"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Accumulation of fluids in interstitial tissue, serous cavities or lung alveoli osmotic hydrostatic.”",
      "difficulty": "medium"
     }
@@ -4712,23 +4726,23 @@ export default {
      "prompt": "SMCs, macrophages and matrix accumulate LDL from the plasma, a process that is enhanced by the presence of increased LDL in the ______. SMCs and endothelial cells have LDL receptors on their surfaces.",
      "options": [
       "activated",
-      "characterized",
+      "blood",
       "disease",
-      "blood"
+      "characterized"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “SMCs, macrophages and matrix accumulate LDL from the plasma, a process that is enhanced by the presence of increased LDL in the blood. SMCs and endothelial cells have LDL receptors on their surfaces.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Active macrophages release free radicals that oxidize LDL which is toxic to endothelium causing ______ loss and exposure of subendothelial connective tissue to blood components. This leads to platelet adhesion forming microthrombi.",
      "options": [
-      "endothelial",
+      "activated",
       "atherosclerosis",
-      "atherosclerotic",
-      "activated"
+      "endothelial",
+      "atherosclerotic"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Active macrophages release free radicals that oxidize LDL which is toxic to endothelium causing endothelial loss and exposure of subendothelial connective tissue to blood components. This leads to platelet adhesion forming microthrombi.”",
      "difficulty": "hard"
     },
@@ -4736,23 +4750,23 @@ export default {
      "prompt": "Reaction to endothelial injury: Non-denuding endothelial injury lead to adherence of blood monocytes which are ______, imbibe LDL and actively enter the intima and become macrophages.",
      "options": [
       "atherosclerosis",
-      "activated",
+      "atherosclerotic",
       "characterized",
-      "atherosclerotic"
+      "activated"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Reaction to endothelial injury: Non-denuding endothelial injury lead to adherence of blood monocytes which are activated, imbibe LDL and actively enter the intima and become macrophages.”",
      "difficulty": "hard"
     },
     {
      "prompt": "It is marked by homogeneous, pink hyaline thickening of the arteriolar ______, with loss of underlying structural details, and luminal narrowing.",
      "options": [
-      "characterized",
-      "disease",
       "walls",
-      "factors"
+      "disease",
+      "factors",
+      "characterized"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “It is marked by homogeneous, pink hyaline thickening of the arteriolar walls, with loss of underlying structural details, and luminal narrowing.”",
      "difficulty": "medium"
     },
@@ -4760,23 +4774,23 @@ export default {
      "prompt": "It is characterized by intimal lesions called atheroma (atheromatous or ______ plaques), that protrude into vascular lumina.",
      "options": [
       "atherosclerosis",
-      "characterized",
+      "atherosclerotic",
       "disease",
-      "atherosclerotic"
+      "characterized"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “It is characterized by intimal lesions called atheroma (atheromatous or atherosclerotic plaques), that protrude into vascular lumina.”",
      "difficulty": "medium"
     },
     {
      "prompt": "It is a permanent elevation of the blood ______ above 140 mm Hg (systolic) and 90 mm-Hg.",
      "options": [
-      "pressure",
+      "atherosclerosis",
       "characterized",
-      "disease",
-      "atherosclerosis"
+      "pressure",
+      "disease"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “It is a permanent elevation of the blood pressure above 140 mm Hg (systolic) and 90 mm-Hg.”",
      "difficulty": "medium"
     },
@@ -4784,23 +4798,23 @@ export default {
      "prompt": "It is ______ by a rapidly progressive form of hypertension reaching high levels e.g. 280/180 mmHg.",
      "options": [
       "atherosclerosis",
-      "characterized",
+      "disease",
       "factors",
-      "disease"
+      "characterized"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “It is characterized by a rapidly progressive form of hypertension reaching high levels e.g. 280/180 mmHg.”",
      "difficulty": "medium"
     },
     {
      "prompt": "It is the most frequent and clinically important arterial ______.",
      "options": [
-      "atherosclerosis",
-      "factors",
       "disease",
-      "heart"
+      "factors",
+      "heart",
+      "atherosclerosis"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “It is the most frequent and clinically important arterial disease.”",
      "difficulty": "easy"
     }
@@ -4976,12 +4990,12 @@ export default {
     {
      "prompt": "Heart ______ is a state in which the ventricular myocardium fails to maintain a circulation adequate for the needs of the body despite adequate venous filling pressure.",
      "options": [
-      "adequate",
       "failure",
+      "atherosclerosis",
       "cardiac",
-      "atherosclerosis"
+      "adequate"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Heart failure is a state in which the ventricular myocardium fails to maintain a circulation adequate for the needs of the body despite adequate venous filling pressure.”",
      "difficulty": "hard"
     },
@@ -4989,11 +5003,11 @@ export default {
      "prompt": "Are the most ______ complication in acute MI. These occur due to ischemic injury or irritation to the conduction system.",
      "options": [
       "cardiac",
-      "causal",
       "common",
-      "clinical"
+      "clinical",
+      "causal"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Are the most common complication in acute MI. These occur due to ischemic injury or irritation to the conduction system.”",
      "difficulty": "medium"
     },
@@ -5002,34 +5016,34 @@ export default {
      "options": [
       "adequate",
       "cardiac",
-      "causal",
-      "atherosclerosis"
+      "atherosclerosis",
+      "causal"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “It is due to sudden thrombotic occlusion of atherosclerotic stenosed coronaries by atherosclerosis.”",
      "difficulty": "medium"
     },
     {
      "prompt": "In Chronic HF , ______ output is diminished and tissue hypoxia results.",
      "options": [
-      "Cardiac",
+      "Adequate",
       "Causal",
       "Clinical",
-      "Adequate"
+      "Cardiac"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “In Chronic HF , Cardiac output is diminished and tissue hypoxia results.”",
      "difficulty": "easy"
     },
     {
      "prompt": "It is 4-5 times common in ______ as in females.",
      "options": [
-      "adequate",
       "males",
+      "causal",
       "clinical",
-      "causal"
+      "adequate"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “It is 4-5 times common in males as in females.”",
      "difficulty": "easy"
     },
@@ -5037,11 +5051,11 @@ export default {
      "prompt": "It is also commonly referred to as \"______ attack\".",
      "options": [
       "adequate",
-      "causal",
       "heart",
-      "clinical"
+      "clinical",
+      "causal"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “It is also commonly referred to as \"heart attack\".”",
      "difficulty": "easy"
     },
@@ -5050,22 +5064,22 @@ export default {
      "options": [
       "adequate",
       "causal",
-      "clinical",
-      "years"
+      "years",
+      "clinical"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “It is common in males between 45-54 years.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Left ______ Failure the lungs: Show the picture of cvs followed by pulmonary edema. Sometimes pleural effusion.",
      "options": [
-      "Ventricular",
+      "Adequate",
       "Causal",
       "Clinical",
-      "Adequate"
+      "Ventricular"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Left Ventricular Failure the lungs: Show the picture of cvs followed by pulmonary edema. Sometimes pleural effusion.”",
      "difficulty": "medium"
     }
@@ -5217,12 +5231,12 @@ export default {
     {
      "prompt": "______ ulcers on greater curvature or not in antrum are more likely to be related to NSAID use, ulceration may also be caused by tumors, infections.",
      "options": [
-      "Accessed",
-      "Alcohol",
       "Gastric",
-      "Cancer"
+      "Alcohol",
+      "Cancer",
+      "Accessed"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Gastric ulcers on greater curvature or not in antrum are more likely to be related to NSAID use, ulceration may also be caused by tumors, infections.”",
      "difficulty": "hard"
     },
@@ -5230,23 +5244,23 @@ export default {
      "prompt": "Most ______ cause of esophagitis Due to reflux of gastric or duodenal contents into lower esophagus Esophageal squamous epithelium is prone to injury from acid.",
      "options": [
       "cancer",
-      "colon",
+      "common",
       "consumption",
-      "common"
+      "colon"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Most common cause of esophagitis Due to reflux of gastric or duodenal contents into lower esophagus Esophageal squamous epithelium is prone to injury from acid.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Some ______ may be asymptomatic, and tumors are detected by screening, especially if lesion is early.",
      "options": [
-      "patients",
+      "pathogenesis",
       "peptic",
-      "pylori",
-      "pathogenesis"
+      "patients",
+      "pylori"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Some patients may be asymptomatic, and tumors are detected by screening, especially if lesion is early.”",
      "difficulty": "medium"
     },
@@ -5254,23 +5268,23 @@ export default {
      "prompt": "May arise anywhere in the colorectum, but sigmoid ______ and rectum are most common sites.",
      "options": [
       "accessed",
-      "colon",
+      "alcohol",
       "cancer",
-      "alcohol"
+      "colon"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “May arise anywhere in the colorectum, but sigmoid colon and rectum are most common sites.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Erosion of GI ______ due to acidpeptic juices which is chronic and usually solitary.",
      "options": [
-      "epithelial",
-      "esophageal",
       "epithelium",
-      "esophagitis"
+      "esophageal",
+      "esophagitis",
+      "epithelial"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Erosion of GI epithelium due to acidpeptic juices which is chronic and usually solitary.”",
      "difficulty": "medium"
     },
@@ -5278,23 +5292,23 @@ export default {
      "prompt": "Other risk ______ are delayed gastric emptying, hypothyroidism, pregnancy, sliding hiatal hernia, tobacco.",
      "options": [
       "accessed",
-      "alcohol",
+      "factors",
       "cancer",
-      "factors"
+      "alcohol"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Other risk factors are delayed gastric emptying, hypothyroidism, pregnancy, sliding hiatal hernia, tobacco.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Weight gain, in ______ ulcer, as the pain is relieved by eating.",
      "options": [
-      "duodenal",
+      "accessed",
       "alcohol",
-      "cancer",
-      "accessed"
+      "duodenal",
+      "cancer"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Weight gain, in duodenal ulcer, as the pain is relieved by eating.”",
      "difficulty": "easy"
     },
@@ -5302,11 +5316,11 @@ export default {
      "prompt": "Abdominal pain, classically epigastric, strongly correlated with mealtimes. In case of duodenal ______, the pain appears about three hours after taking a meal and wakes the person from sleep.",
      "options": [
       "accessed",
-      "ulcers",
+      "alcohol",
       "cancer",
-      "alcohol"
+      "ulcers"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Abdominal pain, classically epigastric, strongly correlated with mealtimes. In case of duodenal ulcers, the pain appears about three hours after taking a meal and wakes the person from sleep.”",
      "difficulty": "hard"
     }
@@ -5368,8 +5382,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Other risk factors are delayed ______ emptying, hypothyroidism, pregnancy, sliding hiatal hernia, tobacco.",
-     "back": "Gastric",
+     "front": "Other risk ______ are delayed gastric emptying, hypothyroidism, pregnancy, sliding hiatal hernia, tobacco.",
+     "back": "Factors",
      "kind": "cloze"
     },
     {
@@ -5481,12 +5495,12 @@ export default {
     {
      "prompt": "A) ______ follicular tonsillitis: the suppurative inflammation is confined to the lymph follicles, pus accumulates in the crypts and appears on the surface as yellowish dots.",
      "options": [
-      "Acute",
+      "Abscess",
       "Alveolar",
-      "Alveoli",
-      "Abscess"
+      "Acute",
+      "Alveoli"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “A) Acute follicular tonsillitis: the suppurative inflammation is confined to the lymph follicles, pus accumulates in the crypts and appears on the surface as yellowish dots.”",
      "difficulty": "hard"
     },
@@ -5494,23 +5508,23 @@ export default {
      "prompt": "B) acute parenchymatous tonsillitis: the suppurative inflammation is ______ in the tonsils and surrounding tissues.",
      "options": [
       "abscess",
-      "diffuse",
+      "alveolar",
       "alveoli",
-      "alveolar"
+      "diffuse"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “B) acute parenchymatous tonsillitis: the suppurative inflammation is diffuse in the tonsils and surrounding tissues.”",
      "difficulty": "medium"
     },
     {
      "prompt": "C) peritonsillary abscess (quinzy): an abscess is formed in tonsil and peritonsillar ______.",
      "options": [
-      "abscess",
-      "alveolar",
       "tissue",
-      "alveoli"
+      "alveolar",
+      "alveoli",
+      "abscess"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “C) peritonsillary abscess (quinzy): an abscess is formed in tonsil and peritonsillar tissue.”",
      "difficulty": "medium"
     },
@@ -5518,23 +5532,23 @@ export default {
      "prompt": "Microscopic: the bronchi, bronchioles and adjacent ______ are filled by suppurative exudate.",
      "options": [
       "abscess",
-      "alveolar",
+      "alveoli",
       "antigen",
-      "alveoli"
+      "alveolar"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Microscopic: the bronchi, bronchioles and adjacent alveoli are filled by suppurative exudate.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Mast cell degranulation mediated by ______ cross-linking of IgE bound to IgE Fc receptors (Fc RI).",
      "options": [
-      "antigen",
+      "abscess",
       "alveolar",
-      "bronchi",
-      "abscess"
+      "antigen",
+      "bronchi"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Mast cell degranulation mediated by antigen cross-linking of IgE bound to IgE Fc receptors (Fc RI).”",
      "difficulty": "medium"
     },
@@ -5542,23 +5556,23 @@ export default {
      "prompt": "Consolidation of lung tissue by the presence of an intra ______ inflammatory exudate of infective origin.",
      "options": [
       "abscess",
-      "alveolar",
+      "bronchi",
       "children",
-      "bronchi"
+      "alveolar"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Consolidation of lung tissue by the presence of an intra alveolar inflammatory exudate of infective origin.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Papilloma in ______: multiple, not precancerous, usually of viral origin, recurrent after removal (reassurance).",
      "options": [
-      "abscess",
-      "bronchi",
       "children",
-      "consolidation"
+      "bronchi",
+      "consolidation",
+      "abscess"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Papilloma in children: multiple, not precancerous, usually of viral origin, recurrent after removal (reassurance).”",
      "difficulty": "medium"
     },
@@ -5566,11 +5580,11 @@ export default {
      "prompt": "Secondary ______ with pyogenic bacteria transforms the disease into severe suppurative bronchopneumonia.",
      "options": [
       "abscess",
-      "bronchi",
+      "infection",
       "consolidation",
-      "infection"
+      "bronchi"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Secondary infection with pyogenic bacteria transforms the disease into severe suppurative bronchopneumonia.”",
      "difficulty": "easy"
     }
@@ -5758,12 +5772,12 @@ export default {
     {
      "prompt": "______ is composed of the protein globin, made up of two alpha and two beta chains, each bound to a heme group.",
      "options": [
+      "Blood",
       "Hemoglobin",
-      "Cells",
       "Concentration",
-      "Blood"
+      "Cells"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Hemoglobin is composed of the protein globin, made up of two alpha and two beta chains, each bound to a heme group.”",
      "difficulty": "medium"
     },
@@ -5771,11 +5785,11 @@ export default {
      "prompt": "______ is hormonally controlled and depends on adequate supplies of iron, amino acids, folic acid and B vitamins.",
      "options": [
       "Blood",
+      "Cells",
       "Erythropoiesis",
-      "Concentration",
-      "Cells"
+      "Concentration"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Erythropoiesis is hormonally controlled and depends on adequate supplies of iron, amino acids, folic acid and B vitamins.”",
      "difficulty": "medium"
     },
@@ -5784,34 +5798,34 @@ export default {
      "options": [
       "blood",
       "cells",
-      "response",
-      "concentration"
+      "concentration",
+      "response"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “One subtype is gamma globulins , or immuno globulins act as circulating important in immune response.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Average volume of ______ is 5–6 L for males, and 4–5 L for females.",
      "options": [
-      "cells",
+      "blood",
       "concentration",
       "count",
-      "blood"
+      "cells"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Average volume of blood is 5–6 L for males, and 4–5 L for females.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______ (EPO) released by kidneys (and liver to a smaller extent) is triggered by:.",
      "options": [
+      "Cells",
       "Erythropoietin",
-      "Concentration",
       "Count",
-      "Cells"
+      "Concentration"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Erythropoietin (EPO) released by kidneys (and liver to a smaller extent) is triggered by:.”",
      "difficulty": "medium"
     },
@@ -5819,11 +5833,11 @@ export default {
      "prompt": "Are fragments large ______ called megakaryocytes, which are found in bone marrow.",
      "options": [
       "concentration",
+      "count",
       "cells",
-      "decreased",
-      "count"
+      "decreased"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Are fragments large cells called megakaryocytes, which are found in bone marrow.”",
      "difficulty": "easy"
     },
@@ -5832,22 +5846,22 @@ export default {
      "options": [
       "count",
       "decreased",
-      "concentration",
-      "environment"
+      "environment",
+      "concentration"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Synthesized in the liver. It is the protein in highest concentration.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Dehydration is an abnormal reduction of the major ______ volumes.",
      "options": [
-      "count",
+      "fluid",
       "decreased",
       "environment",
-      "fluid"
+      "count"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Dehydration is an abnormal reduction of the major fluid volumes.”",
      "difficulty": "easy"
     }
@@ -6012,11 +6026,11 @@ export default {
      "prompt": "It is a distributing center (nerve ______ originating from limited areas in CNS are distributed to the most areas of the body).",
      "options": [
       "brain",
-      "cardiac",
       "impulses",
-      "central"
+      "central",
+      "cardiac"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “It is a distributing center (nerve impulses originating from limited areas in CNS are distributed to the most areas of the body).”",
      "difficulty": "medium"
     },
@@ -6025,34 +6039,34 @@ export default {
      "options": [
       "brain",
       "cardiac",
-      "conducts",
-      "central"
+      "central",
+      "conducts"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “If it is inside the central nervous system, it called the nucleus.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Both are efferent (motor) ______: “visceromotor”.",
      "options": [
-      "systems",
+      "skeletal",
       "smooth",
       "somatic",
-      "skeletal"
+      "systems"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Both are efferent (motor) systems: “visceromotor”.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Sensory nerve fibers can be somatic (from skin, skeletal ______ or joints) or visceral (from organs in the ventral body cavity).",
      "options": [
-      "brain",
       "muscles",
+      "cardiac",
       "conducts",
-      "cardiac"
+      "brain"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Sensory nerve fibers can be somatic (from skin, skeletal muscles or joints) or visceral (from organs in the ventral body cavity).”",
      "difficulty": "medium"
     },
@@ -6060,11 +6074,11 @@ export default {
      "prompt": "______ produced in presynaptic membrane, moves across synaptic space binds with receptor on postsynaptic membrane causes impulse potential.",
      "options": [
       "Cardiac",
-      "Conducts",
       "Neurotransmitter",
-      "Nervous"
+      "Nervous",
+      "Conducts"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Neurotransmitter produced in presynaptic membrane, moves across synaptic space binds with receptor on postsynaptic membrane causes impulse potential.”",
      "difficulty": "medium"
     },
@@ -6073,34 +6087,34 @@ export default {
      "options": [
       "brain",
       "cardiac",
-      "conducts",
-      "outside"
+      "outside",
+      "conducts"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Both involve regulation of the “internal” environment generally outside of our conscious control: “autonomous”.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Somatic ______ fibers that conduct impulses from the CNS to skeletal muscles.",
      "options": [
-      "nerve",
+      "brain",
       "cardiac",
       "conducts",
-      "brain"
+      "nerve"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Somatic nerve fibers that conduct impulses from the CNS to skeletal muscles.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Conducts impulses from the CNS to smooth muscle, ______ muscle, and glands.",
      "options": [
-      "brain",
       "cardiac",
+      "conducts",
       "glands",
-      "conducts"
+      "brain"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Conducts impulses from the CNS to smooth muscle, cardiac muscle, and glands.”",
      "difficulty": "easy"
     }
@@ -6162,8 +6176,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Innervates smooth and ______ muscle, glands, and GI neurons.",
-     "back": "Cardiac",
+     "front": "Innervates smooth and cardiac muscle, glands, and GI ______.",
+     "back": "Neurons",
      "kind": "cloze"
     },
     {
@@ -6289,11 +6303,11 @@ export default {
      "prompt": "The two layers of pleura in each sac are so close to each other, but they are not ______ to each other separated by only a few milliliters of intrapleural fluid.",
      "options": [
       "alveolar",
-      "alveoli",
       "attached",
-      "blood"
+      "blood",
+      "alveoli"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “The two layers of pleura in each sac are so close to each other, but they are not attached to each other separated by only a few milliliters of intrapleural fluid.”",
      "difficulty": "hard"
     },
@@ -6302,34 +6316,34 @@ export default {
      "options": [
       "alveoli",
       "blood",
-      "bronchi",
-      "alveolar"
+      "alveolar",
+      "bronchi"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Respiratory membrane separates air in the alveoli from the blood in capillary. It is formed by the alveolar membrane and capillary membrane.”",
      "difficulty": "medium"
     },
     {
      "prompt": "The quantity of oxygen reaching the tissues is ______ but the cell is unable to utilize the oxygen because a toxic agent—cyanide.",
      "options": [
-      "normal",
+      "alveoli",
       "blood",
       "bronchi",
-      "alveoli"
+      "normal"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “The quantity of oxygen reaching the tissues is normal but the cell is unable to utilize the oxygen because a toxic agent—cyanide.”",
      "difficulty": "medium"
     },
     {
      "prompt": "It lowers the surface tension of the water ______ at the alveolar surface (that is, makes the lungs easier to expand).",
      "options": [
-      "layers",
       "layer",
+      "located",
       "lungs",
-      "located"
+      "layers"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “It lowers the surface tension of the water layer at the alveolar surface (that is, makes the lungs easier to expand).”",
      "difficulty": "medium"
     },
@@ -6337,11 +6351,11 @@ export default {
      "prompt": "Inspiration is initiated by the neurally induced contraction of the ______ and the “inspiratory” intercostal muscles located between the ribs.",
      "options": [
       "diameter",
-      "dimensions",
       "diaphragm",
-      "divides"
+      "divides",
+      "dimensions"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Inspiration is initiated by the neurally induced contraction of the diaphragm and the “inspiratory” intercostal muscles located between the ribs.”",
      "difficulty": "medium"
     },
@@ -6350,34 +6364,34 @@ export default {
      "options": [
       "alveoli",
       "blood",
-      "bronchi",
-      "cells"
+      "cells",
+      "bronchi"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “A deep breath increases its secretion (by stretching the type II cells). Its concentration decreases when breaths are small.”",
      "difficulty": "medium"
     },
     {
      "prompt": "The airways are all the tubes through which air flows between the external environment and the ______.",
      "options": [
-      "alveoli",
+      "blood",
       "bronchi",
       "bronchiole",
-      "blood"
+      "alveoli"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “The airways are all the tubes through which air flows between the external environment and the alveoli.”",
      "difficulty": "medium"
     },
     {
      "prompt": "When the diameter of bronchiole becomes 1 mm or less, it is ______ terminal bronchiole.",
      "options": [
-      "blood",
       "called",
+      "bronchi",
       "bronchiole",
-      "bronchi"
+      "blood"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “When the diameter of bronchiole becomes 1 mm or less, it is called terminal bronchiole.”",
      "difficulty": "medium"
     }
@@ -6879,11 +6893,11 @@ export default {
      "prompt": "Food is moved towards the esophagus by contraction of the pharyngeal muscles. Protective ______ are initiated in this phase (elevation of the soft palate, closure of the epiglottis). It is involuntary.",
      "options": [
       "absorption",
-      "acids",
       "reflexes",
-      "action"
+      "action",
+      "acids"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Food is moved towards the esophagus by contraction of the pharyngeal muscles. Protective reflexes are initiated in this phase (elevation of the soft palate, closure of the epiglottis). It is involuntary.”",
      "difficulty": "hard"
     },
@@ -6892,34 +6906,34 @@ export default {
      "options": [
       "digestion",
       "digestive",
-      "droplets",
-      "duodenum"
+      "duodenum",
+      "droplets"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “In a process called emulsification, bile salt micelles are secreted into the duodenum and act to break up the fat droplets into tiny emulsification droplets of triglycerides.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Is secreted in response to the presence of chyme in the upper portions of the small ______.",
      "options": [
-      "intestine",
+      "absorption",
       "acids",
       "action",
-      "absorption"
+      "intestine"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Is secreted in response to the presence of chyme in the upper portions of the small intestine.”",
      "difficulty": "medium"
     },
     {
      "prompt": "As a result of the action of these enzymes, polypeptide chains are digested into free amino ______.",
      "options": [
-      "absorption",
       "acids",
+      "action",
       "amylase",
-      "action"
+      "absorption"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “As a result of the action of these enzymes, polypeptide chains are digested into free amino acids.”",
      "difficulty": "medium"
     },
@@ -6927,11 +6941,11 @@ export default {
      "prompt": "Food is moved towards the ______ by peristaltic movement of the esophageal wall. It is involuntary.",
      "options": [
       "salivary",
-      "secrete",
       "stomach",
-      "secreted"
+      "secreted",
+      "secrete"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Food is moved towards the stomach by peristaltic movement of the esophageal wall. It is involuntary.”",
      "difficulty": "medium"
     },
@@ -6940,34 +6954,34 @@ export default {
      "options": [
       "absorption",
       "action",
-      "amylase",
-      "blood"
+      "blood",
+      "amylase"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Second, bile serves as a means for excretion of several important waste products from the blood.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Deglutition is the act of transforming food from the ______ cavity to the stomach.",
      "options": [
-      "buccal",
+      "absorption",
       "action",
       "amylase",
-      "absorption"
+      "buccal"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Deglutition is the act of transforming food from the buccal cavity to the stomach.”",
      "difficulty": "medium"
     },
     {
      "prompt": "The stimulus for CCK is mainly the presence of ______ foods in the duodenum.",
      "options": [
-      "absorption",
       "fatty",
+      "action",
       "amylase",
-      "action"
+      "absorption"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “The stimulus for CCK is mainly the presence of fatty foods in the duodenum.”",
      "difficulty": "medium"
     }
@@ -7140,24 +7154,24 @@ export default {
     {
      "prompt": "Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty ______ with dark red areas of congestion.",
      "options": [
-      "comment",
+      "change",
       "congested",
       "congestion",
-      "change"
+      "comment"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.”",
      "difficulty": "hard"
     },
     {
      "prompt": "______: the left ventricle of the heart is opened to multiple polypoid large bulky vegetations on the mitral valve ranging in size from ….to …..cm.",
      "options": [
+      "Areas",
       "Comment",
-      "Congested",
       "Congestion",
-      "Areas"
+      "Congested"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Comment: the left ventricle of the heart is opened to multiple polypoid large bulky vegetations on the mitral valve ranging in size from ….to …..cm.”",
      "difficulty": "hard"
     },
@@ -7165,11 +7179,11 @@ export default {
      "prompt": "Comment: the ______ is opened to show a malignant ulcer with raised everted edges, necrotic floor, irregular in shape, measuring ….x…cm.",
      "options": [
       "areas",
+      "congested",
       "intestine",
-      "congestion",
-      "congested"
+      "congestion"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor, irregular in shape, measuring ….x…cm.”",
      "difficulty": "medium"
     },
@@ -7178,34 +7192,34 @@ export default {
      "options": [
       "areas",
       "congested",
-      "heart",
-      "congestion"
+      "congestion",
+      "heart"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Comment: the left ventricular wall is thickened > 2cm due to hypertrophy. This is typical for hypertensive heart disease.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Alveolar septa are thickened by ______ dilated capillaries and edema fluid.",
      "options": [
-      "areas",
+      "congested",
       "congestion",
       "epithelium",
-      "congested"
+      "areas"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Alveolar septa are thickened by congested dilated capillaries and edema fluid.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Comment: the left ventricle shows a large mural thrombus ______ in shape measuring.",
      "options": [
+      "areas",
       "irregular",
-      "congestion",
       "epithelium",
-      "areas"
+      "congestion"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Comment: the left ventricle shows a large mural thrombus irregular in shape measuring.”",
      "difficulty": "medium"
     },
@@ -7213,11 +7227,11 @@ export default {
      "prompt": "Diagnosis: chronic venous ______ of the liver.",
      "options": [
       "areas",
+      "epithelium",
       "congestion",
-      "large",
-      "epithelium"
+      "large"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Diagnosis: chronic venous congestion of the liver.”",
      "difficulty": "easy"
     },
@@ -7226,10 +7240,10 @@ export default {
      "options": [
       "areas",
       "epithelium",
-      "liver",
-      "large"
+      "large",
+      "liver"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Centrilobular zone: congested CV and liver sinusoids.”",
      "difficulty": "easy"
     }
@@ -7366,24 +7380,24 @@ export default {
     {
      "prompt": "Specimen: liver. ______: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish.",
      "options": [
-      "Comment",
+      "Cancer",
       "Chronic",
       "Columnar",
-      "Cancer"
+      "Comment"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Specimen: liver. Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Specimen: ______ intestine. Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor,.",
      "options": [
-      "areas",
       "large",
+      "arrow",
       "barrett",
-      "arrow"
+      "areas"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Specimen: large intestine. Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor,.”",
      "difficulty": "medium"
     },
@@ -7391,11 +7405,11 @@ export default {
      "prompt": "Leukemia is a cancer of the ______ or Diagnosis:.",
      "options": [
       "areas",
-      "arrow",
       "blood",
-      "barrett"
+      "barrett",
+      "arrow"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Leukemia is a cancer of the blood or Diagnosis:.”",
      "difficulty": "easy"
     },
@@ -7404,34 +7418,34 @@ export default {
      "options": [
       "areas",
       "arrow",
-      "barrett",
-      "liver"
+      "liver",
+      "barrett"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Are of the liver atrophic (pressure necrosis, hypoxia.”",
      "difficulty": "easy"
     },
     {
      "prompt": "This is typical for hypertensive ______ disease.",
      "options": [
-      "heart",
+      "areas",
       "arrow",
       "barrett",
-      "areas"
+      "heart"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “This is typical for hypertensive heart disease.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Specimen: an opened heart. Comment: the left ventricle shows a large mural thrombus, ______ in shape, measuring …x… cm with rough thrombusmyocardium.",
      "options": [
-      "areas",
       "irregular",
+      "arrow",
       "barrett",
-      "arrow"
+      "areas"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Specimen: an opened heart. Comment: the left ventricle shows a large mural thrombus, irregular in shape, measuring …x… cm with rough thrombusmyocardium.”",
      "difficulty": "medium"
     },
@@ -7439,11 +7453,11 @@ export default {
      "prompt": "The underlying showsmyocardial irregular whitish area of fibrosis (blue ______) indicating that point the thrombus was on top of healed.",
      "options": [
       "areas",
-      "barrett",
       "arrow",
-      "cancer"
+      "cancer",
+      "barrett"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “The underlying showsmyocardial irregular whitish area of fibrosis (blue arrow) indicating that point the thrombus was on top of healed.”",
      "difficulty": "medium"
     },
@@ -7452,10 +7466,10 @@ export default {
      "options": [
       "cancer",
       "columnar",
-      "congested",
-      "chronic"
+      "chronic",
+      "congested"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Liver areas of fatty change with dark red areas of congestion. Diagnosis: chronic venous congestion (CVC) of the liver.”",
      "difficulty": "medium"
     }
@@ -7641,24 +7655,24 @@ export default {
     {
      "prompt": "Specimen: liver. ______: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion. Diagnosis: chronic venous congestion (CVC) of the liver.",
      "options": [
-      "Areas",
+      "Comment",
       "Arrow",
       "Barrett",
-      "Comment"
+      "Areas"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Specimen: liver. Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion. Diagnosis: chronic venous congestion (CVC) of the liver.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Columnar metaplasia results from chronic gastroesophageal reflux disease (GERD). Note the columnar epithelium to the left (red arrow) and the squamous epithelium to the right (black arrow). This is “typical” ______ mucosa.",
      "options": [
+      "Areas",
       "Barrett",
-      "Arrow",
       "Blood",
-      "Areas"
+      "Arrow"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Columnar metaplasia results from chronic gastroesophageal reflux disease (GERD). Note the columnar epithelium to the left (red arrow) and the squamous epithelium to the right (black arrow). This is “typical” Barrett mucosa.”",
      "difficulty": "hard"
     },
@@ -7666,11 +7680,11 @@ export default {
      "prompt": "Specimen: opened heart. Comment: the left ventricle is opened to show multiple polypoid, large, bulky vegetations on the mitral valve (blue ______), ranging in size from … to … cm.",
      "options": [
       "areas",
+      "blood",
       "arrow",
-      "columnar",
-      "blood"
+      "columnar"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Specimen: opened heart. Comment: the left ventricle is opened to show multiple polypoid, large, bulky vegetations on the mitral valve (blue arrow), ranging in size from … to … cm.”",
      "difficulty": "hard"
     },
@@ -7679,34 +7693,34 @@ export default {
      "options": [
       "Areas",
       "Blood",
-      "Diagnosis",
-      "Columnar"
+      "Columnar",
+      "Diagnosis"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Specimen: large intestine. Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor, irregular in shape, measuring …x… cm. Diagnosis:.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The colour of the ______ lobe is different from the colour of the upper lobe.",
      "options": [
-      "large",
+      "lower",
       "liver",
       "lobar",
-      "lower"
+      "large"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “The colour of the lower lobe is different from the colour of the upper lobe.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Cm due to hypertrophy. This is typical for hypertensive ______ disease. Diagnosis:.",
      "options": [
+      "areas",
       "heart",
-      "blood",
       "columnar",
-      "areas"
+      "blood"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Cm due to hypertrophy. This is typical for hypertensive heart disease. Diagnosis:.”",
      "difficulty": "easy"
     },
@@ -7714,11 +7728,11 @@ export default {
      "prompt": "Leukemia is a cancer of the ______ or bone marrow.",
      "options": [
       "areas",
+      "columnar",
       "blood",
-      "endocarditis",
-      "columnar"
+      "endocarditis"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Leukemia is a cancer of the blood or bone marrow.”",
      "difficulty": "easy"
     },
@@ -7727,10 +7741,10 @@ export default {
      "options": [
       "areas",
       "columnar",
-      "large",
-      "endocarditis"
+      "endocarditis",
+      "large"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Specimen: an opened heart. Comment: the left ventricle shows a large mural thrombus, irregular in shape, measuring …x… cm with rough surface. The underlying myocardium shows irregular whitish area of fibrosis (blue arrow) indicating that the thrombus was on top of healed myocardial infarction. Diagnosis: mural thrombus.”",
      "difficulty": "hard"
     }
@@ -7802,8 +7816,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Specimen: an opened heart. Comment: the left ______ shows a large mural thrombus, irregular in shape, measuring …x… cm with rough surface. The underlying myocardium shows irregular whitish area of fibrosis (blue arrow) indicating that the thrombus was on top of healed myocardial infarction. Diagnosis: mural thrombus.",
-     "back": "Ventricle",
+     "front": "Specimen: an opened heart. Comment: the left ventricle shows a large mural thrombus, ______ in shape, measuring …x… cm with rough surface. The underlying myocardium shows irregular whitish area of fibrosis (blue arrow) indicating that the thrombus was on top of healed myocardial infarction. Diagnosis: mural thrombus.",
+     "back": "Irregular",
      "kind": "cloze"
     }
    ],
@@ -8183,12 +8197,12 @@ export default {
     {
      "prompt": "The growing point is divided into 2 halves which grow out into two equally strong ______ and so on in Thallophytes e.g. Carageen = Chondrus.",
      "options": [
-      "aerial",
-      "broken",
       "branches",
-      "bundles"
+      "broken",
+      "bundles",
+      "aerial"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “The growing point is divided into 2 halves which grow out into two equally strong branches and so on in Thallophytes e.g. Carageen = Chondrus.”",
      "difficulty": "hard"
     },
@@ -8196,23 +8210,23 @@ export default {
      "prompt": "When it attaches itself to a ______ by means of tendrils or hooks due to its low content of supporting elements e.g.",
      "options": [
       "aerial",
-      "broken",
+      "support",
       "bundles",
-      "support"
+      "broken"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “When it attaches itself to a support by means of tendrils or hooks due to its low content of supporting elements e.g.”",
      "difficulty": "medium"
     },
     {
      "prompt": "With the main axis of plant lies along the ground. At each node, roots & ______ shoots are given.",
      "options": [
-      "aerial",
+      "broken",
       "bundles",
-      "herbaceous",
-      "broken"
+      "aerial",
+      "herbaceous"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “With the main axis of plant lies along the ground. At each node, roots & aerial shoots are given.”",
      "difficulty": "medium"
     },
@@ -8220,23 +8234,23 @@ export default {
      "prompt": "Small stem with lower parts are woody & ______ in the upper part.",
      "options": [
       "broken",
-      "herbaceous",
+      "bundles",
       "leaves",
-      "bundles"
+      "herbaceous"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Small stem with lower parts are woody & herbaceous in the upper part.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______ parts are woody & herbaceous in the upper part e.g. Thyme.",
      "options": [
-      "Broken",
-      "Bundles",
       "Lower",
-      "Leaves"
+      "Bundles",
+      "Leaves",
+      "Broken"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Lower parts are woody & herbaceous in the upper part e.g. Thyme.”",
      "difficulty": "easy"
     },
@@ -8244,23 +8258,23 @@ export default {
      "prompt": "Lower ______ are woody & herbaceous in the upper part.",
      "options": [
       "broken",
-      "bundles",
+      "parts",
       "leaves",
-      "parts"
+      "bundles"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Lower parts are woody & herbaceous in the upper part.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Soft, easily ______, Thick, Fleshy due to Shrubs & trees with large usually green stored water e.g. amounts of secondary xylem e.g. Eucalyptus.",
      "options": [
-      "broken",
+      "bundles",
       "leaves",
-      "organs",
-      "bundles"
+      "broken",
+      "organs"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Soft, easily broken, Thick, Fleshy due to Shrubs & trees with large usually green stored water e.g. amounts of secondary xylem e.g. Eucalyptus.”",
      "difficulty": "medium"
     },
@@ -8268,11 +8282,11 @@ export default {
      "prompt": "Xylem: Lignified, formed either of 1ry xylem only or it may show a little amount of 2ry ______.",
      "options": [
       "bundles",
-      "tissues",
+      "leaves",
       "organs",
-      "leaves"
+      "tissues"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Xylem: Lignified, formed either of 1ry xylem only or it may show a little amount of 2ry tissues.”",
      "difficulty": "medium"
     }
@@ -8437,23 +8451,23 @@ export default {
      "prompt": "Due to the presence of ______ oils they are used as carminative and digestive.",
      "options": [
       "action",
-      "volatile",
+      "alkaloids",
       "asthma",
-      "alkaloids"
+      "volatile"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Due to the presence of volatile oils they are used as carminative and digestive.”",
      "difficulty": "medium"
     },
     {
      "prompt": "It is obtained from leaves & whole plant of Cymbopogon proximus ______ Graminae.",
      "options": [
-      "action",
-      "alkaloids",
       "family",
-      "asthma"
+      "alkaloids",
+      "asthma",
+      "action"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “It is obtained from leaves & whole plant of Cymbopogon proximus family Graminae.”",
      "difficulty": "medium"
     },
@@ -8461,23 +8475,23 @@ export default {
      "prompt": "It is obtained from ______ & whole plant of Cymbopogon citratus family Graminae.",
      "options": [
       "action",
-      "alkaloids",
+      "leaves",
       "asthma",
-      "leaves"
+      "alkaloids"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “It is obtained from leaves & whole plant of Cymbopogon citratus family Graminae.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Indole ______, the most important of them are: vinblastine, vincristin, vincrosidine and vincamine.",
      "options": [
-      "alkaloids",
+      "action",
       "asthma",
-      "cases",
-      "action"
+      "alkaloids",
+      "cases"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Indole alkaloids, the most important of them are: vinblastine, vincristin, vincrosidine and vincamine.”",
      "difficulty": "medium"
     },
@@ -8485,23 +8499,23 @@ export default {
      "prompt": "An injection of ______ HCl is used in the resuscitation of new-born infants.",
      "options": [
       "action",
-      "lobeline",
+      "asthma",
       "cases",
-      "asthma"
+      "lobeline"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “An injection of lobeline HCl is used in the resuscitation of new-born infants.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Which of the following ______ is rich in volatile compounds as Phenolic compounds?",
      "options": [
-      "action",
-      "asthma",
       "herbs",
-      "cases"
+      "asthma",
+      "cases",
+      "action"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Which of the following herbs is rich in volatile compounds as Phenolic compounds?”",
      "difficulty": "medium"
     },
@@ -8509,23 +8523,23 @@ export default {
      "prompt": "All of the following are CORRECT regarding the characters of ______ herb, EXCEPT?",
      "options": [
       "Action",
-      "Asthma",
+      "Mentha",
       "Cases",
-      "Mentha"
+      "Asthma"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “All of the following are CORRECT regarding the characters of Mentha herb, EXCEPT?”",
      "difficulty": "medium"
     },
     {
      "prompt": "Lobelia is used widely in cases of spasmodic ______ chronic bronchitis.",
      "options": [
-      "asthma",
+      "action",
       "cases",
-      "colic",
-      "action"
+      "asthma",
+      "colic"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Lobelia is used widely in cases of spasmodic asthma chronic bronchitis.”",
      "difficulty": "easy"
     }
@@ -8547,8 +8561,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "It is obtained from leaves & whole plant of Cymbopogon proximus ______ Graminae.",
-     "back": "Family",
+     "front": "It is obtained from ______ & whole plant of Cymbopogon proximus family Graminae.",
+     "back": "Leaves",
      "kind": "cloze"
     },
     {
@@ -8557,8 +8571,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "It is obtained from ______ & whole plant of Cymbopogon citratus family Graminae.",
-     "back": "Leaves",
+     "front": "It is obtained from leaves & whole plant of Cymbopogon citratus ______ Graminae.",
+     "back": "Family",
      "kind": "cloze"
     },
     {
@@ -8682,24 +8696,24 @@ export default {
     {
      "prompt": "The more the temperate climate the less resin is found in the pistillate flowering tops of ______.",
      "options": [
-      "Blood",
+      "Cannabis",
       "Color",
       "Dried",
-      "Cannabis"
+      "Blood"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “The more the temperate climate the less resin is found in the pistillate flowering tops of Cannabis.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Thallophytes are a sub-division of the ______ kingdom but are not differentiated into root, stem and leaves.",
      "options": [
+      "blood",
       "plant",
-      "color",
       "dried",
-      "blood"
+      "color"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Thallophytes are a sub-division of the plant kingdom but are not differentiated into root, stem and leaves.”",
      "difficulty": "medium"
     },
@@ -8707,11 +8721,11 @@ export default {
      "prompt": "They are lower form of ______ that include bacteria, algae, fungi & lichens.",
      "options": [
       "blood",
+      "color",
       "plants",
-      "dried",
-      "color"
+      "dried"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “They are lower form of plants that include bacteria, algae, fungi & lichens.”",
      "difficulty": "medium"
     },
@@ -8720,34 +8734,34 @@ export default {
      "options": [
       "blood",
       "color",
-      "sativa",
-      "dried"
+      "dried",
+      "sativa"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Cannabis sativa is grown in temperate climates for its bast fibers.”",
      "difficulty": "easy"
     },
     {
      "prompt": "______ is a fungus belonging to the class Ascomycetes.",
      "options": [
-      "Blood",
+      "Ergot",
       "Color",
       "Dried",
-      "Ergot"
+      "Blood"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Ergot is a fungus belonging to the class Ascomycetes.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Reddish violet ______ is given in the aqueous layer.",
      "options": [
+      "blood",
       "color",
-      "dried",
       "family",
-      "blood"
+      "dried"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Reddish violet color is given in the aqueous layer.”",
      "difficulty": "easy"
     },
@@ -8755,11 +8769,11 @@ export default {
      "prompt": "TetraHydroCannabinol (Δ9-THC) present in glandular shaggy hair***** most abundantly on the floral calyxes and bracts of ______ plants.",
      "options": [
       "blood",
+      "dried",
       "female",
-      "family",
-      "dried"
+      "family"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “TetraHydroCannabinol (Δ9-THC) present in glandular shaggy hair***** most abundantly on the floral calyxes and bracts of female plants.”",
      "difficulty": "medium"
     }
@@ -9167,11 +9181,11 @@ export default {
      "prompt": "Wherever it is activated, it produces cork to the outside and secondary ______ to the inside.",
      "options": [
       "cambium",
+      "cinchona",
       "cortex",
-      "cinnamon",
-      "cinchona"
+      "cinnamon"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Wherever it is activated, it produces cork to the outside and secondary cortex to the inside.”",
      "difficulty": "medium"
     },
@@ -9180,34 +9194,34 @@ export default {
      "options": [
       "alkaloid",
       "alkaloids",
-      "active",
-      "barks"
+      "barks",
+      "active"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Spring or early summer {when the cambium is active} & more easily torn.”",
      "difficulty": "medium"
     },
     {
      "prompt": "When single or double quills are packed ______ one another.",
      "options": [
-      "alkaloid",
+      "inside",
       "alkaloids",
       "barks",
-      "inside"
+      "alkaloid"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “When single or double quills are packed inside one another.”",
      "difficulty": "easy"
     },
     {
      "prompt": "If all ______ of the bark are present.",
      "options": [
+      "alkaloid",
       "layers",
-      "alkaloids",
       "barks",
-      "alkaloid"
+      "alkaloids"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “If all layers of the bark are present.”",
      "difficulty": "easy"
     },
@@ -9215,11 +9229,11 @@ export default {
      "prompt": "When the ______ side is the outer side.",
      "options": [
       "cambium",
+      "cinchona",
       "concave",
-      "cinnamon",
-      "cinchona"
+      "cinnamon"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “When the concave side is the outer side.”",
      "difficulty": "easy"
     },
@@ -9228,34 +9242,34 @@ export default {
      "options": [
       "alkaloid",
       "alkaloids",
-      "outside",
-      "barks"
+      "barks",
+      "outside"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Removal of cork, secondary cortex or whole tissues outside the 2ry phloem.”",
      "difficulty": "easy"
     },
     {
      "prompt": "The greater shrinkage of the softer ______ result in formation of wrinkles.",
      "options": [
-      "alkaloid",
+      "tissues",
       "alkaloids",
       "barks",
-      "tissues"
+      "alkaloid"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “The greater shrinkage of the softer tissues result in formation of wrinkles.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Some important features of the ______ surface of the stem bark.",
      "options": [
+      "alkaloid",
       "outer",
-      "alkaloids",
       "barks",
-      "alkaloid"
+      "alkaloids"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Some important features of the outer surface of the stem bark.”",
      "difficulty": "easy"
     }
@@ -9272,13 +9286,13 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "All tissues outside ______ of woody plants.",
-     "back": "Cambium",
+     "front": "All ______ outside cambium of woody plants.",
+     "back": "Tissues",
      "kind": "cloze"
     },
     {
-     "front": "Activation the cork cambium to protect the internal ______.",
-     "back": "Tissues",
+     "front": "Activation the cork ______ to protect the internal tissues.",
+     "back": "Cambium",
      "kind": "cloze"
     },
     {
@@ -9423,24 +9437,24 @@ export default {
     {
      "prompt": "Fagaceae. The galls are collected before the ______ of the insect.",
      "options": [
-      "barks",
+      "escape",
       "dried",
       "galls",
-      "escape"
+      "barks"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Fagaceae. The galls are collected before the escape of the insect.”",
      "difficulty": "easy"
     },
     {
      "prompt": "What is the difference between blue & white ______?",
      "options": [
+      "barks",
       "galls",
-      "dried",
       "glycosides",
-      "barks"
+      "dried"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “What is the difference between blue & white galls?”",
      "difficulty": "easy"
     },
@@ -9448,11 +9462,11 @@ export default {
      "prompt": "When the vessel stops its function, the parenchyma around it grows ______ the vessel through the pits, so the vessel become blocked.",
      "options": [
       "barks",
+      "dried",
       "inside",
-      "glycosides",
-      "dried"
+      "glycosides"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “When the vessel stops its function, the parenchyma around it grows inside the vessel through the pits, so the vessel become blocked.”",
      "difficulty": "medium"
     },
@@ -9461,34 +9475,34 @@ export default {
      "options": [
       "barks",
       "dried",
-      "insect",
-      "glycosides"
+      "glycosides",
+      "insect"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Pathological outgrowths formed by the deposition of an egg by the Gall-wasp insect, Adleria gallae tinctoria.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______ sap wood of the trunk & branches of Picrasma excelsa.",
      "options": [
-      "Barks",
+      "Dried",
       "Glycosides",
       "Phenolic",
-      "Dried"
+      "Barks"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Dried sap wood of the trunk & branches of Picrasma excelsa.”",
      "difficulty": "easy"
     },
     {
      "prompt": "IV. ______ containing Anthraquinones, Cascara & Frangula.",
      "options": [
+      "Glycosides",
       "Barks",
-      "Phenolic",
       "Salix",
-      "Glycosides"
+      "Phenolic"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “IV. Barks containing Anthraquinones, Cascara & Frangula.”",
      "difficulty": "easy"
     },
@@ -9496,11 +9510,11 @@ export default {
      "prompt": "Spiral ( Spirally coiled around the ______).",
      "options": [
       "glycosides",
+      "phenolic",
       "vessel",
-      "salix",
-      "phenolic"
+      "salix"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Spiral ( Spirally coiled around the vessel).”",
      "difficulty": "easy"
     }
@@ -9652,34 +9666,34 @@ export default {
      "options": [
       "adventitious",
       "bears",
-      "phloem",
-      "called"
+      "called",
+      "phloem"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Central, is enclosed in a single or many layered pericycle. The vascular bundles, formed of xylem and phloem, are arranged in a circle and alternating in position so that each lies on different radius.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Tertiary cambia are ______ in the wide parenchymatous xylem in the form of circles, curves or concentric rings, producing only parenchyma on both sides, enclosing a few xylem vessels.",
      "options": [
-      "adventitious",
+      "developed",
       "bears",
       "called",
-      "developed"
+      "adventitious"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Tertiary cambia are developed in the wide parenchymatous xylem in the form of circles, curves or concentric rings, producing only parenchyma on both sides, enclosing a few xylem vessels.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Cambium retains the stellate form & ONLY little secondary xylem, but very wide phloem, consistingmostly ______ with little amount of sieve tissue are produced.",
      "options": [
+      "adventitious",
       "parenchyma",
-      "bears",
       "called",
-      "adventitious"
+      "bears"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Cambium retains the stellate form & ONLY little secondary xylem, but very wide phloem, consistingmostly parenchyma with little amount of sieve tissue are produced.”",
      "difficulty": "hard"
     },
@@ -9687,11 +9701,11 @@ export default {
      "prompt": "The rest of wide cortex is formed of parenchyma ______ which usually contains starch granules and sometimes calcium oxalate crystals.",
      "options": [
       "adventitious",
+      "bears",
       "cells",
-      "called",
-      "bears"
+      "called"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “The rest of wide cortex is formed of parenchyma cells which usually contains starch granules and sometimes calcium oxalate crystals.”",
      "difficulty": "medium"
     },
@@ -9700,34 +9714,34 @@ export default {
      "options": [
       "adventitious",
       "bears",
-      "called",
-      "hairs"
+      "hairs",
+      "called"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Carry out lateral branches called lateral roots, that are similar in structure & general character but differ in direction.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Irregularly wedged wood are present due to the formation of one rarely two or more parenchymatous ______ rays.",
      "options": [
-      "adventitious",
+      "medullary",
       "bears",
       "hairs",
-      "medullary"
+      "adventitious"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Irregularly wedged wood are present due to the formation of one rarely two or more parenchymatous medullary rays.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______, the outermost layer of which is the exodermis, thickened more or less thichened and occasionally lignified.",
      "options": [
+      "Adventitious",
       "Parenchymatous",
-      "Bears",
       "Hairs",
-      "Adventitious"
+      "Bears"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Parenchymatous, the outermost layer of which is the exodermis, thickened more or less thichened and occasionally lignified.”",
      "difficulty": "medium"
     },
@@ -9735,11 +9749,11 @@ export default {
      "prompt": "Phloem groups are usually separated from the ______ by a narrow zone of parenchyma (conduction parenchyma).",
      "options": [
       "adventitious",
+      "bears",
       "xylem",
-      "hairs",
-      "bears"
+      "hairs"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Phloem groups are usually separated from the xylem by a narrow zone of parenchyma (conduction parenchyma).”",
      "difficulty": "medium"
     }
@@ -9900,34 +9914,34 @@ export default {
      "options": [
       "activity",
       "cells",
-      "dried",
-      "yellow"
+      "yellow",
+      "dried"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Put a drop on a filter paper, a yellow color is produced.”",
      "difficulty": "easy"
     },
     {
      "prompt": "It is a defensive compound produced by ______ under stress conditions .",
      "options": [
-      "garlic",
+      "activity",
       "cells",
       "dried",
-      "activity"
+      "garlic"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “It is a defensive compound produced by garlic under stress conditions .”",
      "difficulty": "easy"
     },
     {
      "prompt": "Active Constituents as ______ oil are removed by distillation.",
      "options": [
-      "activity",
       "volatile",
+      "cells",
       "dried",
-      "cells"
+      "activity"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Active Constituents as volatile oil are removed by distillation.”",
      "difficulty": "easy"
     },
@@ -9935,11 +9949,11 @@ export default {
      "prompt": "A ______ that improves the ability of organism to adapt to external and internal disturbances.",
      "options": [
       "activity",
-      "cells",
       "substance",
-      "dried"
+      "dried",
+      "cells"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “A substance that improves the ability of organism to adapt to external and internal disturbances.”",
      "difficulty": "medium"
     },
@@ -9948,34 +9962,34 @@ export default {
      "options": [
       "cells",
       "dried",
-      "family",
-      "activity"
+      "activity",
+      "family"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Tomex helps to maintain vitality and activity and to increase mental and physical performance.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Deprived of its ______ & outer dark tissues & known as unbleached.",
      "options": [
-      "roots",
+      "cells",
       "dried",
       "family",
-      "cells"
+      "roots"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Deprived of its roots & outer dark tissues & known as unbleached.”",
      "difficulty": "easy"
     },
     {
      "prompt": "______ root & root stock of Polygala senega, Family Polygalaceae.",
      "options": [
-      "Cells",
       "Dried",
+      "Family",
       "Ginseng",
-      "Family"
+      "Cells"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Dried root & root stock of Polygala senega, Family Polygalaceae.”",
      "difficulty": "easy"
     },
@@ -9983,11 +9997,11 @@ export default {
      "prompt": "Liquorice, Senega, ______, Dioscorea, Rhubarb, Squill, Gentian, Jalap, Sarsaparilla.",
      "options": [
       "Cells",
-      "Family",
       "Ginseng",
-      "Phenolic"
+      "Phenolic",
+      "Family"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Liquorice, Senega, Ginseng, Dioscorea, Rhubarb, Squill, Gentian, Jalap, Sarsaparilla.”",
      "difficulty": "easy"
     }
@@ -10158,23 +10172,23 @@ export default {
      "prompt": "The expectorant ______ is due to the irritant effect of emetine & cephaline on the GIT, which causes a reflex increase in the secretion of respiratory tract fluid.",
      "options": [
       "chrysophanol",
-      "colchicum",
+      "action",
       "collected",
-      "action"
+      "colchicum"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “The expectorant action is due to the irritant effect of emetine & cephaline on the GIT, which causes a reflex increase in the secretion of respiratory tract fluid.”",
      "difficulty": "hard"
     },
     {
      "prompt": "______ preparations are used to relieve the pain and inflammations and shorten the duration of acute gout but must be employed with caution.",
      "options": [
-      "Colchicum",
+      "Chrysophanol",
       "Collected",
-      "Color",
-      "Chrysophanol"
+      "Colchicum",
+      "Color"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Colchicum preparations are used to relieve the pain and inflammations and shorten the duration of acute gout but must be employed with caution.”",
      "difficulty": "medium"
     },
@@ -10182,23 +10196,23 @@ export default {
      "prompt": "In the ______ of amoebic dysentery, emetine hydrochloride is given by injection and emetine & bismuth iodide by mouth.",
      "options": [
       "chrysophanol",
-      "treatment",
+      "collected",
       "color",
-      "collected"
+      "treatment"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “In the treatment of amoebic dysentery, emetine hydrochloride is given by injection and emetine & bismuth iodide by mouth.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Roots are ______ from soil by picking with a pointed stick, then dried in the sun.",
      "options": [
-      "chrysophanol",
-      "color",
       "collected",
-      "corms"
+      "color",
+      "corms",
+      "chrysophanol"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Roots are collected from soil by picking with a pointed stick, then dried in the sun.”",
      "difficulty": "medium"
     },
@@ -10206,23 +10220,23 @@ export default {
      "prompt": "______ are often collected in early summer in June or July i.e.",
      "options": [
       "Chrysophanol",
-      "Color",
+      "Corms",
       "Dioscorea",
-      "Corms"
+      "Color"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Corms are often collected in early summer in June or July i.e.”",
      "difficulty": "easy"
     },
     {
      "prompt": "______ rhizome & big roots of Rheum palmatum, Rheum officinale deprived of most of the bark Except Rheum rhaponticum, Family.",
      "options": [
-      "Dried",
+      "Chrysophanol",
       "Color",
-      "Dioscorea",
-      "Chrysophanol"
+      "Dried",
+      "Dioscorea"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Dried rhizome & big roots of Rheum palmatum, Rheum officinale deprived of most of the bark Except Rheum rhaponticum, Family.”",
      "difficulty": "medium"
     },
@@ -10230,23 +10244,23 @@ export default {
      "prompt": "Shake with ether, separate the ether layer, then add NH3, rose red ______ in aqueous layer.",
      "options": [
       "chrysophanol",
-      "color",
+      "dioscorea",
       "emetine",
-      "dioscorea"
+      "color"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Shake with ether, separate the ether layer, then add NH3, rose red color in aqueous layer.”",
      "difficulty": "medium"
     },
     {
      "prompt": "As an emetic: Due to local irritation of the gastric mucosa, this produces ______ vomiting action.",
      "options": [
-      "rhein",
-      "rheum",
       "reflex",
-      "rhizome"
+      "rheum",
+      "rhizome",
+      "rhein"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “As an emetic: Due to local irritation of the gastric mucosa, this produces reflex vomiting action.”",
      "difficulty": "medium"
     }
@@ -10436,34 +10450,34 @@ export default {
      "options": [
       "acids",
       "alcohol",
-      "drops",
-      "alkaloids"
+      "alkaloids",
+      "drops"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Borax Test for Anthranols: Add 0.2 g of borax to 5 ml of the aloe soln. and boil. Pour few drops of this soln. to a test tube of water, a green florescence is produced.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Shake an ______ of freshly powdered colophony in petroleum ether and filter. Shake the filtrate with an equal volume of dil. Copper acetate, a bright blue green colour is produced in the organic layer.",
      "options": [
-      "acids",
+      "amount",
       "alcohol",
       "alkaloids",
-      "amount"
+      "acids"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Shake an amount of freshly powdered colophony in petroleum ether and filter. Shake the filtrate with an equal volume of dil. Copper acetate, a bright blue green colour is produced in the organic layer.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The 2 principal constituents are agarose (the neutral galactose polymer free from sulphate ion), responsible for the gel strength of agar and agaropectin (the sulphonated ______) responsible for making its viscosity.",
      "options": [
+      "acids",
       "polysaccharide",
-      "alcohol",
       "alkaloids",
-      "acids"
+      "alcohol"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “The 2 principal constituents are agarose (the neutral galactose polymer free from sulphate ion), responsible for the gel strength of agar and agaropectin (the sulphonated polysaccharide) responsible for making its viscosity.”",
      "difficulty": "hard"
     },
@@ -10471,11 +10485,11 @@ export default {
      "prompt": "The ______ is put in boxes and left to cool and dry to form a jelly which is finally cut by knives into strips or bars and dried.",
      "options": [
       "acids",
+      "alcohol",
       "decoction",
-      "alkaloids",
-      "alcohol"
+      "alkaloids"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “The decoction is put in boxes and left to cool and dry to form a jelly which is finally cut by knives into strips or bars and dried.”",
      "difficulty": "hard"
     },
@@ -10484,34 +10498,34 @@ export default {
      "options": [
       "plants",
       "potent",
-      "products",
-      "powder"
+      "powder",
+      "products"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “The Aloe gel is composed of polysaccharides, vitamins and minerals and is used in cosmetic purposes (Aloe vera products) for its emollient, moisturizing and healing properties.”",
      "difficulty": "hard"
     },
     {
      "prompt": "To a 1% soln. of ______ in acetic anhydride, add an amount of sulphuric acid, a bright purplish-red colour is produced rapidly changing to violet.",
      "options": [
-      "cases",
+      "colophony",
       "color",
       "colour",
-      "colophony"
+      "cases"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “To a 1% soln. of colophony in acetic anhydride, add an amount of sulphuric acid, a bright purplish-red colour is produced rapidly changing to violet.”",
      "difficulty": "hard"
     },
     {
      "prompt": "It is the dried mucilagenous substance prepared from evaporating the ______ decoction of Gelidium species Family Gelidiaeae and bother closely related allied red algae.",
      "options": [
+      "acids",
       "aqueous",
-      "alcohol",
       "alkaloids",
-      "acids"
+      "alcohol"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “It is the dried mucilagenous substance prepared from evaporating the aqueous decoction of Gelidium species Family Gelidiaeae and bother closely related allied red algae.”",
      "difficulty": "hard"
     },
@@ -10519,11 +10533,11 @@ export default {
      "prompt": "Aloes is the solid residue obtained by the evaporation of the liquid which drains from transversely cut leaves of several Aloe species ______ Liliaceae.",
      "options": [
       "Filter",
+      "Followed",
       "Family",
-      "Formed",
-      "Followed"
+      "Formed"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Aloes is the solid residue obtained by the evaporation of the liquid which drains from transversely cut leaves of several Aloe species Family Liliaceae.”",
      "difficulty": "hard"
     }
@@ -11030,34 +11044,34 @@ export default {
      "options": [
       "aldehyde",
       "alkaloids",
-      "anthraquinone",
-      "anthraquinones"
+      "anthraquinones",
+      "anthraquinone"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “The fresh bark is unsuitable (causes gripping and nausea). During storage enzymatic hydrolysis and oxidation modify the anthraquinone constituents and thus the cathartic activity.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The cortex is the main source of ______ ingredients (alkaloids in Cinchona, volatile oil in Cinnamon, saponins in Quillaia, anthraquinones in Cascara).",
      "options": [
-      "agent",
+      "active",
       "aldehyde",
       "alkaloids",
-      "active"
+      "agent"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “The cortex is the main source of active ingredients (alkaloids in Cinchona, volatile oil in Cinnamon, saponins in Quillaia, anthraquinones in Cascara).”",
      "difficulty": "medium"
     },
     {
      "prompt": "Pharmacology: salicin is converted by intestinal flora to salicylic acid. Uses: ______, rheumatic ailments, headaches, common cold/influenza, analgesic for headache and toothache.",
      "options": [
+      "family",
       "fever",
-      "ferric",
       "fibres",
-      "family"
+      "ferric"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Pharmacology: salicin is converted by intestinal flora to salicylic acid. Uses: fever, rheumatic ailments, headaches, common cold/influenza, analgesic for headache and toothache.”",
      "difficulty": "medium"
     },
@@ -11065,11 +11079,11 @@ export default {
      "prompt": "Quassia family is Simaroubaceae (slide: Simarubaceae). ______/Cinnamon/Hamamelis names as on slides. Pomegranate family: Punicaceae (as on slide).",
      "options": [
       "Cambium",
+      "Cascara",
       "Cinchona",
-      "Cascarosides",
-      "Cascara"
+      "Cascarosides"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Quassia family is Simaroubaceae (slide: Simarubaceae). Cinchona/Cinnamon/Hamamelis names as on slides. Pomegranate family: Punicaceae (as on slide).”",
      "difficulty": "medium"
     },
@@ -11078,34 +11092,34 @@ export default {
      "options": [
       "Cambium",
       "Cascara",
-      "Channeled",
-      "Cascarosides"
+      "Cascarosides",
+      "Channeled"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Channeled = deeply concave on the inner side. Recurved = concave side is the outer side.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Incomplete bark = any layer removed (Quillaia is incomplete: ______ bark only).",
      "options": [
-      "incomplete",
+      "inner",
       "insect",
       "inside",
-      "inner"
+      "incomplete"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Incomplete bark = any layer removed (Quillaia is incomplete: inner bark only).”",
      "difficulty": "easy"
     },
     {
      "prompt": "Quercus infectoria (Fagaceae). Galls are collected before the ______ of the insect.",
      "options": [
+      "emerald",
       "escape",
-      "epiphytes",
       "eugenol",
-      "emerald"
+      "epiphytes"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Quercus infectoria (Fagaceae). Galls are collected before the escape of the insect.”",
      "difficulty": "easy"
     },
@@ -11113,11 +11127,11 @@ export default {
      "prompt": "Their ______ and number are used to distinguish the bark type.",
      "options": [
       "salicin",
+      "salicylic",
       "shape",
-      "salix",
-      "salicylic"
+      "salix"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Their shape and number are used to distinguish the bark type.”",
      "difficulty": "easy"
     }
@@ -11299,11 +11313,11 @@ export default {
      "prompt": "Lobeline: spasmodic asthma, chronic bronchitis, anti-smoking (nicotine substitute), lobeline HCl injection = respiratory ______ for newborns.",
      "options": [
       "alkaloids",
+      "lobeline",
       "stimulant",
-      "menthol",
-      "lobeline"
+      "menthol"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Lobeline: spasmodic asthma, chronic bronchitis, anti-smoking (nicotine substitute), lobeline HCl injection = respiratory stimulant for newborns.”",
      "difficulty": "medium"
     },
@@ -11312,22 +11326,22 @@ export default {
      "options": [
       "alkaloids",
       "lobeline",
-      "resin",
-      "menthol"
+      "menthol",
+      "resin"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “THC/resin: sedative (hysteria, mania), analgesic (neuralgia), anti-emetic in chemotherapy, appetite stimulant (AIDS), CNS stimulant.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______ oil rich in citral (geranial + neral).",
      "options": [
-      "Alkaloids",
+      "Volatile",
       "Lobeline",
       "Menthol",
-      "Volatile"
+      "Alkaloids"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Volatile oil rich in citral (geranial + neral).”",
      "difficulty": "easy"
     }
@@ -11483,11 +11497,11 @@ export default {
      "prompt": "Quinoline alkaloids (~30, total = totaquine): quinine + quinidine, cinchonine + ______ (stereoisomer pairs).",
      "options": [
       "cinchonine",
+      "cinnamic",
       "cinchonidine",
-      "condensed",
-      "cinnamic"
+      "condensed"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Quinoline alkaloids (~30, total = totaquine): quinine + quinidine, cinchonine + cinchonidine (stereoisomer pairs).”",
      "difficulty": "medium"
     },
@@ -11496,34 +11510,34 @@ export default {
      "options": [
       "Aldehyde",
       "Antioxidant",
-      "Local",
-      "Astringent"
+      "Astringent",
+      "Local"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Local antibacterial (sore throat mouthwash), fungistatic, respiratory complaints, chronic gout/rheumatism (folk), bed sores.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Salts of quinic acid + cinchotannic acid (______ tannins → cinchona red).",
      "options": [
-      "cinchonine",
+      "condensed",
       "cinnamic",
       "colour",
-      "condensed"
+      "cinchonine"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Salts of quinic acid + cinchotannic acid (condensed tannins → cinchona red).”",
      "difficulty": "easy"
     },
     {
      "prompt": "Volatile oil: antispasmodic (mild GIT cramps), antiflatulent, carminative, flavouring, aromatic antiseptic (______).",
      "options": [
+      "aldehyde",
       "eugenol",
-      "antioxidant",
       "astringent",
-      "aldehyde"
+      "antioxidant"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Volatile oil: antispasmodic (mild GIT cramps), antiflatulent, carminative, flavouring, aromatic antiseptic (eugenol).”",
      "difficulty": "easy"
     },
@@ -11531,11 +11545,11 @@ export default {
      "prompt": "Same uses as cinnamon (more ______ and mucilaginous).",
      "options": [
       "aldehyde",
+      "antioxidant",
       "astringent",
-      "cinchonine",
-      "antioxidant"
+      "cinchonine"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Same uses as cinnamon (more astringent and mucilaginous).”",
      "difficulty": "easy"
     },
@@ -11544,34 +11558,34 @@ export default {
      "options": [
       "Aldehyde",
       "Antioxidant",
-      "Tannins",
-      "Cinchonine"
+      "Cinchonine",
+      "Tannins"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Tannins (up to 10%): gallic acid + hamamelitannin.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Topical: inflammatory skin conditions (acne), ______, varicose veins.",
      "options": [
-      "aldehyde",
+      "hemorrhoids",
       "antioxidant",
       "cinchonine",
-      "hemorrhoids"
+      "aldehyde"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Topical: inflammatory skin conditions (acne), hemorrhoids, varicose veins.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Local astringent (piles, hemorrhoids), alkaloid poisoning, ______, anti-inflammatory.",
      "options": [
+      "aldehyde",
       "antioxidant",
-      "cinchonine",
       "cinnamic",
-      "aldehyde"
+      "cinchonine"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Local astringent (piles, hemorrhoids), alkaloid poisoning, antioxidant, anti-inflammatory.”",
      "difficulty": "easy"
     }
@@ -11689,34 +11703,34 @@ export default {
      "options": [
       "abnormal",
       "cambia",
-      "little",
-      "circles"
+      "circles",
+      "little"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Stellate cambium, little xylem, wide phloem, wide medullary rays, welldeveloped pith.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Tertiary ______ in the xylem as circles, curves or concentric rings.",
      "options": [
-      "abnormal",
+      "cambia",
       "circles",
       "curves",
-      "cambia"
+      "abnormal"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Tertiary cambia in the xylem as circles, curves or concentric rings.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Only ______ produced on both sides of tertiary cambia.",
      "options": [
+      "abnormal",
       "parenchyma",
-      "circles",
       "curves",
-      "abnormal"
+      "circles"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Only parenchyma produced on both sides of tertiary cambia.”",
      "difficulty": "easy"
     },
@@ -11724,11 +11738,11 @@ export default {
      "prompt": "______ at one place → external ridge (keel).",
      "options": [
       "Circles",
+      "Curves",
       "Abnormal",
-      "Developed",
-      "Curves"
+      "Developed"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Abnormal at one place → external ridge (keel).”",
      "difficulty": "easy"
     },
@@ -11737,34 +11751,34 @@ export default {
      "options": [
       "circles",
       "curves",
-      "phloem",
-      "developed"
+      "developed",
+      "phloem"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Small dense xylem, weak phloem, starchy phelloderm.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Tertiary cambia as ______ and curves.",
      "options": [
-      "curves",
+      "circles",
       "developed",
       "interxylary",
-      "circles"
+      "curves"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Tertiary cambia as circles and curves.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Well ______, main part of root.",
      "options": [
+      "curves",
       "developed",
-      "interxylary",
       "medullary",
-      "curves"
+      "interxylary"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Well developed, main part of root.”",
      "difficulty": "easy"
     },
@@ -11772,11 +11786,11 @@ export default {
      "prompt": "______ parenchyma with scattered vessel groups.",
      "options": [
       "Curves",
+      "Interxylary",
       "Mostly",
-      "Medullary",
-      "Interxylary"
+      "Medullary"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Mostly parenchyma with scattered vessel groups.”",
      "difficulty": "easy"
     }
@@ -12075,12 +12089,12 @@ export default {
     {
      "prompt": "The non-aqueous solvents are used when the ______ ingredients not insure complete solubility or unstable in aqueous solvents. Also, the non-aqueous solvents over an advantage over the aqueous in that it can be used for depot therapy (releasing the drugs slowly). It is essential that in choosing a suitable solvent, its toxicity, irritancy and sensitizing potential are taken into account, as well as its flammability, cost, stability and compatibility with other excipients. A far wider range of solvents are available for use as part of the manufacture of pharmaceuticals. In these instances the solvent is removed before packaging and is therefore not present in the final products ( such as acetone, light petroleum and chloroform).",
      "options": [
-      "acids",
       "active",
+      "added",
       "agent",
-      "added"
+      "acids"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “The non-aqueous solvents are used when the active ingredients not insure complete solubility or unstable in aqueous solvents. Also, the non-aqueous solvents over an advantage over the aqueous in that it can be used for depot therapy (releasing the drugs slowly). It is essential that in choosing a suitable solvent, its toxicity, irritancy and sensitizing potential are taken into account, as well as its flammability, cost, stability and compatibility with other excipients. A far wider range of solvents are available for use as part of the manufacture of pharmaceuticals. In these instances the solvent is removed before packaging and is therefore not present in the final products ( such as acetone, light petroleum and chloroform).”",
      "difficulty": "hard"
     },
@@ -12088,11 +12102,11 @@ export default {
      "prompt": "I-Solutions for Internal Use:1- Oral solutions, syrups, elixirs, spirits, and tinctures are prepared and used for the specific effects of the medicinal agents they carry. In these preparations, the medicinal agents are intended to provide systemic effects. The fact that they are administered in solution form usually means that they are soluble in aqueous systems and their absorption from the gastrointestinal tract into the systemic circulation may be expected to occur more rapidly than from suspension or solid dosage forms of the same medicinal ______.",
      "options": [
       "acids",
-      "added",
       "agent",
-      "agents"
+      "agents",
+      "added"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “I-Solutions for Internal Use:1- Oral solutions, syrups, elixirs, spirits, and tinctures are prepared and used for the specific effects of the medicinal agents they carry. In these preparations, the medicinal agents are intended to provide systemic effects. The fact that they are administered in solution form usually means that they are soluble in aqueous systems and their absorption from the gastrointestinal tract into the systemic circulation may be expected to occur more rapidly than from suspension or solid dosage forms of the same medicinal agent.”",
      "difficulty": "hard"
     },
@@ -12101,34 +12115,34 @@ export default {
      "options": [
       "dissolution",
       "dissolved",
-      "distillation",
-      "diluted"
+      "diluted",
+      "distillation"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Example of this, the preparation of peppermint, caraway and cinnamon concentrates as follow: 2 ml of the essential oil is dissolved in 60 ml of 90% ethyl alcohol, a successive small portions of purified water are added with shaking to produce 100 ml total volume. Then after, 5 g of sterilized purified talc is added with occasional shaking for several hours and filter. Upon uses, one volume of concentrate is diluted with 39 volume of purified water. The produced solution contain less than 1.5% alcohol.”",
      "difficulty": "hard"
     },
     {
      "prompt": "In some cases this property may be an advantage, but the lack of selectivity can be responsible for ______ solutions containing unwanted substances such as inorganic salts and organic impurities. This is one reason why water is rarely used for the extraction of active constituents from vegetable sources. Naturally occurring water contains dissolved minerals indigenous to the region, such as calcium, magnesium, iron+3, sodium and potassium ions. Hard water contains calcium and magnesium cations.",
      "options": [
-      "aqueous",
+      "acids",
       "added",
       "agents",
-      "acids"
+      "aqueous"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “In some cases this property may be an advantage, but the lack of selectivity can be responsible for aqueous solutions containing unwanted substances such as inorganic salts and organic impurities. This is one reason why water is rarely used for the extraction of active constituents from vegetable sources. Naturally occurring water contains dissolved minerals indigenous to the region, such as calcium, magnesium, iron+3, sodium and potassium ions. Hard water contains calcium and magnesium cations.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Solutions of gases in liquids are characteristic of aerosols, in which the propellant gas is dispersed or dissolved in the solvent under pressure. On actuation of the valve mechanism the propellant ejects the product from the ______. The propellant immediately evaporates, leaving the active agent in the form of tiny droplets or particles or within a foam structure.",
      "options": [
-      "children",
       "container",
+      "components",
       "constituents",
-      "components"
+      "children"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Solutions of gases in liquids are characteristic of aerosols, in which the propellant gas is dispersed or dissolved in the solvent under pressure. On actuation of the valve mechanism the propellant ejects the product from the container. The propellant immediately evaporates, leaving the active agent in the form of tiny droplets or particles or within a foam structure.”",
      "difficulty": "hard"
     },
@@ -12136,11 +12150,11 @@ export default {
      "prompt": "To separate a mixture of liquids, the liquid can be heated to force ______, which have different boiling points, into the gas phase. The gas is then condensed back into liquid form and collected. Repeating the process on the collected liquid to improve the purity of the product, the process which is called double distillation.",
      "options": [
       "children",
-      "constituents",
       "components",
-      "contains"
+      "contains",
+      "constituents"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “To separate a mixture of liquids, the liquid can be heated to force components, which have different boiling points, into the gas phase. The gas is then condensed back into liquid form and collected. Repeating the process on the collected liquid to improve the purity of the product, the process which is called double distillation.”",
      "difficulty": "hard"
     },
@@ -12149,22 +12163,22 @@ export default {
      "options": [
       "acids",
       "added",
-      "alcohol",
-      "agents"
+      "agents",
+      "alcohol"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “By varying the proportion of the two agents, the active constituents may be selectively dissolved and extracted. Alcohol, USP, is 94.9% to 96.0% C2H5OH by volume (i.e., v/v) when determined at 15.56°C. Dehydrated Alcohol, USP, contains not less than 99.5% C2H5OH by volume and is used when an essentially water-free alcohol is desired.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The product is volatile and flammable and should be stored in a tight container remote from fire. It is employed as a rubefacient externally and as a soothing rub for bedridden patients, a germicide for instruments, and a skin cleanser prior to ______. It is also used as a vehicle for topical preparations.",
      "options": [
-      "injection",
+      "acids",
       "added",
       "alcohol",
-      "acids"
+      "injection"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “The product is volatile and flammable and should be stored in a tight container remote from fire. It is employed as a rubefacient externally and as a soothing rub for bedridden patients, a germicide for instruments, and a skin cleanser prior to injection. It is also used as a vehicle for topical preparations.”",
      "difficulty": "hard"
     }
@@ -12912,34 +12926,34 @@ export default {
      "options": [
       "agent",
       "alcohol",
-      "agents",
-      "application"
+      "application",
+      "agents"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “It is an aqueous solutions designed for application into body cavities. It is used as cleansing or antiseptic agents. Many types of douches are available such as: eye, nasal, pharyngeal and vaginal douches. Bulb syringe used to introduce these solutions into the required body parts or cavities. Douches can be present in the form of ready solution for application after dilution or in the form of compressed tablets or powder for dissolution in the required volume of water prior to application.”",
      "difficulty": "hard"
     },
     {
      "prompt": "As before, the concentration of co-solvents employed is dependent on the concentration of alcohol present, the type of co-solvent used and the solubility of the other ingredients in the alcohol/co-solvent blend. The following pharmacopoeial monographs shows the concentration of co-solvents in specific examples of the pharmaceutical ______. Two examples in the USP that illustrate the range of concentrations of co-solvents are Phenobarbital.",
      "options": [
-      "elixir",
+      "elixirs",
       "employed",
       "enhance",
-      "elixirs"
+      "elixir"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “As before, the concentration of co-solvents employed is dependent on the concentration of alcohol present, the type of co-solvent used and the solubility of the other ingredients in the alcohol/co-solvent blend. The following pharmacopoeial monographs shows the concentration of co-solvents in specific examples of the pharmaceutical elixirs. Two examples in the USP that illustrate the range of concentrations of co-solvents are Phenobarbital.”",
      "difficulty": "hard"
     },
     {
      "prompt": "It should be noted, however, that the high concentration of ______ prohibits the incorporation of high concentrations of sucrose due to the limited solubility of this sweetening agent in the elixir vehicle. To obviate this problem, saccharin sodium, an agent which is used in small quantities and which exhibits the required solubility profile in the elixir, is employed.",
      "options": [
+      "agent",
       "alcohol",
-      "application",
       "aqueous",
-      "agent"
+      "application"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “It should be noted, however, that the high concentration of alcohol prohibits the incorporation of high concentrations of sucrose due to the limited solubility of this sweetening agent in the elixir vehicle. To obviate this problem, saccharin sodium, an agent which is used in small quantities and which exhibits the required solubility profile in the elixir, is employed.”",
      "difficulty": "hard"
     },
@@ -12947,11 +12961,11 @@ export default {
      "prompt": "Linctuses are viscous preparations that contain the therapeutic ______ dissolved in a vehicle composed of a high percentage of sucrose and, if required, other sweetening agents. These formulations are administered orally and are primarily employed for the treatment of cough, due to their soothing actions on the inflamed mucous membranes.",
      "options": [
       "application",
+      "aqueous",
       "agent",
-      "bowel",
-      "aqueous"
+      "bowel"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Linctuses are viscous preparations that contain the therapeutic agent dissolved in a vehicle composed of a high percentage of sucrose and, if required, other sweetening agents. These formulations are administered orally and are primarily employed for the treatment of cough, due to their soothing actions on the inflamed mucous membranes.”",
      "difficulty": "hard"
     },
@@ -12960,34 +12974,34 @@ export default {
      "options": [
       "application",
       "aqueous",
-      "designed",
-      "bowel"
+      "bowel",
+      "designed"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “A preparation designed for topical application. The active ingredients are dissolved in a base consists of pyroxiline (nitrocellulose) (film former) solubilized in alcohol/ether or alcohol/acetone. Upon application, the solvent evaporated leave a tough flexible film that will seal small cuts or hold a drug in intimate contact with the skin.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Sweetening agents. The ______ of sucrose in elixirs is less than that in syrups and accordingly elixirs require the addition of sweetening agents. The types of sweetening agents used are similar to those used in syrups, namely syrup, sorbitol solution and artificial sweeteners such as saccharin sodium.",
      "options": [
-      "cavities",
+      "concentration",
       "co-solvent",
       "co-solvents",
-      "concentration"
+      "cavities"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Sweetening agents. The concentration of sucrose in elixirs is less than that in syrups and accordingly elixirs require the addition of sweetening agents. The types of sweetening agents used are similar to those used in syrups, namely syrup, sorbitol solution and artificial sweeteners such as saccharin sodium.”",
      "difficulty": "hard"
     },
     {
      "prompt": "They are solution or mixtures of medicaments in not less than 50% by weight of glycerin, so, most of them are viscous or jelly-like consistency. They are hygroscopic solution and used mainly as a ______ in otic drops.It should be kept in a tight container.",
      "options": [
+      "application",
       "vehicle",
-      "aqueous",
       "bowel",
-      "application"
+      "aqueous"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “They are solution or mixtures of medicaments in not less than 50% by weight of glycerin, so, most of them are viscous or jelly-like consistency. They are hygroscopic solution and used mainly as a vehicle in otic drops.It should be kept in a tight container.”",
      "difficulty": "hard"
     },
@@ -12995,11 +13009,11 @@ export default {
      "prompt": "They are alcoholic or hydroalcoholic solutions of volatile oils intended , mainly as flavoring agents. They are prepared by simple ______ or by maceration, in which, the leave of interest are macerated in purified water to extract water-soluble materials.",
      "options": [
       "small",
+      "solubility",
       "solution",
-      "solutions",
-      "solubility"
+      "solutions"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “They are alcoholic or hydroalcoholic solutions of volatile oils intended , mainly as flavoring agents. They are prepared by simple solution or by maceration, in which, the leave of interest are macerated in purified water to extract water-soluble materials.”",
      "difficulty": "hard"
     }
@@ -13284,8 +13298,8 @@ export default {
      "kind": "definition"
     },
     {
-     "front": "The formulation of suspensions for oral administration requires consideration of both the physical properties of the ______ agent and the excipients required to ensure that the formulation is physically stable and suitable for administration to patients.",
-     "back": "Therapeutic",
+     "front": "The ______ of suspensions for oral administration requires consideration of both the physical properties of the therapeutic agent and the excipients required to ensure that the formulation is physically stable and suitable for administration to patients.",
+     "back": "Formulation",
      "kind": "cloze"
     },
     {
@@ -13294,8 +13308,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Physical ______ of the therapeutic agent.",
-     "back": "Properties",
+     "front": "Physical properties of the ______ agent.",
+     "back": "Therapeutic",
      "kind": "cloze"
     },
     {
@@ -13329,8 +13343,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Crystallization of the dissolved drug may then occur on the surface of the larger particles, thereby increasing the average diameter of the suspended drug particles. This may therefore have implications regarding the physical stability of the suspension. One method that may be employed to reduce crystal growth is the inclusion of hydrophilic polymers within the ______. These adsorb on to the suspended drug particles and offer a protective effect. In light of the potential problems associated with crystal growth, it is customary in formulation development to expose the suspension formulation to temperature cycling (e.g. repeated freeze–thaw cycles) and monitor changes in the average particle diameter and physical stability.",
-     "back": "Formulation",
+     "front": "Crystallization of the dissolved drug may then occur on the surface of the larger particles, thereby increasing the average diameter of the suspended drug particles. This may therefore have implications regarding the physical stability of the ______. One method that may be employed to reduce crystal growth is the inclusion of hydrophilic polymers within the formulation. These adsorb on to the suspended drug particles and offer a protective effect. In light of the potential problems associated with crystal growth, it is customary in formulation development to expose the suspension formulation to temperature cycling (e.g. repeated freeze–thaw cycles) and monitor changes in the average particle diameter and physical stability.",
+     "back": "Suspension",
      "kind": "cloze"
     }
    ],
@@ -13463,23 +13477,23 @@ export default {
      "prompt": "Problem: ionic by-products form. If their concentration is too high, the precipitate must be washed with an ______ solvent.",
      "options": [
       "adsorb",
-      "aqueous",
+      "agent",
       "agents",
-      "agent"
+      "aqueous"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Problem: ionic by-products form. If their concentration is too high, the precipitate must be washed with an aqueous solvent.”",
      "difficulty": "medium"
     },
     {
      "prompt": "With the wetting ______ or a humectant to a smooth paste, which is then diluted with the vehicle.",
      "options": [
-      "adsorb",
-      "agents",
       "agent",
-      "alginate"
+      "agents",
+      "alginate",
+      "adsorb"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “With the wetting agent or a humectant to a smooth paste, which is then diluted with the vehicle.”",
      "difficulty": "medium"
     },
@@ -13487,23 +13501,23 @@ export default {
      "prompt": "Anionic polymers (e.g. CMC, ______, xanthan) are used with di- or trivalent ions (Mg2+, Ca2+, Al3+).",
      "options": [
       "adsorb",
-      "agents",
+      "alginate",
       "bacteria",
-      "alginate"
+      "agents"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Anionic polymers (e.g. CMC, alginate, xanthan) are used with di- or trivalent ions (Mg2+, Ca2+, Al3+).”",
      "difficulty": "medium"
     },
     {
      "prompt": "Enough to enhance repulsion at ______ range, but not so much that flocculation is prevented.",
      "options": [
-      "close",
+      "cellulose",
       "chain",
-      "change",
-      "cellulose"
+      "close",
+      "change"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Enough to enhance repulsion at close range, but not so much that flocculation is prevented.”",
      "difficulty": "medium"
     },
@@ -13511,23 +13525,23 @@ export default {
      "prompt": "______: controls pH e.g., citric acid / sodium citrate is the most common system.",
      "options": [
       "Adsorb",
-      "Buffer",
+      "Agents",
       "Bacteria",
-      "Agents"
+      "Buffer"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Buffer: controls pH e.g., citric acid / sodium citrate is the most common system.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Recovery should be rapid, so ______ stay suspended while the dose is measured.",
      "options": [
-      "particle",
-      "physical",
       "particles",
-      "polymer"
+      "physical",
+      "polymer",
+      "particle"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Recovery should be rapid, so particles stay suspended while the dose is measured.”",
      "difficulty": "medium"
     },
@@ -13535,23 +13549,23 @@ export default {
      "prompt": "No flow until a minimum stress is applied (clays, carbomer, ______ systems).",
      "options": [
       "adsorb",
-      "agents",
+      "flocculated",
       "bacteria",
-      "flocculated"
+      "agents"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “No flow until a minimum stress is applied (clays, carbomer, flocculated systems).”",
      "difficulty": "easy"
     },
     {
      "prompt": "______ is lost on heating above ~60 °C because the chains depolymerise.",
      "options": [
-      "Viscosity",
+      "Adsorb",
       "Agents",
-      "Bacteria",
-      "Adsorb"
+      "Viscosity",
+      "Bacteria"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Viscosity is lost on heating above ~60 °C because the chains depolymerise.”",
      "difficulty": "easy"
     }
@@ -13760,23 +13774,23 @@ export default {
      "prompt": "A heterogeneous dispersed system in which one substance is divided into minute particles of 1 nm to 1000 nm (______ particles), dispersed throughout a second substance, usually a liquid.",
      "options": [
       "charge",
-      "charged",
+      "colloidal",
       "coarse",
-      "colloidal"
+      "charged"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “A heterogeneous dispersed system in which one substance is divided into minute particles of 1 nm to 1000 nm (colloidal particles), dispersed throughout a second substance, usually a liquid.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The diffuse layer carries a ______ equal and opposite to the fixed layer, so the system is neutral overall ii- The electrical double layer.",
      "options": [
-      "charge",
+      "charged",
       "coarse",
-      "colloid",
-      "charged"
+      "charge",
+      "colloid"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “The diffuse layer carries a charge equal and opposite to the fixed layer, so the system is neutral overall ii- The electrical double layer.”",
      "difficulty": "hard"
     },
@@ -13784,23 +13798,23 @@ export default {
      "prompt": "Electrodialysis is carried out in a three compartment vessel with electrodes in the outer compartments containing ______ and the sol in the center compartment.",
      "options": [
       "acacia",
-      "water",
+      "across",
       "aggregate",
-      "across"
+      "water"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Electrodialysis is carried out in a three compartment vessel with electrodes in the outer compartments containing water and the sol in the center compartment.”",
      "difficulty": "hard"
     },
     {
      "prompt": "A ______ beam is scattered, so it is visible as a cone through a sol (intense for lyophobic, faint for lyophilic).",
      "options": [
-      "layer",
-      "liquid",
       "light",
-      "lyophilic"
+      "liquid",
+      "lyophilic",
+      "layer"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “A light beam is scattered, so it is visible as a cone through a sol (intense for lyophobic, faint for lyophilic).”",
      "difficulty": "medium"
     },
@@ -13808,23 +13822,23 @@ export default {
      "prompt": "A sol is a colloidal ______ of a solid in a liquid: aquasol / hydrosol (water) or alcosol (alcohol).",
      "options": [
       "depends",
-      "dialysis",
+      "dispersion",
       "diffuse",
-      "dispersion"
+      "dialysis"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “A sol is a colloidal dispersion of a solid in a liquid: aquasol / hydrosol (water) or alcosol (alcohol).”",
      "difficulty": "medium"
     },
     {
      "prompt": "If the medium is separated from the ______ phase, simply remixing re-forms the sol → reversible sols.",
      "options": [
-      "dispersed",
+      "depends",
       "dialysis",
-      "diffuse",
-      "depends"
+      "dispersed",
+      "diffuse"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “If the medium is separated from the dispersed phase, simply remixing re-forms the sol → reversible sols.”",
      "difficulty": "medium"
     },
@@ -13832,23 +13846,23 @@ export default {
      "prompt": "At the isoelectric point the ______ has the least charge and solvation, so it is least stable.",
      "options": [
       "charged",
-      "colloid",
+      "coarse",
       "colloids",
-      "coarse"
+      "colloid"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “At the isoelectric point the colloid has the least charge and solvation, so it is least stable.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Apply pressure (or suction) Solvent & small particles forced ______ a membrane while colloidal particles are retained.",
      "options": [
-      "acacia",
-      "aggregate",
       "across",
-      "arsenous"
+      "aggregate",
+      "arsenous",
+      "acacia"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Apply pressure (or suction) Solvent & small particles forced across a membrane while colloidal particles are retained.”",
      "difficulty": "medium"
     }
@@ -14056,24 +14070,24 @@ export default {
     {
      "prompt": "Water, being the continuous phase, will conduct electricity Oil is the continuous phase will ______ throughout the system. Two metal electrodes, when placed in not conduct electricity. The tests such a preparation with a battery and suitable light source lamp will not glow or will only connected in series will cause the lamp to glow.",
      "options": [
-      "coalescence",
+      "conductivity",
       "colorless",
       "consistency",
-      "conductivity"
+      "coalescence"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Water, being the continuous phase, will conduct electricity Oil is the continuous phase will conductivity throughout the system. Two metal electrodes, when placed in not conduct electricity. The tests such a preparation with a battery and suitable light source lamp will not glow or will only connected in series will cause the lamp to glow.”",
      "difficulty": "hard"
     },
     {
      "prompt": "There are two principal types of emulsion a) Oil in water (o/w) : oil (or internal) phase is ______ as droplets through the external aqueous phase b) Water in oil (w/o) : the internal phase is composed of water droplets and the external phase is non-aqueous.",
      "options": [
+      "determine",
       "dispersed",
-      "dilution",
       "dispersions",
-      "determine"
+      "dilution"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “There are two principal types of emulsion a) Oil in water (o/w) : oil (or internal) phase is dispersed as droplets through the external aqueous phase b) Water in oil (w/o) : the internal phase is composed of water droplets and the external phase is non-aqueous.”",
      "difficulty": "hard"
     },
@@ -14081,11 +14095,11 @@ export default {
      "prompt": "If the viscosity is high → the diffusion of the surface-active ______ to the droplet surface will be reduced, as viscosity is inversely proportional to the diffusion coefficient of the surfactants.",
      "options": [
       "administration",
+      "agents",
       "agent",
-      "aqueous",
-      "agents"
+      "aqueous"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “If the viscosity is high → the diffusion of the surface-active agent to the droplet surface will be reduced, as viscosity is inversely proportional to the diffusion coefficient of the surfactants.”",
      "difficulty": "hard"
     },
@@ -14094,34 +14108,34 @@ export default {
      "options": [
       "administration",
       "aqueous",
-      "agents",
-      "coalescence"
+      "coalescence",
+      "agents"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Surface-active agents contain both hydrophilic and lipophilic groups and therefore it is the relative contributions of these that determine whether the agent is predominantly hydrophilic or lipophilic (hydrophobic).”",
      "difficulty": "hard"
     },
     {
      "prompt": "B) ______ with water: o/w emulsions may be diluted with water (as this is the composition of the external phase) whereas w/o emulsions cannot be diluted with water.",
      "options": [
-      "Determine",
+      "Dilution",
       "Dispersions",
       "Droplet",
-      "Dilution"
+      "Determine"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “B) Dilution with water: o/w emulsions may be diluted with water (as this is the composition of the external phase) whereas w/o emulsions cannot be diluted with water.”",
      "difficulty": "hard"
     },
     {
      "prompt": "C) Use of dyes: oil-soluble dyes (e.g. Scarlrt red & Sudan III ) will stain the ______ phase if the emulsion is an o/w emulsion whereas water-soluble dyes.",
      "options": [
+      "identify",
       "internal",
-      "increase",
       "ionic",
-      "identify"
+      "increase"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “C) Use of dyes: oil-soluble dyes (e.g. Scarlrt red & Sudan III ) will stain the internal phase if the emulsion is an o/w emulsion whereas water-soluble dyes.”",
      "difficulty": "hard"
     },
@@ -14129,11 +14143,11 @@ export default {
      "prompt": "If the therapeutic agent is irritant when applied topically, the irritancy may be reduced by formulation of the drug within the internal phase of an o/w ______.",
      "options": [
       "effect",
+      "emulsifier",
       "emulsion",
-      "emulsions",
-      "emulsifier"
+      "emulsions"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “If the therapeutic agent is irritant when applied topically, the irritancy may be reduced by formulation of the drug within the internal phase of an o/w emulsion.”",
      "difficulty": "hard"
     },
@@ -14142,10 +14156,10 @@ export default {
      "options": [
       "effect",
       "emulsifier",
-      "external",
-      "emulsions"
+      "emulsions",
+      "external"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “In general, if the viscosity of one phase is preferentially increased, there is a greater chance of that phase being the external phase of the emulsion.”",
      "difficulty": "hard"
     }
@@ -14354,11 +14368,11 @@ export default {
      "prompt": "Patients often believe that an ______ that shows evidence of creaming has exceeded its shelf-life. It is therefore important to understand the physicochemical basis of creaming in emulsions and, in so doing, reduce the rate of or inhibit this phenomenon.",
      "options": [
       "acacia",
-      "added",
       "emulsion",
-      "agents"
+      "agents",
+      "added"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Patients often believe that an emulsion that shows evidence of creaming has exceeded its shelf-life. It is therefore important to understand the physicochemical basis of creaming in emulsions and, in so doing, reduce the rate of or inhibit this phenomenon.”",
      "difficulty": "hard"
     },
@@ -14367,34 +14381,34 @@ export default {
      "options": [
       "acacia",
       "agents",
-      "arachis",
-      "added"
+      "added",
+      "arachis"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “A cationic surface-active agent (commonly used as a preservative in creams) is added to an emulsion in which the interfacial film of surface-active agents bears an anionic charge (e.g. due to sodium oleate, potassium oleate or sodium lauryl sulphate).”",
      "difficulty": "hard"
     },
     {
      "prompt": "Although flocculation may stabilize the formulation, there is also the possibility that the close location of the droplets (at the secondary minimum) would enable droplet ______ to occur if the mechanical properties of the interfacial film are compromised.",
      "options": [
-      "coalescence",
+      "acacia",
       "agents",
       "arachis",
-      "acacia"
+      "coalescence"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Although flocculation may stabilize the formulation, there is also the possibility that the close location of the droplets (at the secondary minimum) would enable droplet coalescence to occur if the mechanical properties of the interfacial film are compromised.”",
      "difficulty": "hard"
     },
     {
      "prompt": "One of the goals of the pharmaceutical scientist is to formulate an emulsion that is physically stable, i.e. where the ______ of the internal phase remain discrete, retain their diameter and are homogeneously dispersed throughout the formulation.",
      "options": [
-      "acacia",
       "droplets",
+      "agents",
       "arachis",
-      "agents"
+      "acacia"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “One of the goals of the pharmaceutical scientist is to formulate an emulsion that is physically stable, i.e. where the droplets of the internal phase remain discrete, retain their diameter and are homogeneously dispersed throughout the formulation.”",
      "difficulty": "hard"
     },
@@ -14402,11 +14416,11 @@ export default {
      "prompt": "O/W ______ are generally (but not exclusively) used for the topical administration of water-soluble drugs to the skin to achieve a local effect (e.g. for the treatment of infection or inflammation).",
      "options": [
       "acacia",
-      "agents",
       "creams",
-      "arachis"
+      "arachis",
+      "agents"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “O/W creams are generally (but not exclusively) used for the topical administration of water-soluble drugs to the skin to achieve a local effect (e.g. for the treatment of infection or inflammation).”",
      "difficulty": "hard"
     },
@@ -14415,34 +14429,34 @@ export default {
      "options": [
       "agents",
       "arachis",
-      "either",
-      "acacia"
+      "acacia",
+      "either"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “When two or more oily liquids are present, the (i) quantity of acacia required for each is calculated, and the sum of these quantities is used for the emulsion.”",
      "difficulty": "hard"
     },
     {
      "prompt": "In this way they are used in a dilute state as possible because some substances have “de-emulsifying” ______, i.e. they might unstabilize the emulsion if added in concentrated solution.",
      "options": [
-      "properties",
+      "phase",
       "phenomenon",
       "primary",
-      "phase"
+      "properties"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “In this way they are used in a dilute state as possible because some substances have “de-emulsifying” properties, i.e. they might unstabilize the emulsion if added in concentrated solution.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Microbial spoilage. Microbial growth generally leads to destabilization of the emulsion and is thought to be due to the microorganisms being able to metabolize the surface-active ______.",
      "options": [
-      "arachis",
       "agents",
+      "either",
       "emulsions",
-      "either"
+      "arachis"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Microbial spoilage. Microbial growth generally leads to destabilization of the emulsion and is thought to be due to the microorganisms being able to metabolize the surface-active agents.”",
      "difficulty": "hard"
     }
@@ -14622,12 +14636,12 @@ export default {
     {
      "prompt": "______ is added to the aqueous phase, which is heated to 70°C. At this point the oil phase is mixed with aqueous phase and the whole stirred continuously until cool.",
      "options": [
-      "Agents",
       "Tween",
+      "Aqueous",
       "Droplets",
-      "Aqueous"
+      "Agents"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Tween is added to the aqueous phase, which is heated to 70°C. At this point the oil phase is mixed with aqueous phase and the whole stirred continuously until cool.”",
      "difficulty": "hard"
     },
@@ -14635,11 +14649,11 @@ export default {
      "prompt": "The droplets are surrounded now by a coherent monolayer of flexible film formed by surface-active ______, which prevents coalescence between approaching droplets.",
      "options": [
       "aqueous",
-      "droplets",
       "agents",
-      "emulsion"
+      "emulsion",
+      "droplets"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “The droplets are surrounded now by a coherent monolayer of flexible film formed by surface-active agents, which prevents coalescence between approaching droplets.”",
      "difficulty": "medium"
     },
@@ -14648,34 +14662,34 @@ export default {
      "options": [
       "aqueous",
       "droplets",
-      "emulsion",
-      "phase"
+      "phase",
+      "emulsion"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “If it is more soluble in water than in oil the water will be the continuous phase, & vice versa.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Hydrated lyophilic colloids form multimolecular films around ______ of dispersed oil. It forms strong rigid film which produce o/w emulsion.",
      "options": [
-      "droplets",
+      "aqueous",
       "emulsion",
       "liquid",
-      "aqueous"
+      "droplets"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Hydrated lyophilic colloids form multimolecular films around droplets of dispersed oil. It forms strong rigid film which produce o/w emulsion.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Also, any hydrocolloid not adsorbed at the interface serves to increase the viscosity of the continuous ______ phase.",
      "options": [
-      "emulsion",
       "aqueous",
+      "liquid",
       "paraffin",
-      "liquid"
+      "emulsion"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Also, any hydrocolloid not adsorbed at the interface serves to increase the viscosity of the continuous aqueous phase.”",
      "difficulty": "medium"
     },
@@ -14683,11 +14697,11 @@ export default {
      "prompt": "These agents also lower interfacial tension markedly, and this contributes to stability of ______.",
      "options": [
       "liquid",
-      "paraffin",
       "emulsion",
-      "polyoxyethylene"
+      "polyoxyethylene",
+      "paraffin"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “These agents also lower interfacial tension markedly, and this contributes to stability of emulsion.”",
      "difficulty": "medium"
     },
@@ -14696,22 +14710,22 @@ export default {
      "options": [
       "liquid",
       "paraffin",
-      "sodium",
-      "soaps"
+      "soaps",
+      "sodium"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Ii. soaps of divalent and trivalent metals such as calcium oleate (w/o).”",
      "difficulty": "easy"
     },
     {
      "prompt": "Iv. alkyl sulphates such as ______ lauryl sulphate, cetyl, stearic alcohol (o/w).",
      "options": [
-      "sodium",
+      "liquid",
       "paraffin",
       "polyoxyethylene",
-      "liquid"
+      "sodium"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Iv. alkyl sulphates such as sodium lauryl sulphate, cetyl, stearic alcohol (o/w).”",
      "difficulty": "easy"
     }
@@ -15217,23 +15231,23 @@ export default {
      "prompt": "The ______ orients according to its solubility in each liquid, embedded more deeply in the phase where it is more soluble (e.g. soaps: hydrophilic + hydrophobic parts).",
      "options": [
       "effect",
-      "electrode",
+      "emulsifier",
       "electrolytes",
-      "emulsifier"
+      "electrode"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “The emulsifier orients according to its solubility in each liquid, embedded more deeply in the phase where it is more soluble (e.g. soaps: hydrophilic + hydrophobic parts).”",
      "difficulty": "hard"
     },
     {
      "prompt": "O/w switches to w/o (or vice versa), often when the ______ phase-volume ratio is exceeded: o:w = 74:26 for o/w.",
      "options": [
-      "critical",
+      "cationic",
       "cations",
-      "change",
-      "cationic"
+      "critical",
+      "change"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “O/w switches to w/o (or vice versa), often when the critical phase-volume ratio is exceeded: o:w = 74:26 for o/w.”",
      "difficulty": "medium"
     },
@@ -15241,23 +15255,23 @@ export default {
      "prompt": "Emulsions and ______ = disperse systems in which one immiscible liquid is dispersed as droplets in a second liquid.",
      "options": [
       "cationic",
-      "creams",
+      "cations",
       "change",
-      "cations"
+      "creams"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Emulsions and creams = disperse systems in which one immiscible liquid is dispersed as droplets in a second liquid.”",
      "difficulty": "medium"
     },
     {
      "prompt": "The phase whose viscosity is increased is more likely to be the ______ phase.",
      "options": [
-      "effect",
-      "electrode",
       "external",
-      "electrolytes"
+      "electrode",
+      "electrolytes",
+      "effect"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “The phase whose viscosity is increased is more likely to be the external phase.”",
      "difficulty": "medium"
     },
@@ -15265,23 +15279,23 @@ export default {
      "prompt": "Wedge shape (molecule shape, size, solubility) decides whether oil or water ______ are surrounded.",
      "options": [
       "gelatin",
-      "glucose",
+      "globules",
       "greater",
-      "globules"
+      "glucose"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Wedge shape (molecule shape, size, solubility) decides whether oil or water globules are surrounded.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______ a visual problem, homogeneous again on shaking (patients may think shelf-life is exceeded).",
      "options": [
-      "Mainly",
+      "Medium",
       "Membrane",
-      "Micelles",
-      "Medium"
+      "Mainly",
+      "Micelles"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Mainly a visual problem, homogeneous again on shaking (patients may think shelf-life is exceeded).”",
      "difficulty": "medium"
     },
@@ -15289,23 +15303,23 @@ export default {
      "prompt": "The phase in which the emulsifier is more soluble becomes the ______ phase.",
      "options": [
       "cationic",
-      "continuous",
+      "cations",
       "change",
-      "cations"
+      "continuous"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “The phase in which the emulsifier is more soluble becomes the continuous phase.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Liquids tend to the ______ surface area → a drop is a sphere.",
      "options": [
-      "medium",
-      "membrane",
       "minimum",
-      "micelles"
+      "membrane",
+      "micelles",
+      "medium"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Liquids tend to the minimum surface area → a drop is a sphere.”",
      "difficulty": "medium"
     }
@@ -15612,8 +15626,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Answer: Due to its potential bacterial contamination and the presence of indigenous ______ mineral ions (calcium, magnesium, iron, sodium, potassium).",
-     "back": "Dissolved",
+     "front": "Answer: Due to its potential bacterial contamination and the presence of indigenous dissolved mineral ions (calcium, ______, iron, sodium, potassium).",
+     "back": "Magnesium",
      "kind": "cloze"
     },
     {
@@ -15637,13 +15651,13 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Answer: To remove dissolved CO2 or O2 required to dissolve special drugs that are sensitive to oxidation or ______ by these gases.",
-     "back": "Degradation",
+     "front": "Q6. Why is water for injection free from ______ gases boiled for 10 minutes and immediately sealed before sterilization?",
+     "back": "Dissolved",
      "kind": "cloze"
     },
     {
-     "front": "Q7. Why must aromatic waters be protected from direct sunlight, excess heat, and stored in air-tight ______?",
-     "back": "Containers",
+     "front": "Answer: To remove dissolved CO2 or O2 required to dissolve special drugs that are sensitive to oxidation or ______ by these gases.",
+     "back": "Degradation",
      "kind": "cloze"
     }
    ],
@@ -15735,24 +15749,24 @@ export default {
     {
      "prompt": "Solutions of gases in liquids in which the propellant gas is dissolved or ______ in the solvent under pressure and evaporates on valve actuation.",
      "options": [
-      "dextrose",
+      "dispersed",
       "dispersion",
       "dissolved",
-      "dispersed"
+      "dextrose"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Solutions of gases in liquids in which the propellant gas is dissolved or dispersed in the solvent under pressure and evaporates on valve actuation.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Topical preparations in which the drug is in a base of pyroxylin ______ in alcohol/ether or alcohol/acetone, leaving a tough flexible film after evaporation.",
      "options": [
+      "added",
       "dissolved",
-      "agents",
       "alcohol",
-      "added"
+      "agents"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Topical preparations in which the drug is in a base of pyroxylin dissolved in alcohol/ether or alcohol/acetone, leaving a tough flexible film after evaporation.”",
      "difficulty": "hard"
     },
@@ -15760,11 +15774,11 @@ export default {
      "prompt": "A membrane separation process in which feed water flows along the membrane surface under pressure, ______ water permeates and concentrate is discharged.",
      "options": [
       "particle",
+      "particles",
       "purified",
-      "phase",
-      "particles"
+      "phase"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “A membrane separation process in which feed water flows along the membrane surface under pressure, purified water permeates and concentrate is discharged.”",
      "difficulty": "medium"
     },
@@ -15773,34 +15787,34 @@ export default {
      "options": [
       "added",
       "agents",
-      "aromatic",
-      "alcohol"
+      "alcohol",
+      "aromatic"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Method of preparing aromatic water in which plant portions are placed with purified water in a still and the distillate is collected.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______ in which aromatics are agitated with purified water for 15 min, set aside 12 h and filtered through wet filter paper.",
      "options": [
-      "Mainly",
+      "Method",
       "Materials",
       "Medium",
-      "Method"
+      "Mainly"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Method in which aromatics are agitated with purified water for 15 min, set aside 12 h and filtered through wet filter paper.”",
      "difficulty": "medium"
     },
     {
      "prompt": "The least stable polymorph of a drug, which is the most ______ and may convert to a more stable form.",
      "options": [
+      "sediment",
       "soluble",
-      "slowly",
       "solid",
-      "sediment"
+      "slowly"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “The least stable polymorph of a drug, which is the most soluble and may convert to a more stable form.”",
      "difficulty": "medium"
     },
@@ -15808,11 +15822,11 @@ export default {
      "prompt": "A system in which both solute and solvent are solids, used to improve the bioavailability of ______ soluble drugs.",
      "options": [
       "particle",
+      "particles",
       "poorly",
-      "phase",
-      "particles"
+      "phase"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “A system in which both solute and solvent are solids, used to improve the bioavailability of poorly soluble drugs.”",
      "difficulty": "medium"
     },
@@ -15821,10 +15835,10 @@ export default {
      "options": [
       "components",
       "compounds",
-      "concentrated",
-      "concentration"
+      "concentration",
+      "concentrated"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Method used to prepare a concentrated alcoholic solution of volatile oils which is diluted with purified water when needed.”",
      "difficulty": "medium"
     }
@@ -15866,8 +15880,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Solutions of gases in liquids in which the propellant gas is ______ or dispersed in the solvent under pressure and evaporates on valve actuation.",
-     "back": "Dissolved",
+     "front": "______ of gases in liquids in which the propellant gas is dissolved or dispersed in the solvent under pressure and evaporates on valve actuation.",
+     "back": "Solutions",
      "kind": "cloze"
     },
     {
@@ -15896,8 +15910,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Drugs dissolved in an ______ vehicle (a type of monophasic liquid dosage form).",
-     "back": "Aqueous",
+     "front": "Drugs ______ in an aqueous vehicle (a type of monophasic liquid dosage form).",
+     "back": "Dissolved",
      "kind": "cloze"
     }
    ],
@@ -16028,12 +16042,12 @@ export default {
     {
      "prompt": "Every rule, formula, conversion, worked example and abbreviation of the original six-page summary is kept, and nothing has been ______ to the science. What changes is the order and the emphasis:.",
      "options": [
-      "added",
+      "adult",
       "amount",
-      "answer",
-      "adult"
+      "added",
+      "answer"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Every rule, formula, conversion, worked example and abbreviation of the original six-page summary is kept, and nothing has been added to the science. What changes is the order and the emphasis:.”",
      "difficulty": "hard"
     },
@@ -16041,23 +16055,23 @@ export default {
      "prompt": "The original reference to the Practical Notes page numbers is printed at the foot of ______ page, so any line here can be traced back to the manual.",
      "options": [
       "adult",
-      "every",
+      "amount",
       "answer",
-      "amount"
+      "every"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “The original reference to the Practical Notes page numbers is printed at the foot of every page, so any line here can be traced back to the manual.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Use SG to turn a volume into a weight when the ______ is w/w. Alcohol solution, SG 0.82: 200 mL =.",
      "options": [
-      "scruple",
-      "smaller",
       "strength",
-      "solvent"
+      "smaller",
+      "solvent",
+      "scruple"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Use SG to turn a volume into a weight when the strength is w/w. Alcohol solution, SG 0.82: 200 mL =.”",
      "difficulty": "medium"
     },
@@ -16065,23 +16079,23 @@ export default {
      "prompt": "The price is ______ per pound, so the quantity is first turned into grams, then into pounds.",
      "options": [
       "adult",
-      "amount",
+      "given",
       "answer",
-      "given"
+      "amount"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “The price is given per pound, so the quantity is first turned into grams, then into pounds.”",
      "difficulty": "medium"
     },
     {
      "prompt": "The quantity is the strength of one unit, so it multiplies by the ______ of units.",
      "options": [
-      "number",
+      "adult",
       "amount",
-      "answer",
-      "adult"
+      "number",
+      "answer"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “The quantity is the strength of one unit, so it multiplies by the number of units.”",
      "difficulty": "medium"
     },
@@ -16089,23 +16103,23 @@ export default {
      "prompt": "What ______ is one dose, and how much drug is in the whole bottle?",
      "options": [
       "adult",
-      "volume",
+      "amount",
       "answer",
-      "amount"
+      "volume"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “What volume is one dose, and how much drug is in the whole bottle?”",
      "difficulty": "medium"
     },
     {
      "prompt": "The grain is the common unit of both systems, so ______ through grains.",
      "options": [
-      "adult",
-      "amount",
       "convert",
-      "answer"
+      "amount",
+      "answer",
+      "adult"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “The grain is the common unit of both systems, so convert through grains.”",
      "difficulty": "medium"
     },
@@ -16113,11 +16127,11 @@ export default {
      "prompt": "If the dose is written “per day”, divide by the number of ______.",
      "options": [
       "adult",
-      "amount",
+      "doses",
       "answer",
-      "doses"
+      "amount"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “If the dose is written “per day”, divide by the number of doses.”",
      "difficulty": "medium"
     }
@@ -16195,6 +16209,13095 @@ export default {
     }
    ],
    "readingMinutes": 8
+  },
+  {
+   "id": "practical-notes-solved",
+   "subject": "Pharmaceutics-I",
+   "title": "Pharmaceutics-I - Practical Notes Solved",
+   "kind": "practical",
+   "category": "practical",
+   "pages": 9,
+   "words": 824,
+   "driveId": "1a_8rRvOOntCSLFZjYtJHo3clPlhl3qUo",
+   "driveUrl": "https://drive.google.com/file/d/1a_8rRvOOntCSLFZjYtJHo3clPlhl3qUo/view",
+   "topics": [
+    "WHITE LABEL – INTERNAL USE",
+    "The Mixture",
+    "📚 3. Assignment",
+    "WHITE LABEL – INTERNAL USE",
+    "WHITE LABEL – INTERNAL USE",
+    "The Alkaline Solution",
+    "The Acidic Solution",
+    "📚 3. Assignment"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "One teaspoonful to be taken three times daily after meals.",
+     "Potassium citrate – flavoring agent.",
+     "Compound tincture of cardamom – carminative, due to its volatile oil content.",
+     "Water – vehicle and solvent.",
+     "Answer the following on a separate sheet or in the space provided.",
+     "Convert the Roman numeral quantities shown in the lecture slides to Arabic numbers."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Explain, in your own words, why potassium citrate and potassium bicarbonate can be combined in the same simple mixture without a special compounding technique.",
+       "Both salts are soluble in water (the vehicle) and are chemically compatible: there is no insoluble solid, no precipitate and no reaction between them. So they are simply weighed, dissolved in part of the water, filtered if turbid, then the other liquids are added and the volume is completed. Therefore the mixture is a simple mixture and needs no special technique (no suspending agent, no trituration).",
+       "Add ¾ of the water, 30 ml."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Antiemetic, due to the sodium citrate formed.",
+       "Simple syrup – sweetening agent.",
+       "Citric acid reacts with sodium bicarbonate to give sodium citrate (antiemetic) and carbon dioxide."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Oss, f℥ss, and f℥xii. What volume, in fluidounces, of the elixir was left?",
+       "How many grams of a chemical are left in a 1-oz. (avoir.) bottle after enough of it has been used to make 2000 tablets, each containing 1/200 gr of the chemical?",
+       "A cough-syrup formula contains: Phenyl propanolamine 640 gr, Dextromethorphan 512 gr,."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "The dose of mitocin injection is 20 mg per day. Using the nomogram, determine the daily dose for a patient who weighs 144 lb and measures 68 inches in height.",
+       "If the usual adult dose of a drug is 325 mg, what is the dose in milligrams for a child 6 years old?",
+       "A sulpha drug suspension contains 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?"
+      ]
+     }
+    ],
+    "revision": [
+     "Explain, in your own words, why potassium citrate and potassium bicarbonate can be combined in the same simple mixture without a special compounding technique.",
+     "Both salts are soluble in water (the vehicle) and are chemically compatible: there is no insoluble solid, no precipitate and no reaction between them. So they are simply weighed, dissolved in part of the water, filtered if turbid, then the other liquids are added and the volume is completed. Therefore the mixture is a simple mixture and needs no special technique (no suspending agent, no trituration).",
+     "Add ¾ of the water, 30 ml.",
+     "Filter using wetted cotton (if necessary) to obtain a clear solution.",
+     "Add syrup of lemon (6 ml).",
+     "Complete to 45 ml with water (bottle 1).",
+     "Complete to 45 ml with water (bottle 2).",
+     "The final solution must be clear."
+    ],
+    "definitions": []
+   },
+   "mcqs": [
+    {
+     "prompt": "Both salts are soluble in water (the vehicle) and are chemically compatible: there is no insoluble solid, no precipitate and no reaction between them. So they are simply weighed, dissolved in part of the water, filtered if turbid, then the other liquids are added and the volume is completed. Therefore the mixture is a simple mixture and needs no special technique (no suspending ______, no trituration).",
+     "options": [
+      "adult",
+      "aspirin",
+      "agent",
+      "bottle"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Both salts are soluble in water (the vehicle) and are chemically compatible: there is no insoluble solid, no precipitate and no reaction between them. So they are simply weighed, dissolved in part of the water, filtered if turbid, then the other liquids are added and the volume is completed. Therefore the mixture is a simple mixture and needs no special technique (no suspending agent, no trituration).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The ______ dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.",
+     "options": [
+      "aspirin",
+      "bottle",
+      "calculate",
+      "adult"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The adult dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "A sulpha drug suspension ______ 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?",
+     "options": [
+      "contains",
+      "chemical",
+      "child",
+      "calculate"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “A sulpha drug suspension contains 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Belladonna leaf contains 0.3% of alkaloids. If 10 g of leaf are used to prepare 100 mL of belladonna tincture, how many milligrams of alkaloids are contained in this ______ of the tincture?",
+     "options": [
+      "aspirin",
+      "volume",
+      "calculate",
+      "bottle"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Belladonna leaf contains 0.3% of alkaloids. If 10 g of leaf are used to prepare 100 mL of belladonna tincture, how many milligrams of alkaloids are contained in this volume of the tincture?”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "How many grams of a chemical are left in a 1-oz. (avoir.) ______ after enough of it has been used to make 2000 tablets, each containing 1/200 gr of the chemical?",
+     "options": [
+      "aspirin",
+      "calculate",
+      "bottle",
+      "chemical"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “How many grams of a chemical are left in a 1-oz. (avoir.) bottle after enough of it has been used to make 2000 tablets, each containing 1/200 gr of the chemical?”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The dose of mitocin injection is 20 mg per day. Using the nomogram, determine the daily dose for a ______ who weighs 144 lb and measures 68 inches in height.",
+     "options": [
+      "aspirin",
+      "calculate",
+      "chemical",
+      "patient"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The dose of mitocin injection is 20 mg per day. Using the nomogram, determine the daily dose for a patient who weighs 144 lb and measures 68 inches in height.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The contents of two containers of ______ are weighed: 10℥, 5ʒ, 15 gr and 1 lb, 2℥, 2ʒ, 18 gr, respectively. What is the combined weight of the contents?",
+     "options": [
+      "Aspirin",
+      "Chemical",
+      "Child",
+      "Calculate"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The contents of two containers of Aspirin are weighed: 10℥, 5ʒ, 15 gr and 1 lb, 2℥, 2ʒ, 18 gr, respectively. What is the combined weight of the contents?”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "If the adult dose of a drug is 100 mg, what would be the dose for a ______ with a BSA of 0.7 square meters?",
+     "options": [
+      "calculate",
+      "child",
+      "citrate",
+      "chemical"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “If the adult dose of a drug is 100 mg, what would be the dose for a child with a BSA of 0.7 square meters?”",
+     "difficulty": "hard"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Compound ______ of cardamom – carminative, due to its volatile oil content.",
+     "back": "Tincture",
+     "kind": "cloze"
+    },
+    {
+     "front": "Convert the Roman numeral ______ shown in the lecture slides to Arabic numbers.",
+     "back": "Quantities",
+     "kind": "cloze"
+    },
+    {
+     "front": "Explain, in your own words, why ______ citrate and potassium bicarbonate can be combined in the same simple mixture without a special compounding technique.",
+     "back": "Potassium",
+     "kind": "cloze"
+    },
+    {
+     "front": "Both salts are soluble in water (the vehicle) and are chemically compatible: there is no insoluble solid, no precipitate and no reaction between them. So they are simply weighed, dissolved in part of the water, filtered if turbid, then the other liquids are added and the volume is completed. Therefore the ______ is a simple mixture and needs no special technique (no suspending agent, no trituration).",
+     "back": "Mixture",
+     "kind": "cloze"
+    },
+    {
+     "front": "Filter using wetted cotton (if necessary) to obtain a clear ______.",
+     "back": "Solution",
+     "kind": "cloze"
+    },
+    {
+     "front": "Complete to 45 ml with water (______ 1).",
+     "back": "Bottle",
+     "kind": "cloze"
+    },
+    {
+     "front": "Antiemetic, due to the sodium ______ formed.",
+     "back": "Citrate",
+     "kind": "cloze"
+    },
+    {
+     "front": "Citric acid reacts with ______ bicarbonate to give sodium citrate (antiemetic) and carbon dioxide.",
+     "back": "Sodium",
+     "kind": "cloze"
+    },
+    {
+     "front": "Aspirin ______ contain 325 mg of aspirin. How many tablets may be prepared from 5 kg of aspirin?",
+     "back": "Tablets",
+     "kind": "cloze"
+    },
+    {
+     "front": "If an injectable solution contains 25 mcg of a drug ______ in each 0.5 ml, how many ml will be required to provide a patient with 0.25 mg of the drug substance?",
+     "back": "Substance",
+     "kind": "cloze"
+    },
+    {
+     "front": "An intravenous solution ______ 500 mcg of a drug substance in each ml. How many mg of the drug would a patient receive from the intravenous infusion of a liter of the solution?",
+     "back": "Contains",
+     "kind": "cloze"
+    },
+    {
+     "front": "A ______ had 1 gallon of phenobarbital elixir.",
+     "back": "Pharmacist",
+     "kind": "cloze"
+    },
+    {
+     "front": "Oss, f℥ss, and f℥xii. What ______, in fluidounces, of the elixir was left?",
+     "back": "Volume",
+     "kind": "cloze"
+    },
+    {
+     "front": "How many grams of a ______ are left in a 1-oz. (avoir.) bottle after enough of it has been used to make 2000 tablets, each containing 1/200 gr of the chemical?",
+     "back": "Chemical",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 5
+  },
+  {
+   "id": "lecture-1-2-introduction-to-spetroscopy",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Lectures 1-2 - Introduction to Spectroscopy",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 46,
+   "words": 1456,
+   "driveId": "1JvXYyxO2njIcQVIrQLCITXmuQb-gzVVt",
+   "driveUrl": "https://drive.google.com/file/d/1JvXYyxO2njIcQVIrQLCITXmuQb-gzVVt/view",
+   "topics": [
+    "Fall 2025",
+    "Pharmaceutical Organic",
+    "Prof. Dr. Ehab Gedawy",
+    "A: Spectroscopy",
+    "A: Spectroscopy",
+    "B: Heterocyclic Compounds",
+    "B: Heterocyclic Compounds",
+    "C: Carbohydrate"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Location: level 3 quality assurance unit.",
+     "Nuclear Magnetic Resonance and Mass Spectrometry, p391.",
+     "Infra red spectroscopy, Mass spectrometry and Ultra violet spectroscopy. P367.",
+     "Nuclear Magnetic Resonance spectroscopy. P404.",
+     "Learning outcomes covered by the lecture.",
+     "Handle, identify, and dispose chemicals, experimental animals, biotechnology-based and natural or synthetic material or products used in pharmaceutical fields."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Techniques used for determination of the exact structure of the organic compound. Spectroscopy involves 4 different Techniques.",
+       "Radiations of electromagnetic nature (formed from electric & magnetic component perpendicular to each other).",
+       "E.g. visible light, Ultraviolet radiation, X-ray, radio & radar waves."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "So we can simply detect the presence of different types of bonds in a molecule by identifying their characteristic frequencies as an absorption bands in the IR spectrum.",
+       "The vibration of two atoms connected by a covalent bond is like a system of two vibrating balls connected by a spring (Hooke’s Law).",
+       "The stronger the bond, the higher the frequency of the stretching."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "O–H group of alcohols & phenols has a characteristic band.",
+       "Shape of some examples of OH absorption bands.",
+       "N.B. 3o Amines Has No N-H bond."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Acid anhydride), all have the same shape but varies in their frequency ranges.",
+       "Shape: sharp, highly intense peak.",
+       "Table 2: Table of The Characteristic IR Absorptions of carbonyl group of Different carbonyl derivatives."
+      ]
+     }
+    ],
+    "revision": [
+     "Techniques used for determination of the exact structure of the organic compound. Spectroscopy involves 4 different Techniques.",
+     "Radiations of electromagnetic nature (formed from electric & magnetic component perpendicular to each other).",
+     "E.g. visible light, Ultraviolet radiation, X-ray, radio & radar waves.",
+     "I- Wave nature of emr:.",
+     "All EMR have the speed of light, so it can described by its wave length λ, frequency (v) or wavenumber ( ῡ ).",
+     "The distance between any two consecutive identical points on a wave.",
+     "The number of cycles of a wave the passes a given point per second.",
+     "Relationship between wavelength & frequency c (speed of light."
+    ],
+    "definitions": [
+     {
+      "term": "EMR",
+      "definition": "considered as stream of photons moving in the same direction."
+     },
+     {
+      "term": "Energy",
+      "definition": "directly proportional to frequency and inversely proportional to wavelength."
+     },
+     {
+      "term": "Molecules",
+      "definition": "in continuous state of vibrations (Their bonds stretch and contract, atoms wag back and forth)."
+     },
+     {
+      "term": "When a molecule",
+      "definition": "exposed to IR radiation, The energy absorbed is used to induce vibrational energy transition and appear as absorption bands (IR peaks) in the IR spectrum."
+     },
+     {
+      "term": "Shape",
+      "definition": "sharper and less intense than an O–H band and intense."
+     },
+     {
+      "term": "Range",
+      "definition": "extended broad from 3500 to 2500 cm-1 (due formation of H-bonding)."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Alcohols and phenols in condensed phase (solid or liquid or conc. solution) are hydrogen bonded in various polymeric associations. This leads to broad ______ with lower frequency (3500 – 3300 cm-1).",
+     "options": [
+      "absorbed",
+      "absorptions",
+      "aldehyde",
+      "absorption"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Alcohols and phenols in condensed phase (solid or liquid or conc. solution) are hydrogen bonded in various polymeric associations. This leads to broad absorption with lower frequency (3500 – 3300 cm-1).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "When a molecule is exposed to IR radiation, The energy ______ is used to induce vibrational energy transition and appear as absorption bands (IR peaks) in the IR spectrum.",
+     "options": [
+      "absorbed",
+      "aldehyde",
+      "alkane",
+      "absorptions"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “When a molecule is exposed to IR radiation, The energy absorbed is used to induce vibrational energy transition and appear as absorption bands (IR peaks) in the IR spectrum.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "While in very dilute solution in nonpolar solvent CCl4, the intermolecular hydrogen bond is broken and a sharp peak at 3600 cm-1 appears due to free OH ______.",
+     "options": [
+      "absorptions",
+      "group",
+      "alkane",
+      "aldehyde"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “While in very dilute solution in nonpolar solvent CCl4, the intermolecular hydrogen bond is broken and a sharp peak at 3600 cm-1 appears due to free OH group.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The vibration of two ______ connected by a covalent bond is like a system of two vibrating balls connected by a spring (Hooke’s Law).",
+     "options": [
+      "aldehyde",
+      "alkane",
+      "atoms",
+      "alkynes"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The vibration of two atoms connected by a covalent bond is like a system of two vibrating balls connected by a spring (Hooke’s Law).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "N.B. ______ moments occur when there is a separation of charge in certain bond, due to differences in electronegativity”.",
+     "options": [
+      "Decrease",
+      "Derivatives",
+      "Different",
+      "Dipole"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “N.B. Dipole moments occur when there is a separation of charge in certain bond, due to differences in electronegativity”.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Is a graph plotted between the infrared light absorbed on the Y-axis against. ______ or wavelength on the X-axis.",
+     "options": [
+      "frequency",
+      "frequencies",
+      "functional",
+      "forked"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Is a graph plotted between the infrared light absorbed on the Y-axis against. frequency or wavelength on the X-axis.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "IR spectra of symmetrically substituted alkenes and ______ because there are not any dipole moments in these bonds.",
+     "options": [
+      "absorptions",
+      "alkynes",
+      "alkane",
+      "aldehyde"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “IR spectra of symmetrically substituted alkenes and alkynes because there are not any dipole moments in these bonds.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Molecules are in continuous state of vibrations (Their ______ stretch and contract, atoms wag back and forth).",
+     "options": [
+      "absorptions",
+      "aldehyde",
+      "bonds",
+      "alkane"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Molecules are in continuous state of vibrations (Their bonds stretch and contract, atoms wag back and forth).”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "EMR",
+     "back": "considered as stream of photons moving in the same direction.",
+     "kind": "definition"
+    },
+    {
+     "front": "Energy",
+     "back": "directly proportional to frequency and inversely proportional to wavelength.",
+     "kind": "definition"
+    },
+    {
+     "front": "Molecules",
+     "back": "in continuous state of vibrations (Their bonds stretch and contract, atoms wag back and forth).",
+     "kind": "definition"
+    },
+    {
+     "front": "When a molecule",
+     "back": "exposed to IR radiation, The energy absorbed is used to induce vibrational energy transition and appear as absorption bands (IR peaks) in the IR spectrum.",
+     "kind": "definition"
+    },
+    {
+     "front": "Shape",
+     "back": "sharper and less intense than an O–H band and intense.",
+     "kind": "definition"
+    },
+    {
+     "front": "Range",
+     "back": "extended broad from 3500 to 2500 cm-1 (due formation of H-bonding).",
+     "kind": "definition"
+    },
+    {
+     "front": "Nuclear ______ Resonance and Mass Spectrometry, p391.",
+     "back": "Magnetic",
+     "kind": "cloze"
+    },
+    {
+     "front": "Infra red ______, Mass spectrometry and Ultra violet spectroscopy. P367.",
+     "back": "Spectroscopy",
+     "kind": "cloze"
+    },
+    {
+     "front": "Techniques used for determination of the exact structure of the organic compound. Spectroscopy involves 4 ______ Techniques.",
+     "back": "Different",
+     "kind": "cloze"
+    },
+    {
+     "front": "All EMR have the speed of light, so it can described by its wave length λ, ______ (v) or wavenumber ( ῡ ).",
+     "back": "Frequency",
+     "kind": "cloze"
+    },
+    {
+     "front": "The ______ of cycles of a wave the passes a given point per second.",
+     "back": "Number",
+     "kind": "cloze"
+    },
+    {
+     "front": "Relationship between ______ & frequency c (speed of light.",
+     "back": "Wavelength",
+     "kind": "cloze"
+    },
+    {
+     "front": "EMR is ______ as stream of photons moving in the same direction.",
+     "back": "Considered",
+     "kind": "cloze"
+    },
+    {
+     "front": "Frequency (v) is inversely ______ to wavelength (λ).",
+     "back": "Proportional",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 9
+  },
+  {
+   "id": "lecture-3-4-nmr-spectroscopy",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Lectures 3-4 - NMR Spectroscopy",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 55,
+   "words": 1264,
+   "driveId": "1aO5omlKBYhm_LeyBz-VMgL-o823F3zOT",
+   "driveUrl": "https://drive.google.com/file/d/1aO5omlKBYhm_LeyBz-VMgL-o823F3zOT/view",
+   "topics": [
+    "Pharmaceutical Organic",
+    "A: Spectroscopy",
+    "A: Spectroscopy",
+    "B: Heterocyclic Compounds",
+    "C: Carbohydrate",
+    "Office Hours",
+    "NMR SPECTROSCOPY",
+    "A ) CH3CH2CH2OH"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Location: level 3 quality assurance unit.",
+     "Nuclear Magnetic Resonance and Mass Spectrometry, p391.",
+     "Infra red spectroscopy, Mass spectrometry and Ultra violet spectroscopy. P367.",
+     "Nuclear Magnetic Resonance spectroscopy. P404.",
+     "Learning outcomes covered by the lecture.",
+     "Handle, identify, and dispose chemicals, experimental animals, biotechnology-based and natural or synthetic material or products used in pharmaceutical fields."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "In presence of external magnetic field.",
+       "In Absence of external magnetic field Bo.",
+       "Spin state of H random."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Carboxylic acid group proton (-COOH).",
+       "Amino group of 1o or 2o aliphatic or aromatic amines (-NH, -NH2).",
+       "Alkyl groups bonded (adjacent) to sp3 C-atoms (highly shielded)."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Proton bonded to sp2 carbon atom of carboxaldehyde group (-CHO).",
+       "Type d is aldehydic proton appear at 10 ppm.",
+       "While type a, b & c are aromatic protons, appear at 7.2-7.9 ppm (range 6.5-9 ppm)."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "While signal of Type b.",
+       "Appear splitted into 2 singlets?????",
+       "This probability represented only once, so appear with ratio 1."
+      ]
+     }
+    ],
+    "revision": [
+     "In presence of external magnetic field.",
+     "In Absence of external magnetic field Bo.",
+     "Spin state of H random.",
+     "In presence of external magnetic field Bo.",
+     "One parallel to Bo & other antiparallel.",
+     "EMR of frequency precisely equal to ∆E.",
+     "Therefore ∆E it not constant).",
+     "Spin-spin splitting of -CH2- protons."
+    ],
+    "definitions": [
+     {
+      "term": "Its protons",
+      "definition": "more shielded than all bonded protons of most organic compounds, because Si is less electronegative than C so the methyl groups of TMS are relatively electron-rich."
+     },
+     {
+      "term": "Chemical shifts",
+      "definition": "measured in parts per million (ppm), a dimensionless fraction of the total applied field."
+     },
+     {
+      "term": "Type a",
+      "definition": "allylic protons appear at 1.65 ppm, while types b & c are olefinic protons."
+     },
+     {
+      "term": "While type a",
+      "definition": "alkyl group protons adjacent to C=O appear at 2.02 (range 2-2.5 ppm)."
+     },
+     {
+      "term": "While type b",
+      "definition": "shielded alkyl group appear at 1.70."
+     },
+     {
+      "term": "While type d",
+      "definition": "allylic protons appear at 1.65 ppm (range 1.61.9 ppm)."
+     },
+     {
+      "term": "Type d",
+      "definition": "aldehydic proton appear at 10 ppm."
+     },
+     {
+      "term": "Type b",
+      "definition": "aldehydic proton appear at 9.79 ppm (range 9-10 ppm)."
+     },
+     {
+      "term": "Type c",
+      "definition": "amino group protons appear at 5.2 ppm."
+     },
+     {
+      "term": "IV-Integration",
+      "definition": "❑ The area under a peak is proportional to the number of hydrogens contributing to that peak."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Its protons are more shielded than all ______ protons of most organic compounds, because Si is less electronegative than C so the methyl groups of TMS are relatively electron-rich.",
+     "options": [
+      "adjacent",
+      "bonded",
+      "alkyl",
+      "aliphatic"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Its protons are more shielded than all bonded protons of most organic compounds, because Si is less electronegative than C so the methyl groups of TMS are relatively electron-rich.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Calculating the ______ shift in ppm (δ scale) of a given proton is the same regardless of the operating field and frequency of the spectrometer.",
+     "options": [
+      "Carbon",
+      "Carbonyl",
+      "Chemical",
+      "Carboxylic"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Calculating the Chemical shift in ppm (δ scale) of a given proton is the same regardless of the operating field and frequency of the spectrometer.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Example 3: Determine the IHD for an unknown ______ C4H7 BrO2 this means that the comp. has 1 double bond.",
+     "options": [
+      "carbon",
+      "carbonyl",
+      "carboxylic",
+      "compound"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Example 3: Determine the IHD for an unknown compound C4H7 BrO2 this means that the comp. has 1 double bond.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Example 2: ______ the IHD for an unknown compound C8H11N this means that the comp. has 4 double bonds.",
+     "options": [
+      "Determine",
+      "Aliphatic",
+      "Alkyl",
+      "Adjacent"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Example 2: Determine the IHD for an unknown compound C8H11N this means that the comp. has 4 double bonds.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "N is the number of nonequivalent hydrogen ______ that are vicinal neighboring to the hydrogens producing the signal.",
+     "options": [
+      "adjacent",
+      "atoms",
+      "alkyl",
+      "aliphatic"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “N is the number of nonequivalent hydrogen atoms that are vicinal neighboring to the hydrogens producing the signal.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Chemical shifts are measured in parts per million (ppm), a dimensionless fraction of the total applied ______.",
+     "options": [
+      "adjacent",
+      "aliphatic",
+      "field",
+      "alkyl"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Chemical shifts are measured in parts per million (ppm), a dimensionless fraction of the total applied field.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Type a is ______ protons appear at 1.65 ppm, while types b & c are olefinic protons.",
+     "options": [
+      "adjacent",
+      "aliphatic",
+      "alkyl",
+      "allylic"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Type a is allylic protons appear at 1.65 ppm, while types b & c are olefinic protons.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "IV-Integration:❑ The area under a peak is proportional to the ______ of hydrogens contributing to that peak.",
+     "options": [
+      "number",
+      "aliphatic",
+      "alkyl",
+      "adjacent"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “IV-Integration:❑ The area under a peak is proportional to the number of hydrogens contributing to that peak.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Its protons",
+     "back": "more shielded than all bonded protons of most organic compounds, because Si is less electronegative than C so the methyl groups of TMS are relatively electron-rich.",
+     "kind": "definition"
+    },
+    {
+     "front": "Chemical shifts",
+     "back": "measured in parts per million (ppm), a dimensionless fraction of the total applied field.",
+     "kind": "definition"
+    },
+    {
+     "front": "Type a",
+     "back": "allylic protons appear at 1.65 ppm, while types b & c are olefinic protons.",
+     "kind": "definition"
+    },
+    {
+     "front": "While type a",
+     "back": "alkyl group protons adjacent to C=O appear at 2.02 (range 2-2.5 ppm).",
+     "kind": "definition"
+    },
+    {
+     "front": "While type b",
+     "back": "shielded alkyl group appear at 1.70.",
+     "kind": "definition"
+    },
+    {
+     "front": "While type d",
+     "back": "allylic protons appear at 1.65 ppm (range 1.61.9 ppm).",
+     "kind": "definition"
+    },
+    {
+     "front": "Type d",
+     "back": "aldehydic proton appear at 10 ppm.",
+     "kind": "definition"
+    },
+    {
+     "front": "Type b",
+     "back": "aldehydic proton appear at 9.79 ppm (range 9-10 ppm).",
+     "kind": "definition"
+    },
+    {
+     "front": "Type c",
+     "back": "amino group protons appear at 5.2 ppm.",
+     "kind": "definition"
+    },
+    {
+     "front": "IV-Integration",
+     "back": "❑ The area under a peak is proportional to the number of hydrogens contributing to that peak.",
+     "kind": "definition"
+    },
+    {
+     "front": "Nuclear ______ Resonance and Mass Spectrometry, p391.",
+     "back": "Magnetic",
+     "kind": "cloze"
+    },
+    {
+     "front": "Infra red ______, Mass spectrometry and Ultra violet spectroscopy. P367.",
+     "back": "Spectroscopy",
+     "kind": "cloze"
+    },
+    {
+     "front": "In presence of ______ magnetic field.",
+     "back": "External",
+     "kind": "cloze"
+    },
+    {
+     "front": "In ______ of external magnetic field Bo.",
+     "back": "Presence",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 8
+  },
+  {
+   "id": "lecture-5-c13-nmr-spectroscopy",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Lecture 5 - 13C NMR Spectroscopy",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 14,
+   "words": 520,
+   "driveId": "1hhRY2lOAljqr4smroXBGzmFVdBzboTtW",
+   "driveUrl": "https://drive.google.com/file/d/1hhRY2lOAljqr4smroXBGzmFVdBzboTtW/view",
+   "topics": [
+    "Pharmaceutical Organic",
+    "A: Spectroscopy",
+    "A: Spectroscopy",
+    "Lecture 5",
+    "B: Heterocyclic Compounds",
+    "C: Carbohydrate",
+    "Office Hours"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Location: level 3 quality assurance unit.",
+     "Nuclear Magnetic Resonance and Mass Spectrometry, p391.",
+     "Infra red spectroscopy, Mass spectrometry and Ultra violet spectroscopy. P367.",
+     "Nuclear Magnetic Resonance spectroscopy. P404.",
+     "Learning outcomes covered by the lecture.",
+     "Handle, identify, and dispose chemicals, experimental animals, biotechnology-based and natural or synthetic material or products used in pharmaceutical fields."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Theory of 13C NMR spectroscopy:.",
+       "Carbon-13 (13C) nuclei accounts for only 1.1% of naturally occurring carbon is a magnetic nuclei.",
+       "While, carbon-12 (12C), with a natural abundance of about 99%, has no magnetic spin and therefore cannot produce NMR signals."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Benzene, all 6 carbon atoms are (chemically equivalent), so appear as only one signal.",
+       "Q- Predict the number of signals in 13C NMR of the following compounds.",
+       "Signals not show splitting pattern due to the low natural abundance of 13C,."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "The chemical shifts of those signals suggest what types of functional groups contain those carbon atoms.",
+       "Nuclear Magnetic Resonance (13C NMR) spectrum:.",
+       "Chemical shifts of most protons extend over narrow range from 0 ppm to 200 ppm."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Type b carbonyl carbon (ketone) appears deshielded at δ in range 180-215 ppm (195 ppm).",
+       "Type a alkyl carbon appears at range 0-50 ppm (28 ppm).",
+       "Type c+d+e+f are aromatic carbons appears at range 100-170 ppm."
+      ]
+     }
+    ],
+    "revision": [
+     "Theory of 13C NMR spectroscopy:.",
+     "Carbon-13 (13C) nuclei accounts for only 1.1% of naturally occurring carbon is a magnetic nuclei.",
+     "While, carbon-12 (12C), with a natural abundance of about 99%, has no magnetic spin and therefore cannot produce NMR signals.",
+     "The interpretation of 13C NMR spectra:.",
+     "Therefore, number of different signals implies how many different types of carbons (Chemically nonequivalent carbon atoms) are present.",
+     "Chemically equivalent carbon atoms appear as one peak.",
+     "Examaple: 13C NMR spectrum of p-chlorotoulene shows 5 signals.",
+     "Different types of carbon atoms."
+    ],
+    "definitions": [
+     {
+      "term": "Examaple",
+      "definition": "13C NMR spectrum of p-chlorotoulene shows 5 signals."
+     },
+     {
+      "term": "TMS",
+      "definition": "also used as internal standard as its carbon atoms are the most shielded carbon atoms & is considered as zero value."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Therefore, the probability of there being two 13C ______ adjacent to each other in a molecule is only about 1 in 10,000.",
+     "options": [
+      "atoms",
+      "appear",
+      "appears",
+      "alkyl"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Therefore, the probability of there being two 13C atoms adjacent to each other in a molecule is only about 1 in 10,000.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The areas of 13C NMR signals are not proportional to the number of ______ giving rise to the peaks.",
+     "options": [
+      "alkyl",
+      "carbons",
+      "appears",
+      "appear"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The areas of 13C NMR signals are not proportional to the number of carbons giving rise to the peaks.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Therefore, number of different signals implies how many different types of carbons (Chemically nonequivalent ______ atoms) are present.",
+     "options": [
+      "alkyl",
+      "appear",
+      "carbon",
+      "appears"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Therefore, number of different signals implies how many different types of carbons (Chemically nonequivalent carbon atoms) are present.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Carbon-13 (13C) nuclei accounts for only 1.1% of naturally occurring carbon is a ______ nuclei.",
+     "options": [
+      "alkyl",
+      "appear",
+      "appears",
+      "magnetic"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Carbon-13 (13C) nuclei accounts for only 1.1% of naturally occurring carbon is a magnetic nuclei.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Benzene, all 6 carbon atoms are (chemically equivalent), so ______ as only one signal.",
+     "options": [
+      "appear",
+      "appears",
+      "around",
+      "alkyl"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Benzene, all 6 carbon atoms are (chemically equivalent), so appear as only one signal.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Type c+d+e+f are aromatic carbons ______ at range 100-170 ppm.",
+     "options": [
+      "alkyl",
+      "appears",
+      "chemical",
+      "around"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Type c+d+e+f are aromatic carbons appears at range 100-170 ppm.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Type a+b+c+d are aromatic carbons appears at ______.",
+     "options": [
+      "alkyl",
+      "around",
+      "range",
+      "chemical"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Type a+b+c+d are aromatic carbons appears at range.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Any factor or group (such as electronegative groups) that ↓ electron density ______ the carbon atom deshield the atom from the magnetic field & hence ↑ chemical shift (δ).",
+     "options": [
+      "alkyl",
+      "chemical",
+      "density",
+      "around"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Any factor or group (such as electronegative groups) that ↓ electron density around the carbon atom deshield the atom from the magnetic field & hence ↑ chemical shift (δ).”",
+     "difficulty": "hard"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Examaple",
+     "back": "13C NMR spectrum of p-chlorotoulene shows 5 signals.",
+     "kind": "definition"
+    },
+    {
+     "front": "TMS",
+     "back": "also used as internal standard as its carbon atoms are the most shielded carbon atoms & is considered as zero value.",
+     "kind": "definition"
+    },
+    {
+     "front": "Nuclear Magnetic ______ and Mass Spectrometry, p391.",
+     "back": "Resonance",
+     "kind": "cloze"
+    },
+    {
+     "front": "Infra red ______, Mass spectrometry and Ultra violet spectroscopy. P367.",
+     "back": "Spectroscopy",
+     "kind": "cloze"
+    },
+    {
+     "front": "Handle, identify, and dispose chemicals, experimental animals, biotechnology-based and ______ or synthetic material or products used in pharmaceutical fields.",
+     "back": "Natural",
+     "kind": "cloze"
+    },
+    {
+     "front": "Carbon-13 (13C) nuclei accounts for only 1.1% of naturally occurring carbon is a ______ nuclei.",
+     "back": "Magnetic",
+     "kind": "cloze"
+    },
+    {
+     "front": "While, carbon-12 (12C), with a natural abundance of about 99%, has no magnetic spin and ______ cannot produce NMR signals.",
+     "back": "Therefore",
+     "kind": "cloze"
+    },
+    {
+     "front": "Therefore, number of ______ signals implies how many different types of carbons (Chemically nonequivalent carbon atoms) are present.",
+     "back": "Different",
+     "kind": "cloze"
+    },
+    {
+     "front": "Chemically ______ carbon atoms appear as one peak.",
+     "back": "Equivalent",
+     "kind": "cloze"
+    },
+    {
+     "front": "Examaple: 13C NMR spectrum of p-chlorotoulene shows 5 ______.",
+     "back": "Signals",
+     "kind": "cloze"
+    },
+    {
+     "front": "Methyl propionate, has 4 different types of ______ atoms (chemically non equivalent carbon atoms).",
+     "back": "Carbon",
+     "kind": "cloze"
+    },
+    {
+     "front": "Benzene, all 6 carbon atoms are (chemically equivalent), so appear as only one ______.",
+     "back": "Signal",
+     "kind": "cloze"
+    },
+    {
+     "front": "Q- Predict the ______ of signals in 13C NMR of the following compounds.",
+     "back": "Number",
+     "kind": "cloze"
+    },
+    {
+     "front": "Therefore, each 13C NMR signal always ______ as one signal (one peak).",
+     "back": "Appear",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 3
+  },
+  {
+   "id": "lecture-5-mass-spectroscopy",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Lecture 5 - Mass Spectroscopy",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 18,
+   "words": 820,
+   "driveId": "1wilTXckWpammjIyV5Boe5I0V3ZVy8l3Z",
+   "driveUrl": "https://drive.google.com/file/d/1wilTXckWpammjIyV5Boe5I0V3ZVy8l3Z/view",
+   "topics": [
+    "Pharmaceutical Organic",
+    "A: Spectroscopy",
+    "A: Spectroscopy",
+    "Lecture 5",
+    "B: Heterocyclic Compounds",
+    "C: Carbohydrate",
+    "Mass Spectroscopy",
+    "Office Hours"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Location: level 3 quality assurance unit.",
+     "Nuclear Magnetic Resonance and Mass Spectrometry, p391.",
+     "Infra red spectroscopy, Mass spectrometry and Ultra violet spectroscopy. P367.",
+     "Nuclear Magnetic Resonance spectroscopy. P404.",
+     "Learning outcomes covered by the lecture.",
+     "Handle, identify, and dispose chemicals, experimental animals, biotechnology-based and natural or synthetic material or products used in pharmaceutical fields."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Provides the molecular weight and valuable information about the molecular formula, using a very small sample.",
+       "High-resolution mass spectrometry (HRMS): provide an accurate molecular formula, even for an impure sample.",
+       "Theory of Mass spectrometry (MS):."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Molecular ions formed by EI mass spectrometry are highly energetic species.",
+       "Under these drastic conditions, molecular ion can break apart in a variety of ways, the fragments that are produced can undergo further fragmentation.",
+       "Final step: Separation of Ions of Different Masses:."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "From its Molecular ion peak (M) & from which we can deduce the molecular formula.",
+       "The heavier isotopic 13C gives rise to a small isotopic peak one unit greater than M (M+1 peak).",
+       "E.g. in the mass spectrum of nitrobenzene:."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "The peak at m/z 112 is three times as intense as the peak at 114.",
+       "This means that a compound with one bromine atom, its mass spectrum will show two molecular ion peak M (that contain the lighter isotope of Br atom.",
+       "E.g. 2: In the mass spectrum of isopropyl chloride:."
+      ]
+     }
+    ],
+    "revision": [
+     "Provides the molecular weight and valuable information about the molecular formula, using a very small sample.",
+     "High-resolution mass spectrometry (HRMS): provide an accurate molecular formula, even for an impure sample.",
+     "Theory of Mass spectrometry (MS):.",
+     "In the mass spectrometer, a sample is struck by high-energy electrons, breaking the molecules apart (fragments).",
+     "The masses of the fragments are measured, and this information is used to reconstruct the molecule.",
+     "Steps of the mass spectroscopy.",
+     "First step: Formation of ions: electron impact ionization:.",
+     "Ionization (Conversion of molecules to ions) in a mass spectrometer occurred by placing the sample under high vacuum and bombard it with a beam of highenergy electrons (70 eV), This method is called electron impact (EI) ionization."
+    ],
+    "definitions": [
+     {
+      "term": "The molecular ion",
+      "definition": "a radical cation because it contains both an unshared electron and a positive charge."
+     },
+     {
+      "term": "A mass spectrum",
+      "definition": "a graph between: x-axis that represents the weights of the detected ions (that labeled as m/z, where m = mass and z = charge. In most cases, z equals +1)."
+     },
+     {
+      "term": "Base peak",
+      "definition": "The most abundant ion (tallest peak."
+     },
+     {
+      "term": "I- Cleavage",
+      "definition": "favored at branched carbon atom due to the increased stability ii-loss of the larger alkyl group is more favored."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "M+1 or M+2 peaks: Small peaks having m/z values 1 or 2 higher than the formula weight of the ______ are due to13C and other isotopes. (for example peak with m/z = 124 in mass spectrum of nitrobenzene).",
+     "options": [
+      "carbon",
+      "cation",
+      "charge",
+      "compound"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “M+1 or M+2 peaks: Small peaks having m/z values 1 or 2 higher than the formula weight of the compound are due to13C and other isotopes. (for example peak with m/z = 124 in mass spectrum of nitrobenzene).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Ionization (Conversion of molecules to ions) in a mass spectrometer occurred by placing the sample under high vacuum and bombard it with a beam of highenergy electrons (70 eV), This method is called ______ impact (EI) ionization.",
+     "options": [
+      "electron",
+      "carbon",
+      "cation",
+      "abundance"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Ionization (Conversion of molecules to ions) in a mass spectrometer occurred by placing the sample under high vacuum and bombard it with a beam of highenergy electrons (70 eV), This method is called electron impact (EI) ionization.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "A mass spectrum is a graph between: x-axis that represents the weights of the detected ions (that labeled as m/z, where m = mass and z = ______. In most cases, z equals +1).",
+     "options": [
+      "carbon",
+      "charge",
+      "cleavage",
+      "cation"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “A mass spectrum is a graph between: x-axis that represents the weights of the detected ions (that labeled as m/z, where m = mass and z = charge. In most cases, z equals +1).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "This means that a compound with one Chlorine atom, its mass spectrum will show two molecular ion peak M (that contain the lighter ______ of Cl atom.",
+     "options": [
+      "abundance",
+      "carbon",
+      "isotope",
+      "cation"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “This means that a compound with one Chlorine atom, its mass spectrum will show two molecular ion peak M (that contain the lighter isotope of Cl atom.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "This means that a compound with one bromine atom, its mass spectrum will show two ______ ion peak M (that contain the lighter isotope of Br atom.",
+     "options": [
+      "masses",
+      "molecule",
+      "molecules",
+      "molecular"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “This means that a compound with one bromine atom, its mass spectrum will show two molecular ion peak M (that contain the lighter isotope of Br atom.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Since the natural abundance of 13C is 1.1%, the M+1 peak abundance relative to the abundance of M can be deduced from the following ______:.",
+     "options": [
+      "formula",
+      "carbon",
+      "cation",
+      "abundance"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Since the natural abundance of 13C is 1.1%, the M+1 peak abundance relative to the abundance of M can be deduced from the following formula:.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Under these drastic conditions, molecular ion can break apart in a variety of ways, the ______ that are produced can undergo further fragmentation.",
+     "options": [
+      "abundance",
+      "fragments",
+      "cation",
+      "carbon"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Under these drastic conditions, molecular ion can break apart in a variety of ways, the fragments that are produced can undergo further fragmentation.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "I- Cleavage is favored at branched ______ atom due to the increased stability ii-loss of the larger alkyl group is more favored.",
+     "options": [
+      "cation",
+      "cleavage",
+      "carbon",
+      "corresponds"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “I- Cleavage is favored at branched carbon atom due to the increased stability ii-loss of the larger alkyl group is more favored.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "The molecular ion",
+     "back": "a radical cation because it contains both an unshared electron and a positive charge.",
+     "kind": "definition"
+    },
+    {
+     "front": "A mass spectrum",
+     "back": "a graph between: x-axis that represents the weights of the detected ions (that labeled as m/z, where m = mass and z = charge. In most cases, z equals +1).",
+     "kind": "definition"
+    },
+    {
+     "front": "Base peak",
+     "back": "The most abundant ion (tallest peak.",
+     "kind": "definition"
+    },
+    {
+     "front": "I- Cleavage",
+     "back": "favored at branched carbon atom due to the increased stability ii-loss of the larger alkyl group is more favored.",
+     "kind": "definition"
+    },
+    {
+     "front": "Nuclear Magnetic Resonance and Mass ______, p391.",
+     "back": "Spectrometry",
+     "kind": "cloze"
+    },
+    {
+     "front": "Infra red ______, Mass spectrometry and Ultra violet spectroscopy. P367.",
+     "back": "Spectroscopy",
+     "kind": "cloze"
+    },
+    {
+     "front": "Provides the ______ weight and valuable information about the molecular formula, using a very small sample.",
+     "back": "Molecular",
+     "kind": "cloze"
+    },
+    {
+     "front": "High-resolution mass spectrometry (HRMS): provide an accurate molecular ______, even for an impure sample.",
+     "back": "Formula",
+     "kind": "cloze"
+    },
+    {
+     "front": "In the mass spectrometer, a sample is struck by high-energy electrons, breaking the ______ apart (fragments).",
+     "back": "Molecules",
+     "kind": "cloze"
+    },
+    {
+     "front": "The masses of the ______ are measured, and this information is used to reconstruct the molecule.",
+     "back": "Fragments",
+     "kind": "cloze"
+    },
+    {
+     "front": "First step: Formation of ions: electron impact ______:.",
+     "back": "Ionization",
+     "kind": "cloze"
+    },
+    {
+     "front": "Ionization (Conversion of molecules to ions) in a mass spectrometer occurred by placing the sample under high vacuum and bombard it with a beam of highenergy electrons (70 eV), This method is called ______ impact (EI) ionization.",
+     "back": "Electron",
+     "kind": "cloze"
+    },
+    {
+     "front": "The impact of the electron beam displaces a valence electron from the molecules, leaving them with (+1) ______ and an unshared electron.",
+     "back": "Charge",
+     "kind": "cloze"
+    },
+    {
+     "front": "This ______ species is called the molecular ion (.",
+     "back": "Formed",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 5
+  },
+  {
+   "id": "lecture-6-nomenclature-of-monoheterocyclic-compounds",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Lecture 6 - Monoheterocyclic Nomenclature",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 26,
+   "words": 361,
+   "driveId": "1PWBhY6tfFc253n5gLdOO6ky6jUTsRjIm",
+   "driveUrl": "https://drive.google.com/file/d/1PWBhY6tfFc253n5gLdOO6ky6jUTsRjIm/view",
+   "topics": [
+    "PC 305 & PC 306",
+    "Fall 2025",
+    "Dr./ Rania Gomaa",
+    "Lecture 1",
+    "Dr./ Rania Gomaa",
+    "HETEROCYCLIC COMPOUNDS",
+    "Vitamin B6",
+    "Prefix + Stem + Suffix"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "PharmD Clinical & PharmD Program.",
+     "Peter A. Jacobi, “Introduction to Heterocyclic Chemistry”.",
+     "Wiley, 1st edition (2018) [Heterocyclic Chemistry].",
+     "John A. Joule, “Heterocyclic Chemistry” Oxford University.",
+     "L.G. Wade, J. W. Simek “Organic Chemistry” Pearson, 9th.",
+     "Competencies and key elements of the course:."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Heterocyclic compounds are cyclic molecules with at least one atom other than carbon in the ring structure.",
+       "The most common hetero- atoms are nitrogen, oxygen and sulphur.",
+       "Heterocyclic compounds include 3-, 4-, 5-, 6-, 7-, or 8-membered ring compounds."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "The IUPAC name consist of:.",
+       "Indicates the heteroatom Indicate the ring size.",
+       "Table1: Prefixes in order of decreasing priority."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "The stem ‘irine’ is used for unsaturated rings containing only nitrogen otherwise the stem ‘irene’ is used.",
+       "Or contain N + other heteroatom ox irene irane iridine contain N.",
+       "Note that when a maximally unsaturated ring includes a saturated atom, its location may be designated by a \"#H \" prefix."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Depends on the least senior heteroatom in the ring, i.e., the heteroatom whose name directly precedes the ending.",
+       "Inine e) 7,8,9,10- membered rings:.",
+       "The state of hydrogenation is indicated:."
+      ]
+     }
+    ],
+    "revision": [
+     "Heterocyclic compounds are cyclic molecules with at least one atom other than carbon in the ring structure.",
+     "The most common hetero- atoms are nitrogen, oxygen and sulphur.",
+     "Heterocyclic compounds include 3-, 4-, 5-, 6-, 7-, or 8-membered ring compounds.",
+     "Heterocyclic compounds might exist as isolated systems or condensed with other heterocyclic rings or with benzenoid compounds.",
+     "Condensed system isolated system with heterocyclic rings with benzenoid compounds.",
+     "Esomeprazole (Nexium) ttt of peptic ulcer.",
+     "I- Nomenclature of Monocyclic heterocycles:.",
+     "The IUPAC name consist of:."
+    ],
+    "definitions": [
+     {
+      "term": "Heterocyclic compounds",
+      "definition": "cyclic molecules with at least one atom other than carbon in the ring structure."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Heterocyclic ______ are cyclic molecules with at least one atom other than carbon in the ring structure.",
+     "options": [
+      "chemistry",
+      "compounds",
+      "condensed",
+      "common"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Heterocyclic compounds are cyclic molecules with at least one atom other than carbon in the ring structure.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The stem ‘irine’ is used for unsaturated rings containing only nitrogen otherwise the stem ‘______’ is used.",
+     "options": [
+      "include",
+      "inine",
+      "irene",
+      "irane"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The stem ‘irine’ is used for unsaturated rings containing only nitrogen otherwise the stem ‘irene’ is used.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The most important heterocycles having accepted (______) names are the following:.",
+     "options": [
+      "chemistry",
+      "condensed",
+      "contain",
+      "common"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The most important heterocycles having accepted (common) names are the following:.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "The most common hetero- atoms are ______, oxygen and sulphur.",
+     "options": [
+      "nitrogen",
+      "chemistry",
+      "condensed",
+      "benzenoid"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The most common hetero- atoms are nitrogen, oxygen and sulphur.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "A) in the suffix according to the above tables, or b) by the prefixes dihydro, tetrahydro, …. etc., or c) by prefixing the name of the parent unsaturated compound with the symbol H preceded by a ______ indicating the position of saturation.",
+     "options": [
+      "benzenoid",
+      "number",
+      "condensed",
+      "chemistry"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “A) in the suffix according to the above tables, or b) by the prefixes dihydro, tetrahydro, …. etc., or c) by prefixing the name of the parent unsaturated compound with the symbol H preceded by a number indicating the position of saturation.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Note that when a maximally ______ ring includes a saturated atom, its location may be designated by a \"#H \" prefix.",
+     "options": [
+      "benzenoid",
+      "chemistry",
+      "unsaturated",
+      "condensed"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Note that when a maximally unsaturated ring includes a saturated atom, its location may be designated by a \"#H \" prefix.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Depends on the ______ senior heteroatom in the ring, i.e., the heteroatom whose name directly precedes the ending.",
+     "options": [
+      "benzenoid",
+      "chemistry",
+      "condensed",
+      "least"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Depends on the least senior heteroatom in the ring, i.e., the heteroatom whose name directly precedes the ending.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Heterocyclic compounds might exist as isolated systems or condensed with other heterocyclic rings or with ______ compounds.",
+     "options": [
+      "benzenoid",
+      "condensed",
+      "contain",
+      "chemistry"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Heterocyclic compounds might exist as isolated systems or condensed with other heterocyclic rings or with benzenoid compounds.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Heterocyclic compounds",
+     "back": "cyclic molecules with at least one atom other than carbon in the ring structure.",
+     "kind": "definition"
+    },
+    {
+     "front": "Peter A. Jacobi, “Introduction to ______ Chemistry”.",
+     "back": "Heterocyclic",
+     "kind": "cloze"
+    },
+    {
+     "front": "Wiley, 1st edition (2018) [Heterocyclic ______].",
+     "back": "Chemistry",
+     "kind": "cloze"
+    },
+    {
+     "front": "Heterocyclic ______ are cyclic molecules with at least one atom other than carbon in the ring structure.",
+     "back": "Compounds",
+     "kind": "cloze"
+    },
+    {
+     "front": "Heterocyclic compounds include 3-, 4-, 5-, 6-, 7-, or 8-______ ring compounds.",
+     "back": "Membered",
+     "kind": "cloze"
+    },
+    {
+     "front": "Indicates the ______ Indicate the ring size.",
+     "back": "Heteroatom",
+     "kind": "cloze"
+    },
+    {
+     "front": "The stem ‘irine’ is used for ______ rings containing only nitrogen otherwise the stem ‘irene’ is used.",
+     "back": "Unsaturated",
+     "kind": "cloze"
+    },
+    {
+     "front": "It will take obligatory ______ 1, so ignore the number.",
+     "back": "Number",
+     "kind": "cloze"
+    },
+    {
+     "front": "Examples for nomenclature of monocyclic ______:.",
+     "back": "Heterocycles",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "lecture-7-nomenclature-of-fused-heterocyclic-compounds",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Lecture 7 - Fused Heterocyclic Nomenclature",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 21,
+   "words": 462,
+   "driveId": "1QXkdZ1P6aN2W6dIpUJ6zjW6VNgkawRQG",
+   "driveUrl": "https://drive.google.com/file/d/1QXkdZ1P6aN2W6dIpUJ6zjW6VNgkawRQG/view",
+   "topics": [
+    "PC 305 & PC 306",
+    "Fall 2025",
+    "Dr./ Rania Gomaa",
+    "Lecture 2",
+    "Dr./ Rania Gomaa"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "PharmD Clinical & PharmD Program.",
+     "Nomenclature of Fused heterocyclic compounds.",
+     "Peter A. Jacobi, “Introduction to Heterocyclic Chemistry”.",
+     "Wiley, 1st edition (2018) [Heterocyclic Chemistry].",
+     "John A. Joule, “Heterocyclic Chemistry” Oxford University.",
+     "L.G. Wade, J. W. Simek “Organic Chemistry” Pearson, 9th."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Competencies and key elements of the course:.",
+       "B- IUPAC name of fused heterocyclic components:.",
+       "When a heterocyclic ring is fused with another heterocyclic or carbocyclic ring, two rings are formed: the parent ring and the fused ring."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Heteroatoms are allocated lowest locants as a set, without regard to kind.",
+       "If there is a choice.",
+       "Lowest locants are assigned in accordance with the seniority of the ‘a’ prefixes (table1)."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "A component containing heteroatom (other than N) as high as possible in table1.",
+       "O > S > Se > P > Si > B thieno[2,3-b]furan iii- A component containing the greatest number of rings (has trivial name).",
+       "H - p y r a z in o [ 2 ,3 - c ] c a r b a z o le iv- A component containing the largest possible individual ring."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Determine the letter denoting the side of fusion.",
+       "In certain cases side of fusion may be omitted e.g.benzomonoheterocycles.",
+       "B-The fused ring is numbered (not necessary with benzene ring) and the numbers of the positions of attachment is indicated. These numbers are chosen to be as low as possible."
+      ]
+     }
+    ],
+    "revision": [
+     "Competencies and key elements of the course:.",
+     "B- IUPAC name of fused heterocyclic components:.",
+     "When a heterocyclic ring is fused with another heterocyclic or carbocyclic ring, two rings are formed: the parent ring and the fused ring.",
+     "I-Heterocyclic components fused to a benzene ring:.",
+     "If heterocyclic and carbocyclic rings are present, the parent ring should be heterocyclic (the greatest ring having accepted trivial name).",
+     "Q u in o x a lin e isoquinoline quinazoline quinoline.",
+     "Heteroatoms are allocated lowest locants as a set, without regard to kind.",
+     "If there is a choice."
+    ],
+    "definitions": [
+     {
+      "term": "Heteroatoms",
+      "definition": "allocated lowest locants as a set, without regard to kind."
+     },
+     {
+      "term": "Lowest locants",
+      "definition": "assigned in accordance with the seniority of the ‘a’ prefixes (table1)."
+     },
+     {
+      "term": "Indicated hydrogen",
+      "definition": "placed at the front of the name, when required."
+     },
+     {
+      "term": "B-The fused ring",
+      "definition": "numbered (not necessary with benzene ring) and the numbers of the positions of attachment is indicated. These numbers are chosen to be as low as possible."
+     },
+     {
+      "term": "D- If there",
+      "definition": "still two choices give the lowest numbers to hydrogen atoms."
+     },
+     {
+      "term": "E- If there",
+      "definition": "still two choices give the lowest numbers to the subsituent thieno[2,3-b]furan."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "B-The fused ring is numbered (not necessary with ______ ring) and the numbers of the positions of attachment is indicated. These numbers are chosen to be as low as possible.",
+     "options": [
+      "benzene",
+      "benzo",
+      "carbocyclic",
+      "atoms"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “B-The fused ring is numbered (not necessary with benzene ring) and the numbers of the positions of attachment is indicated. These numbers are chosen to be as low as possible.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Viii- If both ______ have the same size, the same number and kind of heteroatoms, the parent ring is one with lower numbers for heteroatoms before fusion.",
+     "options": [
+      "carbocyclic",
+      "components",
+      "choices",
+      "chemistry"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Viii- If both components have the same size, the same number and kind of heteroatoms, the parent ring is one with lower numbers for heteroatoms before fusion.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "______ of fusion sites, if carbon are given the number of the previous position after addition of letters (a,.b. etc), but heteroatoms numbered in the normal way.",
+     "options": [
+      "Benzo",
+      "Carbocyclic",
+      "Atoms",
+      "Chemistry"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Atoms of fusion sites, if carbon are given the number of the previous position after addition of letters (a,.b. etc), but heteroatoms numbered in the normal way.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Only the following contracted names are retained for preferred IUPAC fusion names ______ naphtha furo imidazo thieno pyrido pyrimido benzene naphthalene furan imidazole thiophene pyridine pyrimidine.",
+     "options": [
+      "carbocyclic",
+      "chemistry",
+      "choices",
+      "benzo"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Only the following contracted names are retained for preferred IUPAC fusion names benzo naphtha furo imidazo thieno pyrido pyrimido benzene naphthalene furan imidazole thiophene pyridine pyrimidine.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "When a heterocyclic ring is fused with another heterocyclic or ______ ring, two rings are formed: the parent ring and the fused ring.",
+     "options": [
+      "carbocyclic",
+      "choices",
+      "component",
+      "chemistry"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “When a heterocyclic ring is fused with another heterocyclic or carbocyclic ring, two rings are formed: the parent ring and the fused ring.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "If heterocyclic and carbocyclic rings are present, the parent ring should be heterocyclic (the ______ ring having accepted trivial name).",
+     "options": [
+      "chemistry",
+      "greatest",
+      "component",
+      "choices"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “If heterocyclic and carbocyclic rings are present, the parent ring should be heterocyclic (the greatest ring having accepted trivial name).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Pyrano[2,3-c]pyrazole c- If there are still two ______ give the lower number to the higher priority heteroatom.",
+     "options": [
+      "chemistry",
+      "component",
+      "choices",
+      "furan"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Pyrano[2,3-c]pyrazole c- If there are still two choices give the lower number to the higher priority heteroatom.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "E- If there are still two choices give the lowest numbers to the subsituent thieno[2,3-b]______.",
+     "options": [
+      "chemistry",
+      "component",
+      "fused",
+      "furan"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “E- If there are still two choices give the lowest numbers to the subsituent thieno[2,3-b]furan.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Heteroatoms",
+     "back": "allocated lowest locants as a set, without regard to kind.",
+     "kind": "definition"
+    },
+    {
+     "front": "Lowest locants",
+     "back": "assigned in accordance with the seniority of the ‘a’ prefixes (table1).",
+     "kind": "definition"
+    },
+    {
+     "front": "Indicated hydrogen",
+     "back": "placed at the front of the name, when required.",
+     "kind": "definition"
+    },
+    {
+     "front": "B-The fused ring",
+     "back": "numbered (not necessary with benzene ring) and the numbers of the positions of attachment is indicated. These numbers are chosen to be as low as possible.",
+     "kind": "definition"
+    },
+    {
+     "front": "D- If there",
+     "back": "still two choices give the lowest numbers to hydrogen atoms.",
+     "kind": "definition"
+    },
+    {
+     "front": "E- If there",
+     "back": "still two choices give the lowest numbers to the subsituent thieno[2,3-b]furan.",
+     "kind": "definition"
+    },
+    {
+     "front": "Peter A. Jacobi, “Introduction to ______ Chemistry”.",
+     "back": "Heterocyclic",
+     "kind": "cloze"
+    },
+    {
+     "front": "Wiley, 1st edition (2018) [Heterocyclic ______].",
+     "back": "Chemistry",
+     "kind": "cloze"
+    },
+    {
+     "front": "B- IUPAC name of fused heterocyclic ______:.",
+     "back": "Components",
+     "kind": "cloze"
+    },
+    {
+     "front": "When a heterocyclic ring is fused with another heterocyclic or carbocyclic ring, two rings are formed: the ______ ring and the fused ring.",
+     "back": "Parent",
+     "kind": "cloze"
+    },
+    {
+     "front": "I-Heterocyclic components fused to a ______ ring:.",
+     "back": "Benzene",
+     "kind": "cloze"
+    },
+    {
+     "front": "Heteroatoms are allocated ______ locants as a set, without regard to kind.",
+     "back": "Lowest",
+     "kind": "cloze"
+    },
+    {
+     "front": "A component containing ______ (other than N) as high as possible in table1.",
+     "back": "Heteroatom",
+     "kind": "cloze"
+    },
+    {
+     "front": "O > S > Se > P > Si > B thieno[2,3-b]furan iii- A ______ containing the greatest number of rings (has trivial name).",
+     "back": "Component",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 3
+  },
+  {
+   "id": "lecture-8-five-membered-rings",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Lecture 8 - Five Membered Rings",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 23,
+   "words": 640,
+   "driveId": "12jpfrYf-fLRTnGsN67cfjx3AFFdj28Eo",
+   "driveUrl": "https://drive.google.com/file/d/12jpfrYf-fLRTnGsN67cfjx3AFFdj28Eo/view",
+   "topics": [
+    "PC 305 & PC 306",
+    "Fall 2025",
+    "Dr./ Rania Gomaa",
+    "Lecture 3",
+    "Dr./ Rania Gomaa",
+    "Five-Membered Ring Heterocycles",
+    "Z = NH, S",
+    "Z = NH, O, S"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "PharmD Clinical & PharmD Program.",
+     "Peter A. Jacobi, “Introduction to Heterocyclic Chemistry”.",
+     "Wiley, 1st edition (2018) [Heterocyclic Chemistry].",
+     "John A. Joule, “Heterocyclic Chemistry” Oxford University.",
+     "L.G. Wade, J. W. Simek “Organic Chemistry” Pearson, 9th.",
+     "Competencies and key elements of the course:."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "With one Heteroatom furan thiophene.",
+       "All are cyclic, conjugated, planar, contain 6 π electrons aromatic.",
+       "The lone pair of the electron present in the heteroatom involved in the aromaticity."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "KOH/ , K metal....) acylation or alkylation of which gives 1substituted pyrrole.",
+       "A) +M effect of the heteroatom.",
+       "B) Distribution of 6 electrons on 5 atoms."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Strongly acidic reagents e.g. H2SO4, cause polymerization of pyrrole and decomposition of furan.",
+       "Therefore, non-acidic sulfonating agents as pyridine-SO3 complex should be used.",
+       "Pyrrole is extremely reactive and needs no catalyst:."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Indole alkaloids: reserpine, vincristine & lysergic acid diethyllamide (LSD).",
+       "Reserpine is a drug that is used for the treatment of high blood pressure.",
+       "Vincristine is a chemotherapy medication used to treat several types of cancer."
+      ]
+     }
+    ],
+    "revision": [
+     "With one Heteroatom furan thiophene.",
+     "All are cyclic, conjugated, planar, contain 6 π electrons aromatic.",
+     "The lone pair of the electron present in the heteroatom involved in the aromaticity.",
+     "The order of aromaticity is: thiophene > pyrrole > furan Since:.",
+     "Aromaticity arise from lone pair donation, therefore it is inversely proportional to electronegativity (O>N>S), e.g. furan is least aromatic because O has the greatest electronegativity.",
+     "The larger bonding radius of S make less angle strain and thus more stability to thiophene.",
+     "This is illustrated in the atomic orbital model of pyrrole:.",
+     "The arrangement of electrons in an sp2 nitrogen atom of the pyrrole type."
+    ],
+    "definitions": [
+     {
+      "term": "Pyrrole",
+      "definition": "very weak base because the N lone pair of electrons is delocalized in the aromatic system."
+     },
+     {
+      "term": "Furan",
+      "definition": "unstable to strong acids dN d+."
+     },
+     {
+      "term": "Thiophene",
+      "definition": "less reactive than furan towards electrophilic substitution because the p-electrons of sulphur are in 3p orbital, which overlaps less effectively than the 2p orbital of nitrogen or oxygen with 2p orbitals of carbon."
+     },
+     {
+      "term": "Indole",
+      "definition": "theoretically derived from pyrrole by fusion of benzene ring to its 2,3 position."
+     },
+     {
+      "term": "Tryptophan It",
+      "definition": "an essential amino acid for normal growth."
+     },
+     {
+      "term": "Indole alkaloids",
+      "definition": "reserpine, vincristine & lysergic acid diethyllamide (LSD)."
+     },
+     {
+      "term": "Reserpine",
+      "definition": "a drug that is used for the treatment of high blood pressure."
+     },
+     {
+      "term": "Vincristine",
+      "definition": "a chemotherapy medication used to treat several types of cancer."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Furan is not as reactive as pyrrole in ______ substitution reactions because the oxygen in furan is more electronegative than nitrogen in pyrrole and therefore does not enhance the electron density of carbons as much as pyrrole.",
+     "options": [
+      "acidic",
+      "aromatic",
+      "aromaticity",
+      "electrophilic"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Furan is not as reactive as pyrrole in electrophilic substitution reactions because the oxygen in furan is more electronegative than nitrogen in pyrrole and therefore does not enhance the electron density of carbons as much as pyrrole.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Thiophene is less reactive than furan towards electrophilic substitution because the p-______ of sulphur are in 3p orbital, which overlaps less effectively than the 2p orbital of nitrogen or oxygen with 2p orbitals of carbon.",
+     "options": [
+      "electrons",
+      "aromatic",
+      "aromaticity",
+      "acidic"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Thiophene is less reactive than furan towards electrophilic substitution because the p-electrons of sulphur are in 3p orbital, which overlaps less effectively than the 2p orbital of nitrogen or oxygen with 2p orbitals of carbon.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Aromaticity arise from lone pair donation, therefore it is inversely proportional to electronegativity (O>N>S), e.g. furan is least ______ because O has the greatest electronegativity.",
+     "options": [
+      "acidic",
+      "aromatic",
+      "basic",
+      "aromaticity"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Aromaticity arise from lone pair donation, therefore it is inversely proportional to electronegativity (O>N>S), e.g. furan is least aromatic because O has the greatest electronegativity.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "______ is very weak base because the N lone pair of electrons is delocalized in the aromatic system.",
+     "options": [
+      "Acidic",
+      "Aromaticity",
+      "Pyrrole",
+      "Basic"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Pyrrole is very weak base because the N lone pair of electrons is delocalized in the aromatic system.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Pyrrole, thiophene & ______ react readily with Cl2 and Br2 under mild conditions, and special reagents are used.",
+     "options": [
+      "acidic",
+      "aromaticity",
+      "basic",
+      "furan"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Pyrrole, thiophene & furan react readily with Cl2 and Br2 under mild conditions, and special reagents are used.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Indole is theoretically derived from pyrrole by fusion of ______ ring to its 2,3 position.",
+     "options": [
+      "benzene",
+      "aromaticity",
+      "basic",
+      "acidic"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Indole is theoretically derived from pyrrole by fusion of benzene ring to its 2,3 position.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The ______ of reactivity to SE is pyrrole > furan > thiophene.",
+     "options": [
+      "acidic",
+      "order",
+      "basic",
+      "aromaticity"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The order of reactivity to SE is pyrrole > furan > thiophene.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "The order of ______ is: thiophene > pyrrole > furan Since:.",
+     "options": [
+      "acidic",
+      "basic",
+      "aromaticity",
+      "character"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The order of aromaticity is: thiophene > pyrrole > furan Since:.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Pyrrole",
+     "back": "very weak base because the N lone pair of electrons is delocalized in the aromatic system.",
+     "kind": "definition"
+    },
+    {
+     "front": "Furan",
+     "back": "unstable to strong acids dN d+.",
+     "kind": "definition"
+    },
+    {
+     "front": "Thiophene",
+     "back": "less reactive than furan towards electrophilic substitution because the p-electrons of sulphur are in 3p orbital, which overlaps less effectively than the 2p orbital of nitrogen or oxygen with 2p orbitals of carbon.",
+     "kind": "definition"
+    },
+    {
+     "front": "Indole",
+     "back": "theoretically derived from pyrrole by fusion of benzene ring to its 2,3 position.",
+     "kind": "definition"
+    },
+    {
+     "front": "Tryptophan It",
+     "back": "an essential amino acid for normal growth.",
+     "kind": "definition"
+    },
+    {
+     "front": "Indole alkaloids",
+     "back": "reserpine, vincristine & lysergic acid diethyllamide (LSD).",
+     "kind": "definition"
+    },
+    {
+     "front": "Reserpine",
+     "back": "a drug that is used for the treatment of high blood pressure.",
+     "kind": "definition"
+    },
+    {
+     "front": "Vincristine",
+     "back": "a chemotherapy medication used to treat several types of cancer.",
+     "kind": "definition"
+    },
+    {
+     "front": "Peter A. Jacobi, “Introduction to ______ Chemistry”.",
+     "back": "Heterocyclic",
+     "kind": "cloze"
+    },
+    {
+     "front": "Wiley, 1st edition (2018) [Heterocyclic ______].",
+     "back": "Chemistry",
+     "kind": "cloze"
+    },
+    {
+     "front": "All are cyclic, conjugated, planar, contain 6 π ______ aromatic.",
+     "back": "Electrons",
+     "kind": "cloze"
+    },
+    {
+     "front": "The lone pair of the electron present in the heteroatom involved in the ______.",
+     "back": "Aromaticity",
+     "kind": "cloze"
+    },
+    {
+     "front": "Aromaticity arise from lone pair donation, ______ it is inversely proportional to electronegativity (O>N>S), e.g. furan is least aromatic because O has the greatest electronegativity.",
+     "back": "Therefore",
+     "kind": "cloze"
+    },
+    {
+     "front": "This is illustrated in the atomic ______ model of pyrrole:.",
+     "back": "Orbital",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 4
+  },
+  {
+   "id": "lecture-9-six-membered-rings",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Lecture 9 - Six Membered Rings",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 32,
+   "words": 805,
+   "driveId": "1Ti0lAFNVSi3YBEg6IxghpoRXcyJcQntj",
+   "driveUrl": "https://drive.google.com/file/d/1Ti0lAFNVSi3YBEg6IxghpoRXcyJcQntj/view",
+   "topics": [
+    "Fall 2026",
+    "Dr./ Rania Gomaa",
+    "Lecture 4",
+    "Dr./ Rania Gomaa",
+    "Six-Membered Ring Heterocycles",
+    "Kekule Structures",
+    "Charged Structures",
+    "Substitution Reactions"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Peter A. Jacobi, “Introduction to Heterocyclic Chemistry”.",
+     "Wiley, 1st edition (2018) [Heterocyclic Chemistry].",
+     "John A. Joule, “Heterocyclic Chemistry” Oxford University.",
+     "L.G. Wade, J. W. Simek “Organic Chemistry” Pearson, 9th.",
+     "Competencies and key elements of the course:.",
+     "It plays a important role in several biological processes, e.g.,."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Pyridine occurs in several alkaloids e.g. nicotine.",
+       "It occurs also in many synthetic drugs eg: (Nexium) ttt of peptic ulcer.",
+       "Pyridine is an aromatic compound."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Acyl and arylsulphonyl halides react with pyridine to form quaternary salts.",
+       "Arrange the following heterocyclic rings according their basicity.",
+       "Pyridine is less reactive towards electrophiles than pyrrole and benzene."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Halogen and nitro substituents at 2-, 4- or 6- positions of pyridine are easily displaced by various nucleophiles.",
+       "For symmetrically substituted 1,4- dihydropyridine.",
+       "It involves the reaction of NH3 with an aldehyde and two molecules of 1,3- dicarbonyl Compound (ethyl acetoacetate)."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Both heterocycles undergo SE reactions more easily than pyridine but more slowly than naphthalene.",
+       "The incoming E+ attacks the benzene ring at C5 and C8.",
+       "Nitration of quinoline to give a mixture of the 5- and 8-nitroquinolines."
+      ]
+     }
+    ],
+    "revision": [
+     "Pyridine occurs in several alkaloids e.g. nicotine.",
+     "It occurs also in many synthetic drugs eg: (Nexium) ttt of peptic ulcer.",
+     "Pyridine is an aromatic compound.",
+     "The nitrogen’s lone pair of electrons is in an sp2 orbital situated in the plane of the ring, but directed away from it.",
+     "This lone pair is not involved in the aromatic.",
+     "Π-electron of the ring and hence is responsible for the basic property of pyridine.",
+     "I- Structure and aromatic properties:.",
+     "Pyridine (C5H5N) is the heterocyclic analogue of benzene (C6H6)."
+    ],
+    "definitions": [
+     {
+      "term": "Pyridine",
+      "definition": "regarded as a resonance hybrid of the following."
+     },
+     {
+      "term": "So pyrimidine",
+      "definition": "less aromatic and less basic than pyridine."
+     },
+     {
+      "term": "Pyrimidine",
+      "definition": "more resistant to SE than pyridine, So it is difficult to be nitrated or sulphonated."
+     },
+     {
+      "term": "I- Aromaticity",
+      "definition": "Quinoline and isoquinoline (C9H7N) are aromatic."
+     },
+     {
+      "term": "Isoquinoline",
+      "definition": "more selective (10:1) for the C5 position over C8 position."
+     },
+     {
+      "term": "Skraup synthesis",
+      "definition": "Quinolines from arylamines and , - unsaturated carbonyl compounds. Involved reaction of aniline with glycerol, H2SO4."
+     },
+     {
+      "term": "Bischler- Napieralski synthesis",
+      "definition": "-phenylethylamine is acylated to form an amide which can be cyclized by POCl3, P2O5 or PCl5 to a 3,4dihydroisoqunoline and then dehydrogenated to produce isoquinoline."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Pyridine is basic as it has an electron pair on nitrogen (N:)(not involved in the ______), i.e available for bond formation with acids or electrophiles to yield pyridinium compounds.",
+     "options": [
+      "aromaticity",
+      "basic",
+      "benzene",
+      "aromatic"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Pyridine is basic as it has an electron pair on nitrogen (N:)(not involved in the aromaticity), i.e available for bond formation with acids or electrophiles to yield pyridinium compounds.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The Bischler- Napieralski synthesis: -phenylethylamine is acylated to form an amide which can be cyclized by POCl3, P2O5 or PCl5 to a 3,4dihydroisoqunoline and then dehydrogenated to produce ______.",
+     "options": [
+      "aromatic",
+      "isoquinoline",
+      "benzene",
+      "basic"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The Bischler- Napieralski synthesis: -phenylethylamine is acylated to form an amide which can be cyclized by POCl3, P2O5 or PCl5 to a 3,4dihydroisoqunoline and then dehydrogenated to produce isoquinoline.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Attack at C3 is less favoured because the intermediate is less stabilized less stabilized stabilized intermediate b- SN ______ with displacement of good leaving groups:.",
+     "options": [
+      "Aromatic",
+      "Basic",
+      "Reactions",
+      "Benzene"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Attack at C3 is less favoured because the intermediate is less stabilized less stabilized stabilized intermediate b- SN Reactions with displacement of good leaving groups:.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Orientation SE reactions in pyridine: SE reactions in pyridine ______ at position 3- or 5- ( - position) because it is the least disfavoured.",
+     "options": [
+      "aromatic",
+      "basic",
+      "benzene",
+      "occur"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Orientation SE reactions in pyridine: SE reactions in pyridine occur at position 3- or 5- ( - position) because it is the least disfavoured.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The ______’s lone pair of electrons is in an sp2 orbital situated in the plane of the ring, but directed away from it.",
+     "options": [
+      "nitrogen",
+      "basic",
+      "benzene",
+      "aromatic"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The nitrogen’s lone pair of electrons is in an sp2 orbital situated in the plane of the ring, but directed away from it.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Electrophilic substitution reactions of ______ require very harsh conditions (e.g. v. high temp.) to take place and are low yielding .",
+     "options": [
+      "position",
+      "pyridine",
+      "pyrimidine",
+      "pyridinium"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Electrophilic substitution reactions of pyridine require very harsh conditions (e.g. v. high temp.) to take place and are low yielding .”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Halogen and nitro substituents at 2-, 4- or 6- positions of pyridine are ______ displaced by various nucleophiles.",
+     "options": [
+      "aromatic",
+      "basic",
+      "easily",
+      "benzene"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Halogen and nitro substituents at 2-, 4- or 6- positions of pyridine are easily displaced by various nucleophiles.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ is more resistant to SE than pyridine, So it is difficult to be nitrated or sulphonated.",
+     "options": [
+      "Aromatic",
+      "Basic",
+      "Benzene",
+      "Pyrimidine"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Pyrimidine is more resistant to SE than pyridine, So it is difficult to be nitrated or sulphonated.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Pyridine",
+     "back": "regarded as a resonance hybrid of the following.",
+     "kind": "definition"
+    },
+    {
+     "front": "So pyrimidine",
+     "back": "less aromatic and less basic than pyridine.",
+     "kind": "definition"
+    },
+    {
+     "front": "Pyrimidine",
+     "back": "more resistant to SE than pyridine, So it is difficult to be nitrated or sulphonated.",
+     "kind": "definition"
+    },
+    {
+     "front": "I- Aromaticity",
+     "back": "Quinoline and isoquinoline (C9H7N) are aromatic.",
+     "kind": "definition"
+    },
+    {
+     "front": "Isoquinoline",
+     "back": "more selective (10:1) for the C5 position over C8 position.",
+     "kind": "definition"
+    },
+    {
+     "front": "Skraup synthesis",
+     "back": "Quinolines from arylamines and , - unsaturated carbonyl compounds. Involved reaction of aniline with glycerol, H2SO4.",
+     "kind": "definition"
+    },
+    {
+     "front": "Bischler- Napieralski synthesis",
+     "back": "-phenylethylamine is acylated to form an amide which can be cyclized by POCl3, P2O5 or PCl5 to a 3,4dihydroisoqunoline and then dehydrogenated to produce isoquinoline.",
+     "kind": "definition"
+    },
+    {
+     "front": "Peter A. Jacobi, “Introduction to ______ Chemistry”.",
+     "back": "Heterocyclic",
+     "kind": "cloze"
+    },
+    {
+     "front": "Wiley, 1st edition (2018) [Heterocyclic ______].",
+     "back": "Chemistry",
+     "kind": "cloze"
+    },
+    {
+     "front": "Pyridine ______ in several alkaloids e.g. nicotine.",
+     "back": "Occurs",
+     "kind": "cloze"
+    },
+    {
+     "front": "The ______’s lone pair of electrons is in an sp2 orbital situated in the plane of the ring, but directed away from it.",
+     "back": "Nitrogen",
+     "kind": "cloze"
+    },
+    {
+     "front": "This lone pair is not ______ in the aromatic.",
+     "back": "Involved",
+     "kind": "cloze"
+    },
+    {
+     "front": "Π-______ of the ring and hence is responsible for the basic property of pyridine.",
+     "back": "Electron",
+     "kind": "cloze"
+    },
+    {
+     "front": "Pyridine (C5H5N) is the heterocyclic analogue of ______ (C6H6).",
+     "back": "Benzene",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 5
+  },
+  {
+   "id": "lecture-10-carbohydrates",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Lecture 10 - Carbohydrates",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 35,
+   "words": 1058,
+   "driveId": "1wpUckcv6E8L6VDTJuWdWE6w2rii_JfQy",
+   "driveUrl": "https://drive.google.com/file/d/1wpUckcv6E8L6VDTJuWdWE6w2rii_JfQy/view",
+   "topics": [
+    "Fall 2026",
+    "Dr./ Rania Gomaa",
+    "Dr./ Rania Gomaa",
+    "Complex Sugars",
+    "H Mirror O",
+    "H C OH",
+    "OH H O",
+    "OH + CO2"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Peter A. Jacobi, “Introduction to Heterocyclic Chemistry”.",
+     "Wiley, 1st edition (2018) [Heterocyclic Chemistry].",
+     "John A. Joule, “Heterocyclic Chemistry” Oxford University.",
+     "L.G. Wade, J. W. Simek “Organic Chemistry” Pearson, 9th.",
+     "Competencies and key elements of the course:.",
+     "Natural materials that contain many hydroxyls and other oxygen-containing groups (CHO, CO)."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Cn(H2O)n→ appears to be “hydrates of carbon” as carbon atoms are combined in some way with water.",
+       "Polysaccharides can be hydrolyzed to 2 monosaccharides.",
+       "Both give gives many molecules of glucose e.g. sucrose gives glucose and fructose."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "In solid state, crystalline form of an aldose is acyclic hemiacetal.",
+       "In solution, the aldose exists as an equilibrium mixture of the cyclic hemiacetal and the open-chain form.",
+       "For most sugars, the equilibrium favors the cyclic hemiacetal."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Osazones are less soluble in water than the parent sugars.",
+       "So they are useful in characterization of sugars.",
+       "Ketose gives the same Osazone as aldose."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "These characters indicate that sucrose has no hemiacetal groups.",
+       "This could happen only if the two sugars molecules are joined through a glycosidic link between C-1 of glucose and C-2 of fructose.",
+       "Insects like honeybees catalyze the hydrolysis of sucrose to a glucose/fructose mixture through their invertase enzymes. That is why we consider honey, primarily, as a mixture of glucose, fructose, and sucrose."
+      ]
+     }
+    ],
+    "revision": [
+     "Cn(H2O)n→ appears to be “hydrates of carbon” as carbon atoms are combined in some way with water.",
+     "Polysaccharides can be hydrolyzed to 2 monosaccharides.",
+     "Both give gives many molecules of glucose e.g. sucrose gives glucose and fructose.",
+     "D-glyceraldehyde is an aldotriose dihydroxy acetone is a ketotriose.",
+     "The isomers (same formula) differ in the spatial arrangement of atoms and are stereoisomers.",
+     "Chirality is conveyed by a chiral (asymmetric) carbon with 4-different groups attached.",
+     "Prefixes D- and L- in a monosaccharide name identify one of 2isomeric forms.",
+     "The stereoisomers D- and L- glyceraldehyde are non-superimposable mirror image molecules and are called enantiomers."
+    ],
+    "definitions": [
+     {
+      "term": "D-glyceraldehyde",
+      "definition": "an aldotriose dihydroxy acetone is a ketotriose."
+     },
+     {
+      "term": "Chirality",
+      "definition": "conveyed by a chiral (asymmetric) carbon with 4-different groups attached."
+     },
+     {
+      "term": "Monosaccharides",
+      "definition": "drawn in Fischer projections with the most oxidized carbon closest to the top."
+     },
+     {
+      "term": "Epimers",
+      "definition": "sugars that differ only by the stereochemistry at a single carbon."
+     },
+     {
+      "term": "Osazone",
+      "definition": "a carbohydrate derivatives formed when sugars are reacted with phenylhydrazine."
+     },
+     {
+      "term": "Osazones",
+      "definition": "less soluble in water than the parent sugars."
+     },
+     {
+      "term": "Sugar cane",
+      "definition": "an original source for sucrose (20% by weight) in addition to sugar beets (15% by weight)."
+     },
+     {
+      "term": "Sucrose",
+      "definition": "non-reducing sugar (unlike most other disacch.)."
+     },
+     {
+      "term": "Starch",
+      "definition": "digested in the mouth and stomach by enzymes known as glycosidases, which catalyze the hydrolysis of glycoside bonds and give individual glucose molecules."
+     },
+     {
+      "term": "Glycosidases",
+      "definition": "highly selective. They hydrolyze only the αglycoside links in starch and leave the β-glycosidic links in cellulose unaffected."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Insects like honeybees catalyze the ______ of sucrose to a glucose/fructose mixture through their invertase enzymes. That is why we consider honey, primarily, as a mixture of glucose, fructose, and sucrose.",
+     "options": [
+      "aldose",
+      "hydrolysis",
+      "atoms",
+      "anomeric"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Insects like honeybees catalyze the hydrolysis of sucrose to a glucose/fructose mixture through their invertase enzymes. That is why we consider honey, primarily, as a mixture of glucose, fructose, and sucrose.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Depending on which face of the protected carbonyl group is attacked, the hemiacetal –OH group can be directed either up or down giving 2 diastereomeric products and β ______ anomers.",
+     "options": [
+      "carbon",
+      "cellulose",
+      "called",
+      "chemistry"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Depending on which face of the protected carbonyl group is attacked, the hemiacetal –OH group can be directed either up or down giving 2 diastereomeric products and β called anomers.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "If the chiral ______ with the highest number has the OH to the right, the sugar is D. If the OH is to the left, the sugar is L.",
+     "options": [
+      "cellulose",
+      "chemistry",
+      "chiral",
+      "carbon"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “If the chiral carbon with the highest number has the OH to the right, the sugar is D. If the OH is to the left, the sugar is L.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "When the –OH group on the ______ (hemiacetal) carbon is down (axial) the isomer is called the α-anomer and up (equatorial) is called the β-anomer.",
+     "options": [
+      "anomeric",
+      "atoms",
+      "bonds",
+      "aldose"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “When the –OH group on the anomeric (hemiacetal) carbon is down (axial) the isomer is called the α-anomer and up (equatorial) is called the β-anomer.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Starch is digested in the mouth and stomach by enzymes known as glycosidases, which catalyze the hydrolysis of glycoside ______ and give individual glucose molecules.",
+     "options": [
+      "aldose",
+      "bonds",
+      "cellulose",
+      "atoms"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Starch is digested in the mouth and stomach by enzymes known as glycosidases, which catalyze the hydrolysis of glycoside bonds and give individual glucose molecules.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "This could happen only if the two sugars molecules are joined through a glycosidic link between C-1 of glucose and C-2 of ______.",
+     "options": [
+      "aldose",
+      "atoms",
+      "fructose",
+      "cellulose"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “This could happen only if the two sugars molecules are joined through a glycosidic link between C-1 of glucose and C-2 of fructose.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "When a pyranose or furanose ring closes, the hemiacetal carbon atom is converted from a flat carbonyl group to a ______ carbon.",
+     "options": [
+      "cellulose",
+      "chemistry",
+      "contains",
+      "chiral"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “When a pyranose or furanose ring closes, the hemiacetal carbon atom is converted from a flat carbonyl group to a chiral carbon.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Glycosidases are highly selective. They hydrolyze only the αglycoside links in starch and leave the β-glycosidic links in ______ unaffected.",
+     "options": [
+      "cellulose",
+      "contains",
+      "cyclic",
+      "chemistry"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Glycosidases are highly selective. They hydrolyze only the αglycoside links in starch and leave the β-glycosidic links in cellulose unaffected.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "D-glyceraldehyde",
+     "back": "an aldotriose dihydroxy acetone is a ketotriose.",
+     "kind": "definition"
+    },
+    {
+     "front": "Chirality",
+     "back": "conveyed by a chiral (asymmetric) carbon with 4-different groups attached.",
+     "kind": "definition"
+    },
+    {
+     "front": "Monosaccharides",
+     "back": "drawn in Fischer projections with the most oxidized carbon closest to the top.",
+     "kind": "definition"
+    },
+    {
+     "front": "Epimers",
+     "back": "sugars that differ only by the stereochemistry at a single carbon.",
+     "kind": "definition"
+    },
+    {
+     "front": "Osazone",
+     "back": "a carbohydrate derivatives formed when sugars are reacted with phenylhydrazine.",
+     "kind": "definition"
+    },
+    {
+     "front": "Osazones",
+     "back": "less soluble in water than the parent sugars.",
+     "kind": "definition"
+    },
+    {
+     "front": "Sugar cane",
+     "back": "an original source for sucrose (20% by weight) in addition to sugar beets (15% by weight).",
+     "kind": "definition"
+    },
+    {
+     "front": "Sucrose",
+     "back": "non-reducing sugar (unlike most other disacch.).",
+     "kind": "definition"
+    },
+    {
+     "front": "Starch",
+     "back": "digested in the mouth and stomach by enzymes known as glycosidases, which catalyze the hydrolysis of glycoside bonds and give individual glucose molecules.",
+     "kind": "definition"
+    },
+    {
+     "front": "Glycosidases",
+     "back": "highly selective. They hydrolyze only the αglycoside links in starch and leave the β-glycosidic links in cellulose unaffected.",
+     "kind": "definition"
+    },
+    {
+     "front": "Peter A. Jacobi, “Introduction to ______ Chemistry”.",
+     "back": "Heterocyclic",
+     "kind": "cloze"
+    },
+    {
+     "front": "Wiley, 1st edition (2018) [Heterocyclic ______].",
+     "back": "Chemistry",
+     "kind": "cloze"
+    },
+    {
+     "front": "Natural materials that contain many hydroxyls and other oxygen-containing ______ (CHO, CO).",
+     "back": "Groups",
+     "kind": "cloze"
+    },
+    {
+     "front": "Cn(H2O)n→ appears to be “hydrates of ______” as carbon atoms are combined in some way with water.",
+     "back": "Carbon",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 7
+  },
+  {
+   "id": "pyrrole-vs-furan-vs-thiophene",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Pyrrole vs Furan vs Thiophene",
+   "kind": "sheet",
+   "category": "summaries",
+   "pages": 3,
+   "words": 109,
+   "driveId": "1E13YjKJjhX48pqBhp1XH0G_BjXr-EewX",
+   "driveUrl": "https://drive.google.com/file/d/1E13YjKJjhX48pqBhp1XH0G_BjXr-EewX/view",
+   "topics": [
+    "Pyrrole — Mind Map",
+    "Furan — Mind Map",
+    "Thiophene — Mind Map",
+    "③ Note"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Aromatic (6π) — 2nd in aromaticity.",
+     "Very weak base (lone pair delocalized).",
+     "Synthesis: Paal–Knorr (1,4-diketone + NH₃, −2H₂O).",
+     "Aromatic (6π) — least aromatic (O most electronegative).",
+     "Unstable to strong acids → decomposition.",
+     "Diene character → 2,5-addition possible."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Because of its diene character it gives a 2,5-addition product on nitration.",
+       "Synthesis: Paal–Knorr (1,4-diketone + TsOH/PhH or P₂O₅/H₃PO₄, −H₂O)."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Aromatic (6π) — most aromatic (S least electronegative, less angle strain).",
+       "Reactivity: lowest of the three (still > benzene)."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Needs a Lewis acid for acylation.",
+       "Most aromatic ⇒ least reactive. Lone pair in 3p → less overlap with carbon."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Use non-acidic reagents like the others.",
+       "Synthesis: Paal–Knorr (1,4-diketone + P₂S₅, Δ, −H₂S)."
+      ]
+     }
+    ],
+    "revision": [
+     "Because of its diene character it gives a 2,5-addition product on nitration.",
+     "Synthesis: Paal–Knorr (1,4-diketone + TsOH/PhH or P₂O₅/H₃PO₄, −H₂O).",
+     "Aromatic (6π) — most aromatic (S least electronegative, less angle strain).",
+     "Reactivity: lowest of the three (still > benzene).",
+     "Needs a Lewis acid for acylation.",
+     "Most aromatic ⇒ least reactive. Lone pair in 3p → less overlap with carbon.",
+     "Use non-acidic reagents like the others.",
+     "Synthesis: Paal–Knorr (1,4-diketone + P₂S₅, Δ, −H₂S)."
+    ],
+    "definitions": [
+     {
+      "term": "Synthesis",
+      "definition": "Paal–Knorr (1,4-diketone + TsOH/PhH or P₂O₅/H₃PO₄, −H₂O)."
+     },
+     {
+      "term": "Reactivity",
+      "definition": "lowest of the three (still > benzene)."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Most ______ ⇒ least reactive. Lone pair in 3p → less overlap with carbon.",
+     "options": [
+      "aromatic",
+      "character",
+      "diene",
+      "addition"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Most aromatic ⇒ least reactive. Lone pair in 3p → less overlap with carbon.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Because of its diene character it gives a 2,5-______ product on nitration.",
+     "options": [
+      "character",
+      "addition",
+      "diketone",
+      "diene"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Because of its diene character it gives a 2,5-addition product on nitration.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Aromatic (6π) — most aromatic (S least ______, less angle strain).",
+     "options": [
+      "character",
+      "diketone",
+      "electronegative",
+      "synthesis"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Aromatic (6π) — most aromatic (S least electronegative, less angle strain).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Aromatic (6π) — ______ aromatic (O most electronegative).",
+     "options": [
+      "character",
+      "diene",
+      "diketone",
+      "least"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Aromatic (6π) — least aromatic (O most electronegative).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Synthesis: Paal–Knorr (1,4-______ + TsOH/PhH or P₂O₅/H₃PO₄, −H₂O).",
+     "options": [
+      "diketone",
+      "diene",
+      "knorr",
+      "character"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Synthesis: Paal–Knorr (1,4-diketone + TsOH/PhH or P₂O₅/H₃PO₄, −H₂O).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Synthesis: Paal–______ (1,4-diketone + P₂S₅, Δ, −H₂S).",
+     "options": [
+      "Character",
+      "Knorr",
+      "Synthesis",
+      "Diene"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Synthesis: Paal–Knorr (1,4-diketone + P₂S₅, Δ, −H₂S).”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Synthesis",
+     "back": "Paal–Knorr (1,4-diketone + TsOH/PhH or P₂O₅/H₃PO₄, −H₂O).",
+     "kind": "definition"
+    },
+    {
+     "front": "Reactivity",
+     "back": "lowest of the three (still > benzene).",
+     "kind": "definition"
+    },
+    {
+     "front": "______ (6π) — 2nd in aromaticity.",
+     "back": "Aromatic",
+     "kind": "cloze"
+    },
+    {
+     "front": "Synthesis: Paal–Knorr (1,4-______ + NH₃, −2H₂O).",
+     "back": "Diketone",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "spectroscopy-tables-one-page",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Spectroscopy Tables",
+   "kind": "sheet",
+   "category": "summaries",
+   "pages": 1,
+   "words": 238,
+   "driveId": "1uHAJI4_yqAc2XWfmuL3L7Ic6FtpdxaGb",
+   "driveUrl": "https://drive.google.com/file/d/1uHAJI4_yqAc2XWfmuL3L7Ic6FtpdxaGb/view",
+   "topics": [
+    "Group / Bond",
+    "Aldehydic H (O=C–H)"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "IR — find the peak → group → molecule.",
+     "BROAD, intense ethanol, isopropanol, 1-butanol, methanol, free O–H = sharp 3600 only if very phenol dilute (CCl₄).",
+     "FORKED (2 peaks), sharper & less intense than O–H aniline, butylamine, benzamide, butyramide.",
+     "VERY broad trough + small C–H spikes on top acetic, benzoic, hexanoic acid.",
+     "SHARP, intense propyne, 1-butyne, 1-pentyne, 1-octyne.",
+     "C–H alkane several sharp peaks (right of 3000)."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Hexane, cyclohexane, almost all organics.",
+       "FORKED, 2 peaks ~100 apart (2820 / butyraldehyde, benzaldehyde.",
+       "C≡C / C≡N sharp nitriles (2249), unsymmetrical alkynes symmetrical alkyne: no peak."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "C=O aldehyde sharp, very intense butyraldehyde (1724).",
+       "C=O carboxylic acid sharp, very intense hexanoic acid (1711).",
+       "C=O amide sharp, intense (lowest C=O)."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Ar C–H out-of-plane bend strong toluene (738).",
+       "Fingerprint (C–O, C–N, C–C, bending vibrations bends).",
+       "Type of carbon δ (ppm)."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Benzylic (Ar–CH₃) and alkyl next to C=O (–CO–CH₃).",
+       "C–X (X = F, Cl, Br, N): alkyl halide, amines.",
+       "Acetylenic H of terminal alkyne (H–C≡C–), on sp carbon."
+      ]
+     }
+    ],
+    "revision": [
+     "Hexane, cyclohexane, almost all organics.",
+     "FORKED, 2 peaks ~100 apart (2820 / butyraldehyde, benzaldehyde.",
+     "C≡C / C≡N sharp nitriles (2249), unsymmetrical alkynes symmetrical alkyne: no peak.",
+     "TWO sharp, very intense acetic anhydride (1832, 1761).",
+     "ONE sharp, very intense acetyl chloride (1806).",
+     "C=O aldehyde sharp, very intense butyraldehyde (1724).",
+     "C=O carboxylic acid sharp, very intense hexanoic acid (1711).",
+     "C=O amide sharp, intense (lowest C=O)."
+    ],
+    "definitions": []
+   },
+   "mcqs": [
+    {
+     "prompt": "______, intense ethanol, isopropanol, 1-butanol, methanol, free O–H = sharp 3600 only if very phenol dilute (CCl₄).",
+     "options": [
+      "Acetic",
+      "Broad",
+      "Alkyl",
+      "Alkene"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “BROAD, intense ethanol, isopropanol, 1-butanol, methanol, free O–H = sharp 3600 only if very phenol dilute (CCl₄).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ (2 peaks), sharper & less intense than O–H aniline, butylamine, benzamide, butyramide.",
+     "options": [
+      "Acetic",
+      "Alkene",
+      "Forked",
+      "Alkyl"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “FORKED (2 peaks), sharper & less intense than O–H aniline, butylamine, benzamide, butyramide.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "VERY broad trough + small C–H spikes on top ______, benzoic, hexanoic acid.",
+     "options": [
+      "alkene",
+      "alkyl",
+      "alkyne",
+      "acetic"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “VERY broad trough + small C–H spikes on top acetic, benzoic, hexanoic acid.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "C≡C / C≡N sharp nitriles (2249), unsymmetrical alkynes symmetrical ______: no peak.",
+     "options": [
+      "alkyne",
+      "alkyl",
+      "aromatic",
+      "alkene"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “C≡C / C≡N sharp nitriles (2249), unsymmetrical alkynes symmetrical alkyne: no peak.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "C–X (X = F, Cl, Br, N): ______ halide, amines.",
+     "options": [
+      "alkene",
+      "alkyl",
+      "butyraldehyde",
+      "aromatic"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “C–X (X = F, Cl, Br, N): alkyl halide, amines.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "FORKED, 2 peaks ~100 apart (2820 / ______, benzaldehyde.",
+     "options": [
+      "alkene",
+      "aromatic",
+      "butyraldehyde",
+      "carbon"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “FORKED, 2 peaks ~100 apart (2820 / butyraldehyde, benzaldehyde.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "C=O carboxylic acid sharp, very intense ______ acid (1711).",
+     "options": [
+      "alkene",
+      "aromatic",
+      "carbon",
+      "hexanoic"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “C=O carboxylic acid sharp, very intense hexanoic acid (1711).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "C=C ______ / C=N sharp, medium (lower than C=O).",
+     "options": [
+      "alkene",
+      "carbon",
+      "intense",
+      "aromatic"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “C=C alkene / C=N sharp, medium (lower than C=O).”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "BROAD, ______ ethanol, isopropanol, 1-butanol, methanol, free O–H = sharp 3600 only if very phenol dilute (CCl₄).",
+     "back": "Intense",
+     "kind": "cloze"
+    },
+    {
+     "front": "C=C ______ / C=N sharp, medium (lower than C=O).",
+     "back": "Alkene",
+     "kind": "cloze"
+    },
+    {
+     "front": "C=C ______ up to 4 sharp, medium (1600.",
+     "back": "Aromatic",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "heterocyclic-nomenclature-revision",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Heterocyclic Nomenclature Revision",
+   "kind": "sheet",
+   "category": "summaries",
+   "pages": 2,
+   "words": 538,
+   "driveId": "1Q8D0TitNYWg7gb8xv15NpDzT-Q-IV1FX",
+   "driveUrl": "https://drive.google.com/file/d/1Q8D0TitNYWg7gb8xv15NpDzT-Q-IV1FX/view",
+   "topics": [
+    "HETEROCYCLIC NOMENCLATURE - PART 1: ONE RING",
+    "HIGH PRIORITY LOW",
+    "NUMBERING RULE",
+    "PREFIX NOTES",
+    "O=1, S=4, N=2 →",
+    "HETEROCYCLIC NOMENCLATURE - PART 2: FUSED RINGS",
+    "Part 1",
+    "Part B"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Hantzsch-Widman system: Prefix (heteroatoms) + Stem (ring size) + Suffix (unsaturation).",
+     "PREFIX start at top-priority heteroatom.",
+     "Next one lowest heteroatoms from Table 1.",
+     "NUMBER oxa valence II valence II valence II selena valence III aza valence III phospha valence IV valence III bora.",
+     "STEM + SUFFIX ring size + unsaturation + N?",
+     "INDICATED H substituents - H - Prefix+Stem+Suffix or hydro- prefixes if not fully unsaturated in front, with locants."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Start at the highest-priority heteroatom, then go the way that gives the next heteroatom the lowest number.",
+       "Final a is dropped before a vowel:.",
+       "Oxa + aza = oxaza."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "In the suffix: ane, inane, olane, olidine prefixes dihydro-, tetrahydro- indicated H: number + H in front of the unsaturated parent.",
+       "DOES THE RING CONTAIN N? (saturated).",
+       "LAST one unsat. ine unsat. ine unsat. inine sat. ane sat. inane sat. inane."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Tie = lower number to the higher-priority atom.",
+       "NO ACCEPTED NAME? Use BENZO + heterocycle fused prefix written LAST = suffix. Fused prefix ends in \"o\".",
+       "Substituents and indicated H always come FIRST."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "O > S > Se > P > Si > B most RINGS has a trivial name pyrido.",
+       "Others: drop final e and add o (pyrano, pyrazino, thiazolo, dioxolo ...).",
+       "Greatest VARIETY of heteroatoms most SENIOR heteroatoms lowest locants BEFORE fusion."
+      ]
+     }
+    ],
+    "revision": [
+     "Start at the highest-priority heteroatom, then go the way that gives the next heteroatom the lowest number.",
+     "Final a is dropped before a vowel:.",
+     "Oxa + aza = oxaza.",
+     "Identical heteroatoms take di- tri- tetra-.",
+     "One heteroatom = position 1, locant omitted.",
+     "Lowest locants in order: heteroatoms as a set → indicated H → substituents thia sila heteroatoms.",
+     "Locants are written in PREFIX order, not ascending:.",
+     "TABLE 2 Ring size chart (Stem + Suffix)."
+    ],
+    "definitions": [
+     {
+      "term": "Hantzsch-Widman system",
+      "definition": "Prefix (heteroatoms) + Stem (ring size) + Suffix (unsaturation)."
+     },
+     {
+      "term": "In the suffix",
+      "definition": "ane, inane, olane, olidine prefixes dihydro-, tetrahydro- indicated H: number + H in front of the unsaturated parent."
+     },
+     {
+      "term": "Which rings",
+      "definition": "fused? Choose the parent, name the fused ring, find the fusion side, renumber the whole system."
+     },
+     {
+      "term": "Numbering",
+      "definition": "fusion carbons are not numbered separately in these accepted names (4a, 8a ...). Indole: N1, benzene ring 4-7."
+     },
+     {
+      "term": "Others",
+      "definition": "drop final e and add o (pyrano, pyrazino, thiazolo, dioxolo ...)."
+     },
+     {
+      "term": "Lowest",
+      "definition": "second heteroatom, and so on lower number: higher-priority heteroatom lowest numbers: hydrogens (indicated H)."
+     },
+     {
+      "term": "Lowest numbers",
+      "definition": "substituents most HETEROATOMS imidazo pyrimido highest heteroatom (non-N)."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Which rings are fused? Choose the parent, name the fused ring, find the ______ side, renumber the whole system.",
+     "options": [
+      "fusion",
+      "benzo",
+      "fused",
+      "accepted"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Which rings are fused? Choose the parent, name the fused ring, find the fusion side, renumber the whole system.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Numbering: fusion carbons are not numbered separately in these ______ names (4a, 8a ...). Indole: N1, benzene ring 4-7.",
+     "options": [
+      "benzo",
+      "accepted",
+      "heteroatom",
+      "fused"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Numbering: fusion carbons are not numbered separately in these accepted names (4a, 8a ...). Indole: N1, benzene ring 4-7.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ are written in PREFIX order, not ascending:.",
+     "options": [
+      "Benzo",
+      "Fused",
+      "Locants",
+      "Heteroatom"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Locants are written in PREFIX order, not ascending:.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Side ______ is omitted (no [d] etc.).",
+     "options": [
+      "benzo",
+      "fused",
+      "heteroatom",
+      "letter"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Side letter is omitted (no [d] etc.).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Heteroatom locants follow prefix order, not ascending 2 irine = N only (3-ring) 3 6-ring stem from the LAST heteroatom 4 ______-ring locants follow the parent lettering direction 5 indicated H and substituents always FIRST if still equal.",
+     "options": [
+      "fused",
+      "heteroatom",
+      "heteroatoms",
+      "benzo"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Heteroatom locants follow prefix order, not ascending 2 irine = N only (3-ring) 3 6-ring stem from the LAST heteroatom 4 fused-ring locants follow the parent lettering direction 5 indicated H and substituents always FIRST if still equal.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Steps: 1 parent → 2 fused prefix → 3 side letter → 4 fused-ring locants (low, same direction as letters) → 5 renumber → H + substituents lowest number: first ______ (any kind).",
+     "options": [
+      "benzo",
+      "heteroatom",
+      "heterocycle",
+      "heteroatoms"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Steps: 1 parent → 2 fused prefix → 3 side letter → 4 fused-ring locants (low, same direction as letters) → 5 renumber → H + substituents lowest number: first heteroatom (any kind).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "In the suffix: ane, ______, olane, olidine prefixes dihydro-, tetrahydro- indicated H: number + H in front of the unsaturated parent.",
+     "options": [
+      "benzo",
+      "heteroatoms",
+      "inane",
+      "heterocycle"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “In the suffix: ane, inane, olane, olidine prefixes dihydro-, tetrahydro- indicated H: number + H in front of the unsaturated parent.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ oxa valence II valence II valence II selena valence III aza valence III phospha valence IV valence III bora.",
+     "options": [
+      "Benzo",
+      "Heteroatoms",
+      "Heterocycle",
+      "Number"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “NUMBER oxa valence II valence II valence II selena valence III aza valence III phospha valence IV valence III bora.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Hantzsch-Widman system",
+     "back": "Prefix (heteroatoms) + Stem (ring size) + Suffix (unsaturation).",
+     "kind": "definition"
+    },
+    {
+     "front": "In the suffix",
+     "back": "ane, inane, olane, olidine prefixes dihydro-, tetrahydro- indicated H: number + H in front of the unsaturated parent.",
+     "kind": "definition"
+    },
+    {
+     "front": "Which rings",
+     "back": "fused? Choose the parent, name the fused ring, find the fusion side, renumber the whole system.",
+     "kind": "definition"
+    },
+    {
+     "front": "Numbering",
+     "back": "fusion carbons are not numbered separately in these accepted names (4a, 8a ...). Indole: N1, benzene ring 4-7.",
+     "kind": "definition"
+    },
+    {
+     "front": "Others",
+     "back": "drop final e and add o (pyrano, pyrazino, thiazolo, dioxolo ...).",
+     "kind": "definition"
+    },
+    {
+     "front": "Lowest",
+     "back": "second heteroatom, and so on lower number: higher-priority heteroatom lowest numbers: hydrogens (indicated H).",
+     "kind": "definition"
+    },
+    {
+     "front": "Lowest numbers",
+     "back": "substituents most HETEROATOMS imidazo pyrimido highest heteroatom (non-N).",
+     "kind": "definition"
+    },
+    {
+     "front": "Hantzsch-Widman system: Prefix (______) + Stem (ring size) + Suffix (unsaturation).",
+     "back": "Heteroatoms",
+     "kind": "cloze"
+    },
+    {
+     "front": "NUMBER oxa ______ II valence II valence II selena valence III aza valence III phospha valence IV valence III bora.",
+     "back": "Valence",
+     "kind": "cloze"
+    },
+    {
+     "front": "STEM + ______ ring size + unsaturation + N?",
+     "back": "Suffix",
+     "kind": "cloze"
+    },
+    {
+     "front": "INDICATED H ______ - H - Prefix+Stem+Suffix or hydro- prefixes if not fully unsaturated in front, with locants.",
+     "back": "Substituents",
+     "kind": "cloze"
+    },
+    {
+     "front": "Start at the highest-priority ______, then go the way that gives the next heteroatom the lowest number.",
+     "back": "Heteroatom",
+     "kind": "cloze"
+    },
+    {
+     "front": "Lowest locants in order: heteroatoms as a set → ______ H → substituents thia sila heteroatoms.",
+     "back": "Indicated",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ are written in PREFIX order, not ascending:.",
+     "back": "Locants",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 3
+  },
+  {
+   "id": "ir-lab-exercises",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - IR Lab Exercises",
+   "kind": "practical",
+   "category": "practical",
+   "pages": 20,
+   "words": 83,
+   "driveId": "1-MNnawTj4bJL6lUtQBqaeTds4RgPM6eb",
+   "driveUrl": "https://drive.google.com/file/d/1-MNnawTj4bJL6lUtQBqaeTds4RgPM6eb/view",
+   "topics": [
+    "B) CH3CH2H2CONH2"
+   ],
+   "ready": false,
+   "summary": {
+    "keyPoints": [
+     "OH str. Of alcohol & phenol.",
+     "Or R-NH2 (1 ry amine)→ two peaks.",
+     "R2NH (2 ry amine)→one peak.",
+     "CH of aldehyde group, C H=O.",
+     "C≡C Str. (alkyne) & C≡N Str.",
+     "C=O (carbonyl group, aldehyde, ketone, ester, amide…)."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "C=C Str. Of aromatic ring.",
+       "Out of plane bending of aromatic hydrogens."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Q: Choose the correct compound for each of the following representing IR charts & then assign the characteristic peaks in the chart:- b) CH3CH2CH2NH2.",
+       "Q1: Assign the signiﬁcant peaks of the following IR spectrum."
+      ]
+     }
+    ],
+    "revision": [
+     "C=C Str. Of aromatic ring.",
+     "Out of plane bending of aromatic hydrogens.",
+     "Q: Choose the correct compound for each of the following representing IR charts & then assign the characteristic peaks in the chart:- b) CH3CH2CH2NH2.",
+     "Q1: Assign the signiﬁcant peaks of the following IR spectrum."
+    ],
+    "definitions": []
+   },
+   "mcqs": [
+    {
+     "prompt": "Q: Choose the correct compound for each of the following representing IR charts & then ______ the characteristic peaks in the chart:- b) CH3CH2CH2NH2.",
+     "options": [
+      "aldehyde",
+      "amine",
+      "aromatic",
+      "assign"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Q: Choose the correct compound for each of the following representing IR charts & then assign the characteristic peaks in the chart:- b) CH3CH2CH2NH2.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Q1: Assign the signiﬁcant ______ of the following IR spectrum.",
+     "options": [
+      "peaks",
+      "amine",
+      "aromatic",
+      "aldehyde"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Q1: Assign the signiﬁcant peaks of the following IR spectrum.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Or R-NH2 (1 ry ______)→ two peaks.",
+     "options": [
+      "aldehyde",
+      "amine",
+      "group",
+      "aromatic"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Or R-NH2 (1 ry amine)→ two peaks.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [],
+   "readingMinutes": 2
+  },
+  {
+   "id": "nmr-lab-exercises",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - NMR Lab Exercises",
+   "kind": "practical",
+   "category": "practical",
+   "pages": 23,
+   "words": 306,
+   "driveId": "1hDOZGxpt6A8shG83mKsJj5NadXb_K_Vq",
+   "driveUrl": "https://drive.google.com/file/d/1hDOZGxpt6A8shG83mKsJj5NadXb_K_Vq/view",
+   "topics": [
+    "... CH3COCH2-CH2",
+    "C H Br",
+    "... -O–CH2-CH3"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Q1: Interpret the following spectral data to predict the structure of the compound:.",
+     "Adjacent to –X (from molecular formula C5H11Cl,.",
+     "X= Cl), integration: 1 (o of H = 1×2=2) ...–CH2-Cl, multiplicity: singlet (s.) ... may be adjacent to carbon with no H, -C-CH2-Cl.",
+     "Q2: Propose structures for the three compounds whose 1H NMR spectra are shown.",
+     "Multiplicity: singlet ... has no neighboring protons ... may be CH3-C=O .",
+     "Multiplicity: triplet ... may be adjacent to -CH2-."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Q3: Propose structures for the three compounds whose 1H NMR spectra are shown.",
+       "N.B. δ of a 3.16 (w more deshileded than the expected to protons adjacent to benzene ring due presence of Br- bonded to the next carbon).",
+       "Q4: Propose structures for the three compounds whose 1H NMR spectra are shown."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Multiplicity: doublet ... may adjacent to -CH- &.",
+       "Multiplicity: doublet ... may adjacent to –CH-.",
+       "N.B. δ of b1.97 (w more deshileded than the expected due presence of Br- bonded to the next carbon)."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Q6: Propose a structure consistent with each of the spectra shown for the following compound:Mass spectrum: (m/z, abundance %), 29 (100%), 108 (64), 110 (62).",
+       "Solution:IR: C-H aliphatic str. at 2950-2850 only.",
+       "MS: two molecular ion peaks at 108 & 110 of equal abundance (1:1) ... contain Br atom awt 79 & 81."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "A compound its Mol. Formula: C4H8O2.",
+       "Q8: Predict the structure of the following compound on basis of its spectral data:.",
+       "A compound its Mol. Formula: C8H8O."
+      ]
+     }
+    ],
+    "revision": [
+     "Q3: Propose structures for the three compounds whose 1H NMR spectra are shown.",
+     "N.B. δ of a 3.16 (w more deshileded than the expected to protons adjacent to benzene ring due presence of Br- bonded to the next carbon).",
+     "Q4: Propose structures for the three compounds whose 1H NMR spectra are shown.",
+     "C-H aliphatic adjacent to -C-),.",
+     "Multiplicity: doublet ... may adjacent to -CH- &.",
+     "Multiplicity: doublet ... may adjacent to –CH-.",
+     "N.B. δ of b1.97 (w more deshileded than the expected due presence of Br- bonded to the next carbon).",
+     "Q5: Propose structures for compounds that ﬁt the following 1H NMR data:."
+    ],
+    "definitions": [
+     {
+      "term": "Multiplicity",
+      "definition": "singlet ... has no neighboring protons ... may be CH3-C=O ."
+     },
+     {
+      "term": "Solution",
+      "definition": "IR: C-H aliphatic str. at 2950-2850 only."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Q2: Propose structures for the three ______ whose 1H NMR spectra are shown.",
+     "options": [
+      "compounds",
+      "adjacent",
+      "aliphatic",
+      "abundance"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Q2: Propose structures for the three compounds whose 1H NMR spectra are shown.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Q3: ______ structures for the three compounds whose 1H NMR spectra are shown.",
+     "options": [
+      "Predict",
+      "Propose",
+      "Protons",
+      "Presence"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Q3: Propose structures for the three compounds whose 1H NMR spectra are shown.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Q4: Propose structures for the three compounds whose 1H NMR spectra are ______.",
+     "options": [
+      "singlet",
+      "spectra",
+      "shown",
+      "spectral"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Q4: Propose structures for the three compounds whose 1H NMR spectra are shown.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "N.B. δ of a 3.16 (w more deshileded than the expected to protons ______ to benzene ring due presence of Br- bonded to the next carbon).",
+     "options": [
+      "abundance",
+      "aliphatic",
+      "basis",
+      "adjacent"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “N.B. δ of a 3.16 (w more deshileded than the expected to protons adjacent to benzene ring due presence of Br- bonded to the next carbon).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Q6: Propose a structure consistent with each of the spectra shown for the following compound:Mass spectrum: (m/z, ______ %), 29 (100%), 108 (64), 110 (62).",
+     "options": [
+      "abundance",
+      "basis",
+      "bonded",
+      "aliphatic"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Q6: Propose a structure consistent with each of the spectra shown for the following compound:Mass spectrum: (m/z, abundance %), 29 (100%), 108 (64), 110 (62).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "X= Cl), integration: 1 (o of H = 1×2=2) ...–CH2-Cl, multiplicity: singlet (s.) ... may be adjacent to ______ with no H, -C-CH2-Cl.",
+     "options": [
+      "aliphatic",
+      "carbon",
+      "bonded",
+      "basis"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “X= Cl), integration: 1 (o of H = 1×2=2) ...–CH2-Cl, multiplicity: singlet (s.) ... may be adjacent to carbon with no H, -C-CH2-Cl.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "MS: two ______ ion peaks at 108 & 110 of equal abundance (1:1) ... contain Br atom awt 79 & 81.",
+     "options": [
+      "aliphatic",
+      "basis",
+      "molecular",
+      "bonded"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “MS: two molecular ion peaks at 108 & 110 of equal abundance (1:1) ... contain Br atom awt 79 & 81.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "N.B. δ of b1.97 (w more deshileded than the expected due presence of Br- ______ to the next carbon).",
+     "options": [
+      "aliphatic",
+      "basis",
+      "compound",
+      "bonded"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “N.B. δ of b1.97 (w more deshileded than the expected due presence of Br- bonded to the next carbon).”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Multiplicity",
+     "back": "singlet ... has no neighboring protons ... may be CH3-C=O .",
+     "kind": "definition"
+    },
+    {
+     "front": "Solution",
+     "back": "IR: C-H aliphatic str. at 2950-2850 only.",
+     "kind": "definition"
+    },
+    {
+     "front": "Q1: Interpret the following spectral data to predict the ______ of the compound:.",
+     "back": "Structure",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ to –X (from molecular formula C5H11Cl,.",
+     "back": "Adjacent",
+     "kind": "cloze"
+    },
+    {
+     "front": "X= Cl), integration: 1 (o of H = 1×2=2) ...–CH2-Cl, multiplicity: singlet (s.) ... may be adjacent to ______ with no H, -C-CH2-Cl.",
+     "back": "Carbon",
+     "kind": "cloze"
+    },
+    {
+     "front": "Q2: Propose ______ for the three compounds whose 1H NMR spectra are shown.",
+     "back": "Structures",
+     "kind": "cloze"
+    },
+    {
+     "front": "Q3: Propose structures for the three ______ whose 1H NMR spectra are shown.",
+     "back": "Compounds",
+     "kind": "cloze"
+    },
+    {
+     "front": "Q4: Propose structures for the three compounds whose 1H NMR ______ are shown.",
+     "back": "Spectra",
+     "kind": "cloze"
+    },
+    {
+     "front": "Q5: ______ structures for compounds that ﬁt the following 1H NMR data:.",
+     "back": "Propose",
+     "kind": "cloze"
+    },
+    {
+     "front": "Q6: Propose a structure consistent with each of the spectra shown for the following ______:Mass spectrum: (m/z, abundance %), 29 (100%), 108 (64), 110 (62).",
+     "back": "Compound",
+     "kind": "cloze"
+    },
+    {
+     "front": "Q7: Predict the structure of the following compound on basis of its ______ data:.",
+     "back": "Spectral",
+     "kind": "cloze"
+    },
+    {
+     "front": "A compound its Mol. ______: C4H8O2.",
+     "back": "Formula",
+     "kind": "cloze"
+    },
+    {
+     "front": "Q8: ______ the structure of the following compound on basis of its spectral data:.",
+     "back": "Predict",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "organic-iii-practical-notes",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Practical Notes",
+   "kind": "practical",
+   "category": "practical",
+   "pages": 18,
+   "words": 168,
+   "driveId": "1uPFi91LQP5Y7ncWlqVOcjXi8qe1A3o8p",
+   "driveUrl": "https://drive.google.com/file/d/1uPFi91LQP5Y7ncWlqVOcjXi8qe1A3o8p/view",
+   "topics": [
+    "Organic Chemistry 3",
+    "Laboratory Manual",
+    "Name :…………………………………………………",
+    "+ CH3COOH",
+    "Attendance Sheet"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Preparation of Acetanilidie or p-methyl acetanilidie.",
+     "IR Changes between Acetone & dibenzylidene acetone.",
+     "IR Changes between Formalin & 1,3,5-tri-p-tolyl1,3,5-triazinane.",
+     "IR Changes between Formalin & 1,3,5-tri-phenyl1,3,5-triazinane.",
+     "Place 0.5 g oxalic acid and 1 gm phenol in a dry test tube.",
+     "Add 2 drops of conc. sulphuric acid."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Heat carefully until mixture start boiling and red coloration develops.",
+       "Pour on a watch glass then cool.",
+       "Apply a test to confirm aurine:."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Add 10% NaOH on few crystals of aurine product an notice pink color (as aurine is used as indicator for basic medium).",
+       "IR Changes between oxalic acid & aurine aurine oxalic acid.",
+       "IR chart of acetic acid."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "IR chart of ethyl acetate.",
+       "IR Changes between acetic acid & ethyl acetate ethyl acetate acetic acid.",
+       "FeCl3, no violet color appears, indicates the absence of salicylic acid."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "IR Changes between salicylic acid & aspirin aspirin salicylic acid.",
+       "IR Changes between aniline & acetanilide acetanilide aniline.",
+       "IR Changes between p-toluidine & p-methylacetanilide p-toluidine p-methylacetanilide."
+      ]
+     }
+    ],
+    "revision": [
+     "Heat carefully until mixture start boiling and red coloration develops.",
+     "Pour on a watch glass then cool.",
+     "Apply a test to confirm aurine:.",
+     "Add 10% NaOH on few crystals of aurine product an notice pink color (as aurine is used as indicator for basic medium).",
+     "IR Changes between oxalic acid & aurine aurine oxalic acid.",
+     "IR chart of acetic acid.",
+     "IR chart of ethyl acetate.",
+     "IR Changes between acetic acid & ethyl acetate ethyl acetate acetic acid."
+    ],
+    "definitions": []
+   },
+   "mcqs": [
+    {
+     "prompt": "Add 10% NaOH on few crystals of aurine product an notice pink ______ (as aurine is used as indicator for basic medium).",
+     "options": [
+      "acetanilide",
+      "acetanilidie",
+      "color",
+      "acetate"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Add 10% NaOH on few crystals of aurine product an notice pink color (as aurine is used as indicator for basic medium).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Place 0.5 g ______ acid and 1 gm phenol in a dry test tube.",
+     "options": [
+      "acetanilide",
+      "acetanilidie",
+      "acetate",
+      "oxalic"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Place 0.5 g oxalic acid and 1 gm phenol in a dry test tube.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "IR ______ between acetic acid & ethyl acetate ethyl acetate acetic acid.",
+     "options": [
+      "Changes",
+      "Acetanilidie",
+      "Acetate",
+      "Acetanilide"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “IR Changes between acetic acid & ethyl acetate ethyl acetate acetic acid.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "FeCl3, no violet color appears, indicates the absence of ______ acid.",
+     "options": [
+      "acetanilide",
+      "salicylic",
+      "acetate",
+      "acetanilidie"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “FeCl3, no violet color appears, indicates the absence of salicylic acid.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "IR Changes between ______ & 1,3,5-tri-p-tolyl1,3,5-triazinane.",
+     "options": [
+      "Acetanilide",
+      "Acetanilidie",
+      "Formalin",
+      "Acetate"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “IR Changes between Formalin & 1,3,5-tri-p-tolyl1,3,5-triazinane.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "IR Changes between Formalin & 1,3,5-tri-phenyl1,3,5-______.",
+     "options": [
+      "acetanilide",
+      "acetanilidie",
+      "acetate",
+      "triazinane"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “IR Changes between Formalin & 1,3,5-tri-phenyl1,3,5-triazinane.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Apply a test to confirm ______:.",
+     "options": [
+      "aurine",
+      "acetate",
+      "acetic",
+      "acetanilide"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Apply a test to confirm aurine:.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "IR chart of ______ acid.",
+     "options": [
+      "acetanilide",
+      "acetic",
+      "acetone",
+      "acetate"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “IR chart of acetic acid.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "IR ______ between Acetone & dibenzylidene acetone.",
+     "back": "Changes",
+     "kind": "cloze"
+    },
+    {
+     "front": "Place 0.5 g ______ acid and 1 gm phenol in a dry test tube.",
+     "back": "Oxalic",
+     "kind": "cloze"
+    },
+    {
+     "front": "Apply a test to confirm ______:.",
+     "back": "Aurine",
+     "kind": "cloze"
+    },
+    {
+     "front": "IR Changes between acetic acid & ethyl ______ ethyl acetate acetic acid.",
+     "back": "Acetate",
+     "kind": "cloze"
+    },
+    {
+     "front": "FeCl3, no violet color appears, indicates the absence of ______ acid.",
+     "back": "Salicylic",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "organic-iii-practical-sheet",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Practical Sheet",
+   "kind": "practical",
+   "category": "practical",
+   "pages": 7,
+   "words": 117,
+   "driveId": "1HzWDo-BdvbaEfmpdXdnqj9zIjKP7IWQe",
+   "driveUrl": "https://drive.google.com/file/d/1HzWDo-BdvbaEfmpdXdnqj9zIjKP7IWQe/view",
+   "topics": [
+    "Practical Exam – Contents",
+    "Disappearance Appearance"
+   ],
+   "ready": false,
+   "summary": {
+    "keyPoints": [
+     "The 6 experiments of the exam.",
+     "Preparation of dibenzylidene acetone (Aldol reaction).",
+     "Acetylation of aniline or p-toluidine.",
+     "Operations (shake, filter, reflux …).",
+     "Disappearance of C–H alkane 2980–2800 cm-1 (no.",
+     "Appearance of =C–H alkene / aromatic 3100–3000."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Disappearance of forked C–H of CHO 2850–2700.",
+       "Appearance of =C–H aromatic 3100–3000 cm-1."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Appearance of C–H alkane (ring CH2) 2980–2800.",
+       "Disappearance of very broad O–H of COOH."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Appearance of C–O of ester in the fingerprint region.",
+       "Final product: pink colour.(no filtration)."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Disappearance of NH2 forked peak 3600–3200 cm-1.",
+       "Appearance of NH spike peak 3600–3200 cm-1."
+      ]
+     }
+    ],
+    "revision": [
+     "Disappearance of forked C–H of CHO 2850–2700.",
+     "Appearance of =C–H aromatic 3100–3000 cm-1.",
+     "Appearance of C–H alkane (ring CH2) 2980–2800.",
+     "Disappearance of very broad O–H of COOH.",
+     "Appearance of C–O of ester in the fingerprint region.",
+     "Final product: pink colour.(no filtration).",
+     "Disappearance of NH2 forked peak 3600–3200 cm-1.",
+     "Appearance of NH spike peak 3600–3200 cm-1."
+    ],
+    "definitions": []
+   },
+   "mcqs": [
+    {
+     "prompt": "______ of C–O of ester in the fingerprint region.",
+     "options": [
+      "Appearance",
+      "Aromatic",
+      "Disappearance",
+      "Alkane"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Appearance of C–O of ester in the fingerprint region.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Appearance of C–H ______ (CH3) 2980–2800 cm-1 p-Toluidine p-Methylacetanilide.",
+     "options": [
+      "aromatic",
+      "alkane",
+      "forked",
+      "disappearance"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Appearance of C–H alkane (CH3) 2980–2800 cm-1 p-Toluidine p-Methylacetanilide.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Appearance of NH ______ peak 3600–3200 cm-1 (2° amide).",
+     "options": [
+      "aromatic",
+      "disappearance",
+      "spike",
+      "forked"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Appearance of NH spike peak 3600–3200 cm-1 (2° amide).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "The ______ must be handed in completely dry.",
+     "options": [
+      "aromatic",
+      "disappearance",
+      "forked",
+      "product"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The product must be handed in completely dry.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "______ of C–H alkane 2980–2800 cm-1 (no.",
+     "options": [
+      "Disappearance",
+      "Forked",
+      "P-toluidine",
+      "Aromatic"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Disappearance of C–H alkane 2980–2800 cm-1 (no.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "______ of C–H alkane 2980–2800 cm-1 (no.",
+     "back": "Disappearance",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ of =C–H alkene / aromatic 3100–3000.",
+     "back": "Appearance",
+     "kind": "cloze"
+    },
+    {
+     "front": "Appearance of C–H ______ (ring CH2) 2980–2800.",
+     "back": "Alkane",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "tutorial-1-hetero",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Heterocycle Tutorial 1",
+   "kind": "quiz",
+   "category": "questions",
+   "pages": 3,
+   "words": 39,
+   "driveId": "1Xgcq5szTuycYaHHJHp_6-gHzzD6O4lJU",
+   "driveUrl": "https://drive.google.com/file/d/1Xgcq5szTuycYaHHJHp_6-gHzzD6O4lJU/view",
+   "topics": [
+    "Tutorial 1",
+    "Tutorial 1",
+    "Tutorial 1"
+   ],
+   "ready": false
+  },
+  {
+   "id": "tutorial-2-hetero",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Heterocycle Tutorial 2",
+   "kind": "quiz",
+   "category": "questions",
+   "pages": 2,
+   "words": 83,
+   "driveId": "1WfjmHlogWqBQdUD4bdr_h3wBqBvHfOq1",
+   "driveUrl": "https://drive.google.com/file/d/1WfjmHlogWqBQdUD4bdr_h3wBqBvHfOq1/view",
+   "topics": [
+    "Tutorial 2",
+    "A- CH3COOH + HNO3 B- CH3COOH +",
+    "(CH3CO)2O + HNO3",
+    "B- CH3COONO2",
+    "A- Pyrrole",
+    "B- Thiophene",
+    "C- Furan",
+    "D- Pyridine"
+   ],
+   "ready": false,
+   "summary": {
+    "keyPoints": [
+     "I- Choose the correct answer:.",
+     "The following heterocycles are reactive towards Friedel-Craft reaction except.",
+     "A- Pyrrole b- furan c- Thiophene d- Pyridine.",
+     "C- (CH3CO)2O + HNO3 D- none of the above.",
+     "Nitration of pyrrole can be achieved using …………….. .",
+     "Sulphonation of Furan can be achieved using …………….. ."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "A- Conc. H2SO4 b- Fuming H2SO4 c- Pyridine-SO3 d) none of the above.",
+       "Which of the following heterocycles have basic characters."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "II- Write True (T) for right sentence or False (F) for wrong sentence:."
+      ]
+     }
+    ],
+    "revision": [
+     "A- Conc. H2SO4 b- Fuming H2SO4 c- Pyridine-SO3 d) none of the above.",
+     "Which of the following heterocycles have basic characters.",
+     "II- Write True (T) for right sentence or False (F) for wrong sentence:."
+    ],
+    "definitions": []
+   },
+   "mcqs": [
+    {
+     "prompt": "The following ______ are reactive towards Friedel-Craft reaction except.",
+     "options": [
+      "achieved",
+      "furan",
+      "pyrrole",
+      "heterocycles"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The following heterocycles are reactive towards Friedel-Craft reaction except.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Nitration of pyrrole can be ______ using …………….. .",
+     "options": [
+      "achieved",
+      "pyrrole",
+      "sentence",
+      "furan"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Nitration of pyrrole can be achieved using …………….. .”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [],
+   "readingMinutes": 2
+  },
+  {
+   "id": "hetero-tutorial-2-solved",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Heterocycle Tutorial 2 Solved",
+   "kind": "quiz",
+   "category": "questions",
+   "pages": 2,
+   "words": 74,
+   "driveId": "1nE3JJ3BaThvKhjzxng8NcE0W7hsfl2nV",
+   "driveUrl": "https://drive.google.com/file/d/1nE3JJ3BaThvKhjzxng8NcE0W7hsfl2nV/view",
+   "topics": [
+    "Tutorial 2",
+    "B- CH3COOH +",
+    "A- CH3COOH + HNO3",
+    "C- (CH3CO)2O +",
+    "B- CH3COONO2",
+    "A- Pyrrole",
+    "B- Thiophene",
+    "D- Pyridine"
+   ],
+   "ready": false,
+   "summary": {
+    "keyPoints": [
+     "I- Choose the correct answer:.",
+     "The following heterocycles are reactive towards Friedel-Craft reaction except.",
+     "D- none of the above.",
+     "Nitration of pyrrole can be achieved using …………….. .",
+     "Sulphonation of Furan can be achieved using …………….. .",
+     "C- Pyridine-SO3 a- Conc. H2SO4 b- Fuming H2SO4 complex."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Which of the following heterocycles have basic characters.",
+       "C- Furan d) none of the above."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "II- Write True (T) for right sentence or False (F) for wrong sentence:."
+      ]
+     }
+    ],
+    "revision": [
+     "Which of the following heterocycles have basic characters.",
+     "C- Furan d) none of the above.",
+     "II- Write True (T) for right sentence or False (F) for wrong sentence:."
+    ],
+    "definitions": []
+   },
+   "mcqs": [
+    {
+     "prompt": "The following ______ are reactive towards Friedel-Craft reaction except.",
+     "options": [
+      "achieved",
+      "furan",
+      "heterocycles",
+      "sentence"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The following heterocycles are reactive towards Friedel-Craft reaction except.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [],
+   "readingMinutes": 2
+  },
+  {
+   "id": "final-revision-hetero",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Heterocycle Final Revision",
+   "kind": "quiz",
+   "category": "questions",
+   "pages": 6,
+   "words": 221,
+   "driveId": "17L-tncT40C-3mLSy64_cBkevVHPCnQ8F",
+   "driveUrl": "https://drive.google.com/file/d/17L-tncT40C-3mLSy64_cBkevVHPCnQ8F/view",
+   "topics": [
+    "A- CH3COOH + HNO3",
+    "B- HNO3 + H2SO4",
+    "C- (CH3CO)2O + HNO3",
+    "A- CH3COOH + HNO3",
+    "B- CH3COOH +",
+    "(CH3CO)2O + HNO3",
+    "C- (CH3CO)2O + HNO3",
+    "B- CH3COONO2"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "I- Choose the correct answer:.",
+     "The IUPAC name of the following compound.",
+     "A- 1,2,4-oxadiazepane B- 1,2,4-oxadiazepine C- 1,2,4-oxadiazine.",
+     "A- 5-bromo-1H-indole B- 4-bromo-1H-indole C- 5-bromopyrrole.",
+     "The following heterocycles are reactive towards Friedel-Craft reaction except.",
+     "A- Pyrrole b- furan c- Thiophene d- Pyridine."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "D- none of the above.",
+       "Nitration of pyrrole can be achieved using …………….. .",
+       "Sulphonation of Furan can be achieved using …………….. ."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "A- Conc. H2SO4 b- Fuming H2SO4 c- Pyridine-SO3 d) none of the above.",
+       "Which of the following heterocycles have basic characters.",
+       "A- branched amylose and unbranched amylopectin b- unbranched amylose and unbranched amylopectin c- unbranched amylose and branched amylopectin d- branched amylose and branched amylopectin."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "The major structural difference between cellulose and starch is found in the:a- identity of the monosaccharide units present b- linkages between the monosaccharide units present c- ring size of the monosaccharide units present d- None of them.",
+       "Treatment of fructose with NaBH4 gives:…………… a- glucitol b- mannitol c- gluconic acid d-Both a,b.",
+       "Which of the following is the major species in a solution of alanine at pH=2?"
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "II- Give IUPAC name for the following:.",
+       "III- Draw the structure for the following compounds:.",
+       "IV- Write True (T) for right sentence or False (F) for wrong sentence:."
+      ]
+     }
+    ],
+    "revision": [
+     "D- none of the above.",
+     "Nitration of pyrrole can be achieved using …………….. .",
+     "Sulphonation of Furan can be achieved using …………….. .",
+     "A- Conc. H2SO4 b- Fuming H2SO4 c- Pyridine-SO3 d) none of the above.",
+     "Which of the following heterocycles have basic characters.",
+     "A- branched amylose and unbranched amylopectin b- unbranched amylose and unbranched amylopectin c- unbranched amylose and branched amylopectin d- branched amylose and branched amylopectin.",
+     "The major structural difference between cellulose and starch is found in the:a- identity of the monosaccharide units present b- linkages between the monosaccharide units present c- ring size of the monosaccharide units present d- None of them.",
+     "Treatment of fructose with NaBH4 gives:…………… a- glucitol b- mannitol c- gluconic acid d-Both a,b."
+    ],
+    "definitions": []
+   },
+   "mcqs": [
+    {
+     "prompt": "The ______ structural difference between cellulose and starch is found in the:a- identity of the monosaccharide units present b- linkages between the monosaccharide units present c- ring size of the monosaccharide units present d- None of them.",
+     "options": [
+      "achieved",
+      "amylopectin",
+      "amylose",
+      "major"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The major structural difference between cellulose and starch is found in the:a- identity of the monosaccharide units present b- linkages between the monosaccharide units present c- ring size of the monosaccharide units present d- None of them.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The following ______ are reactive towards Friedel-Craft reaction except.",
+     "options": [
+      "heterocycles",
+      "amylopectin",
+      "amylose",
+      "achieved"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The following heterocycles are reactive towards Friedel-Craft reaction except.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "A- Conc. H2SO4 b- Fuming H2SO4 c- ______SO3 d) none of the above.",
+     "options": [
+      "Achieved",
+      "Pyridine-",
+      "Amylose",
+      "Amylopectin"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “A- Conc. H2SO4 b- Fuming H2SO4 c- Pyridine-SO3 d) none of the above.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "CH3COONO2 and pyridine-SO3 complex used in case of pyrrole, ______ & thiophene.",
+     "options": [
+      "achieved",
+      "amylopectin",
+      "furan",
+      "amylose"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “CH3COONO2 and pyridine-SO3 complex used in case of pyrrole, furan & thiophene.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Nitration of pyrrole can be ______ using …………….. .",
+     "options": [
+      "amylopectin",
+      "amylose",
+      "branched",
+      "achieved"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Nitration of pyrrole can be achieved using …………….. .”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "A- ______ b- furan c- Thiophene d- Pyridine.",
+     "options": [
+      "Pyrrole",
+      "Amylose",
+      "Branched",
+      "Amylopectin"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “A- Pyrrole b- furan c- Thiophene d- Pyridine.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "The ______ name of the following compound.",
+     "options": [
+      "Amylopectin",
+      "Iupac",
+      "Branched",
+      "Amylose"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The IUPAC name of the following compound.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "A- ______ b- furan c- Thiophene d- Pyridine.",
+     "back": "Pyrrole",
+     "kind": "cloze"
+    },
+    {
+     "front": "A- branched amylose and unbranched ______ b- unbranched amylose and unbranched amylopectin c- unbranched amylose and branched amylopectin d- branched amylose and branched amylopectin.",
+     "back": "Amylopectin",
+     "kind": "cloze"
+    },
+    {
+     "front": "The major structural difference between cellulose and starch is found in the:a- identity of the ______ units present b- linkages between the monosaccharide units present c- ring size of the monosaccharide units present d- None of them.",
+     "back": "Monosaccharide",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "final-revision-hetero-solved",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Heterocycle Final Revision Solved",
+   "kind": "quiz",
+   "category": "questions",
+   "pages": 7,
+   "words": 225,
+   "driveId": "13SGIpFExeXMfdHePr9pCno7opzyA1l9r",
+   "driveUrl": "https://drive.google.com/file/d/13SGIpFExeXMfdHePr9pCno7opzyA1l9r/view",
+   "topics": [
+    "A- CH3COOH + HNO3",
+    "B- HNO3 + H2SO4",
+    "C- (CH3CO)2O + HNO3",
+    "A- CH3COOH + HNO3",
+    "B- CH3COOH +",
+    "(CH3CO)2O + HNO3",
+    "C- (CH3CO)2O + HNO3",
+    "B- CH3COONO2"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "I- Choose the correct answer:.",
+     "The IUPAC name of the following compound.",
+     "A- 1,2,4-oxadiazepane B- 1,2,4-oxadiazepineC- 1,2,4-oxadiazine.",
+     "A- 5-bromo-1H-indole B- 4-bromo-1H-indoleC- 5-bromopyrrole.",
+     "The following heterocycles are reactive towards Friedel-Craft reaction except.",
+     "A- Pyrrole b- furan c- Thiophene d- Pyridine."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "D- none of the above.",
+       "Nitration of pyrrole can be achieved using …………….. .",
+       "Sulphonation of Furan can be achieved using …………….. ."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "A- Conc. H2SO4 b- Fuming H2SO4 c- Pyridine-SO3 d) none of the above.",
+       "Which of the following heterocycles have basic characters.",
+       "A- branched amylose and unbranched amylopectin b- unbranched amylose and unbranched amylopectin c- unbranched amylose and branched amylopectin d- branched amylose and branched amylopectin."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "The major structural difference between cellulose and starch is found in the:a- identity of the monosaccharide units present b- linkages between the monosaccharide units present c- ring size of the monosaccharide units present d- None of them.",
+       "Treatment of fructose with NaBH4 gives:…………… a- glucitol b- mannitol c- gluconic acid d-Both a,b.",
+       "Which of the following is the major species in a solution of alanine at pH=14?"
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "COO d- None of the above.",
+       "II- Give IUPAC name for the following:.",
+       "III- Draw the structure for the following compounds:."
+      ]
+     }
+    ],
+    "revision": [
+     "D- none of the above.",
+     "Nitration of pyrrole can be achieved using …………….. .",
+     "Sulphonation of Furan can be achieved using …………….. .",
+     "A- Conc. H2SO4 b- Fuming H2SO4 c- Pyridine-SO3 d) none of the above.",
+     "Which of the following heterocycles have basic characters.",
+     "A- branched amylose and unbranched amylopectin b- unbranched amylose and unbranched amylopectin c- unbranched amylose and branched amylopectin d- branched amylose and branched amylopectin.",
+     "The major structural difference between cellulose and starch is found in the:a- identity of the monosaccharide units present b- linkages between the monosaccharide units present c- ring size of the monosaccharide units present d- None of them.",
+     "Treatment of fructose with NaBH4 gives:…………… a- glucitol b- mannitol c- gluconic acid d-Both a,b."
+    ],
+    "definitions": []
+   },
+   "mcqs": [
+    {
+     "prompt": "The ______ structural difference between cellulose and starch is found in the:a- identity of the monosaccharide units present b- linkages between the monosaccharide units present c- ring size of the monosaccharide units present d- None of them.",
+     "options": [
+      "achieved",
+      "amylopectin",
+      "amylose",
+      "major"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The major structural difference between cellulose and starch is found in the:a- identity of the monosaccharide units present b- linkages between the monosaccharide units present c- ring size of the monosaccharide units present d- None of them.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The following ______ are reactive towards Friedel-Craft reaction except.",
+     "options": [
+      "heterocycles",
+      "amylopectin",
+      "amylose",
+      "achieved"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The following heterocycles are reactive towards Friedel-Craft reaction except.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "A- Conc. H2SO4 b- Fuming H2SO4 c- ______SO3 d) none of the above.",
+     "options": [
+      "Achieved",
+      "Pyridine-",
+      "Amylose",
+      "Amylopectin"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “A- Conc. H2SO4 b- Fuming H2SO4 c- Pyridine-SO3 d) none of the above.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "CH3COONO2 and pyridine-SO3 complex used in case of pyrrole, ______ & thiophene.",
+     "options": [
+      "achieved",
+      "amylopectin",
+      "furan",
+      "amylose"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “CH3COONO2 and pyridine-SO3 complex used in case of pyrrole, furan & thiophene.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Nitration of pyrrole can be ______ using …………….. .",
+     "options": [
+      "amylopectin",
+      "amylose",
+      "branched",
+      "achieved"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Nitration of pyrrole can be achieved using …………….. .”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "A- ______ b- furan c- Thiophene d- Pyridine.",
+     "options": [
+      "Pyrrole",
+      "Amylose",
+      "Branched",
+      "Amylopectin"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “A- Pyrrole b- furan c- Thiophene d- Pyridine.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "The ______ name of the following compound.",
+     "options": [
+      "Amylopectin",
+      "Iupac",
+      "Branched",
+      "Amylose"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The IUPAC name of the following compound.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "A- ______ b- furan c- Thiophene d- Pyridine.",
+     "back": "Pyrrole",
+     "kind": "cloze"
+    },
+    {
+     "front": "A- branched amylose and unbranched ______ b- unbranched amylose and unbranched amylopectin c- unbranched amylose and branched amylopectin d- branched amylose and branched amylopectin.",
+     "back": "Amylopectin",
+     "kind": "cloze"
+    },
+    {
+     "front": "The major structural difference between cellulose and starch is found in the:a- identity of the ______ units present b- linkages between the monosaccharide units present c- ring size of the monosaccharide units present d- None of them.",
+     "back": "Monosaccharide",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "assignment-spectroscopy",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Spectroscopy Assignment",
+   "kind": "quiz",
+   "category": "questions",
+   "pages": 5,
+   "words": 267,
+   "driveId": "1HxDOqAG8KuknbthL0D3FW36FWv1gP1It",
+   "driveUrl": "https://drive.google.com/file/d/1HxDOqAG8KuknbthL0D3FW36FWv1gP1It/view",
+   "topics": [
+    "Assignment No 1",
+    "Serial No",
+    "(N.B. C=12; H=1; Cl≈35.5)",
+    "(N.B. C=12; H=1; Br ≈ 80)"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "A compound that showed the following IR absorption bands.",
+     "Propose a structure of a compound of formula (C4H10O) with the following The 1H NMR spectrum:- a) CH3COOCH2CH3 b) CH3CH2COCH2CH3 c) CH3OCH2CH2CH3.",
+     "How many H NMR signals should be observed for the following compound.",
+     "A) 3 signals b) 4 signals c) 5 signals a) none of the mentioned.",
+     "In the H NMR spectrum the following compound (Acetazolamide), the chemical shift.",
+     "In the H NMR spectrum Acetazolamide (see structure in q13), the multiplicity of protons assigned (b)."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "A) singlet b) doublet c) triplet d) multiplet.",
+       "In the 1H NMR spectrum Acetazolamide (see structure in q13), the chemical shift (δ) of protons assigned (c).",
+       "D2O exchangeable (1H, s) (considering these spectral data answer Q17: Q21)."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "IHD of the previous compound:.",
+       "From interpretation of it IR data the following compound has the following groups.",
+       "No of different types of protons in the previous compound:."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "From interpretation of its NMR data.",
+       "The signal at δ 7.1 ppm, D2O exchangeable (2 H, s).",
+       "A) -NH2 b) -OH c) -COOH d) -CH220 From interpretation of its NMR data."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "The signal at δ 7.33-7.62 ppm, (4 H, m) could be a) monosubstituted benzene ring b) disubstituted benzene ring c) 2 identical -CH2- groups - adjacent to d) 2 identical -CH2- groups - adjacent to two -CH2-.",
+       "The final structure of the compound (C7H7NO2).",
+       "NMR of ethyl p-aminobenzoate showed the following absorption bands:."
+      ]
+     }
+    ],
+    "revision": [
+     "A) singlet b) doublet c) triplet d) multiplet.",
+     "In the 1H NMR spectrum Acetazolamide (see structure in q13), the chemical shift (δ) of protons assigned (c).",
+     "D2O exchangeable (1H, s) (considering these spectral data answer Q17: Q21).",
+     "IHD of the previous compound:.",
+     "From interpretation of it IR data the following compound has the following groups.",
+     "No of different types of protons in the previous compound:.",
+     "From interpretation of its NMR data.",
+     "The signal at δ 7.1 ppm, D2O exchangeable (2 H, s)."
+    ],
+    "definitions": []
+   },
+   "mcqs": [
+    {
+     "prompt": "The ______ at δ 7.33-7.62 ppm, (4 H, m) could be a) monosubstituted benzene ring b) disubstituted benzene ring c) 2 identical -CH2- groups - adjacent to d) 2 identical -CH2- groups - adjacent to two -CH2-.",
+     "options": [
+      "shift",
+      "showed",
+      "signal",
+      "signals"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The signal at δ 7.33-7.62 ppm, (4 H, m) could be a) monosubstituted benzene ring b) disubstituted benzene ring c) 2 identical -CH2- groups - adjacent to d) 2 identical -CH2- groups - adjacent to two -CH2-.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Propose a structure of a ______ of formula (C4H10O) with the following The 1H NMR spectrum:- a) CH3COOCH2CH3 b) CH3CH2COCH2CH3 c) CH3OCH2CH2CH3.",
+     "options": [
+      "absorption",
+      "acetazolamide",
+      "adjacent",
+      "compound"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Propose a structure of a compound of formula (C4H10O) with the following The 1H NMR spectrum:- a) CH3COOCH2CH3 b) CH3CH2COCH2CH3 c) CH3OCH2CH2CH3.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "In the 1H NMR spectrum ______ (see structure in q13), the chemical shift (δ) of protons assigned (c).",
+     "options": [
+      "Acetazolamide",
+      "Adjacent",
+      "Assigned",
+      "Absorption"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “In the 1H NMR spectrum Acetazolamide (see structure in q13), the chemical shift (δ) of protons assigned (c).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "In the H NMR spectrum Acetazolamide (see structure in q13), the multiplicity of protons ______ (b).",
+     "options": [
+      "absorption",
+      "assigned",
+      "bands",
+      "adjacent"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “In the H NMR spectrum Acetazolamide (see structure in q13), the multiplicity of protons assigned (b).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "A) -NH2 b) -OH c) -COOH d) -CH220 From ______ of its NMR data.",
+     "options": [
+      "absorption",
+      "adjacent",
+      "interpretation",
+      "bands"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “A) -NH2 b) -OH c) -COOH d) -CH220 From interpretation of its NMR data.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "From interpretation of it IR data the following compound has the following ______.",
+     "options": [
+      "absorption",
+      "adjacent",
+      "bands",
+      "groups"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “From interpretation of it IR data the following compound has the following groups.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "How many H NMR ______ should be observed for the following compound.",
+     "options": [
+      "signals",
+      "showed",
+      "spectrum",
+      "shift"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “How many H NMR signals should be observed for the following compound.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "In the H NMR spectrum the following compound (Acetazolamide), the ______ shift.",
+     "options": [
+      "absorption",
+      "chemical",
+      "bands",
+      "adjacent"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “In the H NMR spectrum the following compound (Acetazolamide), the chemical shift.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "A ______ that showed the following IR absorption bands.",
+     "back": "Compound",
+     "kind": "cloze"
+    },
+    {
+     "front": "Propose a ______ of a compound of formula (C4H10O) with the following The 1H NMR spectrum:- a) CH3COOCH2CH3 b) CH3CH2COCH2CH3 c) CH3OCH2CH2CH3.",
+     "back": "Structure",
+     "kind": "cloze"
+    },
+    {
+     "front": "How many H NMR ______ should be observed for the following compound.",
+     "back": "Signals",
+     "kind": "cloze"
+    },
+    {
+     "front": "In the H NMR spectrum the following compound (______), the chemical shift.",
+     "back": "Acetazolamide",
+     "kind": "cloze"
+    },
+    {
+     "front": "In the H NMR ______ Acetazolamide (see structure in q13), the multiplicity of protons assigned (b).",
+     "back": "Spectrum",
+     "kind": "cloze"
+    },
+    {
+     "front": "In the 1H NMR spectrum Acetazolamide (see structure in q13), the chemical shift (δ) of ______ assigned (c).",
+     "back": "Protons",
+     "kind": "cloze"
+    },
+    {
+     "front": "From ______ of it IR data the following compound has the following groups.",
+     "back": "Interpretation",
+     "kind": "cloze"
+    },
+    {
+     "front": "The signal at δ 7.33-7.62 ppm, (4 H, m) could be a) monosubstituted benzene ring b) disubstituted benzene ring c) 2 identical -CH2- ______ - adjacent to d) 2 identical -CH2- groups - adjacent to two -CH2-.",
+     "back": "Groups",
+     "kind": "cloze"
+    },
+    {
+     "front": "NMR of ethyl p-aminobenzoate ______ the following absorption bands:.",
+     "back": "Showed",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "tutorial-1-ir-spectroscopy",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Tutorial 1 - IR Spectroscopy",
+   "kind": "quiz",
+   "category": "questions",
+   "pages": 7,
+   "words": 88,
+   "driveId": "1dosbXWcjmL_7i8TkONDhjzh0Cc9Jovvp",
+   "driveUrl": "https://drive.google.com/file/d/1dosbXWcjmL_7i8TkONDhjzh0Cc9Jovvp/view",
+   "topics": [
+    "C) CH3CH2CH2NH2",
+    "B) CH3CH2CH2NH2",
+    "B) CH3CH2CH2CONH2",
+    "C) CH3CH2CH2CHO",
+    "A) CH3CH2COOH"
+   ],
+   "ready": false
+  },
+  {
+   "id": "tutorial-2-nmr-spectroscopy",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Tutorial 2 - NMR Spectroscopy",
+   "kind": "quiz",
+   "category": "questions",
+   "pages": 5,
+   "words": 103,
+   "driveId": "1VY203kXpzPZVB9e0k2KNh4PaRyxgz-Qg",
+   "driveUrl": "https://drive.google.com/file/d/1VY203kXpzPZVB9e0k2KNh4PaRyxgz-Qg/view",
+   "topics": [
+    "Unknown A"
+   ],
+   "ready": false
+  },
+  {
+   "id": "tutorial-3-spectroscopy",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Tutorial 3 - Spectroscopy",
+   "kind": "quiz",
+   "category": "questions",
+   "pages": 7,
+   "words": 556,
+   "driveId": "1KX9tb-mF8Ko_psx0FgAunB3JW4nuYWBf",
+   "driveUrl": "https://drive.google.com/file/d/1KX9tb-mF8Ko_psx0FgAunB3JW4nuYWBf/view",
+   "topics": [
+    "(N.B. C=12; H=1; Br = 79 & 81)",
+    "(N.B. C=12; H=1; Cl≈35.5; O = 16)"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Q1: Predict the structure of the following compound on basis of its spectral data:.",
+     "A compound its Mol. Formula: C4H8O2.",
+     "Q2: Predict the structure of the following compound on basis of its spectral data:.",
+     "A compound its Mol. Formula: C5H11Cl.",
+     "Q3: Predict the structure of the following compound on basis of its spectral data:.",
+     "A compound its Mol. Formula: C8H8O."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Q4: Predict the structure of the following compound on basis of its spectral data:.",
+       "A compound its Mol. Formula: C8H8O2.",
+       "Q5: Predict the structure of the following compound on basis of its spectral data:."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "IR spectrum of Valproic acid showed the following absorption bands.",
+       "IR spectrum of hydralazine showed the following absorption bands.",
+       "Br. 3500-2500 cm-1 in IR chart of (A) & appearance of absorption bands at 2885 cm-1 in IR chart of (B)."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Disappearance of CH alkane (2980-2800 cm-1).",
+       "D- appearance of 2 peaks of alcoholic OH (br. 3600-3200 cm-1).",
+       "Disappearance of CH aldehyde (2850-2700 cm-1)."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "The mass spectrum of p-chorobenzaldehyde (C7H5ClO) showed the following data.",
+       "A compound its Mol. Formula: C7H8.",
+       "From the previous spectral data answer the following questions 21-25."
+      ]
+     }
+    ],
+    "revision": [
+     "Q4: Predict the structure of the following compound on basis of its spectral data:.",
+     "A compound its Mol. Formula: C8H8O2.",
+     "Q5: Predict the structure of the following compound on basis of its spectral data:.",
+     "A compound its Mol. Formula: C2H3N.",
+     "H NMR spectroscopy: showed signals at δ 1.99 ppm (s, 3 H).",
+     "Q6: Choose the correct compound for each of the following representing IR charts.",
+     "Q7: Choose the correct compound for each of the following representing IR charts.",
+     "Q8: What is the structure of the compound that gives the following IR and 1H NMR spectra? Assign the significant peaks in both charts to explain your choice."
+    ],
+    "definitions": [
+     {
+      "term": "H NMR spectroscopy",
+      "definition": "showed signals at δ 1.99 ppm (s, 3 H)."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Q8: What is the structure of the compound that gives the following IR and 1H NMR spectra? Assign the significant peaks in both ______ to explain your choice.",
+     "options": [
+      "charts",
+      "choose",
+      "compound",
+      "chart"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Q8: What is the structure of the compound that gives the following IR and 1H NMR spectra? Assign the significant peaks in both charts to explain your choice.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Br. 3500-2500 cm-1 in IR chart of (A) & appearance of ______ bands at 2885 cm-1 in IR chart of (B).",
+     "options": [
+      "adjacent",
+      "absorption",
+      "answer",
+      "alcoholic"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Br. 3500-2500 cm-1 in IR chart of (A) & appearance of absorption bands at 2885 cm-1 in IR chart of (B).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Which of the following IR ______ data that ensure the completion of the following reaction and formation of the product.",
+     "options": [
+      "showed",
+      "signals",
+      "spectral",
+      "spectrum"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Which of the following IR spectral data that ensure the completion of the following reaction and formation of the product.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Disappearance of CH aldehyde (2850-2700 cm-1) & C=O at c- appearance of 2 peaks of ______ OH (br. 3600-3200 cm-1).",
+     "options": [
+      "adjacent",
+      "answer",
+      "appearance",
+      "alcoholic"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Disappearance of CH aldehyde (2850-2700 cm-1) & C=O at c- appearance of 2 peaks of alcoholic OH (br. 3600-3200 cm-1).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Cm-1 in IR chart of (A) & ______ of absorption bands at 2885 cm-1 in IR chart of (B).",
+     "options": [
+      "appearance",
+      "answer",
+      "bands",
+      "adjacent"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Cm-1 in IR chart of (A) & appearance of absorption bands at 2885 cm-1 in IR chart of (B).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "A- This compound contains ______ ring b- This compound contains one element of unsaturation (C=C, C=O, or cyclic structure).",
+     "options": [
+      "adjacent",
+      "benzene",
+      "bands",
+      "answer"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “A- This compound contains benzene ring b- This compound contains one element of unsaturation (C=C, C=O, or cyclic structure).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Could be a- monosubstituted benzene ring b- disubstituted benzene ring c- -CH2CH3 ______ to benzene.",
+     "options": [
+      "answer",
+      "bands",
+      "adjacent",
+      "basis"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Could be a- monosubstituted benzene ring b- disubstituted benzene ring c- -CH2CH3 adjacent to benzene.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Q1: Predict the structure of the following compound on ______ of its spectral data:.",
+     "options": [
+      "answer",
+      "bands",
+      "chart",
+      "basis"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Q1: Predict the structure of the following compound on basis of its spectral data:.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "H NMR spectroscopy",
+     "back": "showed signals at δ 1.99 ppm (s, 3 H).",
+     "kind": "definition"
+    },
+    {
+     "front": "Q1: Predict the ______ of the following compound on basis of its spectral data:.",
+     "back": "Structure",
+     "kind": "cloze"
+    },
+    {
+     "front": "A ______ its Mol. Formula: C4H8O2.",
+     "back": "Compound",
+     "kind": "cloze"
+    },
+    {
+     "front": "Q2: Predict the structure of the following compound on basis of its ______ data:.",
+     "back": "Spectral",
+     "kind": "cloze"
+    },
+    {
+     "front": "A compound its Mol. ______: C5H11Cl.",
+     "back": "Formula",
+     "kind": "cloze"
+    },
+    {
+     "front": "Q3: ______ the structure of the following compound on basis of its spectral data:.",
+     "back": "Predict",
+     "kind": "cloze"
+    },
+    {
+     "front": "H NMR spectroscopy: showed ______ at δ 1.99 ppm (s, 3 H).",
+     "back": "Signals",
+     "kind": "cloze"
+    },
+    {
+     "front": "Q6: Choose the ______ compound for each of the following representing IR charts.",
+     "back": "Correct",
+     "kind": "cloze"
+    },
+    {
+     "front": "Q7: Choose the correct compound for each of the following representing IR ______.",
+     "back": "Charts",
+     "kind": "cloze"
+    },
+    {
+     "front": "IR spectrum of amphetamine showed the following ______ bands.",
+     "back": "Absorption",
+     "kind": "cloze"
+    },
+    {
+     "front": "IR ______ of Valproic acid showed the following absorption bands.",
+     "back": "Spectrum",
+     "kind": "cloze"
+    },
+    {
+     "front": "IR spectrum of hydralazine ______ the following absorption bands.",
+     "back": "Showed",
+     "kind": "cloze"
+    },
+    {
+     "front": "Br. 3500-2500 cm-1 in IR chart of (A) & ______ of absorption bands at 2885 cm-1 in IR chart of (B).",
+     "back": "Appearance",
+     "kind": "cloze"
+    },
+    {
+     "front": "A- appearance of 2 peaks of ______ OH (br. 3600-3200 cm-1).",
+     "back": "Alcoholic",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 3
+  },
+  {
+   "id": "tutorial-3-solved",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Tutorial 3 Solved",
+   "kind": "quiz",
+   "category": "questions",
+   "pages": 12,
+   "words": 0,
+   "driveId": "1UU4btcmV9s0qWeS6YA1M9Ylt4uONprFb",
+   "driveUrl": "https://drive.google.com/file/d/1UU4btcmV9s0qWeS6YA1M9Ylt4uONprFb/view",
+   "topics": [],
+   "ready": false
+  },
+  {
+   "id": "final-revision-spectroscopy",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Spectroscopy Final Revision",
+   "kind": "quiz",
+   "category": "questions",
+   "pages": 12,
+   "words": 398,
+   "driveId": "17iZpKNCQNwiV9clxuVu5IsgVvzvdZLCy",
+   "driveUrl": "https://drive.google.com/file/d/17iZpKNCQNwiV9clxuVu5IsgVvzvdZLCy/view",
+   "topics": [
+    "A- Singlet",
+    "B- Doublet",
+    "C- Triplet",
+    "D- Quartet",
+    "A- Singlet",
+    "B- Doublet",
+    "C- Triplet",
+    "D- Quartet"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "I- Choose the correct answer:.",
+     "In the IR spectrum of (CH3)2NH, NH stretching peak appears at frequency range:.",
+     "The IR absorption band corresponding to C=O stretching of CH3COCl appear at:.",
+     "IR spectrum of a compound showed a broad absorption band at 3500-2500 cm-1 may be:A- CH3CHO.",
+     "Chemical shift range of the (CH3-) Ar-COCH3.",
+     "Chemical shift range of the carboxylic acid proton of benzaldehyde (Ph-CHO)."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "The IR spectrum of CH3-CH=CH2 showed absorption bands at the following frequencies:.",
+       "The NMR spectrum of the following compound (CH3CH2COOCH3) show ………… type(s) of protons.",
+       "C- 3 types b- 2 types a- One type of proton."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "IR spectrum of Tramadol HCl showed the following absorption bands.",
+       "A) CH3CH2CH2CHO b) CH3CH2CH2COOH c) CH3CH2CH2CH3 d) all of the mentioned.",
+       "D) all of the mentioned."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "A compound has the following NMR chart showed the following signals.",
+       "A compound has the following NMR chart.",
+       "Mass spectrum of the following compound (C10H14O) could contain the following peaks:."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "H NMR spectroscopy: showed signals at δ 1.15 ppm (triplet, 3 H), 2.31 ppm (quartet, 2.",
+       "VII- Choose the correct compound for each of the following representing IR charts.",
+       "A- acetophenone b- benzoic acid c- diethyl amine d- phenol."
+      ]
+     }
+    ],
+    "revision": [
+     "The IR spectrum of CH3-CH=CH2 showed absorption bands at the following frequencies:.",
+     "The NMR spectrum of the following compound (CH3CH2COOCH3) show ………… type(s) of protons.",
+     "C- 3 types b- 2 types a- One type of proton.",
+     "The compound that showed the following 1H-NMR:.",
+     "The compound that showed the following H-NMR:.",
+     "IR spectrum of ketoprofen showed the following absorption bands.",
+     "D) none of the mentioned.",
+     "IR spectrum of Vildagliptin showed the following absorption bands."
+    ],
+    "definitions": [
+     {
+      "term": "H NMR spectroscopy",
+      "definition": "showed signals at δ 1.15 ppm (triplet, 3 H), 2.31 ppm (quartet, 2."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "IR ______ of Indomethacin is the following:.",
+     "options": [
+      "salbutamol",
+      "sentence",
+      "shift",
+      "spectrum"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “IR spectrum of Indomethacin is the following:.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "IV-How can you ______ between the following using IR Spectroscopy iii- CH3-O-CH3 & CH3CH2OH iii- H-C≡C-CH3 & CH3CH2-C≡N.",
+     "options": [
+      "differentiate",
+      "acetophenone",
+      "bands",
+      "absorption"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “IV-How can you differentiate between the following using IR Spectroscopy iii- CH3-O-CH3 & CH3CH2OH iii- H-C≡C-CH3 & CH3CH2-C≡N.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "H NMR spectroscopy: showed signals at δ 1.1 ppm (triplet, 3 H), 2.15 ppm (______, 2 H),.",
+     "options": [
+      "absorption",
+      "quartet",
+      "bands",
+      "acetophenone"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “H NMR spectroscopy: showed signals at δ 1.1 ppm (triplet, 3 H), 2.15 ppm (quartet, 2 H),.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "IR spectrum of a compound showed a broad ______ band at 3500-2500 cm-1 may be:A- CH3CHO.",
+     "options": [
+      "acetophenone",
+      "bands",
+      "absorption",
+      "benzaldehyde"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “IR spectrum of a compound showed a broad absorption band at 3500-2500 cm-1 may be:A- CH3CHO.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "H NMR spectroscopy: ______ signals at δ 1.15 ppm (triplet, 3 H), 2.31 ppm (quartet, 2.",
+     "options": [
+      "salbutamol",
+      "sentence",
+      "shift",
+      "showed"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “H NMR spectroscopy: showed signals at δ 1.15 ppm (triplet, 3 H), 2.31 ppm (quartet, 2.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "VI- Predict the structure of the following ______ on basis of its spectral data:.",
+     "options": [
+      "compound",
+      "chemical",
+      "choose",
+      "chart"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “VI- Predict the structure of the following compound on basis of its spectral data:.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "In the IR spectrum of (CH3)2NH, NH stretching peak appears at frequency ______:.",
+     "options": [
+      "acetophenone",
+      "range",
+      "benzaldehyde",
+      "bands"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “In the IR spectrum of (CH3)2NH, NH stretching peak appears at frequency range:.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "VII- ______ the correct compound for each of the following representing IR charts.",
+     "options": [
+      "Chart",
+      "Chemical",
+      "Choose",
+      "Contain"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “VII- Choose the correct compound for each of the following representing IR charts.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "H NMR spectroscopy",
+     "back": "showed signals at δ 1.15 ppm (triplet, 3 H), 2.31 ppm (quartet, 2.",
+     "kind": "definition"
+    },
+    {
+     "front": "In the IR ______ of (CH3)2NH, NH stretching peak appears at frequency range:.",
+     "back": "Spectrum",
+     "kind": "cloze"
+    },
+    {
+     "front": "The IR ______ band corresponding to C=O stretching of CH3COCl appear at:.",
+     "back": "Absorption",
+     "kind": "cloze"
+    },
+    {
+     "front": "IR spectrum of a ______ showed a broad absorption band at 3500-2500 cm-1 may be:A- CH3CHO.",
+     "back": "Compound",
+     "kind": "cloze"
+    },
+    {
+     "front": "Chemical shift range of the carboxylic acid ______ of benzaldehyde (Ph-CHO).",
+     "back": "Proton",
+     "kind": "cloze"
+    },
+    {
+     "front": "The IR spectrum of CH3-CH=CH2 ______ absorption bands at the following frequencies:.",
+     "back": "Showed",
+     "kind": "cloze"
+    },
+    {
+     "front": "A) CH3CH2CH2CHO b) CH3CH2CH2COOH c) CH3CH2CH2CH3 d) all of the ______.",
+     "back": "Mentioned",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ of -CH2- proton in the Salbutamol:.",
+     "back": "Multiplicity",
+     "kind": "cloze"
+    },
+    {
+     "front": "Multiplicity of -CH3 proton in the ______:.",
+     "back": "Salbutamol",
+     "kind": "cloze"
+    },
+    {
+     "front": "A compound has the following NMR chart showed the following ______.",
+     "back": "Signals",
+     "kind": "cloze"
+    },
+    {
+     "front": "IV-How can you differentiate between the following using IR ______ iii- CH3-O-CH3 & CH3CH2OH iii- H-C≡C-CH3 & CH3CH2-C≡N.",
+     "back": "Spectroscopy",
+     "kind": "cloze"
+    },
+    {
+     "front": "VI- Predict the structure of the following compound on basis of its ______ data:.",
+     "back": "Spectral",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "final-revision-spectroscopy-solved",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Spectroscopy Final Revision Solved",
+   "kind": "quiz",
+   "category": "questions",
+   "pages": 15,
+   "words": 0,
+   "driveId": "18jWvn8xD7QTri4-IUXQpfpWYLiR5lJa8",
+   "driveUrl": "https://drive.google.com/file/d/18jWvn8xD7QTri4-IUXQpfpWYLiR5lJa8/view",
+   "topics": [],
+   "ready": false
+  },
+  {
+   "id": "tutorial-1-solved",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Tutorial 1 Solved",
+   "kind": "quiz",
+   "category": "questions",
+   "pages": 7,
+   "words": 93,
+   "driveId": "1UabjnpIGqxACahRbvmSdtNYzcloxP30a",
+   "driveUrl": "https://drive.google.com/file/d/1UabjnpIGqxACahRbvmSdtNYzcloxP30a/view",
+   "topics": [
+    "C) CH3CH2CH2NH2",
+    "B) CH3CH2CH2NH2",
+    "B) CH3CH2CH2CONH2",
+    "C) CH3CH2CH2CHO",
+    "A) CH3CH2COOH"
+   ],
+   "ready": false
+  },
+  {
+   "id": "tutorial-2-solved",
+   "subject": "Organic Chemistry-III",
+   "title": "Organic-III - Tutorial 2 Solved",
+   "kind": "quiz",
+   "category": "questions",
+   "pages": 9,
+   "words": 0,
+   "driveId": "1zgB0ZtS5mI4_FP5x2t8h58TzeuckP6uv",
+   "driveUrl": "https://drive.google.com/file/d/1zgB0ZtS5mI4_FP5x2t8h58TzeuckP6uv/view",
+   "topics": [],
+   "ready": false
+  },
+  {
+   "id": "lecture-1-redox-pt-1",
+   "subject": "Analytical Chemistry-III",
+   "title": "Analytical-III - Lecture 1 - Redox Part 1",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 28,
+   "words": 1141,
+   "driveId": "13eBizAi4Sh6dVcePzpC2CC1xJHyX5PAS",
+   "driveUrl": "https://drive.google.com/file/d/13eBizAi4Sh6dVcePzpC2CC1xJHyX5PAS/view",
+   "topics": [
+    "Pharmaceutical Analytical",
+    "Lecture 1",
+    "Dr. Hind A.M. Noureldin",
+    "WHAT DOES REDOX MEAN?",
+    "RED UCTION",
+    "OX IDATION",
+    "Ø Ionically",
+    "Ø Electronically"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Ø Formerly oxidation and reduction were defined as:.",
+     "The reaction of compounds with oxygen.",
+     "The reaction of compounds with hydrogen.",
+     "ØThese definitions can not explain oxidation reactions occurring in the absence of oxygen or reduction reactions occurring in the absence of hydrogen.",
+     "ØEx. no oxygen is involved in the oxidation of ferrous ion with chlorine gas.",
+     "Ø For the oxidation of ferrous into ferric electron should be lost."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Ø Free electrons can not exist in solution, so oxidation- reduction proceeds only in prescence of substance capable of accepting electrons i.e. become reduced.",
+       "Ø Thus, oxidation reaction is usually accompanied with reduction reaction, therefore called redox reaction.",
+       "Substance that losses electrons (Electron."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Ø An electric current is a transfer of electrons.",
+       "Ø So during redox reactions, a certain amount of electricity is transferred from the reductant to be gained by the oxidant.",
+       "Ø I- Electrode potential: A metal rod is dipped in a solution of its ions."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "By connecting: an electric current will then flow from the electrode having –ve potential to that having +ve potential (e.g. from Zn electrode to Cu electrode).",
+       "Half cell the Cu2+ ions.",
+       "Anode: is the electrode where oxidation occurs (Zn electrode), (electron donor electrode, has a -ve E."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Metals are arranged in the order of their standard electrode potential (E0).",
+       "Ag + FeSO4 ➞ No reaction.",
+       "Most negative E° values are placed at the top of the electrochemical series. Most positive E° values are placed at the bottom of the electrochemical series."
+      ]
+     }
+    ],
+    "revision": [
+     "Ø Free electrons can not exist in solution, so oxidation- reduction proceeds only in prescence of substance capable of accepting electrons i.e. become reduced.",
+     "Ø Thus, oxidation reaction is usually accompanied with reduction reaction, therefore called redox reaction.",
+     "Substance that losses electrons (Electron.",
+     "Donor) and changes to higher valency.",
+     "E.g. Na2S2O3 , Metallic iron,.",
+     "Substance that gains electrons (Electron.",
+     "Acceptor) and changes to lower valency.",
+     "Ø Compound B gains electrons."
+    ],
+    "definitions": [
+     {
+      "term": "Ionic pressure",
+      "definition": "is the tendency of the metal atom to deposit onto the electrode when immersed into soln. of its salt and convert into ions."
+     },
+     {
+      "term": "Solution pressure",
+      "definition": "is the tendency of the metal to dissolve into soln. when that metal rod is dipped into soln. of its salt and convert into ions."
+     },
+     {
+      "term": "Electrode potential",
+      "definition": "is the potential difference between a metal and its ions."
+     },
+     {
+      "term": "By connecting",
+      "definition": "an electric current will then flow from the electrode having –ve potential to that having +ve potential (e.g. from Zn electrode to Cu electrode)."
+     },
+     {
+      "term": "Anode",
+      "definition": "is the electrode where oxidation occurs (Zn electrode), (electron donor electrode, has a -ve E."
+     },
+     {
+      "term": "Cathode",
+      "definition": "is the electrode where reduction occurs, (Cu electrode) (electron acceptor electrode), has a +ve E."
+     },
+     {
+      "term": "Electrode potential series",
+      "definition": "a series of chemical elements arranged in the order of their standard electrode potentials."
+     },
+     {
+      "term": "Metals",
+      "definition": "arranged in the order of their standard electrode potential (E0)."
+     },
+     {
+      "term": "If Pt electrode",
+      "definition": "+ve, the system is oxidizing. Eg: Fe3+/ Fe2+."
+     },
+     {
+      "term": "Oxidation potential",
+      "definition": "A platinum rod is placed in a redox system."
+     },
+     {
+      "term": "The potential difference",
+      "definition": "developed when a half cell consisting of an inert electrode (Pt) is dipped in a solution of equal concentration of both oxidized and reduced forms of a system."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "In both cases double electric layer will be produced, and the result is the difference between the formation of the metal rod and its potential solution, which is ______ “Electrode potential“ (E).",
+     "options": [
+      "cathode",
+      "called",
+      "charges",
+      "charge"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “In both cases double electric layer will be produced, and the result is the difference between the formation of the metal rod and its potential solution, which is called “Electrode potential“ (E).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The potential ______ is developed when a half cell consisting of an inert electrode (Pt) is dipped in a solution of equal concentration of both oxidized and reduced forms of a system.",
+     "options": [
+      "deposit",
+      "dipped",
+      "difference",
+      "dissolve"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The potential difference is developed when a half cell consisting of an inert electrode (Pt) is dipped in a solution of equal concentration of both oxidized and reduced forms of a system.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "It is the number of ______ an atom appears to have when it is changed to an ion. The change in oxidation number is caused by gaining or losing electrons.",
+     "options": [
+      "cathode",
+      "charge",
+      "connected",
+      "charges"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “It is the number of charges an atom appears to have when it is changed to an ion. The change in oxidation number is caused by gaining or losing electrons.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Ø If an inert ______ such as platinum is placed in a redox system e.g. Fe3+/Fe2+ it will assume a definite potential (oxidation potential) indicative of the position of equilibrium.",
+     "options": [
+      "electrode",
+      "electron",
+      "electrons",
+      "electric"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Ø If an inert electrode such as platinum is placed in a redox system e.g. Fe3+/Fe2+ it will assume a definite potential (oxidation potential) indicative of the position of equilibrium.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Solution pressure: is the tendency of the metal to dissolve into soln. when that metal rod is ______ into soln. of its salt and convert into ions.",
+     "options": [
+      "agents",
+      "dipped",
+      "cathode",
+      "anode"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Solution pressure: is the tendency of the metal to dissolve into soln. when that metal rod is dipped into soln. of its salt and convert into ions.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "An ______ current will flow, this current is called e.m.f. (Electromotive force) which is the algebric difference of the electrode potential of the two half cells.",
+     "options": [
+      "electron",
+      "electrons",
+      "electric",
+      "equal"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “An electric current will flow, this current is called e.m.f. (Electromotive force) which is the algebric difference of the electrode potential of the two half cells.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Most negative E° values are placed at the top of the electrochemical series. Most ______ E° values are placed at the bottom of the electrochemical series.",
+     "options": [
+      "placed",
+      "potential",
+      "potentials",
+      "positive"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Most negative E° values are placed at the top of the electrochemical series. Most positive E° values are placed at the bottom of the electrochemical series.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Ionic pressure: is the tendency of the metal atom to ______ onto the electrode when immersed into soln. of its salt and convert into ions.",
+     "options": [
+      "deposit",
+      "anode",
+      "cathode",
+      "agents"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Ionic pressure: is the tendency of the metal atom to deposit onto the electrode when immersed into soln. of its salt and convert into ions.”",
+     "difficulty": "hard"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Ionic pressure",
+     "back": "is the tendency of the metal atom to deposit onto the electrode when immersed into soln. of its salt and convert into ions.",
+     "kind": "definition"
+    },
+    {
+     "front": "Solution pressure",
+     "back": "is the tendency of the metal to dissolve into soln. when that metal rod is dipped into soln. of its salt and convert into ions.",
+     "kind": "definition"
+    },
+    {
+     "front": "Electrode potential",
+     "back": "is the potential difference between a metal and its ions.",
+     "kind": "definition"
+    },
+    {
+     "front": "By connecting",
+     "back": "an electric current will then flow from the electrode having –ve potential to that having +ve potential (e.g. from Zn electrode to Cu electrode).",
+     "kind": "definition"
+    },
+    {
+     "front": "Anode",
+     "back": "is the electrode where oxidation occurs (Zn electrode), (electron donor electrode, has a -ve E.",
+     "kind": "definition"
+    },
+    {
+     "front": "Cathode",
+     "back": "is the electrode where reduction occurs, (Cu electrode) (electron acceptor electrode), has a +ve E.",
+     "kind": "definition"
+    },
+    {
+     "front": "Electrode potential series",
+     "back": "a series of chemical elements arranged in the order of their standard electrode potentials.",
+     "kind": "definition"
+    },
+    {
+     "front": "Metals",
+     "back": "arranged in the order of their standard electrode potential (E0).",
+     "kind": "definition"
+    },
+    {
+     "front": "If Pt electrode",
+     "back": "+ve, the system is oxidizing. Eg: Fe3+/ Fe2+.",
+     "kind": "definition"
+    },
+    {
+     "front": "Oxidation potential",
+     "back": "A platinum rod is placed in a redox system.",
+     "kind": "definition"
+    },
+    {
+     "front": "The potential difference",
+     "back": "developed when a half cell consisting of an inert electrode (Pt) is dipped in a solution of equal concentration of both oxidized and reduced forms of a system.",
+     "kind": "definition"
+    },
+    {
+     "front": "Ø Formerly ______ and reduction were defined as:.",
+     "back": "Oxidation",
+     "kind": "cloze"
+    },
+    {
+     "front": "The ______ of compounds with oxygen.",
+     "back": "Reaction",
+     "kind": "cloze"
+    },
+    {
+     "front": "The reaction of compounds with ______.",
+     "back": "Hydrogen",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 7
+  },
+  {
+   "id": "lecture-2-redox-pt-2",
+   "subject": "Analytical Chemistry-III",
+   "title": "Analytical-III - Lecture 2 - Redox Part 2",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 23,
+   "words": 917,
+   "driveId": "1T82lbv1WXTSYfrITqOnpJqgGz6edVj0W",
+   "driveUrl": "https://drive.google.com/file/d/1T82lbv1WXTSYfrITqOnpJqgGz6edVj0W/view",
+   "topics": [
+    "Pharmaceutical Analytical",
+    "Lecture 2",
+    "Dr. Hind A.M. Noureldin",
+    "E25 ⍺ [Ox]",
+    "E25 ⍺ [Ox]",
+    "Brown Color",
+    "Reduced Form: Colorless",
+    "Fe+3 + Ti+3 → Fe+2 + Ti+4"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Factors affecting oxidation potential (E25).",
+     "Effect of increasing hydrogen ion concentration.",
+     "If we determine a sample of Fe2+ with KMnO4 in the presence of Cl- ions, we have 3 systems:.",
+     "KMnO4 will oxidize both Cl- and Fe2+ so more KMnO4 will be consumed.",
+     "To overcome this problem, the oxidation potential of MnO4-/Mn2+ should.",
+     "Be reduced below Cl2/Cl- HOW?"
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Ø MnSO4 increases the conc. of Mn2+ ion.",
+       "Ø H3PO4 decreases E of Fe3+/Fe2+ by forming a complex with Fe3+ to increase the difference in oxidation potential between the two systems to enable quantitative reaction.",
+       "Ø H2SO4 improves the endpoint as MnO4- in an acid medium will be reduced to Mn2+ (colorless)."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Because F- and PO4 3- form stable complexes with Fe3+ ions (the oxidized form), which are [FeF6]3- or [Fe(PO4)6]3-.",
+       "Ø removing the Fe3+ ions from the share of the reaction.",
+       "Ø decreasing the ratio of Fe3+/ Fe2+."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "But the color of I2 is unstable, so we add starch, which forms an intense blue color.",
+       "E.g., Spot test method: for the determination of Fe2+ with K2Cr2O7.",
+       "Near the equivalence point, drops of Fe2+ sample are removed and brought in contact with a freshly prepared solution of potassium ferricyanide on a spot plate."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Ø At a potential above 0.79 V the color of the oxidized form predominates.",
+       "Ø Between 0.73-0.79 V, the color of the solution changed gradually from colorless to blue violet.",
+       "Used in the titration of Fe2+ with Cr2O72- without adding PO43- or F- because its Eo is intermediate."
+      ]
+     }
+    ],
+    "revision": [
+     "Ø MnSO4 increases the conc. of Mn2+ ion.",
+     "Ø H3PO4 decreases E of Fe3+/Fe2+ by forming a complex with Fe3+ to increase the difference in oxidation potential between the two systems to enable quantitative reaction.",
+     "Ø H2SO4 improves the endpoint as MnO4- in an acid medium will be reduced to Mn2+ (colorless).",
+     "Ø So the oxidation potential will decrease below that of Cl2/Cl-.",
+     "Effect of increasing hydrogen ion concentration ü The increase in H+ conc. will increase oxidation potential of oxygenated systems (MnO4 -/Mn2+ & AsO43-/AsO33-).",
+     "In slightly acidic or alkaline medium:.",
+     "In the presence of concentrated acid (HCl), AsO43- will oxidize I- to I2.",
+     "H2SO4 or HNO3 can’t be used, WHY???"
+    ],
+    "definitions": [
+     {
+      "term": "Redox Titration Curve",
+      "definition": "It is a plot of mLs of titrant against."
+     },
+     {
+      "term": "Diphenylamine",
+      "definition": "used after adding PO4 -3 or F-, as they will decrease E of Fe2+/Fe3+."
+     },
+     {
+      "term": "If no ppt",
+      "definition": "formed → SnCl2 was not sufficient."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Near the equivalence point, drops of Fe2+ sample are removed and brought in contact with a freshly prepared solution of potassium ______ on a spot plate.",
+     "options": [
+      "ferricyanide",
+      "change",
+      "color",
+      "agent"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Near the equivalence point, drops of Fe2+ sample are removed and brought in contact with a freshly prepared solution of potassium ferricyanide on a spot plate.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "When KMnO4 is used as a titrant for reducing agents, during titration, the purple ______ of permanganate disappears due to the formation of colorless Mn2+.",
+     "options": [
+      "change",
+      "color",
+      "colors",
+      "colorless"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “When KMnO4 is used as a titrant for reducing agents, during titration, the purple color of permanganate disappears due to the formation of colorless Mn2+.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Ø When all Fe2+ is ______ by K2Cr2O7, no more Fe2+ ions are available, and the sample will not give a blue color with ferricyanide.",
+     "options": [
+      "agent",
+      "change",
+      "oxidized",
+      "colorless"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Ø When all Fe2+ is oxidized by K2Cr2O7, no more Fe2+ ions are available, and the sample will not give a blue color with ferricyanide.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Used in the titration of Fe2+ with Cr2O72- without adding PO43- or F- because its Eo is ______.",
+     "options": [
+      "increase",
+      "increases",
+      "indicator",
+      "intermediate"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Used in the titration of Fe2+ with Cr2O72- without adding PO43- or F- because its Eo is intermediate.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "But the color of I2 is unstable, so we add starch, which ______ an intense blue color.",
+     "options": [
+      "forms",
+      "change",
+      "colorless",
+      "agent"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “But the color of I2 is unstable, so we add starch, which forms an intense blue color.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ is used after adding PO4 -3 or F-, as they will decrease E of Fe2+/Fe3+.",
+     "options": [
+      "Agent",
+      "Diphenylamine",
+      "Colorless",
+      "Change"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Diphenylamine is used after adding PO4 -3 or F-, as they will decrease E of Fe2+/Fe3+.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ Titration Curve: It is a plot of mLs of titrant against.",
+     "options": [
+      "Agent",
+      "Change",
+      "Redox",
+      "Colorless"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Redox Titration Curve: It is a plot of mLs of titrant against.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Using methylene blue as an ______, which is reduced to the leuco.",
+     "options": [
+      "increase",
+      "increases",
+      "inflection",
+      "indicator"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Using methylene blue as an indicator, which is reduced to the leuco.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Redox Titration Curve",
+     "back": "It is a plot of mLs of titrant against.",
+     "kind": "definition"
+    },
+    {
+     "front": "Diphenylamine",
+     "back": "used after adding PO4 -3 or F-, as they will decrease E of Fe2+/Fe3+.",
+     "kind": "definition"
+    },
+    {
+     "front": "If no ppt",
+     "back": "formed → SnCl2 was not sufficient.",
+     "kind": "definition"
+    },
+    {
+     "front": "Effect of increasing hydrogen ion ______.",
+     "back": "Concentration",
+     "kind": "cloze"
+    },
+    {
+     "front": "If we determine a sample of Fe2+ with KMnO4 in the ______ of Cl- ions, we have 3 systems:.",
+     "back": "Presence",
+     "kind": "cloze"
+    },
+    {
+     "front": "To overcome this problem, the ______ potential of MnO4-/Mn2+ should.",
+     "back": "Oxidation",
+     "kind": "cloze"
+    },
+    {
+     "front": "Ø MnSO4 ______ the conc. of Mn2+ ion.",
+     "back": "Increases",
+     "kind": "cloze"
+    },
+    {
+     "front": "Ø H3PO4 decreases E of Fe3+/Fe2+ by forming a complex with Fe3+ to increase the ______ in oxidation potential between the two systems to enable quantitative reaction.",
+     "back": "Difference",
+     "kind": "cloze"
+    },
+    {
+     "front": "Ø H2SO4 improves the endpoint as MnO4- in an acid medium will be reduced to Mn2+ (______).",
+     "back": "Colorless",
+     "kind": "cloze"
+    },
+    {
+     "front": "Ø So the oxidation ______ will decrease below that of Cl2/Cl-.",
+     "back": "Potential",
+     "kind": "cloze"
+    },
+    {
+     "front": "Effect of increasing hydrogen ion concentration ü The ______ in H+ conc. will increase oxidation potential of oxygenated systems (MnO4 -/Mn2+ & AsO43-/AsO33-).",
+     "back": "Increase",
+     "kind": "cloze"
+    },
+    {
+     "front": "In slightly acidic or alkaline ______:.",
+     "back": "Medium",
+     "kind": "cloze"
+    },
+    {
+     "front": "E.g. 1: Oxidation potential of I2/2I- ______ increases in the presence of HgCl2.",
+     "back": "System",
+     "kind": "cloze"
+    },
+    {
+     "front": "Because HgCl2 forms a complex with the I- ions (the ______ form) to form [HgI4]2-.",
+     "back": "Reduced",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 6
+  },
+  {
+   "id": "lecture-3-redox-pt-3",
+   "subject": "Analytical Chemistry-III",
+   "title": "Analytical-III - Lecture 3 - Redox Part 3",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 23,
+   "words": 651,
+   "driveId": "19hA8ayIuzzSnmL170w5QkVXsmppIJ3Hc",
+   "driveUrl": "https://drive.google.com/file/d/19hA8ayIuzzSnmL170w5QkVXsmppIJ3Hc/view",
+   "topics": [
+    "Pharmaceutical Analytical",
+    "Lecture 3",
+    "Dr. Hind A.M. Noureldin",
+    "Fe3+ + Ti3+ → Fe2+ + Ti4+",
+    "E.P.: Pink Color",
+    "Back Titration",
+    "Pb Oxalate",
+    "E.P.: Pink Color"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Ø Titrate with KMnO4 in dil H2SO4.",
+     "If the sample contains Cl- (FeCl2), add Zimmerman reagent.",
+     "End point: 1st pink color.",
+     "Using diphenylamine as an indicator, in the presence of F- or PO43-.",
+     "Directly titrated with standard titanous chloride (powerful reducing agent).",
+     "Using methylene blue as an indicator, which is reduced to the leuco."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Add SnCl2 till the yellow color of Fe+3 disappears.",
+       "Removed excess SnCl2 by adding HgCl2, forming silky white ppt.",
+       "If black or grey ppt is formed (Hg0)→ Too much SnCl2."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Iodine (I2) (Iodimetry & Iodometry).",
+       "Ø It is a very strong oxidizing agent.",
+       "Ø It is a self-indicator."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Ø I2 exhibits very limited solubility in water.",
+       "Ø Because of its volatility, I2 in water quickly evaporates, and the solution is accompanied by I2 vapors.",
+       "Ø I2 solutions are standardized against As2O3 or a standard Na2S2O3."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Ø In the presence of both highly acidic and alcoholic solutions, organic solvents are recommended as indicators.",
+       "Using Chloroform (CHCl3) or carbon tetrachloride (CCl4).",
+       "Violet → Colorless (in organic layer)."
+      ]
+     }
+    ],
+    "revision": [
+     "Add SnCl2 till the yellow color of Fe+3 disappears.",
+     "Removed excess SnCl2 by adding HgCl2, forming silky white ppt.",
+     "If black or grey ppt is formed (Hg0)→ Too much SnCl2.",
+     "If no ppt is formed → SnCl2 was not sufficient.",
+     "What shall we do in both cases??",
+     "Ø Soluble oxalate or oxalic acid “Strong reducing agent”.",
+     "Directly titrated with standard KMnO4 in the presence of dil. H2SO4, heat (60oC).",
+     "As the reaction is slow, but the formation of a small amount of Mn+2 will accelerate the reaction."
+    ],
+    "definitions": [
+     {
+      "term": "If no ppt",
+      "definition": "formed → SnCl2 was not sufficient."
+     },
+     {
+      "term": "As the reaction",
+      "definition": "slow, but the formation of a small amount of Mn+2 will accelerate the reaction."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Ø Because of its volatility, I2 in water quickly evaporates, and the ______ is accompanied by I2 vapors.",
+     "options": [
+      "solution",
+      "standard",
+      "starch",
+      "solutions"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Ø Because of its volatility, I2 in water quickly evaporates, and the solution is accompanied by I2 vapors.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Ø In the presence of both highly ______ and alcoholic solutions, organic solvents are recommended as indicators.",
+     "options": [
+      "agent",
+      "acidic",
+      "conditions",
+      "color"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Ø In the presence of both highly acidic and alcoholic solutions, organic solvents are recommended as indicators.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Formation of Cu2I2 ppt makes Cu2+ oxidize I-, which is not expected from the ______ potential series.",
+     "options": [
+      "agent",
+      "color",
+      "oxidation",
+      "conditions"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Formation of Cu2I2 ppt makes Cu2+ oxidize I-, which is not expected from the oxidation potential series.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Ø In acidic ______, MnO4 - is reduced to Mn2+ and can oxidize the following ions:.",
+     "options": [
+      "agent",
+      "color",
+      "conditions",
+      "medium"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Ø In acidic medium, MnO4 - is reduced to Mn2+ and can oxidize the following ions:.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Ø It cannot serve as a self-indicator because the orange ______ is reduced to green.",
+     "options": [
+      "color",
+      "conditions",
+      "highly",
+      "agent"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Ø It cannot serve as a self-indicator because the orange color is reduced to green.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Ø Their reactions with I2 are directed forward or backward by control of reaction ______.",
+     "options": [
+      "agent",
+      "conditions",
+      "indicator",
+      "highly"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Ø Their reactions with I2 are directed forward or backward by control of reaction conditions.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Add KI to oxidizing agents, equivalent I2 is liberated and ______ with Na2S2O3.",
+     "options": [
+      "agent",
+      "highly",
+      "titrated",
+      "indicator"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Add KI to oxidizing agents, equivalent I2 is liberated and titrated with Na2S2O3.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Using methylene blue as an ______, which is reduced to the leuco.",
+     "options": [
+      "agent",
+      "highly",
+      "oxalate",
+      "indicator"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Using methylene blue as an indicator, which is reduced to the leuco.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "If no ppt",
+     "back": "formed → SnCl2 was not sufficient.",
+     "kind": "definition"
+    },
+    {
+     "front": "As the reaction",
+     "back": "slow, but the formation of a small amount of Mn+2 will accelerate the reaction.",
+     "kind": "definition"
+    },
+    {
+     "front": "Using diphenylamine as an ______, in the presence of F- or PO43-.",
+     "back": "Indicator",
+     "kind": "cloze"
+    },
+    {
+     "front": "Directly ______ with standard titanous chloride (powerful reducing agent).",
+     "back": "Titrated",
+     "kind": "cloze"
+    },
+    {
+     "front": "Using methylene blue as an indicator, which is ______ to the leuco.",
+     "back": "Reduced",
+     "kind": "cloze"
+    },
+    {
+     "front": "Ø Soluble ______ or oxalic acid “Strong reducing agent”.",
+     "back": "Oxalate",
+     "kind": "cloze"
+    },
+    {
+     "front": "Directly titrated with ______ KMnO4 in the presence of dil. H2SO4, heat (60oC).",
+     "back": "Standard",
+     "kind": "cloze"
+    },
+    {
+     "front": "As the ______ is slow, but the formation of a small amount of Mn+2 will accelerate the reaction.",
+     "back": "Reaction",
+     "kind": "cloze"
+    },
+    {
+     "front": "Ø It is not a ______ standard.",
+     "back": "Primary",
+     "kind": "cloze"
+    },
+    {
+     "front": "ØKMnO4 in low acid ______ (slightly alkaline).",
+     "back": "Medium",
+     "kind": "cloze"
+    },
+    {
+     "front": "Ø In acidic medium, MnO4 - is reduced to Mn2+ and can ______ the following ions:.",
+     "back": "Oxidize",
+     "kind": "cloze"
+    },
+    {
+     "front": "Ø It is a primary standard, ______ pure and stable.",
+     "back": "Highly",
+     "kind": "cloze"
+    },
+    {
+     "front": "Ø It cannot serve as a ______ because the orange color is reduced to green.",
+     "back": "Self-indicator",
+     "kind": "cloze"
+    },
+    {
+     "front": "Ø Medium is rendered ______ to prevent precipitation of CeO2.XH2O↓.",
+     "back": "Acidic",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 4
+  },
+  {
+   "id": "lecture-4-redox-pt-4",
+   "subject": "Analytical Chemistry-III",
+   "title": "Analytical-III - Lecture 4 - Redox Part 4",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 15,
+   "words": 381,
+   "driveId": "11585wDE9o-QXzWaiMNslYlPQ75viiI8E",
+   "driveUrl": "https://drive.google.com/file/d/11585wDE9o-QXzWaiMNslYlPQ75viiI8E/view",
+   "topics": [
+    "Pharmaceutical Analytical",
+    "Lecture 4",
+    "Dr. Hind A.M. Noureldin",
+    "IO3- + 6H+",
+    "+2 I+2 AS3+",
+    "IO3- + I- → I2 → I+",
+    "Sample (As3+)",
+    "In-Situ Bromine Generation"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Effect of increasing [OH-] on I2/2I- system.",
+     "In a strongly alkaline medium.",
+     "Hypoiodite, Stronger oxidant than I2.",
+     "Therefore, pH must not exceed 9 (by adding NaHCO3).",
+     "I2 in alkaline medium (OI-) is used for the oxidation of organic compounds.",
+     "Glucose + Known Xss Std I2 in alkaline medium."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "RCHO + OI- → RCOOH + I• Excess unreacted OI- is converted to I2 by acidification.",
+       "It is prepared as Molar solution, not Normal.",
+       "Ø The reaction between KIO3 and reducing agents is controlled by [H+]:."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Andrew’s method ü Reduction of IO3- into I+ in concentrated acid medium (4 – 6 N HCl).",
+       "ØUsed for the determination of reducing agents.",
+       "Ø End point: Violet → Yellow in CHCl3 layer."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Few drops MO or MR.",
+       "Ø In a neutral solution of BrO3- / Br-, there is no Br2.",
+       "Ø On acidification, BrO3- /Br- mixture is quantitatively converted to Br2."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Iodimetric: Back titration with Std I2 using starch as indicator.",
+       "EP: Appearance of the first unused I2 (yellow color) after all H2O is finished.",
+       "Iodometric: Direct titration of I2 liberated after adding IØ using starch as indicator."
+      ]
+     }
+    ],
+    "revision": [
+     "RCHO + OI- → RCOOH + I• Excess unreacted OI- is converted to I2 by acidification.",
+     "It is prepared as Molar solution, not Normal.",
+     "Ø The reaction between KIO3 and reducing agents is controlled by [H+]:.",
+     "Ø In concentrated acid medium (4 – 6 N HCl).",
+     "Ø In a weak acid medium & powerful reducing agents.",
+     "Ø Reduction of IO3- into I+ in concentrated acid medium (4 – 6 N HCl).",
+     "Ø Used for the determination of reducing agents.",
+     "Andrew’s method ü Reduction of IO3- into I+ in concentrated acid medium (4 – 6 N HCl)."
+    ],
+    "definitions": [
+     {
+      "term": "Ammonium thiocyanate",
+      "definition": "added to the solution near the end point. Why?"
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Ø Cu2I2 ppt tends to adsorb I2 on its surface & the reaction is incomplete, while cuprous thiocyanate has no tendency to adsorb ______.",
+     "options": [
+      "acidification",
+      "added",
+      "iodine",
+      "adsorb"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Ø Cu2I2 ppt tends to adsorb I2 on its surface & the reaction is incomplete, while cuprous thiocyanate has no tendency to adsorb iodine.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Ø A standard solution of Br2 is a BrO3- /Br- mixture which, on ______, yields the equivalent amount of Br2.",
+     "options": [
+      "added",
+      "adsorb",
+      "agents",
+      "acidification"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Ø A standard solution of Br2 is a BrO3- /Br- mixture which, on acidification, yields the equivalent amount of Br2.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "RCHO + OI- → RCOOH + I• Excess unreacted OI- is ______ to I2 by acidification.",
+     "options": [
+      "converted",
+      "adsorb",
+      "agents",
+      "added"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “RCHO + OI- → RCOOH + I• Excess unreacted OI- is converted to I2 by acidification.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "EP: Appearance of the first unused I2 (______ color) after all H2O is finished.",
+     "options": [
+      "added",
+      "yellow",
+      "agents",
+      "adsorb"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “EP: Appearance of the first unused I2 (yellow color) after all H2O is finished.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Ø SCN- cannot be ______ at the beginning because it is oxidized by I2.",
+     "options": [
+      "adsorb",
+      "agents",
+      "added",
+      "alkaline"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Ø SCN- cannot be added at the beginning because it is oxidized by I2.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "I2 in ______ medium (OI-) is used for the oxidation of organic compounds.",
+     "options": [
+      "adsorb",
+      "agents",
+      "concentrated",
+      "alkaline"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “I2 in alkaline medium (OI-) is used for the oxidation of organic compounds.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Ø In a neutral ______ of BrO3- / Br-, there is no Br2.",
+     "options": [
+      "solution",
+      "agents",
+      "concentrated",
+      "adsorb"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Ø In a neutral solution of BrO3- / Br-, there is no Br2.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Ø The reaction between KIO3 and reducing ______ is controlled by [H+]:.",
+     "options": [
+      "adsorb",
+      "agents",
+      "determination",
+      "concentrated"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Ø The reaction between KIO3 and reducing agents is controlled by [H+]:.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Ammonium thiocyanate",
+     "back": "added to the solution near the end point. Why?",
+     "kind": "definition"
+    },
+    {
+     "front": "I2 in ______ medium (OI-) is used for the oxidation of organic compounds.",
+     "back": "Alkaline",
+     "kind": "cloze"
+    },
+    {
+     "front": "Glucose + Known Xss Std I2 in alkaline ______.",
+     "back": "Medium",
+     "kind": "cloze"
+    },
+    {
+     "front": "RCHO + OI- → RCOOH + I• Excess unreacted OI- is converted to I2 by ______.",
+     "back": "Acidification",
+     "kind": "cloze"
+    },
+    {
+     "front": "It is prepared as Molar ______, not Normal.",
+     "back": "Solution",
+     "kind": "cloze"
+    },
+    {
+     "front": "Ø The reaction between KIO3 and reducing ______ is controlled by [H+]:.",
+     "back": "Agents",
+     "kind": "cloze"
+    },
+    {
+     "front": "Ø In ______ acid medium (4 – 6 N HCl).",
+     "back": "Concentrated",
+     "kind": "cloze"
+    },
+    {
+     "front": "Ø Used for the ______ of reducing agents.",
+     "back": "Determination",
+     "kind": "cloze"
+    },
+    {
+     "front": "Iodimetric: Back ______ with Std I2 using starch as indicator.",
+     "back": "Titration",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "lecture-5-conductometry",
+   "subject": "Analytical Chemistry-III",
+   "title": "Analytical-III - Lecture 5 - Conductometry",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 24,
+   "words": 1152,
+   "driveId": "1heAVweXq1w-Hyv6rN2j_IPwcPcy-CYR2",
+   "driveUrl": "https://drive.google.com/file/d/1heAVweXq1w-Hyv6rN2j_IPwcPcy-CYR2/view",
+   "topics": [
+    "Pharmaceutical Analytical",
+    "Lecture 5",
+    "Potential “E”",
+    "Dynamic I≠0",
+    "G = K A/L",
+    "K = G L/A",
+    "() C ' = C B A",
+    "() C ' = C B A"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Dr. Hind A.M. Noureldin ü Electrochemical terms.",
+     "I : is the intensity (strength) of electric current.",
+     "E : is the potential difference.",
+     "R : is the resistance.",
+     "Ampere Unit of current (I).",
+     "The number of charges flowing through a conductor per second."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Volt (V) Unit of potential difference (E).",
+       "The potential required to produce a current flow of one ampere through resistance of one ohm.",
+       "Ohm Unit of resistance (R)."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Ü Conduction of electricity through an electrolytic solution involves migration of cations towards cathode and anions toward anode, i.e current is carried by all ions present in solution.",
+       "Unit of R = ohm.",
+       "Unit of G = ohm-1 or seimen."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "K = G L/A is the conductance when L (1 cm) and A (1 cm2) are unity.",
+       "Or it is the conductance of a cubic centimeter of liquid (1 cm3).",
+       "K is constant for a specific solution under specific conditions but it changes with a. Concentration b. Temperature c. Cell constant (L/A)."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Used when reaction is not complete and when there is no suitable indicator e.g during weak acid, weak base titration.",
+       "The titrant used must be at least 10 times more concentrated as the solution to be titrated e.g titration of 0.01 N HCl should be against 0.1 N NaOH.",
+       "To minimize decrease in conductance due to dilution."
+      ]
+     }
+    ],
+    "revision": [
+     "Volt (V) Unit of potential difference (E).",
+     "The potential required to produce a current flow of one ampere through resistance of one ohm.",
+     "Ohm Unit of resistance (R).",
+     "The resistance through which a potential difference of one volt will produce a current of one ampere.",
+     "Ohm-1 (Seimen) mho Unit of conductance (G).",
+     "Interfacial reaction on electrode surface.",
+     "Total ions in the bulk of solution.",
+     "Measure conductance “G” of electrolyte solution."
+    ],
+    "definitions": [
+     {
+      "term": "Conductance",
+      "definition": "increased by increase of temperature, as viscosity and hydraDon are decreased."
+     },
+     {
+      "term": "Or it",
+      "definition": "the conductance of a cubic centimeter of liquid (1 cm3)."
+     },
+     {
+      "term": "This method",
+      "definition": "used in industry for checking purity of distilled water or other chemicals, & for determination of some physical constants e.g ionization constant."
+     },
+     {
+      "term": "Used when reaction",
+      "definition": "not complete and when there is no suitable indicator e.g during weak acid, weak base titration."
+     },
+     {
+      "term": "The method",
+      "definition": "not suitable for detection of end point of redox reactions as there is no electron transfer at electrode surface during conductometric determinations."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "ØBut very soon, G increases on adding NaOH as NaOH neutralizes the undissociated CH3COOH to CH3COONa, which is the strong electrolyte. This increase in ______ continues raise up to the equivalence point. The graph near the equivalence point is curved due the hydrolysis of salt.",
+     "options": [
+      "conductance",
+      "concentration",
+      "conductometric",
+      "carried"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “ØBut very soon, G increases on adding NaOH as NaOH neutralizes the undissociated CH3COOH to CH3COONa, which is the strong electrolyte. This increase in conductance continues raise up to the equivalence point. The graph near the equivalence point is curved due the hydrolysis of salt.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "ØWhen the base is added, the conductance falls due to the replacement of H+ by the added cation as H+ ions react with OH− ions to form undissociated water. This ______ in the conductance continues till the equivalence point.",
+     "options": [
+      "added",
+      "decrease",
+      "ampere",
+      "addition"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “ØWhen the base is added, the conductance falls due to the replacement of H+ by the added cation as H+ ions react with OH− ions to form undissociated water. This decrease in the conductance continues till the equivalence point.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "ØOn the ______ of NaOH, there is a decrease in G not only due to the replacement of H+ by Na+ but also due to the suppression of the dissociation of CH3COOH due to the common ion acetate.",
+     "options": [
+      "added",
+      "ampere",
+      "addition",
+      "carried"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “ØOn the addition of NaOH, there is a decrease in G not only due to the replacement of H+ by Na+ but also due to the suppression of the dissociation of CH3COOH due to the common ion acetate.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "An increase of temperature by 1°C is accompanied by 2% increase in conductance, therefore conductometric determinations must be ______ out under thermostatically controlled conditions or Continuous calibration for temperature variation.",
+     "options": [
+      "added",
+      "ampere",
+      "concentration",
+      "carried"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “An increase of temperature by 1°C is accompanied by 2% increase in conductance, therefore conductometric determinations must be carried out under thermostatically controlled conditions or Continuous calibration for temperature variation.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Ø In this method, a calibration curve is constructed by plotting the conductance of a series prepared from extra pure grade of the substance to be analyzed versus ______.",
+     "options": [
+      "concentration",
+      "ampere",
+      "conductometric",
+      "added"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Ø In this method, a calibration curve is constructed by plotting the conductance of a series prepared from extra pure grade of the substance to be analyzed versus concentration.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Ü Conduction of electricity through an electrolytic solution involves migration of cations towards cathode and anions toward anode, i.e ______ is carried by all ions present in solution.",
+     "options": [
+      "added",
+      "current",
+      "conductometric",
+      "ampere"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Ü Conduction of electricity through an electrolytic solution involves migration of cations towards cathode and anions toward anode, i.e current is carried by all ions present in solution.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "This method is used in industry for checking purity of distilled water or other chemicals, & for determination of some physical constants e.g ionization ______.",
+     "options": [
+      "added",
+      "ampere",
+      "constant",
+      "conductometric"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “This method is used in industry for checking purity of distilled water or other chemicals, & for determination of some physical constants e.g ionization constant.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The method is not suitable for detection of end point of redox reactions as there is no electron transfer at electrode surface during ______ determinations.",
+     "options": [
+      "added",
+      "ampere",
+      "difference",
+      "conductometric"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The method is not suitable for detection of end point of redox reactions as there is no electron transfer at electrode surface during conductometric determinations.”",
+     "difficulty": "hard"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Conductance",
+     "back": "increased by increase of temperature, as viscosity and hydraDon are decreased.",
+     "kind": "definition"
+    },
+    {
+     "front": "Or it",
+     "back": "the conductance of a cubic centimeter of liquid (1 cm3).",
+     "kind": "definition"
+    },
+    {
+     "front": "This method",
+     "back": "used in industry for checking purity of distilled water or other chemicals, & for determination of some physical constants e.g ionization constant.",
+     "kind": "definition"
+    },
+    {
+     "front": "Used when reaction",
+     "back": "not complete and when there is no suitable indicator e.g during weak acid, weak base titration.",
+     "kind": "definition"
+    },
+    {
+     "front": "The method",
+     "back": "not suitable for detection of end point of redox reactions as there is no electron transfer at electrode surface during conductometric determinations.",
+     "kind": "definition"
+    },
+    {
+     "front": "I : is the intensity (strength) of ______ current.",
+     "back": "Electric",
+     "kind": "cloze"
+    },
+    {
+     "front": "E : is the potential ______.",
+     "back": "Difference",
+     "kind": "cloze"
+    },
+    {
+     "front": "Volt (V) Unit of ______ difference (E).",
+     "back": "Potential",
+     "kind": "cloze"
+    },
+    {
+     "front": "The potential required to produce a current flow of one ampere through ______ of one ohm.",
+     "back": "Resistance",
+     "kind": "cloze"
+    },
+    {
+     "front": "The resistance through which a potential difference of one volt will produce a ______ of one ampere.",
+     "back": "Current",
+     "kind": "cloze"
+    },
+    {
+     "front": "Total ions in the bulk of ______.",
+     "back": "Solution",
+     "kind": "cloze"
+    },
+    {
+     "front": "Measure conductance “G” of ______ solution.",
+     "back": "Electrolyte",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ Potential “E” at zero current.",
+     "back": "Measure",
+     "kind": "cloze"
+    },
+    {
+     "front": "Movement of ions “No Redox ______”.",
+     "back": "Reactions",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 7
+  },
+  {
+   "id": "lecture-6-potentiometry",
+   "subject": "Analytical Chemistry-III",
+   "title": "Analytical-III - Lecture 6 - Potentiometry",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 27,
+   "words": 1167,
+   "driveId": "1elsFWDLg0dP1t4dxNsjjPqZdmuCRyYW4",
+   "driveUrl": "https://drive.google.com/file/d/1elsFWDLg0dP1t4dxNsjjPqZdmuCRyYW4/view",
+   "topics": [
+    "Pharmaceutical Analytical",
+    "Lecture 6",
+    "Dr. Hind A.M. Noureldin",
+    "Reference Electrode",
+    "“Primary Type”",
+    "“Primary Type”",
+    "“Secondary Type”",
+    "(Salt Bridge)"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Ø Potentiometry is an electrochemical method of analysis based on the use of potential measurements for determining concentration.",
+     "Ø The potential of an electrochemical cell is measured under static conditions (No current, or only a negligible current).",
+     "The potential of the indicator electrode is measured relative to the reference electrode.",
+     "The cell used in potentiometric measurements consists of:1. Reference electrode.",
+     "Reference Electrode ü It is an electrode which have known and constant potential, dipped in a known and constant concentration of ions.",
+     "Ø Requirements of an ideal reference electrode:."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "It is also called the Standard Hydrogen Electrode.",
+       "Pt plate coated with finely divided Pt to increase the specific surface area.",
+       "Immersed in an acid solution of known, constant hydrogen concentration."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Ø It is an electrode in the potentiometric electrochemical cell whose potential is proportional to the concentration of the analyte/sample. (Dipped in an unknown concentration of ions `Sample`).",
+       "E.g., Copper electrode immersed in Cu2+ solution.",
+       "Ø They are not widely used in potentiometric analysis because of the many disadvantages: some metals are very hard, other metals react very slowly, and in some cases, cross-response takes place among metals."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "A membrane electrode is considered a certain type of liquid junction potential.",
+       "The potential developed results from an unequal charge buildup at the opposing surface of the membrane.",
+       "Suppose that there are two solutions of the same substance with different concentration are separated from each other by a semipermeable membrane."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Na+ Na+ Na+ Na+ aqueous phase into the membrane.",
+       "O- O- O- O- O- O- O- O•This charge imbalance creates an electric potential.",
+       "Sample difference that opposes the diffusion of more into the membrane."
+      ]
+     }
+    ],
+    "revision": [
+     "It is also called the Standard Hydrogen Electrode.",
+     "Pt plate coated with finely divided Pt to increase the specific surface area.",
+     "Immersed in an acid solution of known, constant hydrogen concentration.",
+     "The solution is kept saturated with hydrogen by bubbling the gas at constant pressure (1 atm).",
+     "Q Electrode potential = 0.000.",
+     "It was widely used for the determination of the standard potential of other electrodes.",
+     "Important as a reference electrode against which all other potentials are measured, as it has Zero Volt.",
+     "Rarely used because it is difficult to prepare and inconvenient to use."
+    ],
+    "definitions": [
+     {
+      "term": "The solution",
+      "definition": "kept saturated with hydrogen by bubbling the gas at constant pressure (1 atm)."
+     },
+     {
+      "term": "Q Disadvantage",
+      "definition": "can not be used with samples containing proteins."
+     },
+     {
+      "term": "Solution",
+      "definition": "placed. The difference in the concentration of the inner and outer sides will create a membrane potential (Em)."
+     },
+     {
+      "term": "Two reference electrodes",
+      "definition": "placed on both sides of the membrane. The cell potential can be measured by the potentiometer."
+     },
+     {
+      "term": "A membrane electrode",
+      "definition": "considered a certain type of liquid junction potential."
+     },
+     {
+      "term": "Suppose that there",
+      "definition": "two solutions of the same substance with different concentration are separated from each other by a semipermeable membrane."
+     },
+     {
+      "term": "This solution",
+      "definition": "enclosed in a thin glass over which potential is developed since it is highly sensitive to H+."
+     },
+     {
+      "term": "The glass electrode",
+      "definition": "immersed in an unknown pH solution and is coupled to a saturated calomel electrode or Ag-AgCl."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Ø They are not widely used in ______ analysis because of the many disadvantages: some metals are very hard, other metals react very slowly, and in some cases, cross-response takes place among metals.",
+     "options": [
+      "advantages",
+      "calomel",
+      "potentiometric",
+      "concentration"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Ø They are not widely used in potentiometric analysis because of the many disadvantages: some metals are very hard, other metals react very slowly, and in some cases, cross-response takes place among metals.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "E.g., a Pt electrode is usually used to detect changes in the ______ of a sample of oxidized and reduced ions, such as a sample of Ce4+/Ce3+ or a sample of Fe3+/Fe2+.",
+     "options": [
+      "advantages",
+      "calomel",
+      "constant",
+      "concentration"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “E.g., a Pt electrode is usually used to detect changes in the concentration of a sample of oxidized and reduced ions, such as a sample of Ce4+/Ce3+ or a sample of Fe3+/Fe2+.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "In contrast to other types of membrane electrodes, the ______ between the two hydrated layers is transported across the central dry part of the glass membrane by different ions, the sodium ions.",
+     "options": [
+      "current",
+      "calomel",
+      "constant",
+      "advantages"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “In contrast to other types of membrane electrodes, the current between the two hydrated layers is transported across the central dry part of the glass membrane by different ions, the sodium ions.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Ü It is also important that the glass ______ must be kept in solution when not in use. If not, the hydrated gel layers of the glass will dry out .",
+     "options": [
+      "advantages",
+      "electrode",
+      "constant",
+      "calomel"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Ü It is also important that the glass electrode must be kept in solution when not in use. If not, the hydrated gel layers of the glass will dry out .”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Ø It is a ______ electrode that is made responsive to the activity of an anion, which forms a precipitate or a stable complex ion with its own cation.",
+     "options": [
+      "measured",
+      "membrane",
+      "metal",
+      "metals"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Ø It is a metal electrode that is made responsive to the activity of an anion, which forms a precipitate or a stable complex ion with its own cation.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "In strong acid, the measured pH is higher than the actual pH, because the ______ surface is saturated with H+ and can not be protonated at any more sites.",
+     "options": [
+      "advantages",
+      "calomel",
+      "constant",
+      "glass"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “In strong acid, the measured pH is higher than the actual pH, because the glass surface is saturated with H+ and can not be protonated at any more sites.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Ø It is an electrode in the potentiometric ______ cell whose potential is proportional to the concentration of the analyte/sample. (Dipped in an unknown concentration of ions `Sample`).",
+     "options": [
+      "electrochemical",
+      "calomel",
+      "constant",
+      "advantages"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Ø It is an electrode in the potentiometric electrochemical cell whose potential is proportional to the concentration of the analyte/sample. (Dipped in an unknown concentration of ions `Sample`).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Ø Ag electrode ______ is responsive to any change of the conc. of Ag+, becoming more positive upon addition of [Ag+] and more negative when [Ag+] decreases.",
+     "options": [
+      "advantages",
+      "potential",
+      "constant",
+      "calomel"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Ø Ag electrode potential is responsive to any change of the conc. of Ag+, becoming more positive upon addition of [Ag+] and more negative when [Ag+] decreases.”",
+     "difficulty": "hard"
+    }
+   ],
+   "cards": [
+    {
+     "front": "The solution",
+     "back": "kept saturated with hydrogen by bubbling the gas at constant pressure (1 atm).",
+     "kind": "definition"
+    },
+    {
+     "front": "Q Disadvantage",
+     "back": "can not be used with samples containing proteins.",
+     "kind": "definition"
+    },
+    {
+     "front": "Solution",
+     "back": "placed. The difference in the concentration of the inner and outer sides will create a membrane potential (Em).",
+     "kind": "definition"
+    },
+    {
+     "front": "Two reference electrodes",
+     "back": "placed on both sides of the membrane. The cell potential can be measured by the potentiometer.",
+     "kind": "definition"
+    },
+    {
+     "front": "A membrane electrode",
+     "back": "considered a certain type of liquid junction potential.",
+     "kind": "definition"
+    },
+    {
+     "front": "Suppose that there",
+     "back": "two solutions of the same substance with different concentration are separated from each other by a semipermeable membrane.",
+     "kind": "definition"
+    },
+    {
+     "front": "This solution",
+     "back": "enclosed in a thin glass over which potential is developed since it is highly sensitive to H+.",
+     "kind": "definition"
+    },
+    {
+     "front": "The glass electrode",
+     "back": "immersed in an unknown pH solution and is coupled to a saturated calomel electrode or Ag-AgCl.",
+     "kind": "definition"
+    },
+    {
+     "front": "Ø Potentiometry is an ______ method of analysis based on the use of potential measurements for determining concentration.",
+     "back": "Electrochemical",
+     "kind": "cloze"
+    },
+    {
+     "front": "Ø The ______ of an electrochemical cell is measured under static conditions (No current, or only a negligible current).",
+     "back": "Potential",
+     "kind": "cloze"
+    },
+    {
+     "front": "The potential of the indicator ______ is measured relative to the reference electrode.",
+     "back": "Electrode",
+     "kind": "cloze"
+    },
+    {
+     "front": "The cell used in ______ measurements consists of:1. Reference electrode.",
+     "back": "Potentiometric",
+     "kind": "cloze"
+    },
+    {
+     "front": "Reference Electrode ü It is an electrode which have known and constant potential, dipped in a known and constant ______ of ions.",
+     "back": "Concentration",
+     "kind": "cloze"
+    },
+    {
+     "front": "Ø Requirements of an ideal ______ electrode:.",
+     "back": "Reference",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 7
+  },
+  {
+   "id": "lecture-7-voltammetry",
+   "subject": "Analytical Chemistry-III",
+   "title": "Analytical-III - Lecture 7 - Voltammetry",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 17,
+   "words": 695,
+   "driveId": "14Xnojn6hAOPadmiY6VwA6YLnftYyf3qZ",
+   "driveUrl": "https://drive.google.com/file/d/14Xnojn6hAOPadmiY6VwA6YLnftYyf3qZ/view",
+   "topics": [
+    "Pharmaceutical Analytical",
+    "Lecture 7",
+    "A. Convection",
+    "B. Migration",
+    "C. Diffusion",
+    "→│Diffusion Layer│←"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Dr. Hind A.M. Noureldin ü An electrochemical method in which current is measured as a function of applied potential (Dynamic method) to study redox reactions of analytes.",
+     "Ü A time-dependent potential is applied to the working electrode, varying its potential relative to a fixed reference electrode (usually SCE or Ag/AgCl).",
+     "Voltammetric Cell (a three-electrode cell).",
+     "The resulting current between the working and auxiliary (platinum wire).",
+     "Faradaic current: the current resulting from redox reactions at the working and auxiliary electrodes.",
+     "The magnitude of faradaic current is determined by the rate of redox reaction at the electrode surface."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Two factors contribute to the rate of the electrochemical reaction:.",
+       "Mass transport: the rate at which the reactants and products are transported to and from the surface of the electrode.",
+       "Kinetics of Electron Transfer: the rate at which electrons pass between the electrode and the reactants and products in solution."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "The width of the diffusion layer (δ) increases with time as the concentration of reactants near the electrode surface decreases.",
+       "Distance from electrodeDr.Hind A.M. Noureldin.",
+       "The rate of mass transport by diffusion depends on:."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Redox reactions may have fast or slow electron transfer kinetics to reach equilibrium.",
+       "Ü Several different materials have been used as working electrodes, including mercury, platinum, gold, silver, and carbon.",
+       "A voltammetric technique that uses a mercury working electrode."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Simultaneous analysis, i.e., can analyze more than one substance.",
+       "Useful for both inorganic ions and organic compounds.",
+       "Wide concentration range for analysis."
+      ]
+     }
+    ],
+    "revision": [
+     "Two factors contribute to the rate of the electrochemical reaction:.",
+     "Mass transport: the rate at which the reactants and products are transported to and from the surface of the electrode.",
+     "Kinetics of Electron Transfer: the rate at which electrons pass between the electrode and the reactants and products in solution.",
+     "The movement of material in response to a mechanical force, such as stirring a solution.",
+     "Prevented by avoiding stirring or adding gelatin to increase the viscosity of the medium.",
+     "Movement of a cation or anion in response to an applied potential.",
+     "Ø For a negatively charged electrode, cations move toward the electrode, while anions move toward the bulk solution.",
+     "Minimized by adding a large excess of inert electrolyte (not reducible) known by supporting electrolyte (KCl)."
+    ],
+    "definitions": [
+     {
+      "term": "Faradaic current",
+      "definition": "the current resulting from redox reactions at the working and auxiliary electrodes."
+     },
+     {
+      "term": "Mass transport",
+      "definition": "the rate at which the reactants and products are transported to and from the surface of the electrode."
+     },
+     {
+      "term": "Diffusion layer",
+      "definition": "the layer of solution adjacent to the electrode in which diffusion is the only means of mass transport."
+     },
+     {
+      "term": "Where n",
+      "definition": "the number of electrons transferred in the redox reaction."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Hg has high hydrogen overvoltage, i.e., H2 does not evolve on Hg surface unless a very high negative ______ (-1.2 V) is reached, and thus H+ will not interfere in the determination of many ions.",
+     "options": [
+      "potential",
+      "applied",
+      "concentration",
+      "analysis"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Hg has high hydrogen overvoltage, i.e., H2 does not evolve on Hg surface unless a very high negative potential (-1.2 V) is reached, and thus H+ will not interfere in the determination of many ions.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Dr. Hind A.M. Noureldin ü An electrochemical method in which current is measured as a function of ______ potential (Dynamic method) to study redox reactions of analytes.",
+     "options": [
+      "analysis",
+      "applied",
+      "current",
+      "concentration"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Dr. Hind A.M. Noureldin ü An electrochemical method in which current is measured as a function of applied potential (Dynamic method) to study redox reactions of analytes.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Diffusion layer is the layer of solution adjacent to the ______ in which diffusion is the only means of mass transport.",
+     "options": [
+      "analysis",
+      "concentration",
+      "electrode",
+      "current"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Diffusion layer is the layer of solution adjacent to the electrode in which diffusion is the only means of mass transport.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The ease with which electrons are transferred between the electrode and the reactants and products in solution also affects the ______.",
+     "options": [
+      "analysis",
+      "concentration",
+      "diffusion",
+      "current"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The ease with which electrons are transferred between the electrode and the reactants and products in solution also affects the current.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Mass transport: the rate at which the reactants and ______ are transported to and from the surface of the electrode.",
+     "options": [
+      "products",
+      "concentration",
+      "diffusion",
+      "analysis"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Mass transport: the rate at which the reactants and products are transported to and from the surface of the electrode.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The magnitude of faradaic current is determined by the rate of redox ______ at the electrode surface.",
+     "options": [
+      "reactants",
+      "reaction",
+      "redox",
+      "reactions"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The magnitude of faradaic current is determined by the rate of redox reaction at the electrode surface.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Cbulk and Cx=0 are the ______ of the analyte in bulk solution and at the electrode surface.",
+     "options": [
+      "analysis",
+      "diffusion",
+      "concentration",
+      "electrons"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Cbulk and Cx=0 are the concentration of the analyte in bulk solution and at the electrode surface.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "A new electrode ______ is formed every few seconds, preventing the buildup of impurities or reaction products.",
+     "options": [
+      "analysis",
+      "diffusion",
+      "electrons",
+      "surface"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “A new electrode surface is formed every few seconds, preventing the buildup of impurities or reaction products.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Faradaic current",
+     "back": "the current resulting from redox reactions at the working and auxiliary electrodes.",
+     "kind": "definition"
+    },
+    {
+     "front": "Mass transport",
+     "back": "the rate at which the reactants and products are transported to and from the surface of the electrode.",
+     "kind": "definition"
+    },
+    {
+     "front": "Diffusion layer",
+     "back": "the layer of solution adjacent to the electrode in which diffusion is the only means of mass transport.",
+     "kind": "definition"
+    },
+    {
+     "front": "Where n",
+     "back": "the number of electrons transferred in the redox reaction.",
+     "kind": "definition"
+    },
+    {
+     "front": "Dr. Hind A.M. Noureldin ü An electrochemical method in which current is measured as a function of applied ______ (Dynamic method) to study redox reactions of analytes.",
+     "back": "Potential",
+     "kind": "cloze"
+    },
+    {
+     "front": "Ü A time-dependent potential is applied to the working ______, varying its potential relative to a fixed reference electrode (usually SCE or Ag/AgCl).",
+     "back": "Electrode",
+     "kind": "cloze"
+    },
+    {
+     "front": "The resulting ______ between the working and auxiliary (platinum wire).",
+     "back": "Current",
+     "kind": "cloze"
+    },
+    {
+     "front": "Faradaic current: the current resulting from redox ______ at the working and auxiliary electrodes.",
+     "back": "Reactions",
+     "kind": "cloze"
+    },
+    {
+     "front": "The magnitude of faradaic current is determined by the rate of redox ______ at the electrode surface.",
+     "back": "Reaction",
+     "kind": "cloze"
+    },
+    {
+     "front": "Mass ______: the rate at which the reactants and products are transported to and from the surface of the electrode.",
+     "back": "Transport",
+     "kind": "cloze"
+    },
+    {
+     "front": "Kinetics of Electron Transfer: the rate at which ______ pass between the electrode and the reactants and products in solution.",
+     "back": "Electrons",
+     "kind": "cloze"
+    },
+    {
+     "front": "The ______ of material in response to a mechanical force, such as stirring a solution.",
+     "back": "Movement",
+     "kind": "cloze"
+    },
+    {
+     "front": "Movement of a cation or anion in response to an ______ potential.",
+     "back": "Applied",
+     "kind": "cloze"
+    },
+    {
+     "front": "Ø For a negatively charged electrode, cations move toward the electrode, while anions move toward the bulk ______.",
+     "back": "Solution",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 4
+  },
+  {
+   "id": "lecture-8-water-analysis",
+   "subject": "Analytical Chemistry-III",
+   "title": "Analytical-III - Lecture 8 - Water Analysis",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 23,
+   "words": 1220,
+   "driveId": "1_X8U9G_uanh_mq88RJk6vfsDVb6WT2dh",
+   "driveUrl": "https://drive.google.com/file/d/1_X8U9G_uanh_mq88RJk6vfsDVb6WT2dh/view",
+   "topics": [
+    "Lecture 8",
+    "Lectures Outline",
+    "Physical Examination",
+    "Chemical Examination",
+    "Water Pollution",
+    "C) Contaminated Water",
+    "A) Rainwater",
+    "C) Underground Water"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Analysis of water is to be able to conduct chemical and microbiological analysis by considering:.",
+     "Substance or organisms to be tested.",
+     "Procedures and instrument to make the measurement.",
+     "Human and animal discharge containing organic or inorganic impurities.",
+     "Trade effluents with organic or inorganic substances.",
+     "Inorganic and organic matter from strata, as salts of metals and plant decay."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Impurities which may originate from storage in cisterns and distribution from pipes (lead, zinc, iron).",
+       "Water is seldom found pure in nature, treatment is usually necessary if the water is to be used for drinking, industrial or pharmaceutical purposes.",
+       "The purification is generally made for the purpose of:."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "It is the purest type of water and similar to distilled water (it is naturally distilled water).",
+       "It may contain some dissolved gases, e.g. O2, NH3 and N2 .",
+       "The presence of CO2 and nitrous oxides, causes acidity to rainwater but it can be removed by boiling."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "It must be soft as it is used for domestic purposes (i.e. drinking, washing, bathing, cooking,. etc.).",
+       "It must be neutral as acids or alkalis would spoil the soil.",
+       "It must be soft to avoid damage of fibers when used for textile industry."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "To obtain true colour, we have to remove suspended matter by centrifugation.",
+       "We have to avoid filtration through filter paper, because cellulose fibres cause reduction of colour.",
+       "The colour of water may be:."
+      ]
+     }
+    ],
+    "revision": [
+     "Impurities which may originate from storage in cisterns and distribution from pipes (lead, zinc, iron).",
+     "Water is seldom found pure in nature, treatment is usually necessary if the water is to be used for drinking, industrial or pharmaceutical purposes.",
+     "The purification is generally made for the purpose of:.",
+     "Removal of bacteria and organic matter.",
+     "Improving the physical properties of water i.e. removal of color, turbidity, objectionable odour and taste.",
+     "Improving the chemical composition of water (removal of hardness “Ca & Mg”, metals “Fe & Mn”, corrosive and solvent action of water on metals specially lead.",
+     "Water forms about two thirds of the entire body weight.",
+     "A healthy man requires about 2.5 L of water daily."
+    ],
+    "definitions": [
+     {
+      "term": "Water",
+      "definition": "seldom found pure in nature, treatment is usually necessary if the water is to be used for drinking, industrial or pharmaceutical purposes."
+     },
+     {
+      "term": "When samples",
+      "definition": "collected from a river or stream, the analytical values may vary with depth, stream flow and distance from the shore. If equipment is available, it is best to take an integrated sample from top to bottom in the middle of stream."
+     },
+     {
+      "term": "Reddish brown",
+      "definition": "Due to pollution with ferrogenous sand."
+     },
+     {
+      "term": "Yellowish brown",
+      "definition": "Due to pollution of animal origin."
+     },
+     {
+      "term": "The colour",
+      "definition": "determined by visual comparison of the sample with standard series of standard colour using Nessler tubes."
+     },
+     {
+      "term": "The rod",
+      "definition": "calibrated in PPM turbidity against standard series of turbid solution, by immersing the rod till disappearance of platinum wire."
+     },
+     {
+      "term": "Electrical conductivity",
+      "definition": "directly proportional to the amount of total dissolved solids (or ionised substances)."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "When samples are ______ from a river or stream, the analytical values may vary with depth, stream flow and distance from the shore. If equipment is available, it is best to take an integrated sample from top to bottom in the middle of stream.",
+     "options": [
+      "chemical",
+      "classification",
+      "collected",
+      "colour"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “When samples are collected from a river or stream, the analytical values may vary with depth, stream flow and distance from the shore. If equipment is available, it is best to take an integrated sample from top to bottom in the middle of stream.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Before collecting samples from distribution systems, the line should be flushed for a sufficient period, to in sure that the sample is ______ of the supply.",
+     "options": [
+      "action",
+      "animal",
+      "bacteria",
+      "representative"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Before collecting samples from distribution systems, the line should be flushed for a sufficient period, to in sure that the sample is representative of the supply.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "It is the ______ of the sample as received from its source which is due to the presence of soluble and suspended matter.",
+     "options": [
+      "colour",
+      "contain",
+      "contains",
+      "chemical"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “It is the colour of the sample as received from its source which is due to the presence of soluble and suspended matter.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The rod is calibrated in PPM turbidity against standard series of turbid solution, by immersing the rod till disappearance of ______ wire.",
+     "options": [
+      "poisons",
+      "platinum",
+      "presence",
+      "pollution"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The rod is calibrated in PPM turbidity against standard series of turbid solution, by immersing the rod till disappearance of platinum wire.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "It is free from chemical poisons, infectious diseases, human and ______ wastes, i.e. hygienically pure and safe for human consumption.",
+     "options": [
+      "action",
+      "bacteria",
+      "animal",
+      "chemical"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “It is free from chemical poisons, infectious diseases, human and animal wastes, i.e. hygienically pure and safe for human consumption.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "It is responsible for the production of digestive juices, absorption of food and the normal ______ of the bowels.",
+     "options": [
+      "bacteria",
+      "chemical",
+      "classification",
+      "action"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “It is responsible for the production of digestive juices, absorption of food and the normal action of the bowels.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The colour is ______ by visual comparison of the sample with standard series of standard colour using Nessler tubes.",
+     "options": [
+      "determined",
+      "diseases",
+      "dissolved",
+      "depends"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The colour is determined by visual comparison of the sample with standard series of standard colour using Nessler tubes.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The odour concentration may be quantitatively determined by dilution with odour free water till an ______ solution is obtained.",
+     "options": [
+      "bacteria",
+      "odourless",
+      "classification",
+      "chemical"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The odour concentration may be quantitatively determined by dilution with odour free water till an odourless solution is obtained.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Water",
+     "back": "seldom found pure in nature, treatment is usually necessary if the water is to be used for drinking, industrial or pharmaceutical purposes.",
+     "kind": "definition"
+    },
+    {
+     "front": "When samples",
+     "back": "collected from a river or stream, the analytical values may vary with depth, stream flow and distance from the shore. If equipment is available, it is best to take an integrated sample from top to bottom in the middle of stream.",
+     "kind": "definition"
+    },
+    {
+     "front": "Reddish brown",
+     "back": "Due to pollution with ferrogenous sand.",
+     "kind": "definition"
+    },
+    {
+     "front": "Yellowish brown",
+     "back": "Due to pollution of animal origin.",
+     "kind": "definition"
+    },
+    {
+     "front": "The colour",
+     "back": "determined by visual comparison of the sample with standard series of standard colour using Nessler tubes.",
+     "kind": "definition"
+    },
+    {
+     "front": "The rod",
+     "back": "calibrated in PPM turbidity against standard series of turbid solution, by immersing the rod till disappearance of platinum wire.",
+     "kind": "definition"
+    },
+    {
+     "front": "Electrical conductivity",
+     "back": "directly proportional to the amount of total dissolved solids (or ionised substances).",
+     "kind": "definition"
+    },
+    {
+     "front": "Analysis of water is to be able to conduct ______ and microbiological analysis by considering:.",
+     "back": "Chemical",
+     "kind": "cloze"
+    },
+    {
+     "front": "Human and animal discharge containing organic or ______ impurities.",
+     "back": "Inorganic",
+     "kind": "cloze"
+    },
+    {
+     "front": "Trade effluents with organic or inorganic ______.",
+     "back": "Substances",
+     "kind": "cloze"
+    },
+    {
+     "front": "Inorganic and ______ matter from strata, as salts of metals and plant decay.",
+     "back": "Organic",
+     "kind": "cloze"
+    },
+    {
+     "front": "Removal of ______ and organic matter.",
+     "back": "Bacteria",
+     "kind": "cloze"
+    },
+    {
+     "front": "Improving the physical properties of water i.e. removal of color, ______, objectionable odour and taste.",
+     "back": "Turbidity",
+     "kind": "cloze"
+    },
+    {
+     "front": "Improving the chemical composition of water (______ of hardness “Ca & Mg”, metals “Fe & Mn”, corrosive and solvent action of water on metals specially lead.",
+     "back": "Removal",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 8
+  },
+  {
+   "id": "lecture-9",
+   "subject": "Analytical Chemistry-III",
+   "title": "Analytical-III - Lecture 9",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 32,
+   "words": 1930,
+   "driveId": "1koGDY2u-zvVweTumjItVtw6I_TpIHJC0",
+   "driveUrl": "https://drive.google.com/file/d/1koGDY2u-zvVweTumjItVtw6I_TpIHJC0/view",
+   "topics": [
+    "Lecture 9",
+    "Ca2+, Mg2+, Na+",
+    "CO2 + H2O",
+    "→ (C16H32O2)2M + 2K+",
+    "+ H2O → C16H32O2 + KOH",
+    "B. Mg2+ Hardness",
+    "Office: 222"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Inorganic volatile decomposition products, e.g. O2 from NO2- and CO2 from CO32-.",
+     "High value of volatile solids → Sewage pollution.",
+     "Total solids, is the residue left after evaporation of sample water, drying at 103°C, cooling in desiccator and weighing until constant weight.",
+     "It can be determined by igniting total solids in an electric muffle at 600°C.",
+     "The loss in weight on ignition represent total volatile solids, which may be organic matter and inorganic volatile decomposition products, e.g. O2 from NO2, and CO2 from CO32-,.",
+     "Fixed solids usually consist of inorganic salts of Ca2+, Mg2+, Na+."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Significance: Sewage pollution may be suggested by the high value of volatile solids.",
+       "PH of pure water at 25°C = 7.",
+       "Most natural water has pH range from 4-9."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "It is the soap destroying power of water.",
+       "Due to the presence of divalent metal ions e.g. Ca2+ and Mg2+.",
+       "To a lesser extent due to iron, zinc, manganese and aluminum salts."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "It is similar to soap method, but in this case, the easily hydrolysable potassium palmitate is used as a titrant instead of potassium oleate (which is not easily hydrolyzed).",
+       "The method is based on that, potassium palmitate precipitates Ca2+ and Mg2+ as insoluble palmitates.",
+       "The first excess of potassium palmitate (i.e. after complete precipitation of Ca2+ and Mg2+) is hydrolysed in water liberating free palmitic acid and KOH, rendering the medium basic to ph.ph., i.e. the end point is detected by the first appearance a pink colour."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Its presence as 1 ppm (1 mg/L) as free chlorine is sufficient to control bacteria without noxious odor or taste.",
+       "Free chlorine is present as hypochlorous acid or hypochlorite ion.",
+       "Combined chlorine exist as monochloramine, dichloramine, nitrogen trichloride."
+      ]
+     }
+    ],
+    "revision": [
+     "Significance: Sewage pollution may be suggested by the high value of volatile solids.",
+     "PH of pure water at 25°C = 7.",
+     "Most natural water has pH range from 4-9.",
+     "It is often slightly basic due to the presence of CO32- and HCO3• A major deviation from the normal pH is due to the presence of strongly basic or acidic industrial waste.",
+     "PH must be adjusted during water treatment to control corrosion within the distribution system.",
+     "PH can be determined colorimetrically using universal indictor or electrochemically using glass electrode.",
+     "Alkalinity of water is mainly due to the presence of CO32- and HCO3 .",
+     "In some cases, alkalinity is due to OH- but usually CO2 convert OH- to CO32-."
+    ],
+    "definitions": [
+     {
+      "term": "Significance",
+      "definition": "Sewage pollution may be suggested by the high value of volatile solids."
+     },
+     {
+      "term": "Alkalinity of water",
+      "definition": "mainly due to the presence of CO32- and HCO3 ."
+     },
+     {
+      "term": "Sample water",
+      "definition": "titrated against standard N/50 H2SO4 using ph.ph and M.O separately."
+     },
+     {
+      "term": "Acidity of water",
+      "definition": "mainly due to mineral acids, CO2 and sometimes due to salts of weak base strong acids, e.g iron salts. aluminium salts and ammonium salts."
+     },
+     {
+      "term": "Sample of water",
+      "definition": "titrated against standard N/50 NaOH, using ph.ph. and M.O separately."
+     },
+     {
+      "term": "Hydrogen ions",
+      "definition": "capable of producing the same effect."
+     },
+     {
+      "term": "Excessive hardness",
+      "definition": "undesirable for economic reasons in many industries, e.g. beverages, foods, laundry, dyeing, textiles in paper industries."
+     },
+     {
+      "term": "If hardness",
+      "definition": "more than 500 PPM, water is undesirable for domestic purposes."
+     },
+     {
+      "term": "Temporary hardness",
+      "definition": "due to the presence of Ca2+ and Mg2+ as Ca(HCO3)2 and Mg(HCO3)2."
+     },
+     {
+      "term": "When they",
+      "definition": "boiled, they are decomposed into CaCO3 and MgCO3, (i.e. precipitated), therefore this type can be removed by boiling."
+     },
+     {
+      "term": "Lather factor",
+      "definition": "1 mL standard soap = 1 mg CaCO3."
+     },
+     {
+      "term": "The method",
+      "definition": "based on that, potassium palmitate precipitates Ca2+ and Mg2+ as insoluble palmitates."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "The first excess of potassium palmitate (i.e. after complete precipitation of Ca2+ and Mg2+) is hydrolysed in water liberating free palmitic acid and KOH, rendering the medium ______ to ph.ph., i.e. the end point is detected by the first appearance a pink colour.",
+     "options": [
+      "acidic",
+      "basic",
+      "acids",
+      "acidity"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The first excess of potassium palmitate (i.e. after complete precipitation of Ca2+ and Mg2+) is hydrolysed in water liberating free palmitic acid and KOH, rendering the medium basic to ph.ph., i.e. the end point is detected by the first appearance a pink colour.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Reducing substances, e.g. Fe2+,S2-, SO32- reduce I2 to I- leading to low result, therefore they must be removed by adding KMnO4, dropwise till persistent faint pink ______, then excess KMnO4, is removed by drop of Na2C2O4 solution.",
+     "options": [
+      "chloride",
+      "chlorine",
+      "colour",
+      "complete"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Reducing substances, e.g. Fe2+,S2-, SO32- reduce I2 to I- leading to low result, therefore they must be removed by adding KMnO4, dropwise till persistent faint pink colour, then excess KMnO4, is removed by drop of Na2C2O4 solution.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "On ______ of soda reagent to a sample of hard water, part of its alkalinity is consumed by non-carbonate hardness (permanent hardness) by precipitation of Ca2+ as CaCO3, and Mg2+ as Mg (OH)2.",
+     "options": [
+      "acidic",
+      "acidity",
+      "acids",
+      "addition"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “On addition of soda reagent to a sample of hard water, part of its alkalinity is consumed by non-carbonate hardness (permanent hardness) by precipitation of Ca2+ as CaCO3, and Mg2+ as Mg (OH)2.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "It is often slightly basic due to the presence of CO32- and HCO3• A major deviation from the normal pH is due to the presence of strongly basic or ______ industrial waste.",
+     "options": [
+      "acidic",
+      "acids",
+      "adjusted",
+      "acidity"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “It is often slightly basic due to the presence of CO32- and HCO3• A major deviation from the normal pH is due to the presence of strongly basic or acidic industrial waste.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "It is similar to soap ______, but in this case, the easily hydrolysable potassium palmitate is used as a titrant instead of potassium oleate (which is not easily hydrolyzed).",
+     "options": [
+      "measure",
+      "method",
+      "mineral",
+      "medium"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “It is similar to soap method, but in this case, the easily hydrolysable potassium palmitate is used as a titrant instead of potassium oleate (which is not easily hydrolyzed).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Is ______ after neutralization of the sample with N/50 H2SO4, using M.O indicator, where all CO32-, HCO3-, are converted into SO42-, and the solution is boiled to expel CO2.",
+     "options": [
+      "decomposition",
+      "determination",
+      "determined",
+      "dissolved"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Is determined after neutralization of the sample with N/50 H2SO4, using M.O indicator, where all CO32-, HCO3-, are converted into SO42-, and the solution is boiled to expel CO2.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "______ of water is mainly due to mineral acids, CO2 and sometimes due to salts of weak base strong acids, e.g iron salts. aluminium salts and ammonium salts.",
+     "options": [
+      "Acids",
+      "Adjusted",
+      "Agents",
+      "Acidity"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Acidity of water is mainly due to mineral acids, CO2 and sometimes due to salts of weak base strong acids, e.g iron salts. aluminium salts and ammonium salts.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The sample must be neutral or slight ______ (pH 6-9). Therefore, the pH of the sample is first determined and then neutralized, if necessary, with acid or alkali.",
+     "options": [
+      "alkaline",
+      "adjusted",
+      "agents",
+      "acids"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The sample must be neutral or slight alkaline (pH 6-9). Therefore, the pH of the sample is first determined and then neutralized, if necessary, with acid or alkali.”",
+     "difficulty": "hard"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Significance",
+     "back": "Sewage pollution may be suggested by the high value of volatile solids.",
+     "kind": "definition"
+    },
+    {
+     "front": "Alkalinity of water",
+     "back": "mainly due to the presence of CO32- and HCO3 .",
+     "kind": "definition"
+    },
+    {
+     "front": "Sample water",
+     "back": "titrated against standard N/50 H2SO4 using ph.ph and M.O separately.",
+     "kind": "definition"
+    },
+    {
+     "front": "Acidity of water",
+     "back": "mainly due to mineral acids, CO2 and sometimes due to salts of weak base strong acids, e.g iron salts. aluminium salts and ammonium salts.",
+     "kind": "definition"
+    },
+    {
+     "front": "Sample of water",
+     "back": "titrated against standard N/50 NaOH, using ph.ph. and M.O separately.",
+     "kind": "definition"
+    },
+    {
+     "front": "Hydrogen ions",
+     "back": "capable of producing the same effect.",
+     "kind": "definition"
+    },
+    {
+     "front": "Excessive hardness",
+     "back": "undesirable for economic reasons in many industries, e.g. beverages, foods, laundry, dyeing, textiles in paper industries.",
+     "kind": "definition"
+    },
+    {
+     "front": "If hardness",
+     "back": "more than 500 PPM, water is undesirable for domestic purposes.",
+     "kind": "definition"
+    },
+    {
+     "front": "Temporary hardness",
+     "back": "due to the presence of Ca2+ and Mg2+ as Ca(HCO3)2 and Mg(HCO3)2.",
+     "kind": "definition"
+    },
+    {
+     "front": "When they",
+     "back": "boiled, they are decomposed into CaCO3 and MgCO3, (i.e. precipitated), therefore this type can be removed by boiling.",
+     "kind": "definition"
+    },
+    {
+     "front": "Lather factor",
+     "back": "1 mL standard soap = 1 mg CaCO3.",
+     "kind": "definition"
+    },
+    {
+     "front": "The method",
+     "back": "based on that, potassium palmitate precipitates Ca2+ and Mg2+ as insoluble palmitates.",
+     "kind": "definition"
+    },
+    {
+     "front": "Inorganic volatile ______ products, e.g. O2 from NO2- and CO2 from CO32-.",
+     "back": "Decomposition",
+     "kind": "cloze"
+    },
+    {
+     "front": "High value of volatile solids → Sewage ______.",
+     "back": "Pollution",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 12
+  },
+  {
+   "id": "lecture-10",
+   "subject": "Analytical Chemistry-III",
+   "title": "Analytical-III - Lecture 10",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 31,
+   "words": 1951,
+   "driveId": "155ozkhFyJAAM1tTQsqHiJnuVfSUeDHwz",
+   "driveUrl": "https://drive.google.com/file/d/155ozkhFyJAAM1tTQsqHiJnuVfSUeDHwz/view",
+   "topics": [
+    "Lecture 10",
+    "• Determination",
+    "Nitrogen Cycle",
+    "Animal Protein"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Metal ions may be present in water due to dissolution of some salts present in the soil.",
+     "Metal ions are usually determined colorimetrically against standard series prepared from extra pure grade of the metal to be determined.",
+     "Iron is present in natural water as ferrous (Fe2+) or ferric (Fe3+).",
+     "Occurs due to presence of ferrogenous sand.",
+     "The presence of iron in water is not dangerous, but it gives undesirable taste and staining.",
+     "Water used in industrial processes must contain lower than 0.2 ppm total iron."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "In case of water used for domestic purposes.",
+       "It must not contain more than 0.3 ppm total iron.",
+       "Iron is first brought into solution by boiling with acid."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "A black ppt is produced upon reaction of copper wit H2S.",
+       "Reaction is done in presence of acetic acid to prevent iron interference.",
+       "Lead interferes since it reacts similarly with H2S giving black ppt. If Pb is present, it gives similar reaction."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "B) Decomposition of organic nitrogenous compounds by bacteria through nitrogen cycle c) Reduction of NO3- which is present in the soil as fertilizer, by ferrogenous sand.",
+       "Determination of ammonia in water:.",
+       "As ammonia is present in water in minute concentration, it is impossible to use at titrimetric method."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "NO2- as preservative in food industry.",
+       "Acidified sample of water is treated with KI and starch, leave to stand for one minute, where blue color is produced.",
+       "Disadvantage: Cl2, Mn3+, and Fe3+ interfere, but the color doesn’t intensify on standinNgA."
+      ]
+     }
+    ],
+    "revision": [
+     "In case of water used for domestic purposes.",
+     "It must not contain more than 0.3 ppm total iron.",
+     "Iron is first brought into solution by boiling with acid.",
+     "Any ferric iron must be reduced into Fe2+ by hydroxylamine and then treated with orthophenanthrolene reagent, where an orange red complex is formed.",
+     "B) Thioglycolic acid (mercaptoacetic acid method).",
+     "This is used for determination of iron in the form of Fe3+.",
+     "Thioglycolic acid determination of iron is of importance because it is relatively free from interferences,.",
+     "It gives a red purple colour with Fe3+, which is measured at 535 nm."
+    ],
+    "definitions": [
+     {
+      "term": "Metal ions",
+      "definition": "usually determined colorimetrically against standard series prepared from extra pure grade of the metal to be determined."
+     },
+     {
+      "term": "Iron",
+      "definition": "present in natural water as ferrous (Fe2+) or ferric (Fe3+)."
+     },
+     {
+      "term": "MnO4-",
+      "definition": "removed by filtration through filter paper which acts as reducing agent."
+     },
+     {
+      "term": "The complex",
+      "definition": "extractable in CHCl3 c) Sodium diethyl dithiocarbamate method."
+     },
+     {
+      "term": "A black ppt",
+      "definition": "produced upon reaction of copper wit H2S."
+     },
+     {
+      "term": "Reaction",
+      "definition": "done in presence of acetic acid to prevent iron interference."
+     },
+     {
+      "term": "Lead it",
+      "definition": "present in water due to the solvent action of water on lead pipes."
+     },
+     {
+      "term": "Lead in water",
+      "definition": "dangerous due to its accumulation which leads to brain damage."
+     },
+     {
+      "term": "Polluted water",
+      "definition": "a type of water whose physical characters have been changed (spoiled)."
+     },
+     {
+      "term": "As ammonia",
+      "definition": "present in water in minute concentration, it is impossible to use at titrimetric method."
+     },
+     {
+      "term": "Sample",
+      "definition": "treated with Nessler reagent (K2HgI4 + KOH), a yellowish-brown colloidal dispersion is produced."
+     },
+     {
+      "term": "Nessler reagent",
+      "definition": "a mixture of K2HgI4 + KOH."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "An excess amount of KI is ______ to a standard solution HgCl2, where a red ppt of HgI2 is formed and dissolved in the excess KI, then render the medium alkaline by addition of KOH.",
+     "options": [
+      "acidified",
+      "added",
+      "addition",
+      "action"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “An excess amount of KI is added to a standard solution HgCl2, where a red ppt of HgI2 is formed and dissolved in the excess KI, then render the medium alkaline by addition of KOH.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "N.B. any change in NO3- level during periodical examination of water is a ______ indication. As it may indicate recent pollution by sewage as some bacteria reduce NO3- into NO2- under anaerobic condition “reduction”.",
+     "options": [
+      "damage",
+      "decomposition",
+      "dangerous",
+      "determination"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “N.B. any change in NO3- level during periodical examination of water is a dangerous indication. As it may indicate recent pollution by sewage as some bacteria reduce NO3- into NO2- under anaerobic condition “reduction”.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "It may indicate recent pollution by sewage as it means that bacterial decomposition of nitrogenous organic ______ is still going on, i.e. bacterial oxidation of NH3 or bacterial reduction of NO3-.",
+     "options": [
+      "color",
+      "complex",
+      "contain",
+      "compounds"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “It may indicate recent pollution by sewage as it means that bacterial decomposition of nitrogenous organic compounds is still going on, i.e. bacterial oxidation of NH3 or bacterial reduction of NO3-.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The method of ______ depends on the reaction of zinc ions with [Fe(CN)6]4- in acid medium, where the white precipitate of Zn2[FeCN6] is measured turbidimetrically against standard series of Zn2+.",
+     "options": [
+      "determination",
+      "determined",
+      "dithizone",
+      "decomposition"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The method of determination depends on the reaction of zinc ions with [Fe(CN)6]4- in acid medium, where the white precipitate of Zn2[FeCN6] is measured turbidimetrically against standard series of Zn2+.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Determination of albuminoid ammonia is carried out on water left after removal of free and saline ammonia by adding ______ KMnO4 distil and determine albuminoid NH3 in the distillate.",
+     "options": [
+      "acidified",
+      "alkaline",
+      "addition",
+      "action"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Determination of albuminoid ammonia is carried out on water left after removal of free and saline ammonia by adding alkaline KMnO4 distil and determine albuminoid NH3 in the distillate.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "B) ______ of organic nitrogenous compounds by bacteria through nitrogen cycle c) Reduction of NO3- which is present in the soil as fertilizer, by ferrogenous sand.",
+     "options": [
+      "Acidified",
+      "Action",
+      "Decomposition",
+      "Addition"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “B) Decomposition of organic nitrogenous compounds by bacteria through nitrogen cycle c) Reduction of NO3- which is present in the soil as fertilizer, by ferrogenous sand.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Sample water ______ with HCl is treated with few mLs of m- phenylenediamine where yellowish orange color is developed due to the formation of Bismark brown.",
+     "options": [
+      "action",
+      "addition",
+      "agent",
+      "acidified"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Sample water acidified with HCl is treated with few mLs of m- phenylenediamine where yellowish orange color is developed due to the formation of Bismark brown.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "In case of highly polluted water, which contain high amount of reducing ______, the color of KMnO4 fades gradually, therefore excess KMnO4 is added.",
+     "options": [
+      "agents",
+      "addition",
+      "agent",
+      "action"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “In case of highly polluted water, which contain high amount of reducing agents, the color of KMnO4 fades gradually, therefore excess KMnO4 is added.”",
+     "difficulty": "hard"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Metal ions",
+     "back": "usually determined colorimetrically against standard series prepared from extra pure grade of the metal to be determined.",
+     "kind": "definition"
+    },
+    {
+     "front": "Iron",
+     "back": "present in natural water as ferrous (Fe2+) or ferric (Fe3+).",
+     "kind": "definition"
+    },
+    {
+     "front": "MnO4-",
+     "back": "removed by filtration through filter paper which acts as reducing agent.",
+     "kind": "definition"
+    },
+    {
+     "front": "The complex",
+     "back": "extractable in CHCl3 c) Sodium diethyl dithiocarbamate method.",
+     "kind": "definition"
+    },
+    {
+     "front": "A black ppt",
+     "back": "produced upon reaction of copper wit H2S.",
+     "kind": "definition"
+    },
+    {
+     "front": "Reaction",
+     "back": "done in presence of acetic acid to prevent iron interference.",
+     "kind": "definition"
+    },
+    {
+     "front": "Lead it",
+     "back": "present in water due to the solvent action of water on lead pipes.",
+     "kind": "definition"
+    },
+    {
+     "front": "Lead in water",
+     "back": "dangerous due to its accumulation which leads to brain damage.",
+     "kind": "definition"
+    },
+    {
+     "front": "Polluted water",
+     "back": "a type of water whose physical characters have been changed (spoiled).",
+     "kind": "definition"
+    },
+    {
+     "front": "As ammonia",
+     "back": "present in water in minute concentration, it is impossible to use at titrimetric method.",
+     "kind": "definition"
+    },
+    {
+     "front": "Sample",
+     "back": "treated with Nessler reagent (K2HgI4 + KOH), a yellowish-brown colloidal dispersion is produced.",
+     "kind": "definition"
+    },
+    {
+     "front": "Nessler reagent",
+     "back": "a mixture of K2HgI4 + KOH.",
+     "kind": "definition"
+    },
+    {
+     "front": "Metal ions may be ______ in water due to dissolution of some salts present in the soil.",
+     "back": "Present",
+     "kind": "cloze"
+    },
+    {
+     "front": "Metal ions are usually ______ colorimetrically against standard series prepared from extra pure grade of the metal to be determined.",
+     "back": "Determined",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 12
+  },
+  {
+   "id": "analytical-practical-notes",
+   "subject": "Analytical Chemistry-III",
+   "title": "Analytical-III - Practical Notes",
+   "kind": "practical",
+   "category": "practical",
+   "pages": 15,
+   "words": 406,
+   "driveId": "1eVQ8wzodjxr0OQ1Ooq2nVxGp-FDjSYbs",
+   "driveUrl": "https://drive.google.com/file/d/1eVQ8wzodjxr0OQ1Ooq2nVxGp-FDjSYbs/view",
+   "topics": [
+    "Redox Titration",
+    "Redox Titration",
+    "Redox Titration",
+    "Complexometric Titration",
+    "Complexometric Titration",
+    "[(ΔE/ ΔV)2 - (ΔE/ ΔV)1]",
+    "Lab 7: Conductometry",
+    "Corrected G (G’)"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Lab 1: Preparation & Standardization of KMnO4.",
+     "KMnO4 is a secondary standard substance.",
+     "Therefore it is prepared by indirect method (preparation then standardization).",
+     "Standardization of 0.1 N KMnO4 with 10 ml 0.1 N sodium oxalate (a primary standard acid).",
+     "Take 10 mL of stock solution of KMnO4 (1N) in a 100-mL volumetric flask.",
+     "Complete the volume with distilled water."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Mix well then fill the burette with the prepared NaOH solution.",
+       "In a conical flask pipette 10 mL of 0.1 N sodium oxalate.",
+       "Lab 2: Determination of H2O2."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Fe2+ can be determined by direct titration with KMnO4 in acid medium.",
+       "End Point : First permanent pink colour.",
+       "Lab 4: Determination of Zn2+ (ZnSO4.7H2O)."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Titrate with 0.01 M EDTA until the colour changes from violet to full Blue.",
+       "Lab 5: Determination of Ca2+& Mg2+mixture.",
+       "The calcium complex is more stable than the magnesium complex."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Into another conical flask, take10 ml sample.",
+       "Add 1 mL NaOH solution and few specks of Murexide.",
+       "End point changes the colour from pink to violet. (V2)."
+      ]
+     }
+    ],
+    "revision": [
+     "Mix well then fill the burette with the prepared NaOH solution.",
+     "In a conical flask pipette 10 mL of 0.1 N sodium oxalate.",
+     "Lab 2: Determination of H2O2.",
+     "When KMnO4 is added to H2O2 after acidification with H2SO4.",
+     "It is reduced into manganese ion while the peroxide is converted to molecular oxygen with the formation of water.",
+     "Pipette 10 mL of H2O2 sample into a 250-mL conical flask, add 10 mL of dil. H2SO4. Titrate with 0.1 N KMnO4 until a permanent faint pink colour is produced.",
+     "Lab 3: Determination of Ferrous Sulphate.",
+     "Fe2+ can be determined by direct titration with KMnO4 in acid medium."
+    ],
+    "definitions": [
+     {
+      "term": "Therefore it",
+      "definition": "prepared by indirect method (preparation then standardization)."
+     },
+     {
+      "term": "The calcium complex",
+      "definition": "more stable than the magnesium complex."
+     },
+     {
+      "term": "Conductometric Titration",
+      "definition": "It involves measurement of conductance after successive addition of titrant."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "EDTA forms with Zn2+ ions a colourless chelate compound which is more stable than its violet one with Eriochrome black T (EBT). Thus, it can be titrated with standard EDTA at pH 10 until the blue ______ of the free indicator is produced.",
+     "options": [
+      "calcium",
+      "changes",
+      "complex",
+      "colour"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “EDTA forms with Zn2+ ions a colourless chelate compound which is more stable than its violet one with Eriochrome black T (EBT). Thus, it can be titrated with standard EDTA at pH 10 until the blue colour of the free indicator is produced.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Pipette 10 mL of H2O2 sample into a 250-mL ______ flask, add 10 mL of dil. H2SO4. Titrate with 0.1 N KMnO4 until a permanent faint pink colour is produced.",
+     "options": [
+      "conical",
+      "changes",
+      "complex",
+      "calcium"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Pipette 10 mL of H2O2 sample into a 250-mL conical flask, add 10 mL of dil. H2SO4. Titrate with 0.1 N KMnO4 until a permanent faint pink colour is produced.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "It is reduced into manganese ion while the peroxide is converted to molecular oxygen with the formation of ______.",
+     "options": [
+      "burette",
+      "water",
+      "changes",
+      "calcium"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “It is reduced into manganese ion while the peroxide is converted to molecular oxygen with the formation of water.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The magnesium complex with the indicator is more stable than that of ______.",
+     "options": [
+      "burette",
+      "changes",
+      "calcium",
+      "complex"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The magnesium complex with the indicator is more stable than that of calcium.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "It is the ability of the electrolyte ______ to carry the electric current.",
+     "options": [
+      "sample",
+      "sodium",
+      "specks",
+      "solution"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “It is the ability of the electrolyte solution to carry the electric current.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Therefore it is prepared by indirect method (______ then standardization).",
+     "options": [
+      "preparation",
+      "pipette",
+      "prepared",
+      "permanent"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Therefore it is prepared by indirect method (preparation then standardization).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "The calcium complex is more stable than the ______ complex.",
+     "options": [
+      "burette",
+      "magnesium",
+      "complex",
+      "changes"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The calcium complex is more stable than the magnesium complex.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "KMnO4 is a secondary ______ substance.",
+     "options": [
+      "sample",
+      "sodium",
+      "standard",
+      "specks"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “KMnO4 is a secondary standard substance.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Therefore it",
+     "back": "prepared by indirect method (preparation then standardization).",
+     "kind": "definition"
+    },
+    {
+     "front": "The calcium complex",
+     "back": "more stable than the magnesium complex.",
+     "kind": "definition"
+    },
+    {
+     "front": "Conductometric Titration",
+     "back": "It involves measurement of conductance after successive addition of titrant.",
+     "kind": "definition"
+    },
+    {
+     "front": "Lab 1: Preparation & ______ of KMnO4.",
+     "back": "Standardization",
+     "kind": "cloze"
+    },
+    {
+     "front": "KMnO4 is a secondary ______ substance.",
+     "back": "Standard",
+     "kind": "cloze"
+    },
+    {
+     "front": "Therefore it is ______ by indirect method (preparation then standardization).",
+     "back": "Prepared",
+     "kind": "cloze"
+    },
+    {
+     "front": "Take 10 mL of stock ______ of KMnO4 (1N) in a 100-mL volumetric flask.",
+     "back": "Solution",
+     "kind": "cloze"
+    },
+    {
+     "front": "In a conical flask ______ 10 mL of 0.1 N sodium oxalate.",
+     "back": "Pipette",
+     "kind": "cloze"
+    },
+    {
+     "front": "Pipette 10 mL of H2O2 sample into a 250-mL ______ flask, add 10 mL of dil. H2SO4. Titrate with 0.1 N KMnO4 until a permanent faint pink colour is produced.",
+     "back": "Conical",
+     "kind": "cloze"
+    },
+    {
+     "front": "Lab 3: ______ of Ferrous Sulphate.",
+     "back": "Determination",
+     "kind": "cloze"
+    },
+    {
+     "front": "End Point : First permanent pink ______.",
+     "back": "Colour",
+     "kind": "cloze"
+    },
+    {
+     "front": "EDTA forms with Zn2+ ions a colourless chelate compound which is more stable than its violet one with Eriochrome black T (EBT). Thus, it can be titrated with standard EDTA at pH 10 until the blue colour of the free ______ is produced.",
+     "back": "Indicator",
+     "kind": "cloze"
+    },
+    {
+     "front": "Pipette 10 mL ______ into a 250 mL conical flask.",
+     "back": "Sample",
+     "kind": "cloze"
+    },
+    {
+     "front": "Titrate with 0.01 M EDTA until the colour ______ from violet to full Blue.",
+     "back": "Changes",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 3
+  },
+  {
+   "id": "graphs-study-guide",
+   "subject": "Analytical Chemistry-III",
+   "title": "Analytical-III - Graphs Study Guide",
+   "kind": "sheet",
+   "category": "summaries",
+   "pages": 10,
+   "words": 220,
+   "driveId": "1AIEI5O3Enni7k8UCz5BlfTXmW6YnWLa1",
+   "driveUrl": "https://drive.google.com/file/d/1AIEI5O3Enni7k8UCz5BlfTXmW6YnWLa1/view",
+   "topics": [
+    "Practical Report/Fall 2025",
+    "Practical Report/Fall 2025",
+    "[(ΔE/ ΔV)2 - (ΔE/ ΔV)1]",
+    "Practical Report/Fall 2025",
+    "Lab 7: Conductometry",
+    "Corrected G (G’)",
+    "Corrected G",
+    "= (Vi+Vt)/Vi"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Pharmaceutical Analytical Chemistry-II (PC 203).",
+     "Measuring the potential difference between a reference and an indicator electrode in a solution to get its concentration.",
+     "First derivative curve (dE/dV vs. mean volume).",
+     "Conductometric Titration: It involves measurement of conductance after successive addition of titrant.",
+     "It is the ability of the electrolyte solution to carry the electric current.",
+     "Vi = initial volume of HCl = 10 mL."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Vt = total volume = Vi + mL of titrant.",
+       "Correction factor = (Vi + Vt) / Vi.",
+       "G′ = G × correction factor."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Vi = initial volume of sample.",
+       "Vi = initial volume of sample = 10 mL.",
+       "G' = G × correction."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "CH3COOH/HCl against a titrant of 0.1N NaOH standard:.",
+       "Find end point of HCl and CH3COOH from the curve.",
+       "Conductometric titration: HCl / CH3COOH (10 mL) vs 0.1 N NaOH."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Vi = initial volume of sample = 5 mL.",
+       "The following were obtained upon titration of 5 mL sample.",
+       "CH3COOH against a titrant of 0.1N NaOH standard:."
+      ]
+     }
+    ],
+    "revision": [
+     "Vt = total volume = Vi + mL of titrant.",
+     "Correction factor = (Vi + Vt) / Vi.",
+     "G′ = G × correction factor.",
+     "Conductometric titration of HCl with 1 N NaOH.",
+     "End point = 9.6 mL.",
+     "Vi = initial volume of sample.",
+     "Vi = initial volume of sample = 10 mL.",
+     "G' = G × correction."
+    ],
+    "definitions": [
+     {
+      "term": "Conductometric Titration",
+      "definition": "It involves measurement of conductance after successive addition of titrant."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "It is the ability of the electrolyte ______ to carry the electric current.",
+     "options": [
+      "conductometric",
+      "solution",
+      "curve",
+      "correction"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “It is the ability of the electrolyte solution to carry the electric current.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ Titration: It involves measurement of conductance after successive addition of titrant.",
+     "options": [
+      "Correction",
+      "Curve",
+      "Conductometric",
+      "Factor"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Conductometric Titration: It involves measurement of conductance after successive addition of titrant.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "The following results were ______ upon titration of 10 mL sample.",
+     "options": [
+      "correction",
+      "curve",
+      "factor",
+      "obtained"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The following results were obtained upon titration of 10 mL sample.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Conductometric ______: HCl / CH3COOH (10 mL) vs 0.1 N NaOH.",
+     "options": [
+      "titration",
+      "curve",
+      "factor",
+      "correction"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Conductometric titration: HCl / CH3COOH (10 mL) vs 0.1 N NaOH.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Vt = total volume = Vi + mL of ______.",
+     "options": [
+      "correction",
+      "titrant",
+      "factor",
+      "curve"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Vt = total volume = Vi + mL of titrant.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Find end point of HCl and CH3COOH from the ______.",
+     "options": [
+      "correction",
+      "factor",
+      "curve",
+      "initial"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Find end point of HCl and CH3COOH from the curve.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "The following were obtained upon titration of 5 mL ______.",
+     "options": [
+      "correction",
+      "factor",
+      "initial",
+      "sample"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The following were obtained upon titration of 5 mL sample.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Vi = ______ volume of HCl = 10 mL.",
+     "options": [
+      "initial",
+      "factor",
+      "standard",
+      "correction"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Vi = initial volume of HCl = 10 mL.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Conductometric Titration",
+     "back": "It involves measurement of conductance after successive addition of titrant.",
+     "kind": "definition"
+    },
+    {
+     "front": "First derivative curve (dE/dV vs. mean ______).",
+     "back": "Volume",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ Titration: It involves measurement of conductance after successive addition of titrant.",
+     "back": "Conductometric",
+     "kind": "cloze"
+    },
+    {
+     "front": "Vi = ______ volume of HCl = 10 mL.",
+     "back": "Initial",
+     "kind": "cloze"
+    },
+    {
+     "front": "Vt = total volume = Vi + mL of ______.",
+     "back": "Titrant",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ factor = (Vi + Vt) / Vi.",
+     "back": "Correction",
+     "kind": "cloze"
+    },
+    {
+     "front": "G′ = G × correction ______.",
+     "back": "Factor",
+     "kind": "cloze"
+    },
+    {
+     "front": "Conductometric ______ of HCl with 1 N NaOH.",
+     "back": "Titration",
+     "kind": "cloze"
+    },
+    {
+     "front": "Vi = initial volume of ______.",
+     "back": "Sample",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "lecture-1",
+   "subject": "Scientific Writing & communication Skills",
+   "title": "Scientific Writing - Lecture 1",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 24,
+   "words": 966,
+   "driveId": "1_8JYmFLc6Qp2ckXoX9D-Z8aWg24ULSyy",
+   "driveUrl": "https://drive.google.com/file/d/1_8JYmFLc6Qp2ckXoX9D-Z8aWg24ULSyy/view",
+   "topics": [
+    "Lecture 1",
+    "Total Marks",
+    "• Periodicals",
+    "• Practical",
+    "• Final Exam",
+    "Course Outline",
+    "• Journal Article",
+    "• Oral Presentation"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Scientific Writing and Communication skills.",
+     "Dr. Ola Emad Elazazy, Ph. D.",
+     "Lecturer of Biochemistry and Molecular Biology.",
+     "Principles of good scientific writing.",
+     "Basic structure of scientific reports and research articles.",
+     "Methods of paraphrasing, common mistakes of scientific writing."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "How to write a scientific report, proposal and manuscript,.",
+       "Appropriate use of tables, and figures in data presentation.",
+       "Evaluation of literature and information resources."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Your track record will improve.",
+       "You will add credibility to your reputation.",
+       "You will improve your chance of promotion."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Write in active voice unless passive voice is necessary:.",
+       "Active voice is generally more effective in scientific writing.",
+       "It is direct and clear."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Write concisely and omit redundancy by:.",
+       "Avoiding hedging verbs such as appear and seem.",
+       "Limiting the use of prepositional phrases."
+      ]
+     }
+    ],
+    "revision": [
+     "How to write a scientific report, proposal and manuscript,.",
+     "Appropriate use of tables, and figures in data presentation.",
+     "Evaluation of literature and information resources.",
+     "Necessary written and oral communication and presentation skills to improve inter- and intra-professional collaboration and communication with patients and other health care providers.",
+     "Underlying attitudes which form interpersonal skills.",
+     "Communication styles and presentation skills.",
+     "Communication skills in diverse pharmacy practice setting.",
+     "The reporting of original research in journals or more broadly to encompass other ways that scientists share research information with one another, such as review articles, posters, and slide-based presentations."
+    ],
+    "definitions": [
+     {
+      "term": "Active voice",
+      "definition": "generally more effective in scientific writing."
+     },
+     {
+      "term": "Most often it",
+      "definition": "an amalgamation of the two, for literature research and laboratory research form a powerful combination."
+     },
+     {
+      "term": "A journal",
+      "definition": "a scholarly publication containing articles written by researchers, professors and other experts."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "In scientific writing, it is ______ to recognize that you are still making an argument, whether you’re synthesizing previous research, arguing for a new method, or making a case for the validity of your own conclusions. Making these arguments is easier when your sentences connect, and build off each other.",
+     "options": [
+      "important",
+      "active",
+      "articles",
+      "action"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “In scientific writing, it is important to recognize that you are still making an argument, whether you’re synthesizing previous research, arguing for a new method, or making a case for the validity of your own conclusions. Making these arguments is easier when your sentences connect, and build off each other.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "To sound objective and technical, writers in the sciences tend to overcomplicate their explanations. However, this should be avoided because ______ concepts are already complex and can easily be confused.",
+     "options": [
+      "sentences",
+      "scientific",
+      "study",
+      "skills"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “To sound objective and technical, writers in the sciences tend to overcomplicate their explanations. However, this should be avoided because scientific concepts are already complex and can easily be confused.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Since ______ focus on concepts at the end of sentences, it is important to begin subsequent sentences by building on the preceding idea and enacting the idea of end focus.",
+     "options": [
+      "action",
+      "active",
+      "readers",
+      "articles"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Since readers focus on concepts at the end of sentences, it is important to begin subsequent sentences by building on the preceding idea and enacting the idea of end focus.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Use ______ tense for statements of fact, general truths, and conditions that are continuously true. When writing about others’ completed research or published findings, generally use past tense.",
+     "options": [
+      "action",
+      "active",
+      "articles",
+      "present"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Use present tense for statements of fact, general truths, and conditions that are continuously true. When writing about others’ completed research or published findings, generally use past tense.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Use present perfect tense to describe ______ or research that occurred in the past but that is ongoing or connected to the present.",
+     "options": [
+      "action",
+      "articles",
+      "communication",
+      "active"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Use present perfect tense to describe action or research that occurred in the past but that is ongoing or connected to the present.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Any time we reach past our own knowledge and experience to seek out, investigate, and use materials beyond personal resources, ______ is involved.",
+     "options": [
+      "active",
+      "research",
+      "communication",
+      "articles"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Any time we reach past our own knowledge and experience to seek out, investigate, and use materials beyond personal resources, research is involved.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "They utilize end ______ by concluding sentences with new information because this is where the reader typically expects novel and important information.",
+     "options": [
+      "active",
+      "articles",
+      "focus",
+      "communication"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “They utilize end focus by concluding sentences with new information because this is where the reader typically expects novel and important information.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "However, if the views of a current researcher are well ______ and commonly accepted as fact, present tense may be preferred.",
+     "options": [
+      "active",
+      "articles",
+      "communication",
+      "known"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “However, if the views of a current researcher are well known and commonly accepted as fact, present tense may be preferred.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Active voice",
+     "back": "generally more effective in scientific writing.",
+     "kind": "definition"
+    },
+    {
+     "front": "Most often it",
+     "back": "an amalgamation of the two, for literature research and laboratory research form a powerful combination.",
+     "kind": "definition"
+    },
+    {
+     "front": "A journal",
+     "back": "a scholarly publication containing articles written by researchers, professors and other experts.",
+     "kind": "definition"
+    },
+    {
+     "front": "Basic structure of ______ reports and research articles.",
+     "back": "Scientific",
+     "kind": "cloze"
+    },
+    {
+     "front": "Appropriate use of tables, and figures in data ______.",
+     "back": "Presentation",
+     "kind": "cloze"
+    },
+    {
+     "front": "Evaluation of literature and ______ resources.",
+     "back": "Information",
+     "kind": "cloze"
+    },
+    {
+     "front": "Necessary written and oral ______ and presentation skills to improve inter- and intra-professional collaboration and communication with patients and other health care providers.",
+     "back": "Communication",
+     "kind": "cloze"
+    },
+    {
+     "front": "Underlying attitudes which form interpersonal ______.",
+     "back": "Skills",
+     "kind": "cloze"
+    },
+    {
+     "front": "The reporting of original research in ______ or more broadly to encompass other ways that scientists share research information with one another, such as review articles, posters, and slide-based presentations.",
+     "back": "Journals",
+     "kind": "cloze"
+    },
+    {
+     "front": "Writing and communication skills are amongst the most important assets for ______ and health professionals.",
+     "back": "Researchers",
+     "kind": "cloze"
+    },
+    {
+     "front": "You want to progress scientific thought or ______ health outcomes.",
+     "back": "Improve",
+     "kind": "cloze"
+    },
+    {
+     "front": "You want to give credibility to your ______ team.",
+     "back": "Research",
+     "kind": "cloze"
+    },
+    {
+     "front": "Present and organize information in the correct format: ______ expect information in a certain order under specified headings.",
+     "back": "Readers",
+     "kind": "cloze"
+    },
+    {
+     "front": "Some documents contain a ______ Review after the Introduction.",
+     "back": "Literature",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 6
+  },
+  {
+   "id": "lecture-2",
+   "subject": "Scientific Writing & communication Skills",
+   "title": "Scientific Writing - Lecture 2",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 36,
+   "words": 1011,
+   "driveId": "1jDvKMw2apfTPPhxr8ysaOjFNYRA9nUAU",
+   "driveUrl": "https://drive.google.com/file/d/1jDvKMw2apfTPPhxr8ysaOjFNYRA9nUAU/view",
+   "topics": [
+    "Lecture 2",
+    "Course Outline",
+    "Double Publication",
+    "Journal Articles",
+    "• Original Research",
+    "Research Proposal",
+    "Research Paper",
+    "Case Report/ Case Series"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Scientific Writing and Communication skills.",
+     "Dr. Ola Emad Elazazy, Ph. D.",
+     "Lecturer of Biochemistry and Molecular Biology.",
+     "Principles of good scientific writing.",
+     "Basic structure of scientific reports and research articles.",
+     "Methods of paraphrasing, common mistakes of scientific writing."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "How to write a scientific report, proposal and manuscript,.",
+       "Appropriate use of tables, and figures in data presentation.",
+       "Evaluation of literature and information resources."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Duplicate (or redundant) publication occurs when an author reuses substantial parts of their own published work without providing the appropriate references.",
+       "This can range from publishing an identical paper in multiple journals, to only adding a small amount of new data to a previously published paper.",
+       "What is wrong with duplicate publication?"
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "It should contain clear and specific keywords.",
+       "Purpose of the titles for readers.",
+       "It helps the reader decide whether the paper is worth reading further."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "The abstract is divided into four parts, each.",
+       "Part 1 What is the topic of this paper?",
+       "How is the problem solved (methodology)?"
+      ]
+     }
+    ],
+    "revision": [
+     "How to write a scientific report, proposal and manuscript,.",
+     "Appropriate use of tables, and figures in data presentation.",
+     "Evaluation of literature and information resources.",
+     "Necessary written and oral communication and presentation skills to improve inter- and intra-professional collaboration and communication with patients and other health care providers.",
+     "Underlying attitudes which form interpersonal skills.",
+     "Communication styles and presentation skills.",
+     "Communication skills in diverse pharmacy practice setting.",
+     "It is defined as “the unauthorized use or close imitation of the language and thoughts of another author and the representation of them as one's own original work”."
+    ],
+    "definitions": [
+     {
+      "term": "Plagiarism",
+      "definition": "a serious charge in academia that can result in punishments such as a suspension or expulsion."
+     },
+     {
+      "term": "Duplicate publications",
+      "definition": "highly unethical and have been widely condemned."
+     },
+     {
+      "term": "A paraphrase",
+      "definition": "a restatement (in your own words) of the ideas in the original text without altering the original meaning."
+     },
+     {
+      "term": "A title",
+      "definition": "UNIQUE. It differentiates your title from all others (present or future)."
+     },
+     {
+      "term": "How useful",
+      "definition": "this to science or to the reader?"
+     },
+     {
+      "term": "The coherence",
+      "definition": "achieved through the repetition of words."
+     },
+     {
+      "term": "An abstract",
+      "definition": "TIED TO TITLE. All title words are found in the abstract."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "The heart has four chambers. The abstract is also composed of four easily identifiable ______. The heart always lives for the present. An abstract is always written in the present tense to keep it fresh and current.",
+     "options": [
+      "paper",
+      "passage",
+      "parts",
+      "plagiarism"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The heart has four chambers. The abstract is also composed of four easily identifiable parts. The heart always lives for the present. An abstract is always written in the present tense to keep it fresh and current.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "It is defined as “the unauthorized use or close imitation of the language and thoughts of ______ author and the representation of them as one's own original work”.",
+     "options": [
+      "abstract",
+      "communication",
+      "contribution",
+      "another"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “It is defined as “the unauthorized use or close imitation of the language and thoughts of another author and the representation of them as one's own original work”.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The heart plays an essential role in the human body. Similarly, the essence of an article is its ______. It goes to the core.",
+     "options": [
+      "abstract",
+      "contribution",
+      "duplicate",
+      "communication"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The heart plays an essential role in the human body. Similarly, the essence of an article is its abstract. It goes to the core.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Submitting a manuscript for ______ that is substantially the same as one that has already been published by another peer-reviewed journal.",
+     "options": [
+      "passage",
+      "publication",
+      "present",
+      "plagiarism"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Submitting a manuscript for publication that is substantially the same as one that has already been published by another peer-reviewed journal.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "It is time and resource wasting for the readers, peer reviewers, and editors and unnecessarily saturates the ______ with redundant results.",
+     "options": [
+      "communication",
+      "contribution",
+      "literature",
+      "duplicate"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “It is time and resource wasting for the readers, peer reviewers, and editors and unnecessarily saturates the literature with redundant results.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "A paraphrase is a restatement (in your own words) of the ideas in the original text ______ altering the original meaning.",
+     "options": [
+      "communication",
+      "contribution",
+      "duplicate",
+      "without"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “A paraphrase is a restatement (in your own words) of the ideas in the original text without altering the original meaning.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "A title is as CATCHY as can be. Remember, you only have one chance and 2 seconds to interest the ______.",
+     "options": [
+      "reader",
+      "contribution",
+      "duplicate",
+      "communication"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “A title is as CATCHY as can be. Remember, you only have one chance and 2 seconds to interest the reader.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "A title is CONCISE. Some ______ are overly detailed. Remove the details if your title is unique without them.",
+     "options": [
+      "communication",
+      "keywords",
+      "duplicate",
+      "contribution"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “A title is CONCISE. Some keywords are overly detailed. Remove the details if your title is unique without them.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Plagiarism",
+     "back": "a serious charge in academia that can result in punishments such as a suspension or expulsion.",
+     "kind": "definition"
+    },
+    {
+     "front": "Duplicate publications",
+     "back": "highly unethical and have been widely condemned.",
+     "kind": "definition"
+    },
+    {
+     "front": "A paraphrase",
+     "back": "a restatement (in your own words) of the ideas in the original text without altering the original meaning.",
+     "kind": "definition"
+    },
+    {
+     "front": "A title",
+     "back": "UNIQUE. It differentiates your title from all others (present or future).",
+     "kind": "definition"
+    },
+    {
+     "front": "How useful",
+     "back": "this to science or to the reader?",
+     "kind": "definition"
+    },
+    {
+     "front": "The coherence",
+     "back": "achieved through the repetition of words.",
+     "kind": "definition"
+    },
+    {
+     "front": "An abstract",
+     "back": "TIED TO TITLE. All title words are found in the abstract.",
+     "kind": "definition"
+    },
+    {
+     "front": "Basic structure of ______ reports and research articles.",
+     "back": "Scientific",
+     "kind": "cloze"
+    },
+    {
+     "front": "Appropriate use of tables, and figures in data ______.",
+     "back": "Presentation",
+     "kind": "cloze"
+    },
+    {
+     "front": "Evaluation of ______ and information resources.",
+     "back": "Literature",
+     "kind": "cloze"
+    },
+    {
+     "front": "Necessary written and oral ______ and presentation skills to improve inter- and intra-professional collaboration and communication with patients and other health care providers.",
+     "back": "Communication",
+     "kind": "cloze"
+    },
+    {
+     "front": "Underlying attitudes which form interpersonal ______.",
+     "back": "Skills",
+     "kind": "cloze"
+    },
+    {
+     "front": "It is defined as “the unauthorized use or close imitation of the language and thoughts of another author and the representation of them as one's own ______ work”.",
+     "back": "Original",
+     "kind": "cloze"
+    },
+    {
+     "front": "We all stand on the shoulders of ______, and we must give credit to the creators of the works that we incorporate into products that we call our own.",
+     "back": "Others",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 6
+  },
+  {
+   "id": "lecture-3-abstract-introduction",
+   "subject": "Scientific Writing & communication Skills",
+   "title": "Scientific Writing - Lecture 3 - Abstract and Introduction",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 38,
+   "words": 1265,
+   "driveId": "1NviyLuduQvDXjSYLS_c_TYsfI7XnW0O1",
+   "driveUrl": "https://drive.google.com/file/d/1NviyLuduQvDXjSYLS_c_TYsfI7XnW0O1/view",
+   "topics": [
+    "Communication Skills",
+    "The Title",
+    "The Abstract",
+    "The Introduction",
+    "(Smith, 2018; Lee, 2020)"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Dr. Ola Emad Elazazy, Ph.D.",
+     "Lecturer of Biochemistry and Molecular Biology.",
+     "Anatomy of a research article.",
+     "Today: the abstract, the introduction, the title, and how headings shape the paper.",
+     "The first thing your reader sees.",
+     "Often the only part read before a reader decides to continue."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Databases and search engines match the words in your title.",
+       "Sets expectations that the abstract and headings must fulfil.",
+       "A title is a promise: every part of the paper should deliver on it."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Shows what is still unknown or unresolved.",
+       "Pitch the background to the readers of that journal.",
+       "Ends with a question or hypothesis."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Time-bound Has a defined time frame.",
+       "To compare the fall in systolic blood pressure after 12 weeks of drug A versus drug B in adults with hypertension.",
+       "Getting tense: past vs present."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Aim: compare properties and microstructure under both heating methods.",
+       "Predicts that microwave sintering alters densification and grain growth.",
+       "The skeleton that gives your paper its shape."
+      ]
+     }
+    ],
+    "revision": [
+     "Databases and search engines match the words in your title.",
+     "Sets expectations that the abstract and headings must fulfil.",
+     "A title is a promise: every part of the paper should deliver on it.",
+     "Anatomy of a strong title.",
+     "What you did or found.",
+     "Nonlinear finite element simulation to elucidate the efficacy of slit arteriotomy for end-to-side arterial anastomosis in microsurgery.",
+     "Effect of amoxicillin duration on recovery time in children with otitis media.",
+     "Effect of 12-week vitamin D supplementation on bone density in postmenopausal women."
+    ],
+    "definitions": [
+     {
+      "term": "Today",
+      "definition": "the abstract, the introduction, the title, and how headings shape the paper."
+     },
+     {
+      "term": "A title",
+      "definition": "a promise: every part of the paper should deliver on it."
+     },
+     {
+      "term": "Show what",
+      "definition": "still unknown: the niche your study fills."
+     },
+     {
+      "term": "Show what (optional)",
+      "definition": "justify why the study is worth doing."
+     },
+     {
+      "term": "Information",
+      "definition": "not built up toward a gap."
+     },
+     {
+      "term": "Advanced ceramics",
+      "definition": "promising, but quality and cost limit their use."
+     },
+     {
+      "term": "Aim",
+      "definition": "compare properties and microstructure under both heating methods."
+     },
+     {
+      "term": "Test it",
+      "definition": "is the paper too complex, too detailed, too premature or too shallow?"
+     },
+     {
+      "term": "Try it yourself",
+      "definition": "work in pairs, 5–8 minutes per task."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Passive can work when the actor is unimportant, as in ______: “Samples were centrifuged at 3000 rpm.”.",
+     "options": [
+      "Abbreviations",
+      "Methods",
+      "Adults",
+      "Abstract"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Passive can work when the actor is unimportant, as in Methods: “Samples were centrifuged at 3000 rpm.”.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Like an extended hand, the ______ welcomes a reader who is new to the topic.",
+     "options": [
+      "abbreviations",
+      "abstract",
+      "introduction",
+      "adults"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Like an extended hand, the introduction welcomes a reader who is new to the topic.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "A title is a promise: every part of the ______ should deliver on it.",
+     "options": [
+      "abbreviations",
+      "abstract",
+      "adults",
+      "paper"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “A title is a promise: every part of the paper should deliver on it.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Is it free of filler (“A study of …”) and unexplained ______?",
+     "options": [
+      "abbreviations",
+      "adults",
+      "context",
+      "abstract"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Is it free of filler (“A study of …”) and unexplained abbreviations?”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Every “why” has its “because” and the key ______ are mentioned.",
+     "options": [
+      "reader",
+      "references",
+      "reason",
+      "readers"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Every “why” has its “because” and the key references are mentioned.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Show what is still unknown: the niche your ______ fills.",
+     "options": [
+      "sentences",
+      "shape",
+      "study",
+      "shows"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Show what is still unknown: the niche your study fills.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Terms such as ectothermic and endothermic are not ______.",
+     "options": [
+      "abstract",
+      "adults",
+      "context",
+      "defined"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Terms such as ectothermic and endothermic are not defined.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Narrows to what is known, then ______ the gap.",
+     "options": [
+      "shows",
+      "shape",
+      "skeleton",
+      "sentences"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Narrows to what is known, then shows the gap.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Today",
+     "back": "the abstract, the introduction, the title, and how headings shape the paper.",
+     "kind": "definition"
+    },
+    {
+     "front": "A title",
+     "back": "a promise: every part of the paper should deliver on it.",
+     "kind": "definition"
+    },
+    {
+     "front": "Show what",
+     "back": "still unknown: the niche your study fills.",
+     "kind": "definition"
+    },
+    {
+     "front": "Show what (optional)",
+     "back": "justify why the study is worth doing.",
+     "kind": "definition"
+    },
+    {
+     "front": "Information",
+     "back": "not built up toward a gap.",
+     "kind": "definition"
+    },
+    {
+     "front": "Advanced ceramics",
+     "back": "promising, but quality and cost limit their use.",
+     "kind": "definition"
+    },
+    {
+     "front": "Aim",
+     "back": "compare properties and microstructure under both heating methods.",
+     "kind": "definition"
+    },
+    {
+     "front": "Test it",
+     "back": "is the paper too complex, too detailed, too premature or too shallow?",
+     "kind": "definition"
+    },
+    {
+     "front": "Try it yourself",
+     "back": "work in pairs, 5–8 minutes per task.",
+     "kind": "definition"
+    },
+    {
+     "front": "Today: the abstract, the ______, the title, and how headings shape the paper.",
+     "back": "Introduction",
+     "kind": "cloze"
+    },
+    {
+     "front": "The first thing your ______ sees.",
+     "back": "Reader",
+     "kind": "cloze"
+    },
+    {
+     "front": "Sets expectations that the abstract and ______ must fulfil.",
+     "back": "Headings",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ of amoxicillin duration on recovery time in children with otitis media.",
+     "back": "Effect",
+     "kind": "cloze"
+    },
+    {
+     "front": "Prevalence of ciprofloxacin resistance among urinary E. coli isolates in hospitalized ______.",
+     "back": "Adults",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 8
+  },
+  {
+   "id": "lecture-4-methods-results-tables-figure",
+   "subject": "Scientific Writing & communication Skills",
+   "title": "Scientific Writing - Lecture 4 - Methods, Results, Tables and Figures",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 33,
+   "words": 942,
+   "driveId": "1FLyf5pdhoQMNb5RHoR6zpyNkqD4Y5hhW",
+   "driveUrl": "https://drive.google.com/file/d/1FLyf5pdhoQMNb5RHoR6zpyNkqD4Y5hhW/view",
+   "topics": [
+    "Communication Skills"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Dr. Ola Emad Elazazy, Ph.D.",
+     "Lecturer of Biochemistry and Molecular Biology.",
+     "Where we are in the article.",
+     "Today: Methods, Results, and the tables and figures that present them.",
+     "How you did the study, in enough detail to repeat it.",
+     "What the Methods section does."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Explains clearly how you carried out the study.",
+       "Past tense: it describes what you already did.",
+       "Describes the process you followed to complete the research."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Findings only: no interpretation, and no methods repeated from the previous section.",
+       "Remember: a negative result is also a result.",
+       "Organize the text around the tables and figures."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Is custom-designed for the contribution of one paper.",
+       "Arranges elements so the purpose is immediately apparent.",
+       "Keeps its complexity in step with readers' understanding."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Choose an informative title that tells the reader the message at once.",
+       "Label the axes clearly, with units.",
+       "Add a note acknowledging the source."
+      ]
+     }
+    ],
+    "revision": [
+     "Explains clearly how you carried out the study.",
+     "Past tense: it describes what you already did.",
+     "Describes the process you followed to complete the research.",
+     "Clear enough for a non-technical reader.",
+     "Gives full details so the study can be reproduced.",
+     "Test: could a colleague repeat your study from this section alone?",
+     "Experimental animals and their handling guidelines.",
+     "Catalog numbers and all relevant details."
+    ],
+    "definitions": [
+     {
+      "term": "Today",
+      "definition": "Methods, Results, and the tables and figures that present them."
+     },
+     {
+      "term": "Past tense",
+      "definition": "it describes what you already did."
+     },
+     {
+      "term": "Test",
+      "definition": "could a colleague repeat your study from this section alone?"
+     },
+     {
+      "term": "Rule of thumb",
+      "definition": "if a reader has to ask “how?”, the Methods are not finished."
+     },
+     {
+      "term": "Findings only",
+      "definition": "no interpretation, and no methods repeated from the previous section."
+     },
+     {
+      "term": "Remember",
+      "definition": "a negative result is also a result."
+     },
+     {
+      "term": "A visual",
+      "definition": "a representation of data that helps readers understand it quickly."
+     },
+     {
+      "term": "Column headers",
+      "definition": "describe the data in each column."
+     },
+     {
+      "term": "Good",
+      "definition": "clear, no vertical lines, three horizontal rules, well labelled."
+     },
+     {
+      "term": "Try it yourself",
+      "definition": "work in pairs, 5–8 minutes per task."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Categories clearly describes what the table is about descriptive, showing the nature of the data data divided into ______ categories.",
+     "options": [
+      "caption",
+      "categories",
+      "clear",
+      "clearly"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Categories clearly describes what the table is about descriptive, showing the nature of the data data divided into clear categories.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Large or complicated data sets that are hard to explain in text, and cases where ______ values matter.",
+     "options": [
+      "caption",
+      "categories",
+      "clearly",
+      "exact"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Large or complicated data sets that are hard to explain in text, and cases where exact values matter.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Rule of thumb: if a reader has to ask “how?”, the ______ are not finished.",
+     "options": [
+      "Methods",
+      "Categories",
+      "Clearly",
+      "Caption"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Rule of thumb: if a reader has to ask “how?”, the Methods are not finished.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "A visual is a representation of data that helps ______ understand it quickly.",
+     "options": [
+      "reader",
+      "readers",
+      "result",
+      "repeat"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “A visual is a representation of data that helps readers understand it quickly.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Many exact values that are hard to read in a ______.",
+     "options": [
+      "caption",
+      "categories",
+      "sentence",
+      "clearly"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Many exact values that are hard to read in a sentence.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Is custom-designed for the contribution of one ______.",
+     "options": [
+      "patients",
+      "practice",
+      "present",
+      "paper"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Is custom-designed for the contribution of one paper.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "______ such as “how?” and “how much?” must be answered in the text, not left for the reader to puzzle over.",
+     "options": [
+      "Questions",
+      "Categories",
+      "Clearly",
+      "Caption"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Questions such as “how?” and “how much?” must be answered in the text, not left for the reader to puzzle over.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Adult male Wistar rats (n = 8 per ______) received 10 mg/kg of drug X orally once daily for 14 days.",
+     "options": [
+      "caption",
+      "group",
+      "clearly",
+      "categories"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Adult male Wistar rats (n = 8 per group) received 10 mg/kg of drug X orally once daily for 14 days.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Today",
+     "back": "Methods, Results, and the tables and figures that present them.",
+     "kind": "definition"
+    },
+    {
+     "front": "Past tense",
+     "back": "it describes what you already did.",
+     "kind": "definition"
+    },
+    {
+     "front": "Test",
+     "back": "could a colleague repeat your study from this section alone?",
+     "kind": "definition"
+    },
+    {
+     "front": "Rule of thumb",
+     "back": "if a reader has to ask “how?”, the Methods are not finished.",
+     "kind": "definition"
+    },
+    {
+     "front": "Findings only",
+     "back": "no interpretation, and no methods repeated from the previous section.",
+     "kind": "definition"
+    },
+    {
+     "front": "Remember",
+     "back": "a negative result is also a result.",
+     "kind": "definition"
+    },
+    {
+     "front": "A visual",
+     "back": "a representation of data that helps readers understand it quickly.",
+     "kind": "definition"
+    },
+    {
+     "front": "Column headers",
+     "back": "describe the data in each column.",
+     "kind": "definition"
+    },
+    {
+     "front": "Good",
+     "back": "clear, no vertical lines, three horizontal rules, well labelled.",
+     "kind": "definition"
+    },
+    {
+     "front": "Try it yourself",
+     "back": "work in pairs, 5–8 minutes per task.",
+     "kind": "definition"
+    },
+    {
+     "front": "Today: ______, Results, and the tables and figures that present them.",
+     "back": "Methods",
+     "kind": "cloze"
+    },
+    {
+     "front": "How you did the study, in ______ detail to repeat it.",
+     "back": "Enough",
+     "kind": "cloze"
+    },
+    {
+     "front": "Explains ______ how you carried out the study.",
+     "back": "Clearly",
+     "kind": "cloze"
+    },
+    {
+     "front": "Past tense: it ______ what you already did.",
+     "back": "Describes",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 6
+  },
+  {
+   "id": "lecture-5-discussion-conclusion-references-finishing-the-paper",
+   "subject": "Scientific Writing & communication Skills",
+   "title": "Scientific Writing - Lecture 5 - Discussion, Conclusion and References",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 34,
+   "words": 1285,
+   "driveId": "1lwsEclQPBgX9yRAkN_8Ml38PMo-lQMme",
+   "driveUrl": "https://drive.google.com/file/d/1lwsEclQPBgX9yRAkN_8Ml38PMo-lQMme/view",
+   "topics": [
+    "Communication Skills",
+    "The Discussion",
+    "Paragraph 1",
+    "Paragraph 2",
+    "The Conclusion",
+    "Unproven → Proven",
+    "Unknown → Known",
+    "Partial → Complete"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Dr. Ola Emad Elazazy, Ph.D.",
+     "Lecturer of Biochemistry and Molecular Biology.",
+     "Where we are in the article.",
+     "Today: the last four parts, then revising, publishing and ethics.",
+     "Explains what your findings mean in the context of established knowledge.",
+     "Shows how the results relate to the study question and the literature already cited."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Explains how the research has moved scientific knowledge forward.",
+       "Does not go beyond what the results directly support.",
+       "Outlines recommendations for future research."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Established facts, interpretation, what remains unclear.",
+       "Further research: may, should, will need.",
+       "The smile of your paper."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Every item in the list is cited in the text.",
+       "Disclosure: making relevant facts about the research known to readers.",
+       "Who sponsors or funds the research project?"
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Practice 1: discussion or conclusion?",
+       "Label each sentence D (Discussion) or C (Conclusion):.",
+       "This agrees with earlier reports but differs from Lee (2021)."
+      ]
+     }
+    ],
+    "revision": [
+     "Explains how the research has moved scientific knowledge forward.",
+     "Does not go beyond what the results directly support.",
+     "Outlines recommendations for future research.",
+     "States the limitations of the study and explains any inconsistencies.",
+     "Your data are one drop in an ocean.",
+     "How it makes the paper memorable.",
+     "Without effort, they stay invisible among millions of stored observations. The Discussion ties them to what is already known.",
+     "First, summarize the results to consolidate the data."
+    ],
+    "definitions": [
+     {
+      "term": "Today",
+      "definition": "the last four parts, then revising, publishing and ethics."
+     },
+     {
+      "term": "Future directions",
+      "definition": "so what? where next? The impact on current thinking or practice."
+     },
+     {
+      "term": "No surprises",
+      "definition": "everything was stated in earlier parts of the paper."
+     },
+     {
+      "term": "Disclosure",
+      "definition": "making relevant facts about the research known to readers."
+     },
+     {
+      "term": "Try it yourself",
+      "definition": "work in pairs, 5–8 minutes per task."
+     },
+     {
+      "term": "Which style",
+      "definition": "each one: Vancouver, APA or MLA?"
+     },
+     {
+      "term": "Discussion interprets",
+      "definition": "link results to the literature, admit limits, stay within the evidence."
+     },
+     {
+      "term": "Conclusion",
+      "definition": "one firm paragraph with the essential point and no surprises."
+     },
+     {
+      "term": "Choose tenses deliberately",
+      "definition": "past for findings, present for established facts."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "The hardest section to write: its main purpose is to show the relationships among the observed ______, and it should end with a short statement of the work's significance.",
+     "options": [
+      "abstract",
+      "facts",
+      "authors",
+      "already"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The hardest section to write: its main purpose is to show the relationships among the observed facts, and it should end with a short statement of the work's significance.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Although the study found ______ of the effect, its size remains uncertain. Further studies are therefore necessary to determine the effect on ….",
+     "options": [
+      "earlier",
+      "effect",
+      "evidence",
+      "established"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Although the study found evidence of the effect, its size remains uncertain. Further studies are therefore necessary to determine the effect on ….”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Without effort, they stay invisible among millions of stored observations. The Discussion ties them to what is ______ known.",
+     "options": [
+      "abstract",
+      "authors",
+      "authorship",
+      "already"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Without effort, they stay invisible among millions of stored observations. The Discussion ties them to what is already known.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The ______ is one firm paragraph with the essential point and no surprises.",
+     "options": [
+      "Conclusion",
+      "Contribution",
+      "Control",
+      "Cited"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The Conclusion is one firm paragraph with the essential point and no surprises.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Every item in the list is ______ in the text.",
+     "options": [
+      "abstract",
+      "cited",
+      "authorship",
+      "authors"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Every item in the list is cited in the text.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Which ______ is each one: Vancouver, APA or MLA?",
+     "options": [
+      "scientific",
+      "sentences",
+      "style",
+      "smith"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Which style is each one: Vancouver, APA or MLA?”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Bhopal R, Rankin J, McColl E, Thomas L, Kaner E, Stacy R, et al. The vexed question of ______: views of researchers in a British medical faculty. BMJ 1997.",
+     "options": [
+      "abstract",
+      "authors",
+      "avoid",
+      "authorship"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Bhopal R, Rankin J, McColl E, Thomas L, Kaner E, Stacy R, et al. The vexed question of authorship: views of researchers in a British medical faculty. BMJ 1997.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Bhopal, R., et al. “The vexed question of authorship: views of researchers in a ______ medical faculty.” BMJ, vol. 314, no. 7086, 1997, pp. 1009–12.",
+     "options": [
+      "British",
+      "Authors",
+      "Avoid",
+      "Abstract"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Bhopal, R., et al. “The vexed question of authorship: views of researchers in a British medical faculty.” BMJ, vol. 314, no. 7086, 1997, pp. 1009–12.”",
+     "difficulty": "hard"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Today",
+     "back": "the last four parts, then revising, publishing and ethics.",
+     "kind": "definition"
+    },
+    {
+     "front": "Future directions",
+     "back": "so what? where next? The impact on current thinking or practice.",
+     "kind": "definition"
+    },
+    {
+     "front": "No surprises",
+     "back": "everything was stated in earlier parts of the paper.",
+     "kind": "definition"
+    },
+    {
+     "front": "Disclosure",
+     "back": "making relevant facts about the research known to readers.",
+     "kind": "definition"
+    },
+    {
+     "front": "Try it yourself",
+     "back": "work in pairs, 5–8 minutes per task.",
+     "kind": "definition"
+    },
+    {
+     "front": "Which style",
+     "back": "each one: Vancouver, APA or MLA?",
+     "kind": "definition"
+    },
+    {
+     "front": "Discussion interprets",
+     "back": "link results to the literature, admit limits, stay within the evidence.",
+     "kind": "definition"
+    },
+    {
+     "front": "Conclusion",
+     "back": "one firm paragraph with the essential point and no surprises.",
+     "kind": "definition"
+    },
+    {
+     "front": "Choose tenses deliberately",
+     "back": "past for findings, present for established facts.",
+     "kind": "definition"
+    },
+    {
+     "front": "Explains what your findings mean in the context of ______ knowledge.",
+     "back": "Established",
+     "kind": "cloze"
+    },
+    {
+     "front": "Shows how the results relate to the study question and the ______ already cited.",
+     "back": "Literature",
+     "kind": "cloze"
+    },
+    {
+     "front": "Explains how the research has moved ______ knowledge forward.",
+     "back": "Scientific",
+     "kind": "cloze"
+    },
+    {
+     "front": "Does not go beyond what the ______ directly support.",
+     "back": "Results",
+     "kind": "cloze"
+    },
+    {
+     "front": "States the ______ of the study and explains any inconsistencies.",
+     "back": "Limitations",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 8
+  },
+  {
+   "id": "lecture-6",
+   "subject": "Scientific Writing & communication Skills",
+   "title": "Scientific Writing - Lecture 6",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 19,
+   "words": 741,
+   "driveId": "1aeE-y2N7gltzRK1bL8Mj4qvOTI9ozO3W",
+   "driveUrl": "https://drive.google.com/file/d/1aeE-y2N7gltzRK1bL8Mj4qvOTI9ozO3W/view",
+   "topics": [
+    "Case Report",
+    "Review Articles",
+    "• STEP 4",
+    "• STEP 5",
+    "• STEP 7"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Dr. Ola Emad Elazazy, PhD.",
+     "Lecturer of Biochemistry and Molecular Biology.",
+     "Other types of Scientific writing.",
+     "A case report is a way of communicating information to the medical world about a rare or unreported feature, condition, complication, or intervention by publishing it in a medical journal.",
+     "Case reports should encompass the following five sections:.",
+     "An introduction with a literature review,."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "A description of the case report,.",
+       "A discussion that includes a detailed explanation of the literature review, and a brief summary of the case.",
+       "A review article can also be called a literature review, or a review of literature."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Read at least five high-quality chapters on a similar topic to make yours better.",
+       "Gather and read about 50-100 original articles on a topic within your scientific field.",
+       "Write down a list of about 5-8 subtopics that will constitute a draft of your article sections."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "STEP 6: Write the abstract, the abstract should have two parts:.",
+       "This part, about 5-7 sentences, should give first all general, societal, environmental issues related to your topic, understandable by a very wide readership: this is the big picture. Then the text should explain all specific, local, scientific, conceptual issues related to your topic.",
+       "This part should start by e.g. \"We reviewed… The major points are 1)…, 2)…\". You should give here the major points and advances that you demonstrate in the sections by literature analysis."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "In general, a given poster will be displayed (as one of a dozen to hundreds) during a given time frame.",
+       "For at least part of this time, the author will be on hand to discuss the subject with a relatively small number of interested viewers who stop wandering among the poster displays long enough to listen and converse.",
+       "A successful poster combines visual, oral, and written elements. Because poster sessions have evolved so rapidly, their format is still more flexible than better-established forms of scientific communication."
+      ]
+     }
+    ],
+    "revision": [
+     "A description of the case report,.",
+     "A discussion that includes a detailed explanation of the literature review, and a brief summary of the case.",
+     "A review article can also be called a literature review, or a review of literature.",
+     "It is a survey of previously published research on a topic. It should give an overview of current thinking on the topic.",
+     "And, unlike an original research article, it will not present new experimental results.",
+     "Review articles are secondary sources analyzing several original articles, which are primary sources reporting original results.",
+     "How to write a Review Article?",
+     "Read at least five high-quality chapters on a similar topic to make yours better."
+    ],
+    "definitions": [
+     {
+      "term": "A case report",
+      "definition": "a way of communicating information to the medical world about a rare or unreported feature, condition, complication, or intervention by publishing it in a medical journal."
+     },
+     {
+      "term": "Review articles",
+      "definition": "secondary sources analyzing several original articles, which are primary sources reporting original results."
+     },
+     {
+      "term": "Overall it",
+      "definition": "the contrast between the first and second part that makes the value of the article for the reader, and in turn the impact in terms of citations."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "A scientific poster should follow the same organizational conventions used for other scientific writing, with an ______, Objectives, Materials and Methods, and Results. The Discussion should be limited, and can be included under the single heading of Results and Discussion. If literature is cited, a References section must be included.",
+     "options": [
+      "Abstract",
+      "Introduction",
+      "Article",
+      "Analysis"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “A scientific poster should follow the same organizational conventions used for other scientific writing, with an Introduction, Objectives, Materials and Methods, and Results. The Discussion should be limited, and can be included under the single heading of Results and Discussion. If literature is cited, a References section must be included.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "This part, about 5-7 sentences, should give first all ______, societal, environmental issues related to your topic, understandable by a very wide readership: this is the big picture. Then the text should explain all specific, local, scientific, conceptual issues related to your topic.",
+     "options": [
+      "abstract",
+      "analysis",
+      "general",
+      "article"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “This part, about 5-7 sentences, should give first all general, societal, environmental issues related to your topic, understandable by a very wide readership: this is the big picture. Then the text should explain all specific, local, scientific, conceptual issues related to your topic.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "This part should start by e.g. \"We reviewed… The major points are 1)…, 2)…\". You should give here the major points and advances that you demonstrate in the sections by literature ______.",
+     "options": [
+      "abstract",
+      "article",
+      "articles",
+      "analysis"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “This part should start by e.g. \"We reviewed… The major points are 1)…, 2)…\". You should give here the major points and advances that you demonstrate in the sections by literature analysis.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "A case ______ is a way of communicating information to the medical world about a rare or unreported feature, condition, complication, or intervention by publishing it in a medical journal.",
+     "options": [
+      "report",
+      "readable",
+      "related",
+      "rapidly"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “A case report is a way of communicating information to the medical world about a rare or unreported feature, condition, complication, or intervention by publishing it in a medical journal.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Overall it is the contrast between the first and second part that makes the value of the ______ for the reader, and in turn the impact in terms of citations.",
+     "options": [
+      "abstract",
+      "article",
+      "communication",
+      "articles"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Overall it is the contrast between the first and second part that makes the value of the article for the reader, and in turn the impact in terms of citations.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "A successful poster combines visual, oral, and written elements. Because poster sessions have evolved so rapidly, their format is still more flexible than better-established forms of scientific ______.",
+     "options": [
+      "abstract",
+      "articles",
+      "communication",
+      "discuss"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “A successful poster combines visual, oral, and written elements. Because poster sessions have evolved so rapidly, their format is still more flexible than better-established forms of scientific communication.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Write the title using both specific and general keywords. Please note that your title must be readable by scientists out of your ______, because science is interdisciplinary.",
+     "options": [
+      "abstract",
+      "articles",
+      "discuss",
+      "field"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Write the title using both specific and general keywords. Please note that your title must be readable by scientists out of your field, because science is interdisciplinary.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "It is a survey of previously published ______ on a topic. It should give an overview of current thinking on the topic.",
+     "options": [
+      "research",
+      "readable",
+      "related",
+      "rapidly"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “It is a survey of previously published research on a topic. It should give an overview of current thinking on the topic.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "A case report",
+     "back": "a way of communicating information to the medical world about a rare or unreported feature, condition, complication, or intervention by publishing it in a medical journal.",
+     "kind": "definition"
+    },
+    {
+     "front": "Review articles",
+     "back": "secondary sources analyzing several original articles, which are primary sources reporting original results.",
+     "kind": "definition"
+    },
+    {
+     "front": "Overall it",
+     "back": "the contrast between the first and second part that makes the value of the article for the reader, and in turn the impact in terms of citations.",
+     "kind": "definition"
+    },
+    {
+     "front": "An ______ with a literature review,.",
+     "back": "Introduction",
+     "kind": "cloze"
+    },
+    {
+     "front": "A ______ that includes a detailed explanation of the literature review, and a brief summary of the case.",
+     "back": "Discussion",
+     "kind": "cloze"
+    },
+    {
+     "front": "A review article can also be called a ______ review, or a review of literature.",
+     "back": "Literature",
+     "kind": "cloze"
+    },
+    {
+     "front": "It is a survey of previously published ______ on a topic. It should give an overview of current thinking on the topic.",
+     "back": "Research",
+     "kind": "cloze"
+    },
+    {
+     "front": "And, unlike an ______ research article, it will not present new experimental results.",
+     "back": "Original",
+     "kind": "cloze"
+    },
+    {
+     "front": "Review ______ are secondary sources analyzing several original articles, which are primary sources reporting original results.",
+     "back": "Articles",
+     "kind": "cloze"
+    },
+    {
+     "front": "How to write a Review ______?",
+     "back": "Article",
+     "kind": "cloze"
+    },
+    {
+     "front": "Gather and read about 50-100 original articles on a topic within your ______ field.",
+     "back": "Scientific",
+     "kind": "cloze"
+    },
+    {
+     "front": "Write in each section 1-3 ______ including one illustration showing the section point: a figure, a table, a scheme or a photo… Use colors.",
+     "back": "Paragraphs",
+     "kind": "cloze"
+    },
+    {
+     "front": "Sections should analyze, discuss and compare the ______ from about 58 original articles. End the sections with 1-2 sentences concluding on the major point, trend or result that you have deduced from your literature analysis.",
+     "back": "Results",
+     "kind": "cloze"
+    },
+    {
+     "front": "Write the introduction section starting by 1-2 paragraphs of societal and general issues, almost ______ by the public, and then write 1-2 paragraphs of scientific issues related to your topic.",
+     "back": "Readable",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 5
+  },
+  {
+   "id": "lecture-7",
+   "subject": "Scientific Writing & communication Skills",
+   "title": "Scientific Writing - Lecture 7",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 20,
+   "words": 1241,
+   "driveId": "1qV2S8WRuun1A8pc95AN5IRrVUHevAGMy",
+   "driveUrl": "https://drive.google.com/file/d/1qV2S8WRuun1A8pc95AN5IRrVUHevAGMy/view",
+   "topics": [
+    "The Introduction",
+    "The Body",
+    "The Conclusion",
+    "Question Time",
+    "• Time Limit",
+    "• Voice Projection",
+    "• Practice"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Lecturer of Biochemistry and Molecular Biology.",
+     "An oral presentation is a short talk on a set topic given to a tutorial or seminar group. In an oral presentation one (or more) give a talk to a tutorial group and present views on a topic based on their readings or research. ...",
+     "How do I plan an oral presentation?",
+     "Like any form of presentation, an oral presentation needs you to pay close attention to research and planning.",
+     "You should first consider your purpose, audience and setting.",
+     "What is the aim of your research?"
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "What is the key focus of your presentation?",
+       "Why are you presenting it in oral form?",
+       "If you are presenting as a group, what will the other group members say?"
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Your name (and perhaps your academic background).",
+       "The subject of your talk.",
+       "A brief background to the subject."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Is there anything the audience are not clear about?",
+       "What do you want your audience to remember after your talk?",
+       "Prepare your talk thoroughly so that you can answer questions about what you have addressed."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Try to look at everyone, not just a few people in the front row.",
+       "Slouching may suggest that you are uninterested in the topic or that you do not care.",
+       "On the other hand, good posture may suggest to your audience that you know exactly what you are doing, and it will also help you to speak more clearly."
+      ]
+     }
+    ],
+    "revision": [
+     "What is the key focus of your presentation?",
+     "Why are you presenting it in oral form?",
+     "If you are presenting as a group, what will the other group members say?",
+     "What does your audience expect to gain from listening to you?",
+     "What is the age group and educational background of your audience?",
+     "Are they more or less knowledgeable on the topic than you?",
+     "What facilities will be available?",
+     "Is there a computer with a projector?"
+    ],
+    "definitions": [
+     {
+      "term": "An oral presentation",
+      "definition": "a short talk on a set topic given to a tutorial or seminar group. In an oral presentation one (or more) give a talk to a tutorial group and present views on a topic based on their readings or research. ..."
+     },
+     {
+      "term": "If you",
+      "definition": "presenting as a group, what will the other group members say?"
+     },
+     {
+      "term": "Communication",
+      "definition": "both verbal and visual. Using visual aids can make your presentation more interesting and informative, besides helping you to engage your audience."
+     },
+     {
+      "term": "PowerPoint",
+      "definition": "an effective way to present visual information. It provides several useful features and looks professional when used appropriately."
+     },
+     {
+      "term": "The body",
+      "definition": "the major part of the presentation. This is where you elaborate on your points, perhaps with images or sound—as they say, ‘A picture is worth a thousand words.’."
+     },
+     {
+      "term": "English and it",
+      "definition": "good to know what they are when preparing your oral presentation."
+     },
+     {
+      "term": "Imagine you",
+      "definition": "speaking to someone at the back of the room."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "First Person - Your oral ______ will typically be presented in the first person, using the word ‘I’. You can refer to yourself, e.g. I would like to start by... or Let me give you an example..., whereas in written assessment it is best to avoid saying I think, or in my opinion.",
+     "options": [
+      "answer",
+      "audience",
+      "background",
+      "presentation"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “First Person - Your oral presentation will typically be presented in the first person, using the word ‘I’. You can refer to yourself, e.g. I would like to start by... or Let me give you an example..., whereas in written assessment it is best to avoid saying I think, or in my opinion.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Signposting - In an essay paper, you often use the expression The focus of this paper... This technique is crucial in oral presentations where the ______ does not have the text in front of them but needs to be able to follow the structure of your presentation.",
+     "options": [
+      "audience",
+      "background",
+      "consider",
+      "answer"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Signposting - In an essay paper, you often use the expression The focus of this paper... This technique is crucial in oral presentations where the audience does not have the text in front of them but needs to be able to follow the structure of your presentation.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "An oral presentation is a short talk on a set topic given to a tutorial or seminar group. In an oral presentation one (or more) give a talk to a tutorial group and present views on a topic based on their readings or ______. ...",
+     "options": [
+      "answer",
+      "research",
+      "consider",
+      "background"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “An oral presentation is a short talk on a set topic given to a tutorial or seminar group. In an oral presentation one (or more) give a talk to a tutorial group and present views on a topic based on their readings or research. ...”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "If you are asked ______ you cannot answer, don’t be afraid to say, ‘I don’t know, but I’ll try and find out’. You could also try asking other members of the audience if they know the answer.",
+     "options": [
+      "answer",
+      "background",
+      "questions",
+      "consider"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “If you are asked questions you cannot answer, don’t be afraid to say, ‘I don’t know, but I’ll try and find out’. You could also try asking other members of the audience if they know the answer.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The body is the major part of the presentation. This is where you elaborate on your points, perhaps with images or ______—as they say, ‘A picture is worth a thousand words.’.",
+     "options": [
+      "speak",
+      "spoken",
+      "subject",
+      "sound"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The body is the major part of the presentation. This is where you elaborate on your points, perhaps with images or sound—as they say, ‘A picture is worth a thousand words.’.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "On the other hand, good posture may suggest to your audience that you know exactly what you are doing, and it will also help you to ______ more clearly.",
+     "options": [
+      "speak",
+      "background",
+      "consider",
+      "answer"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “On the other hand, good posture may suggest to your audience that you know exactly what you are doing, and it will also help you to speak more clearly.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "You should spend most time on the body of the talk. For example, if you’re giving a 10-minute presentation then 2-3 minutes is ______ for the introduction.",
+     "options": [
+      "answer",
+      "enough",
+      "consider",
+      "background"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “You should spend most time on the body of the talk. For example, if you’re giving a 10-minute presentation then 2-3 minutes is enough for the introduction.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Reading an ______ out loud is not the same as doing a presentation, hence spoken and written language often have a different purpose and audience.",
+     "options": [
+      "answer",
+      "background",
+      "essay",
+      "consider"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Reading an essay out loud is not the same as doing a presentation, hence spoken and written language often have a different purpose and audience.”",
+     "difficulty": "hard"
+    }
+   ],
+   "cards": [
+    {
+     "front": "An oral presentation",
+     "back": "a short talk on a set topic given to a tutorial or seminar group. In an oral presentation one (or more) give a talk to a tutorial group and present views on a topic based on their readings or research. ...",
+     "kind": "definition"
+    },
+    {
+     "front": "If you",
+     "back": "presenting as a group, what will the other group members say?",
+     "kind": "definition"
+    },
+    {
+     "front": "Communication",
+     "back": "both verbal and visual. Using visual aids can make your presentation more interesting and informative, besides helping you to engage your audience.",
+     "kind": "definition"
+    },
+    {
+     "front": "PowerPoint",
+     "back": "an effective way to present visual information. It provides several useful features and looks professional when used appropriately.",
+     "kind": "definition"
+    },
+    {
+     "front": "The body",
+     "back": "the major part of the presentation. This is where you elaborate on your points, perhaps with images or sound—as they say, ‘A picture is worth a thousand words.’.",
+     "kind": "definition"
+    },
+    {
+     "front": "English and it",
+     "back": "good to know what they are when preparing your oral presentation.",
+     "kind": "definition"
+    },
+    {
+     "front": "Imagine you",
+     "back": "speaking to someone at the back of the room.",
+     "kind": "definition"
+    },
+    {
+     "front": "An oral ______ is a short talk on a set topic given to a tutorial or seminar group. In an oral presentation one (or more) give a talk to a tutorial group and present views on a topic based on their readings or research. ...",
+     "back": "Presentation",
+     "kind": "cloze"
+    },
+    {
+     "front": "Like any form of presentation, an oral presentation needs you to pay close attention to ______ and planning.",
+     "back": "Research",
+     "kind": "cloze"
+    },
+    {
+     "front": "You should first consider your purpose, ______ and setting.",
+     "back": "Audience",
+     "kind": "cloze"
+    },
+    {
+     "front": "What is the age group and educational ______ of your audience?",
+     "back": "Background",
+     "kind": "cloze"
+    },
+    {
+     "front": "Communication is both verbal and ______. Using visual aids can make your presentation more interesting and informative, besides helping you to engage your audience.",
+     "back": "Visual",
+     "kind": "cloze"
+    },
+    {
+     "front": "As with any effective essay, an oral presentation needs an ______, a body and a conclusion.",
+     "back": "Introduction",
+     "kind": "cloze"
+    },
+    {
+     "front": "A brief background to the ______.",
+     "back": "Subject",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 8
+  },
+  {
+   "id": "lecture-8-communication-skills",
+   "subject": "Scientific Writing & communication Skills",
+   "title": "Scientific Writing - Lecture 8 - Communication Skills",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 15,
+   "words": 0,
+   "driveId": "113m0drSLJT7u0LYINAkCst0rEJv0c7nE",
+   "driveUrl": "https://drive.google.com/file/d/113m0drSLJT7u0LYINAkCst0rEJv0c7nE/view",
+   "topics": [
+    "Slide 2",
+    "Slide 3",
+    "Slide 4",
+    "Slide 5",
+    "Slide 6",
+    "Slide 7",
+    "Slide 8",
+    "Slide 9"
+   ],
+   "ready": false
+  },
+  {
+   "id": "lecture-9-communication-skills",
+   "subject": "Scientific Writing & communication Skills",
+   "title": "Scientific Writing - Lecture 9 - Communication Skills",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 20,
+   "words": 0,
+   "driveId": "1ziPSGQ4CwG3KjLqvEElwZC9lcT69DUU2",
+   "driveUrl": "https://drive.google.com/file/d/1ziPSGQ4CwG3KjLqvEElwZC9lcT69DUU2/view",
+   "topics": [],
+   "ready": false
+  },
+  {
+   "id": "lecture-1-5-mindmaps",
+   "subject": "Scientific Writing & communication Skills",
+   "title": "Scientific Writing - Lectures 1-5 Mind Maps",
+   "kind": "sheet",
+   "category": "summaries",
+   "pages": 14,
+   "words": 3579,
+   "driveId": "1ZgXHsSXrrYmqvcp9jZUocLuEnbkouu2g",
+   "driveUrl": "https://drive.google.com/file/d/1ZgXHsSXrrYmqvcp9jZUocLuEnbkouu2g/view",
+   "topics": [
+    "Scientific Writing",
+    "& Communication",
+    "Lectures 2–5",
+    "Field → Known → Gap",
+    "→ Purpose (→ Value)",
+    "• Google Scholar",
+    "Plagiarism &",
+    "Results → Discussion → Conclusion → Disclosures →"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Master map – Scientific Writing and Communication Skills (NP 303).",
+     "The golden thread (links everything).",
+     "One story: title ↔ abstract ↔ introduction ↔ headings ↔ conclusion use the same key words.",
+     "Intro objective/hypothesis → answered in Discussion para.",
+     "Credit chain: paraphrase (L2) → cite (L3) → reference list.",
+     "See the Connections page and the Article flow page."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Search (PubMed, MEDLINE, Google Scholar, Cochrane).",
+       "Discussion = drop in the ocean: 4-paragraph template, limits, future.",
+       "Conclusion = smile: one firm paragraph, no surprises."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Also: reusing substantial parts of your own published work without proper references.",
+       "Range: identical paper in several journals → adding only a small amount of new data to a published paper.",
+       "Why wrong: highly unethical, widely condemned."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "The contribution guides the shape.",
+       "The heading with the most depth usually holds it.",
+       "Title words recur in headings."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Discussion interprets & links to literature.",
+       "Conclusion restates the most important findings in a few sentences.",
+       "Conclusion = few sentences with the message."
+      ]
+     }
+    ],
+    "revision": [
+     "Search (PubMed, MEDLINE, Google Scholar, Cochrane).",
+     "Discussion = drop in the ocean: 4-paragraph template, limits, future.",
+     "Conclusion = smile: one firm paragraph, no surprises.",
+     "Paraphrase in 5 steps and cite.",
+     "Article types & 8-part structure.",
+     "Title = face (7 qualities).",
+     "Abstract = heart (4 parts, 6 qualities).",
+     "Methods: past tense, reproducible, identify materials, cite published methods."
+    ],
+    "definitions": [
+     {
+      "term": "Master map",
+      "definition": "Scientific Writing and Communication Skills (NP 303)."
+     },
+     {
+      "term": "One story",
+      "definition": "title ↔ abstract ↔ introduction ↔ headings ↔ conclusion use the same key words."
+     },
+     {
+      "term": "Credit chain",
+      "definition": "paraphrase (L2) → cite (L3) → reference list."
+     },
+     {
+      "term": "Methods",
+      "definition": "past tense, reproducible, identify materials, cite published methods."
+     },
+     {
+      "term": "Results",
+      "definition": "facts only, text built around tables/figures, negative results count."
+     },
+     {
+      "term": "Article flow",
+      "definition": "what each section does and its tense."
+     },
+     {
+      "term": "Qualities",
+      "definition": "unique, lasting, concise, clear, easy to find, honest, catchy."
+     },
+     {
+      "term": "Audience",
+      "definition": "academic or technical, not general readers."
+     },
+     {
+      "term": "Firsthand",
+      "definition": "lab experiment, survey, sifting statistical data."
+     },
+     {
+      "term": "Literature",
+      "definition": "studies by other researchers in books, articles, scientific debates."
+     },
+     {
+      "term": "Narrow",
+      "definition": "reporting of original research in journals."
+     },
+     {
+      "term": "Broad",
+      "definition": "any way scientists share research – review articles, posters, slide-based presentations."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Model: 'Although the study found ______ of the effect, its size remains uncertain. Further studies are therefore necessary…'.",
+     "options": [
+      "earlier",
+      "established",
+      "every",
+      "evidence"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Model: 'Although the study found evidence of the effect, its size remains uncertain. Further studies are therefore necessary…'.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Your data are one drop in an ocean – they stay invisible unless tied to what is ______.",
+     "options": [
+      "known",
+      "abstract",
+      "action",
+      "abbreviations"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Your data are one drop in an ocean – they stay invisible unless tied to what is known.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Do not over-complicate to sound objective – scientific concepts are ______ complex and easily confused.",
+     "options": [
+      "abstract",
+      "already",
+      "active",
+      "action"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Do not over-complicate to sound objective – scientific concepts are already complex and easily confused.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ + Words → Pictures (a visual is a representation of data for quick understanding).",
+     "options": [
+      "Abbreviations",
+      "Abstract",
+      "Numbers",
+      "Action"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Numbers + Words → Pictures (a visual is a representation of data for quick understanding).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Two-way ______: every cited source is in the list AND every listed item is cited.",
+     "options": [
+      "manuscript",
+      "materials",
+      "mention",
+      "match"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Two-way match: every cited source is in the list AND every listed item is cited.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Scientific writing is still an argument (synthesizing research, arguing for a method, defending ______).",
+     "options": [
+      "conclusions",
+      "citation",
+      "clearly",
+      "caption"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Scientific writing is still an argument (synthesizing research, arguing for a method, defending conclusions).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ = what it means: 'This suggests the drug acts by relaxing blood vessels.'.",
+     "options": [
+      "Detail",
+      "Discussion",
+      "Draft",
+      "Directly"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Discussion = what it means: 'This suggests the drug acts by relaxing blood vessels.'.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Passive sometimes preferable: when the ______ is more important than who did it.",
+     "options": [
+      "abstract",
+      "active",
+      "action",
+      "animals"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Passive sometimes preferable: when the action is more important than who did it.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Master map",
+     "back": "Scientific Writing and Communication Skills (NP 303).",
+     "kind": "definition"
+    },
+    {
+     "front": "One story",
+     "back": "title ↔ abstract ↔ introduction ↔ headings ↔ conclusion use the same key words.",
+     "kind": "definition"
+    },
+    {
+     "front": "Credit chain",
+     "back": "paraphrase (L2) → cite (L3) → reference list.",
+     "kind": "definition"
+    },
+    {
+     "front": "Methods",
+     "back": "past tense, reproducible, identify materials, cite published methods.",
+     "kind": "definition"
+    },
+    {
+     "front": "Results",
+     "back": "facts only, text built around tables/figures, negative results count.",
+     "kind": "definition"
+    },
+    {
+     "front": "Article flow",
+     "back": "what each section does and its tense.",
+     "kind": "definition"
+    },
+    {
+     "front": "Qualities",
+     "back": "unique, lasting, concise, clear, easy to find, honest, catchy.",
+     "kind": "definition"
+    },
+    {
+     "front": "Audience",
+     "back": "academic or technical, not general readers.",
+     "kind": "definition"
+    },
+    {
+     "front": "Firsthand",
+     "back": "lab experiment, survey, sifting statistical data.",
+     "kind": "definition"
+    },
+    {
+     "front": "Literature",
+     "back": "studies by other researchers in books, articles, scientific debates.",
+     "kind": "definition"
+    },
+    {
+     "front": "Narrow",
+     "back": "reporting of original research in journals.",
+     "kind": "definition"
+    },
+    {
+     "front": "Broad",
+     "back": "any way scientists share research – review articles, posters, slide-based presentations.",
+     "kind": "definition"
+    },
+    {
+     "front": "Master map – Scientific Writing and ______ Skills (NP 303).",
+     "back": "Communication",
+     "kind": "cloze"
+    },
+    {
+     "front": "One story: title ↔ abstract ↔ ______ ↔ headings ↔ conclusion use the same key words.",
+     "back": "Introduction",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 22
+  },
+  {
+   "id": "tutorial-1-sw",
+   "subject": "Scientific Writing & communication Skills",
+   "title": "Scientific Writing - Tutorial 1",
+   "kind": "practical",
+   "category": "practical",
+   "pages": 36,
+   "words": 1611,
+   "driveId": "1wy0-f6qFKzTJ5PiRlQAsRYmSz2eD0Qgu",
+   "driveUrl": "https://drive.google.com/file/d/1wy0-f6qFKzTJ5PiRlQAsRYmSz2eD0Qgu/view",
+   "topics": [
+    "Tutorial 1",
+    "Scientific Writing",
+    "Logical Structure",
+    "Ethical Communication",
+    "Dispelling Myths: What",
+    "Content First",
+    "Logical Thinking",
+    "Confusing Draft"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Writing in the Sciences: Laying the Foundation.",
+     "Scientific writing must accurately convey complex ideas without ambiguity or excessive jargon.",
+     "A strong narrative structure guides the reader through the methodology, results, and conclusions effectively.",
+     "Ensuring honesty, accuracy, and proper citation is crucial for maintaining scientific integrity.",
+     "The Anatomy of Good Scientific Writing.",
+     "Good writing communicates an idea clearly and effectively. The reader should grasp the core concept on the first read."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Beyond mere communication, good writing is elegant and stylish, making the complex accessible and the prose enjoyable.",
+       "Requires having something to say and clear thinking.",
+       "Remember: Achieving this quality takes time, multiple revisions, and a good editor!"
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "The density of specialized terminology, while accurate, immediately confuses and discourages the reader. Good introductions should draw readers in, not push them away.",
+       "Let's start with a real example scientific paper from from a published.",
+       "Is this sentence readable ? More importantly: is it written to inform or to obscure ?"
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Changes in microRNA expression play a role in cancer, including glioma . Therefore, events that disrupt microRNAs from binding to their target.",
+       "RNAs may also promote cancer .",
+       "The Secret of Good Writing."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Example 2: Athletic Activity and Health.",
+       "Increased athletic activity is associated with lower cardiovascular risk, lower blood pressure, and improved fitness .",
+       "Revision B (14 words - Stronger)."
+      ]
+     }
+    ],
+    "revision": [
+     "Beyond mere communication, good writing is elegant and stylish, making the complex accessible and the prose enjoyable.",
+     "Requires having something to say and clear thinking.",
+     "Remember: Achieving this quality takes time, multiple revisions, and a good editor!",
+     "Doesn't Make a Good Writer?",
+     "Years of English and humanities classes?",
+     "The influence of alcohol and drugs?",
+     "Relying on process leads to results.",
+     "The Reality: Skills That Define a Good Writer."
+    ],
+    "definitions": [
+     {
+      "term": "Remember",
+      "definition": "Achieving this quality takes time, multiple revisions, and a good editor!"
+     },
+     {
+      "term": "Reality",
+      "definition": "Skills That Define a Good Writer."
+     },
+     {
+      "term": "Embrace the Process",
+      "definition": "Stop waiting for \"inspiration.\" Treat writing as a consistent process. Accept that it is hard for everyone."
+     },
+     {
+      "term": "Deprogramming",
+      "definition": "Let go of overly formal, passive, and complex \"academic\" writing habits. Embrace directness and active voice."
+     },
+     {
+      "term": "Verbalize First",
+      "definition": "Talk about your research clearly before attempting to write about it. If you can't explain it simply, you can't write it clearly."
+     },
+     {
+      "term": "Engage the Reader",
+      "definition": "Write to engage your audience. Strive for clarity and interest."
+     },
+     {
+      "term": "Observe and Imitate",
+      "definition": "Read successful scientific literature, pay attention to structure and style, and imitate effective models."
+     },
+     {
+      "term": "Revise Ruthlessly",
+      "definition": "Nobody achieves perfection on the first draft. Learn how to cut unnecessary words and accept that you must revise repeatedly."
+     },
+     {
+      "term": "Seek Feedback",
+      "definition": "Find a dependable, honest editor (or writing group) who can provide constructive criticism."
+     },
+     {
+      "term": "Take Creative Risks",
+      "definition": "Be willing to experiment with sentence structure and presentation to enhance clarity and impact."
+     },
+     {
+      "term": "The problem",
+      "definition": "While some jargon is unavoidable specialized fields, this sentence layers technical terms unnecessarily, making it impenetrable even to fellow scientists ."
+     },
+     {
+      "term": "Tip",
+      "definition": "Always test whether a clause can be replaced by a simple preposition or conjunction (e .g ., \"based on the assumption that\" becomes \"if\") ."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "For impactful writing, brevity is key . After investing ______ to craft content, we often become attached to every word . However, professional writing demands conciseness and power .",
+     "options": [
+      "engage",
+      "effort",
+      "expression",
+      "experiment"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “For impactful writing, brevity is key . After investing effort to craft content, we often become attached to every word . However, professional writing demands conciseness and power .”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Sophisticated research deserves sophisticated thinking — not convoluted prose . Your ______ are strong enough to stand on their own without linguistic camouflage .",
+     "options": [
+      "important",
+      "individual",
+      "ideas",
+      "initiation"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Sophisticated research deserves sophisticated thinking — not convoluted prose . Your ideas are strong enough to stand on their own without linguistic camouflage .”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The problem : While some ______ is unavoidable specialized fields, this sentence layers technical terms unnecessarily, making it impenetrable even to fellow scientists .",
+     "options": [
+      "active",
+      "activity",
+      "athletic",
+      "jargon"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The problem : While some jargon is unavoidable specialized fields, this sentence layers technical terms unnecessarily, making it impenetrable even to fellow scientists .”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Fight the seductive pull of unnecessary words . Your goal is to convey the same idea with enhanced power and ______ .",
+     "options": [
+      "clarity",
+      "challenges",
+      "clear",
+      "cancer"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Fight the seductive pull of unnecessary words . Your goal is to convey the same idea with enhanced power and clarity .”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The expected prevalence of mental retardation, based on the assumption that ______ is normally distributed, is about 2 .5% .",
+     "options": [
+      "important",
+      "intelligence",
+      "initiation",
+      "individual"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The expected prevalence of mental retardation, based on the assumption that intelligence is normally distributed, is about 2 .5% .”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "A robust cell - mediated immune response is necessary, and deficiency in this response predisposes an individual towards ______ TB.",
+     "options": [
+      "activity",
+      "athletic",
+      "active",
+      "cancer"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “A robust cell - mediated immune response is necessary, and deficiency in this response predisposes an individual towards active TB.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "One classic hallmark of clunky academic writing is the transformation of spunky, active verbs into heavy, lifeless ______.",
+     "options": [
+      "activity",
+      "athletic",
+      "cancer",
+      "nouns"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “One classic hallmark of clunky academic writing is the transformation of spunky, active verbs into heavy, lifeless nouns.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Beyond mere communication, good writing is elegant and stylish, making the ______ accessible and the prose enjoyable.",
+     "options": [
+      "complex",
+      "challenges",
+      "clear",
+      "cancer"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Beyond mere communication, good writing is elegant and stylish, making the complex accessible and the prose enjoyable.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Remember",
+     "back": "Achieving this quality takes time, multiple revisions, and a good editor!",
+     "kind": "definition"
+    },
+    {
+     "front": "Reality",
+     "back": "Skills That Define a Good Writer.",
+     "kind": "definition"
+    },
+    {
+     "front": "Embrace the Process",
+     "back": "Stop waiting for \"inspiration.\" Treat writing as a consistent process. Accept that it is hard for everyone.",
+     "kind": "definition"
+    },
+    {
+     "front": "Deprogramming",
+     "back": "Let go of overly formal, passive, and complex \"academic\" writing habits. Embrace directness and active voice.",
+     "kind": "definition"
+    },
+    {
+     "front": "Verbalize First",
+     "back": "Talk about your research clearly before attempting to write about it. If you can't explain it simply, you can't write it clearly.",
+     "kind": "definition"
+    },
+    {
+     "front": "Engage the Reader",
+     "back": "Write to engage your audience. Strive for clarity and interest.",
+     "kind": "definition"
+    },
+    {
+     "front": "Observe and Imitate",
+     "back": "Read successful scientific literature, pay attention to structure and style, and imitate effective models.",
+     "kind": "definition"
+    },
+    {
+     "front": "Revise Ruthlessly",
+     "back": "Nobody achieves perfection on the first draft. Learn how to cut unnecessary words and accept that you must revise repeatedly.",
+     "kind": "definition"
+    },
+    {
+     "front": "Seek Feedback",
+     "back": "Find a dependable, honest editor (or writing group) who can provide constructive criticism.",
+     "kind": "definition"
+    },
+    {
+     "front": "Take Creative Risks",
+     "back": "Be willing to experiment with sentence structure and presentation to enhance clarity and impact.",
+     "kind": "definition"
+    },
+    {
+     "front": "The problem",
+     "back": "While some jargon is unavoidable specialized fields, this sentence layers technical terms unnecessarily, making it impenetrable even to fellow scientists .",
+     "kind": "definition"
+    },
+    {
+     "front": "Tip",
+     "back": "Always test whether a clause can be replaced by a simple preposition or conjunction (e .g ., \"based on the assumption that\" becomes \"if\") .",
+     "kind": "definition"
+    },
+    {
+     "front": "______ writing must accurately convey complex ideas without ambiguity or excessive jargon.",
+     "back": "Scientific",
+     "kind": "cloze"
+    },
+    {
+     "front": "A strong narrative ______ guides the reader through the methodology, results, and conclusions effectively.",
+     "back": "Structure",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 10
+  },
+  {
+   "id": "tutorial-2-sw",
+   "subject": "Scientific Writing & communication Skills",
+   "title": "Scientific Writing - Tutorial 2",
+   "kind": "practical",
+   "category": "practical",
+   "pages": 22,
+   "words": 861,
+   "driveId": "1ebeY7YjptySnDlw9QrmIFPL6r2i_c9ne",
+   "driveUrl": "https://drive.google.com/file/d/1ebeY7YjptySnDlw9QrmIFPL6r2i_c9ne/view",
+   "topics": [
+    "Effective Scientific",
+    "Tutorial 2",
+    "Any Questions?",
+    "The End!"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Martha will drive the car.",
+     "The car will be driven by Martha.",
+     "We designed the cigarette ads to appeal especially to children.",
+     "Cigarette ads were designed to appeal especially to children.",
+     "Passive verb = a form of the verb “to be” + the past participle of the main verb.",
+     "The main verb must be a transitive verb (that is, take an object)."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Editors and style guides increasingly favor active voice for clarity and accountability especially outside the Methods section.",
+       "Advantages of the active voice.",
+       "Increased promoter occupancy and transcriptional activation of p21 and other target genes were observed."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "A recommendation was made by the DSMB committee that the study be halted.",
+       "DSMB committee recommended that the study be halted.",
+       "Major differences in the reaction times of the two study subjects were found."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "During DNA damage, H3K4me3 recruits ING2 and Sin3/HDAC, which together repress cell proliferation genes.",
+       "One study of 930 adults with multiple sclerosis (MS) receiving care in one of two managed care settings or in a fee-for-service setting found that only two-thirds of those needing to contact a neurologist for an MS- related problem in the prior 6 months had done so.",
+       "One study found that, of 930 adults with multiple sclerosis (MS) who were receiving care in one of two managed care settings or in a feefor-service setting, only two-thirds of those needing to contact a neurologist for an MS-related problem in the prior six months had done so."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Important studies to examine the descriptive epidemiology of autism, including prevalence and changes in the characteristics of the population over time, have begun.",
+       "Studies have begun to describe the epidemiology of autism, including recent changes in the disorder’s prevalence and characteristics.",
+       "There are multiple other mechanisms that are important, but most of them are suspected to only have a small impact or are only important because of impact on one of the three primary mechanisms."
+      ]
+     }
+    ],
+    "revision": [
+     "Editors and style guides increasingly favor active voice for clarity and accountability especially outside the Methods section.",
+     "Advantages of the active voice.",
+     "Increased promoter occupancy and transcriptional activation of p21 and other target genes were observed.",
+     "We observed increased promoter occupancy and transcriptional activation of p21 and other target genes.",
+     "The activation of Ca2+ channels is induced by the depletion of endoplasmic reticulum Ca2+ stores.",
+     "Depleting from endoplasmic reticulum activates.",
+     "No attempt was made to contact non- responders because they were deemed unimportant to the analysis.",
+     "We did not attempt to contact nonresponders because we deemed them unimportant to the analysis."
+    ],
+    "definitions": [
+     {
+      "term": "Effect",
+      "definition": "the noun form of this influence."
+     },
+     {
+      "term": "Brain tumors",
+      "definition": "relatively rare compared with more common cancers, such as those of the lung, breast, and prostate."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "There are ______ other mechanisms that are important, but most of them are suspected to only have a small impact or are only important because of impact on one of the three primary mechanisms.",
+     "options": [
+      "activation",
+      "multiple",
+      "center",
+      "analysis"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “There are multiple other mechanisms that are important, but most of them are suspected to only have a small impact or are only important because of impact on one of the three primary mechanisms.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Review of each center’s progress in recruitment is ______ to ensure that the cost involved in maintaining each center’s participation worthwhile.",
+     "options": [
+      "activation",
+      "analysis",
+      "important",
+      "center"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Review of each center’s progress in recruitment is important to ensure that the cost involved in maintaining each center’s participation worthwhile.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "General dysfunction of the immune system at the leukocyte level is suggested by both animal and human ______.",
+     "options": [
+      "students",
+      "study",
+      "subjects",
+      "studies"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “General dysfunction of the immune system at the leukocyte level is suggested by both animal and human studies.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The ______ of Ca2+ channels is induced by the depletion of endoplasmic reticulum Ca2+ stores.",
+     "options": [
+      "activation",
+      "center",
+      "contact",
+      "analysis"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The activation of Ca2+ channels is induced by the depletion of endoplasmic reticulum Ca2+ stores.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "We should review each ______’s recruitment progress to make sure its continued participation is costeffective.",
+     "options": [
+      "analysis",
+      "center",
+      "diabetics",
+      "contact"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “We should review each center’s recruitment progress to make sure its continued participation is costeffective.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "WHO reports that approximately two-thirds of the world’s ______ are found in developing countries.",
+     "options": [
+      "analysis",
+      "contact",
+      "diabetics",
+      "differences"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “WHO reports that approximately two-thirds of the world’s diabetics are found in developing countries.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The WHO estimates that two-thirds of the world’s diabetics are ______ in developing countries.",
+     "options": [
+      "analysis",
+      "contact",
+      "differences",
+      "found"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The WHO estimates that two-thirds of the world’s diabetics are found in developing countries.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "One study found that, of 930 adults with multiple sclerosis (MS) who were receiving care in one of two managed care settings or in a feefor-service setting, only two-thirds of those needing to ______ a neurologist for an MS-related problem in the prior six months had done so.",
+     "options": [
+      "contact",
+      "differences",
+      "genes",
+      "analysis"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “One study found that, of 930 adults with multiple sclerosis (MS) who were receiving care in one of two managed care settings or in a feefor-service setting, only two-thirds of those needing to contact a neurologist for an MS-related problem in the prior six months had done so.”",
+     "difficulty": "hard"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Effect",
+     "back": "the noun form of this influence.",
+     "kind": "definition"
+    },
+    {
+     "front": "Brain tumors",
+     "back": "relatively rare compared with more common cancers, such as those of the lung, breast, and prostate.",
+     "kind": "definition"
+    },
+    {
+     "front": "______ verb = a form of the verb “to be” + the past participle of the main verb.",
+     "back": "Passive",
+     "kind": "cloze"
+    },
+    {
+     "front": "Increased promoter occupancy and transcriptional ______ of p21 and other target genes were observed.",
+     "back": "Activation",
+     "kind": "cloze"
+    },
+    {
+     "front": "We ______ increased promoter occupancy and transcriptional activation of p21 and other target genes.",
+     "back": "Observed",
+     "kind": "cloze"
+    },
+    {
+     "front": "No attempt was made to contact non- responders because they were deemed unimportant to the ______.",
+     "back": "Analysis",
+     "kind": "cloze"
+    },
+    {
+     "front": "We did not attempt to ______ nonresponders because we deemed them unimportant to the analysis.",
+     "back": "Contact",
+     "kind": "cloze"
+    },
+    {
+     "front": "Both human and animal studies suggest that ______ have general immune dysfunction leukocyte level.",
+     "back": "Diabetics",
+     "kind": "cloze"
+    },
+    {
+     "front": "General dysfunction of the immune system at the leukocyte level is suggested by both animal and human ______.",
+     "back": "Studies",
+     "kind": "cloze"
+    },
+    {
+     "front": "Major ______ in the reaction times of the two study subjects were found.",
+     "back": "Differences",
+     "kind": "cloze"
+    },
+    {
+     "front": "We observed major differences in the reaction times of the two study ______.",
+     "back": "Subjects",
+     "kind": "cloze"
+    },
+    {
+     "front": "The two study subjects differed in ______ times.",
+     "back": "Reaction",
+     "kind": "cloze"
+    },
+    {
+     "front": "WHO reports that approximately ______ of the world’s diabetics are found in developing countries.",
+     "back": "Two-thirds",
+     "kind": "cloze"
+    },
+    {
+     "front": "H3K4me3 by ING2 results in ______ of Sin3/HDAC and repression of cell proliferation genes.",
+     "back": "Recruitment",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 5
+  },
+  {
+   "id": "tutorial-3-sw",
+   "subject": "Scientific Writing & communication Skills",
+   "title": "Scientific Writing - Tutorial 3",
+   "kind": "practical",
+   "category": "practical",
+   "pages": 28,
+   "words": 839,
+   "driveId": "1TavZe_mRT3yqz-_9v68mBD9NdhirVPRa",
+   "driveUrl": "https://drive.google.com/file/d/1TavZe_mRT3yqz-_9v68mBD9NdhirVPRa/view",
+   "topics": [
+    "Communication Skills",
+    "Lab 2",
+    "• Publishing Options",
+    "WHAT IS AN ARTICLE PROCESSING CHARGE (APC)?",
+    "Peer Review",
+    "• Turnitin",
+    "• Plagiarism Checker X",
+    "• Because"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "In academic publishing, a scientific journal is a periodical publication intended to further the progress of science, usually by reporting new research.",
+     "Original research articles are the most common type of journal article.",
+     "They're detailed studies reporting new work and are classified as primary literature. You may find them referred to as original articles, research articles, research, or even just articles, depending on the journal.",
+     "If suitable it will be put through peer review, and if successful (subject to amendments), will be eligible for publication.",
+     "The APC is the amount authors are charged when their manuscript is accepted for publication. APCs cover the following:.",
+     "Editorial work: assess and select the most important research to publish, partner with authors and reviewers to deliver improvements to manuscripts, manage peer review, correspondence with authors, administrative support and journal development."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Technical infrastructure and innovation: development, maintenance and operation of online journal systems and websites.",
+       "Production of articles: formatting, lay-out and mark-up of articles, copy editing and inclusion in indexing services.",
+       "Promotion of journal and content: making sure readers and authors know about the work published in the journal."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Plagiarism is a form of fraud.",
+       "Plagiarism could be intentional or unintentional.",
+       "A sequence of words incorporated without quotation marks."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Just try not to do it. I jot down my idea first and if I don't have the idea or don't know how to express it, I'll find some articles and try to recap or comment with my own words.",
+       "IThenticate iThenticate is plagiarism detection software that is designed to be used by researchers to ensure the originality of written work before publication.",
+       "For example, graduate students and researchers can check their articles and book chapters to be submitted for publication, grant proposals, theses and dissertations."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Cite the source where you found the idea.",
+       "If you want to use this information but write it in your own words, you could begin by identifying the important information in the sentence and the relationships between points. You then might think about language to establish relationships, as demonstrated here.",
+       "There are a lot of devices in cars that have nothing to do with operating a vehicle."
+      ]
+     }
+    ],
+    "revision": [
+     "Technical infrastructure and innovation: development, maintenance and operation of online journal systems and websites.",
+     "Production of articles: formatting, lay-out and mark-up of articles, copy editing and inclusion in indexing services.",
+     "Promotion of journal and content: making sure readers and authors know about the work published in the journal.",
+     "Customer service: responding to the needs of authors and readers.",
+     "Peer review is the system used to assess the quality of a manuscript before it is published.",
+     "Independent researchers in the relevant research area assess submitted manuscripts for originality, validity and significance to help editors determine whether a manuscript should be published in their journal.",
+     "Submission of Paper. The corresponding or submitting author submits the paper to the journal.",
+     "Appraisal by the Editor-in-Chief (EIC) ..."
+    ],
+    "definitions": [
+     {
+      "term": "Original research articles",
+      "definition": "the most common type of journal article."
+     },
+     {
+      "term": "Editorial work",
+      "definition": "assess and select the most important research to publish, partner with authors and reviewers to deliver improvements to manuscripts, manage peer review, correspondence with authors, administrative support and journal development."
+     },
+     {
+      "term": "Production of articles",
+      "definition": "formatting, lay-out and mark-up of articles, copy editing and inclusion in indexing services."
+     },
+     {
+      "term": "Customer service",
+      "definition": "responding to the needs of authors and readers."
+     },
+     {
+      "term": "Peer review",
+      "definition": "the system used to assess the quality of a manuscript before it is published."
+     },
+     {
+      "term": "IThenticate iThenticate",
+      "definition": "plagiarism detection software that is designed to be used by researchers to ensure the originality of written work before publication."
+     },
+     {
+      "term": "Drivers",
+      "definition": "so distracted that they may not pay attention to the road and other drivers."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Unlike Turnitin, ______ Checker X can be used by anyone because it is not limited to institutions. Individuals can opt for the free or paid versions and institutions have the option of purchasing lifetime licenses with multiple user access.",
+     "options": [
+      "Paper",
+      "Paraphrase",
+      "Plagiarism",
+      "Passage"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Unlike Turnitin, Plagiarism Checker X can be used by anyone because it is not limited to institutions. Individuals can opt for the free or paid versions and institutions have the option of purchasing lifetime licenses with multiple user access.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "They're detailed studies reporting new work and are classified as primary literature. You may find them referred to as original articles, research articles, research, or even just articles, depending on the ______.",
+     "options": [
+      "articles",
+      "assess",
+      "authors",
+      "journal"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “They're detailed studies reporting new work and are classified as primary literature. You may find them referred to as original articles, research articles, research, or even just articles, depending on the journal.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "It is defined as “the unauthorized use or close imitation of the language and thoughts of another author and the representation of them as one's own ______ work”.",
+     "options": [
+      "original",
+      "assess",
+      "authors",
+      "articles"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “It is defined as “the unauthorized use or close imitation of the language and thoughts of another author and the representation of them as one's own original work”.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "IThenticate iThenticate is plagiarism detection software that is designed to be used by researchers to ensure the originality of written work before ______.",
+     "options": [
+      "paraphrase",
+      "publication",
+      "published",
+      "passage"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “IThenticate iThenticate is plagiarism detection software that is designed to be used by researchers to ensure the originality of written work before publication.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "In academic publishing, a scientific journal is a periodical publication intended to further the progress of science, usually by reporting new ______.",
+     "options": [
+      "articles",
+      "assess",
+      "research",
+      "authors"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “In academic publishing, a scientific journal is a periodical publication intended to further the progress of science, usually by reporting new research.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The APC is the amount ______ are charged when their manuscript is accepted for publication. APCs cover the following:.",
+     "options": [
+      "articles",
+      "assess",
+      "drivers",
+      "authors"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The APC is the amount authors are charged when their manuscript is accepted for publication. APCs cover the following:.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Peer review is the system used to ______ the quality of a manuscript before it is published.",
+     "options": [
+      "assess",
+      "drivers",
+      "manuscript",
+      "articles"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Peer review is the system used to assess the quality of a manuscript before it is published.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Original research ______ are the most common type of journal article.",
+     "options": [
+      "drivers",
+      "articles",
+      "paper",
+      "manuscript"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Original research articles are the most common type of journal article.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Original research articles",
+     "back": "the most common type of journal article.",
+     "kind": "definition"
+    },
+    {
+     "front": "Editorial work",
+     "back": "assess and select the most important research to publish, partner with authors and reviewers to deliver improvements to manuscripts, manage peer review, correspondence with authors, administrative support and journal development.",
+     "kind": "definition"
+    },
+    {
+     "front": "Production of articles",
+     "back": "formatting, lay-out and mark-up of articles, copy editing and inclusion in indexing services.",
+     "kind": "definition"
+    },
+    {
+     "front": "Customer service",
+     "back": "responding to the needs of authors and readers.",
+     "kind": "definition"
+    },
+    {
+     "front": "Peer review",
+     "back": "the system used to assess the quality of a manuscript before it is published.",
+     "kind": "definition"
+    },
+    {
+     "front": "IThenticate iThenticate",
+     "back": "plagiarism detection software that is designed to be used by researchers to ensure the originality of written work before publication.",
+     "kind": "definition"
+    },
+    {
+     "front": "Drivers",
+     "back": "so distracted that they may not pay attention to the road and other drivers.",
+     "kind": "definition"
+    },
+    {
+     "front": "In academic publishing, a scientific journal is a periodical ______ intended to further the progress of science, usually by reporting new research.",
+     "back": "Publication",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ research articles are the most common type of journal article.",
+     "back": "Original",
+     "kind": "cloze"
+    },
+    {
+     "front": "They're detailed studies reporting new work and are classified as primary literature. You may find them referred to as original ______, research articles, research, or even just articles, depending on the journal.",
+     "back": "Articles",
+     "kind": "cloze"
+    },
+    {
+     "front": "If suitable it will be put through peer ______, and if successful (subject to amendments), will be eligible for publication.",
+     "back": "Review",
+     "kind": "cloze"
+    },
+    {
+     "front": "The APC is the amount authors are charged when their ______ is accepted for publication. APCs cover the following:.",
+     "back": "Manuscript",
+     "kind": "cloze"
+    },
+    {
+     "front": "Editorial work: assess and select the most important ______ to publish, partner with authors and reviewers to deliver improvements to manuscripts, manage peer review, correspondence with authors, administrative support and journal development.",
+     "back": "Research",
+     "kind": "cloze"
+    },
+    {
+     "front": "Technical infrastructure and innovation: development, maintenance and operation of online ______ systems and websites.",
+     "back": "Journal",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 5
+  },
+  {
+   "id": "tutorial-4-sw",
+   "subject": "Scientific Writing & communication Skills",
+   "title": "Scientific Writing - Tutorial 4",
+   "kind": "practical",
+   "category": "practical",
+   "pages": 29,
+   "words": 752,
+   "driveId": "1OpY7fO1U2jwZTI0evIQ0i5pTS7cewzKJ",
+   "driveUrl": "https://drive.google.com/file/d/1OpY7fO1U2jwZTI0evIQ0i5pTS7cewzKJ/view",
+   "topics": [
+    "Communication Skills",
+    "Lab 1",
+    "Total Practical Marks",
+    "• Assignment Portfolio",
+    "• Exams",
+    "• Project",
+    "• “So What?”",
+    "Literature Search First"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Writing is the process of sharing complex ideas, thoughts, or opinions, organizing and shaping information.",
+     "Writers construct complicated argument or explanation by combining sentences into paragraphs and paragraphs into an essay.",
+     "The main objective of scientific writing is to record data.",
+     "Why scientific writing is important?",
+     "Writing is a very important part of science.",
+     "It is used to document and communicate ideas, activities and findings to others."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "What are the advantages of academic writing?",
+       "It helps to develop strong writing skills.",
+       "It teaches a person to write according to rules."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Logical order of the manuscript sections.",
+       "Check the grammar and punctuations.",
+       "Is the paper worth writing?"
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Iii. Ask mentor or other senior researchers: appropriateness iv. Impact Factor v. Consequences of wrong decision: time lost.",
+       "The impact factor (IF) is a measure of the frequency with which the average article in a journal has been cited in a particular year.",
+       "It is used to measure the importance or rank of a journal by calculating the times its articles are cited."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Conclusions a. strengths/weaknesses b. other evidence.",
+       "What has been done and what can you say that’s new?",
+       "Be thorough in your search:---a high sensitivity/low specificity search."
+      ]
+     }
+    ],
+    "revision": [
+     "What are the advantages of academic writing?",
+     "It helps to develop strong writing skills.",
+     "It teaches a person to write according to rules.",
+     "What are the challenges of scientific writing?",
+     "What are the scientific writing phases?",
+     "There are three writing phases:.",
+     "Find the idea and plan how can you achieve it.",
+     "Search for all articles related to your idea."
+    ],
+    "definitions": [
+     {
+      "term": "Writing",
+      "definition": "the process of sharing complex ideas, thoughts, or opinions, organizing and shaping information."
+     },
+     {
+      "term": "The calculation",
+      "definition": "based on a two-year period and involves dividing the number of times articles were cited by the number of articles that are citable."
+     },
+     {
+      "term": "SJR",
+      "definition": "a significant metric used to evaluate the prestige and impact of scholarly journals. Developed by the SCImago Lab, this indicator is based on data from the Scopus database and provides a comprehensive view of journal influence through citation analysis."
+     },
+     {
+      "term": "Issue number",
+      "definition": "a single installment within a volume. It is sequentially numbered within that volume and typically contains a set of articles or contributions focused on specific themes or topics."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "JCR is a comprehensive resource for evaluating academic journals, primarily in the natural and social sciences. Published annually by Clarivate, JCR provides essential metrics, including the Journal Impact Factor (JIF), which reflects the average number of citations received by ______ published in a journal over a specific period. JCR ranking is based on data from the web of science database.",
+     "options": [
+      "article",
+      "average",
+      "articles",
+      "based"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “JCR is a comprehensive resource for evaluating academic journals, primarily in the natural and social sciences. Published annually by Clarivate, JCR provides essential metrics, including the Journal Impact Factor (JIF), which reflects the average number of citations received by articles published in a journal over a specific period. JCR ranking is based on data from the web of science database.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "SJR is a significant metric used to evaluate the prestige and impact of scholarly journals. Developed by the SCImago Lab, this indicator is ______ on data from the Scopus database and provides a comprehensive view of journal influence through citation analysis.",
+     "options": [
+      "article",
+      "average",
+      "cited",
+      "based"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “SJR is a significant metric used to evaluate the prestige and impact of scholarly journals. Developed by the SCImago Lab, this indicator is based on data from the Scopus database and provides a comprehensive view of journal influence through citation analysis.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Issue ______ refers to a single installment within a volume. It is sequentially numbered within that volume and typically contains a set of articles or contributions focused on specific themes or topics.",
+     "options": [
+      "number",
+      "average",
+      "cited",
+      "article"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Issue number refers to a single installment within a volume. It is sequentially numbered within that volume and typically contains a set of articles or contributions focused on specific themes or topics.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The calculation is based on a two-year period and involves dividing the number of times articles were ______ by the number of articles that are citable.",
+     "options": [
+      "article",
+      "cited",
+      "factor",
+      "average"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The calculation is based on a two-year period and involves dividing the number of times articles were cited by the number of articles that are citable.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The impact factor (IF) is a measure of the frequency with which the average ______ in a journal has been cited in a particular year.",
+     "options": [
+      "average",
+      "factor",
+      "article",
+      "filters"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The impact factor (IF) is a measure of the frequency with which the average article in a journal has been cited in a particular year.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "It is used to measure the importance or rank of a ______ by calculating the times its articles are cited.",
+     "options": [
+      "average",
+      "factor",
+      "filters",
+      "journal"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “It is used to measure the importance or rank of a journal by calculating the times its articles are cited.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "I. Is topic of my ______ within its scope and format?",
+     "options": [
+      "paper",
+      "period",
+      "published",
+      "paragraphs"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “I. Is topic of my paper within its scope and format?”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "The main objective of ______ writing is to record data.",
+     "options": [
+      "average",
+      "scientific",
+      "filters",
+      "factor"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The main objective of scientific writing is to record data.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Writing",
+     "back": "the process of sharing complex ideas, thoughts, or opinions, organizing and shaping information.",
+     "kind": "definition"
+    },
+    {
+     "front": "The calculation",
+     "back": "based on a two-year period and involves dividing the number of times articles were cited by the number of articles that are citable.",
+     "kind": "definition"
+    },
+    {
+     "front": "SJR",
+     "back": "a significant metric used to evaluate the prestige and impact of scholarly journals. Developed by the SCImago Lab, this indicator is based on data from the Scopus database and provides a comprehensive view of journal influence through citation analysis.",
+     "kind": "definition"
+    },
+    {
+     "front": "Issue number",
+     "back": "a single installment within a volume. It is sequentially numbered within that volume and typically contains a set of articles or contributions focused on specific themes or topics.",
+     "kind": "definition"
+    },
+    {
+     "front": "Writers construct complicated argument or explanation by combining sentences into ______ and paragraphs into an essay.",
+     "back": "Paragraphs",
+     "kind": "cloze"
+    },
+    {
+     "front": "The main objective of ______ writing is to record data.",
+     "back": "Scientific",
+     "kind": "cloze"
+    },
+    {
+     "front": "Search for all ______ related to your idea.",
+     "back": "Articles",
+     "kind": "cloze"
+    },
+    {
+     "front": "Try to arrange the information into the different ______ sections.",
+     "back": "Manuscript",
+     "kind": "cloze"
+    },
+    {
+     "front": "It’s a lot of work (______ 20-30 drafts).",
+     "back": "Average",
+     "kind": "cloze"
+    },
+    {
+     "front": "What is the right format for the message (original ______/review?).",
+     "back": "Article",
+     "kind": "cloze"
+    },
+    {
+     "front": "Iii. Ask mentor or other senior researchers: appropriateness iv. ______ Factor v. Consequences of wrong decision: time lost.",
+     "back": "Impact",
+     "kind": "cloze"
+    },
+    {
+     "front": "The impact factor (IF) is a measure of the frequency with which the average article in a ______ has been cited in a particular year.",
+     "back": "Journal",
+     "kind": "cloze"
+    },
+    {
+     "front": "It is used to ______ the importance or rank of a journal by calculating the times its articles are cited.",
+     "back": "Measure",
+     "kind": "cloze"
+    },
+    {
+     "front": "How is the Impact ______ Calculated?",
+     "back": "Factor",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 5
+  },
+  {
+   "id": "tutorial-5-sw",
+   "subject": "Scientific Writing & communication Skills",
+   "title": "Scientific Writing - Tutorial 5",
+   "kind": "practical",
+   "category": "practical",
+   "pages": 29,
+   "words": 1058,
+   "driveId": "1gCFnTkHPg_MI43kXJ3D_TC4ApJD4Dlsv",
+   "driveUrl": "https://drive.google.com/file/d/1gCFnTkHPg_MI43kXJ3D_TC4ApJD4Dlsv/view",
+   "topics": [
+    "Communication Skills",
+    "Lab 3",
+    "Research Proposal",
+    "Research Paper",
+    "Case Report/ Case Series",
+    "Research Proposal",
+    "Research Article",
+    "(Basic Structure)"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Different types of scientific writing.",
+     "A research proposal is a simply a structured, formal document that explains what you plan to research (i.e.",
+     "Your research topic), why it's worth researching (i.e.",
+     "Your justification), and how you plan to investigate it.",
+     "All proposals have to cover the same core material:.",
+     "Description of a problem, a review of relevant literature, identification of research questions or hypotheses, description of appropriate methods to address those concerns. Different disciplines have different styles in how they structure this material."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "What is your research proposal used for and why is it important?",
+       "It is used to establish whether there is expertise to support your proposed area of research.",
+       "It forms part of the assessment of your application."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "A research article is a primary source.",
+       "It reports the methods and results of an original study performed by the authors.",
+       "The type of study may vary (it could have been an experiment, survey, interview, etc.), but in all cases, raw data have been collected and analyzed by the authors, and conclusions drawn from the results of that analysis."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Identify key variables, both dependent and independent.",
+       "May reveal how the paper will be organized.",
+       "Suggest a relationship between variables which supports the major hypothesis."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Effective way to ensure your keyword(s) are at the front of your title is to use a colon (:) or a dash (–) to separate the first, keywordcontaining part of the title from a second, explanatory section.",
+       "Clustering: A neural network approach.",
+       "Wireless mesh network security: Atraffic engineering management approach."
+      ]
+     }
+    ],
+    "revision": [
+     "What is your research proposal used for and why is it important?",
+     "It is used to establish whether there is expertise to support your proposed area of research.",
+     "It forms part of the assessment of your application.",
+     "The research proposal you submit as part of your application is just the starting point, as your ideas evolve your proposed research is likely to change.",
+     "The Research Proposal should include:.",
+     "TITLE: Your title should give a clear indication of your proposed research approach or key question.",
+     "The background and issues of your proposed research.",
+     "A summary of key debates and developments in the field."
+    ],
+    "definitions": [
+     {
+      "term": "A research proposal",
+      "definition": "a simply a structured, formal document that explains what you plan to research (i.e."
+     },
+     {
+      "term": "TITLE",
+      "definition": "Your title should give a clear indication of your proposed research approach or key question."
+     },
+     {
+      "term": "Titles",
+      "definition": "usually in the form of a phrase, but can also be in the form of a question."
+     },
+     {
+      "term": "Statement titles",
+      "definition": "only suitable for papers that address a specific question and present a non-complex answer."
+     },
+     {
+      "term": "When there",
+      "definition": "no simple answer better to write title as question."
+     },
+     {
+      "term": "When nouns",
+      "definition": "used as adjectives in extended noun phrases, they are always used in the singular."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Production and antioxidant defenses, plays a significant role in the pathogenesis of various diseases, including cancer and neurodegenerative disorders. This study investigates the efficacy of dietary antioxidants, specifically vitamins C and E, in reducing oxidative damage in human epithelial cells exposed to hydrogen peroxide. Using a combination of cell viability assays and oxidative stress markers, we demonstrate that treatment with these antioxidants significantly decreases ROS levels and enhances cell survival. Our findings suggest that incorporating antioxidants into the diet may offer protective benefits against oxidative stress-related cellular damage, highlighting their potential as therapeutic agents in disease prevention. Further ______ is warranted to explore the mechanisms underlying these protective effects and the implications for clinical applications.”.",
+     "options": [
+      "research",
+      "antioxidants",
+      "approach",
+      "abstract"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Production and antioxidant defenses, plays a significant role in the pathogenesis of various diseases, including cancer and neurodegenerative disorders. This study investigates the efficacy of dietary antioxidants, specifically vitamins C and E, in reducing oxidative damage in human epithelial cells exposed to hydrogen peroxide. Using a combination of cell viability assays and oxidative stress markers, we demonstrate that treatment with these antioxidants significantly decreases ROS levels and enhances cell survival. Our findings suggest that incorporating antioxidants into the diet may offer protective benefits against oxidative stress-related cellular damage, highlighting their potential as therapeutic agents in disease prevention. Further research is warranted to explore the mechanisms underlying these protective effects and the implications for clinical applications.”.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Journal websites and search engines will use the words in your title to categorize and display your article to interested readers, while readers will use your title as the first step to determining whether or not to read your article. This is why a good title will use descriptive terms and phrases that accurately highlight the core content of the ______ (e.g., the species studied, the literary work evaluated, or the technology discussed).",
+     "options": [
+      "phrases",
+      "paper",
+      "proposed",
+      "proposal"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Journal websites and search engines will use the words in your title to categorize and display your article to interested readers, while readers will use your title as the first step to determining whether or not to read your article. This is why a good title will use descriptive terms and phrases that accurately highlight the core content of the paper (e.g., the species studied, the literary work evaluated, or the technology discussed).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "______ way to ensure your keyword(s) are at the front of your title is to use a colon (:) or a dash (–) to separate the first, keywordcontaining part of the title from a second, explanatory section.",
+     "options": [
+      "Abstract",
+      "Antioxidants",
+      "Effective",
+      "Approach"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Effective way to ensure your keyword(s) are at the front of your title is to use a colon (:) or a dash (–) to separate the first, keywordcontaining part of the title from a second, explanatory section.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The research ______ you submit as part of your application is just the starting point, as your ideas evolve your proposed research is likely to change.",
+     "options": [
+      "abstract",
+      "antioxidants",
+      "approach",
+      "proposal"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The research proposal you submit as part of your application is just the starting point, as your ideas evolve your proposed research is likely to change.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Titles are usually in the form of a phrase, but can also be in the form of a ______.",
+     "options": [
+      "question",
+      "antioxidants",
+      "approach",
+      "abstract"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Titles are usually in the form of a phrase, but can also be in the form of a question.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "This is an effective title. It is short, easy to understand, and conveys the ______ aspects of the research.",
+     "options": [
+      "abstract",
+      "important",
+      "approach",
+      "antioxidants"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “This is an effective title. It is short, easy to understand, and conveys the important aspects of the research.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Statement ______ are only suitable for papers that address a specific question and present a non-complex answer.",
+     "options": [
+      "abstract",
+      "antioxidants",
+      "titles",
+      "approach"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Statement titles are only suitable for papers that address a specific question and present a non-complex answer.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "When nouns are used as adjectives in extended noun ______, they are always used in the singular.",
+     "options": [
+      "abstract",
+      "antioxidants",
+      "approach",
+      "phrases"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “When nouns are used as adjectives in extended noun phrases, they are always used in the singular.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "A research proposal",
+     "back": "a simply a structured, formal document that explains what you plan to research (i.e.",
+     "kind": "definition"
+    },
+    {
+     "front": "TITLE",
+     "back": "Your title should give a clear indication of your proposed research approach or key question.",
+     "kind": "definition"
+    },
+    {
+     "front": "Titles",
+     "back": "usually in the form of a phrase, but can also be in the form of a question.",
+     "kind": "definition"
+    },
+    {
+     "front": "Statement titles",
+     "back": "only suitable for papers that address a specific question and present a non-complex answer.",
+     "kind": "definition"
+    },
+    {
+     "front": "When there",
+     "back": "no simple answer better to write title as question.",
+     "kind": "definition"
+    },
+    {
+     "front": "When nouns",
+     "back": "used as adjectives in extended noun phrases, they are always used in the singular.",
+     "kind": "definition"
+    },
+    {
+     "front": "A research ______ is a simply a structured, formal document that explains what you plan to research (i.e.",
+     "back": "Proposal",
+     "kind": "cloze"
+    },
+    {
+     "front": "Your ______ topic), why it's worth researching (i.e.",
+     "back": "Research",
+     "kind": "cloze"
+    },
+    {
+     "front": "Description of a problem, a review of relevant literature, identification of research questions or hypotheses, description of ______ methods to address those concerns. Different disciplines have different styles in how they structure this material.",
+     "back": "Appropriate",
+     "kind": "cloze"
+    },
+    {
+     "front": "What is your research proposal used for and why is it ______?",
+     "back": "Important",
+     "kind": "cloze"
+    },
+    {
+     "front": "It is used to establish whether there is expertise to support your ______ area of research.",
+     "back": "Proposed",
+     "kind": "cloze"
+    },
+    {
+     "front": "TITLE: Your title should give a clear indication of your proposed research ______ or key question.",
+     "back": "Approach",
+     "kind": "cloze"
+    },
+    {
+     "front": "The research ______ appropriate for the proposed research.",
+     "back": "Methods",
+     "kind": "cloze"
+    },
+    {
+     "front": "A research ______ is a primary source.",
+     "back": "Article",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 7
+  },
+  {
+   "id": "tutorial-6-sw",
+   "subject": "Scientific Writing & communication Skills",
+   "title": "Scientific Writing - Tutorial 6",
+   "kind": "practical",
+   "category": "practical",
+   "pages": 24,
+   "words": 787,
+   "driveId": "1qF5Ee5KqC62bXxROfjFnf_Jyja7c-UKQ",
+   "driveUrl": "https://drive.google.com/file/d/1qF5Ee5KqC62bXxROfjFnf_Jyja7c-UKQ/view",
+   "topics": [
+    "Communication Skills",
+    "Lab 4",
+    "Research Proposal",
+    "Research Paper",
+    "Case Report/ Case Series",
+    "(Basic Structure)",
+    "• Absract",
+    "▪ Abbreviations"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Different types of scientific writing.",
+     "Ensures recognition for the writer(s).",
+     "Ensures the article is correctly identified.",
+     "In abstracting and indexing services.",
+     "Explains how the data were collected.",
+     "Discusses the implications of the findings."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Ensures those who helped in the research.",
+       "Provides supplemental data for the expert.",
+       "An abstract can be defined as a summary of the information in a document."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Arrange the sentences and phrases selected in steps 2, 3, 4, and 5 into a single paragraph in the following sequence: Introduction, Methods, Results, and Conclusions.",
+       "Make sure that this paragraph is self-contained, and does not include the following:.",
+       "Ensure that the paragraph is written in the past tense, and check that the information flows well, preferably in the following order: purpose, basic study design/techniques used, major findings, conclusions, and implications."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Should contain key words for indexing.",
+       "No references, No abbreviation, No citation of tables or figures, No unsubstantiated conclusions.",
+       "Should have the following sections."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Graphical abstracts are summary of findings of the article.",
+       "Problem: What is the problem your paper addresses? Avoid describing the solution here.",
+       "Importance: How would a solution to this problem change the world?"
+      ]
+     }
+    ],
+    "revision": [
+     "Ensures those who helped in the research.",
+     "Provides supplemental data for the expert.",
+     "An abstract can be defined as a summary of the information in a document.",
+     "It is of fundamental importance that the abstract be written clearly and simply, as it is the first and sometimes the only part of the manuscript read.",
+     "It is easier to write the abstract after completion of the paper.",
+     "Begin writing the abstract after you have finished writing your paper.",
+     "First answer the questions “What problem are you trying to solve?” and “What motivated you to do so?” by picking out the major objectives/hypotheses and conclusions from your Introduction and Conclusion sections.",
+     "Next, answer the question \"How did you go about achieving your objective?\" by selecting key sentences and phrases from your Methods section."
+    ],
+    "definitions": [
+     {
+      "term": "Informative abstracts",
+      "definition": "commonly used in the sciences and present information on the background, aim, methods, results, and conclusions."
+     },
+     {
+      "term": "Graphical abstracts",
+      "definition": "summary of findings of the article."
+     },
+     {
+      "term": "Problem",
+      "definition": "What is the problem your paper addresses? Avoid describing the solution here."
+     },
+     {
+      "term": "Importance",
+      "definition": "How would a solution to this problem change the world?"
+     },
+     {
+      "term": "New capability",
+      "definition": "What can we do now that we couldn’t do before? Quantify if possible."
+     },
+     {
+      "term": "Challenge",
+      "definition": "Why is this problem hard? and/or."
+     },
+     {
+      "term": "Insight",
+      "definition": "What did you discover? or How did you approach the problem differently?"
+     },
+     {
+      "term": "Solution",
+      "definition": "Provide some specific detail about the solution."
+     },
+     {
+      "term": "Evidence",
+      "definition": "Summarize the evidence you have for your approach: A proof, an implementation, or quantitative results."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Finally, the abstract is the first section of your paper that journal editors and reviewers read. While busy journal editors may use the abstract to decide ______ to send a paper for peer review or reject it outright, reviewers will form their first impression about your paper on reading it.",
+     "options": [
+      "abstract",
+      "abstracts",
+      "whether",
+      "answer"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Finally, the abstract is the first section of your paper that journal editors and reviewers read. While busy journal editors may use the abstract to decide whether to send a paper for peer review or reject it outright, reviewers will form their first impression about your paper on reading it.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The title and abstract are often the only parts of a paper that are freely available online. Hence, once ______ find your paper, they will read through the title and abstract to determine whether or not to purchase a full copy of your paper/continue reading.",
+     "options": [
+      "abstract",
+      "abstracts",
+      "answer",
+      "readers"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The title and abstract are often the only parts of a paper that are freely available online. Hence, once readers find your paper, they will read through the title and abstract to determine whether or not to purchase a full copy of your paper/continue reading.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "First ______ the questions “What problem are you trying to solve?” and “What motivated you to do so?” by picking out the major objectives/hypotheses and conclusions from your Introduction and Conclusion sections.",
+     "options": [
+      "answer",
+      "abstracts",
+      "approach",
+      "abstract"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “First answer the questions “What problem are you trying to solve?” and “What motivated you to do so?” by picking out the major objectives/hypotheses and conclusions from your Introduction and Conclusion sections.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Ensure that the paragraph is written in the past tense, and check that the information flows well, preferably in the following order: purpose, basic study design/techniques used, major findings, ______, and implications.",
+     "options": [
+      "abstract",
+      "conclusions",
+      "antioxidants",
+      "abstracts"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Ensure that the paragraph is written in the past tense, and check that the information flows well, preferably in the following order: purpose, basic study design/techniques used, major findings, conclusions, and implications.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "It is of fundamental importance that the ______ be written clearly and simply, as it is the first and sometimes the only part of the manuscript read.",
+     "options": [
+      "abstracts",
+      "antioxidants",
+      "abstract",
+      "approach"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “It is of fundamental importance that the abstract be written clearly and simply, as it is the first and sometimes the only part of the manuscript read.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Informative ______ are commonly used in the sciences and present information on the background, aim, methods, results, and conclusions.",
+     "options": [
+      "antioxidants",
+      "approach",
+      "different",
+      "abstracts"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Informative abstracts are commonly used in the sciences and present information on the background, aim, methods, results, and conclusions.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "An abstract can be defined as a summary of the ______ in a document.",
+     "options": [
+      "information",
+      "approach",
+      "different",
+      "antioxidants"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “An abstract can be defined as a summary of the information in a document.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Make sure that this ______ is self-contained, and does not include the following:.",
+     "options": [
+      "antioxidants",
+      "paragraph",
+      "different",
+      "approach"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Make sure that this paragraph is self-contained, and does not include the following:.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Informative abstracts",
+     "back": "commonly used in the sciences and present information on the background, aim, methods, results, and conclusions.",
+     "kind": "definition"
+    },
+    {
+     "front": "Graphical abstracts",
+     "back": "summary of findings of the article.",
+     "kind": "definition"
+    },
+    {
+     "front": "Problem",
+     "back": "What is the problem your paper addresses? Avoid describing the solution here.",
+     "kind": "definition"
+    },
+    {
+     "front": "Importance",
+     "back": "How would a solution to this problem change the world?",
+     "kind": "definition"
+    },
+    {
+     "front": "New capability",
+     "back": "What can we do now that we couldn’t do before? Quantify if possible.",
+     "kind": "definition"
+    },
+    {
+     "front": "Challenge",
+     "back": "Why is this problem hard? and/or.",
+     "kind": "definition"
+    },
+    {
+     "front": "Insight",
+     "back": "What did you discover? or How did you approach the problem differently?",
+     "kind": "definition"
+    },
+    {
+     "front": "Solution",
+     "back": "Provide some specific detail about the solution.",
+     "kind": "definition"
+    },
+    {
+     "front": "Evidence",
+     "back": "Summarize the evidence you have for your approach: A proof, an implementation, or quantitative results.",
+     "kind": "definition"
+    },
+    {
+     "front": "______ the article is correctly identified.",
+     "back": "Ensures",
+     "kind": "cloze"
+    },
+    {
+     "front": "Discusses the ______ of the findings.",
+     "back": "Implications",
+     "kind": "cloze"
+    },
+    {
+     "front": "Ensures those who helped in the ______.",
+     "back": "Research",
+     "kind": "cloze"
+    },
+    {
+     "front": "An abstract can be defined as a summary of the ______ in a document.",
+     "back": "Information",
+     "kind": "cloze"
+    },
+    {
+     "front": "It is of fundamental importance that the ______ be written clearly and simply, as it is the first and sometimes the only part of the manuscript read.",
+     "back": "Abstract",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 5
+  },
+  {
+   "id": "tutorial-7-sw",
+   "subject": "Scientific Writing & communication Skills",
+   "title": "Scientific Writing - Tutorial 7",
+   "kind": "practical",
+   "category": "practical",
+   "pages": 18,
+   "words": 371,
+   "driveId": "13z0iUHkbbGZbfeDt5ceIpch-815UhDs7",
+   "driveUrl": "https://drive.google.com/file/d/13z0iUHkbbGZbfeDt5ceIpch-815UhDs7/view",
+   "topics": [
+    "Communication Skills",
+    "Lab 5",
+    "Research Proposal",
+    "Research Paper",
+    "Case Report/ Case Series",
+    "(Basic Structure)",
+    "INTRODUCTION SECTION",
+    "Literature Review"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Different types of scientific writing.",
+     "Writing prompts for the introduction.",
+     "Why did you work on this problem?",
+     "What should the reader know or understand when he/she is finished reading the report?",
+     "In the introduction you should:.",
+     "Begin with the broadest scope and get progressively narrower, leading steadily to the statement of objectives in the last sentence or paragraph of the Introduction."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "What does a literature review mean?",
+       "In a literature review you are required to present:.",
+       "O established findings o conflicting evidence o gaps in the body of literature relating to your topic."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Determine what has already been written on a topic identify previous approaches to the topic identify central issues in the field integrate what previous researchers have found identify important issues still unresolved.",
+       "The key to the whole paper.",
+       "The last sentence or last paragraph of the introduction needs to flow from the rest of the introduction and transition to the description of the materials and methods. It is critical that the goals and objectives be stated clearly and, if applicable, stated quantitatively."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "The overall goal of the study was to test the hypothesis that habitat complexity was positively correlated with fish species diversity and density. Specifically, we sampled the fish community and physical features in two habitat units in each of three reaches of stream and also measured the micro-habitat features where fish were caught. These data were used to. . . .",
+       "PAST and PRESENT Tense in Introduction.",
+       "Include background information which is generally accepted as fact. It is usually presented in the present tense."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Ex. A great deal of research has been conducted.",
+       "The velocity for one or two carts was determined before and after their collision.",
+       "Statement of purpose (in intro) should be reflected in conclusion."
+      ]
+     }
+    ],
+    "revision": [
+     "What does a literature review mean?",
+     "In a literature review you are required to present:.",
+     "O established findings o conflicting evidence o gaps in the body of literature relating to your topic.",
+     "Why are you asked to write a literature review?",
+     "Determine what has already been written on a topic identify previous approaches to the topic identify central issues in the field integrate what previous researchers have found identify important issues still unresolved.",
+     "The key to the whole paper.",
+     "The last sentence or last paragraph of the introduction needs to flow from the rest of the introduction and transition to the description of the materials and methods. It is critical that the goals and objectives be stated clearly and, if applicable, stated quantitatively.",
+     "The purpose of this study is to see if there is a difference in the fish in three parts of the stream."
+    ],
+    "definitions": []
+   },
+   "mcqs": [
+    {
+     "prompt": "The last sentence or last paragraph of the introduction needs to flow from the rest of the introduction and transition to the description of the materials and methods. It is critical that the goals and ______ be stated clearly and, if applicable, stated quantitatively.",
+     "options": [
+      "active",
+      "consumed",
+      "objectives",
+      "habitat"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The last sentence or last paragraph of the introduction needs to flow from the rest of the introduction and transition to the description of the materials and methods. It is critical that the goals and objectives be stated clearly and, if applicable, stated quantitatively.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The ______ of this study is to see if there is a difference in the fish in three parts of the stream.",
+     "options": [
+      "paragraph",
+      "present",
+      "previous",
+      "purpose"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The purpose of this study is to see if there is a difference in the fish in three parts of the stream.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Include background ______ which is generally accepted as fact. It is usually presented in the present tense.",
+     "options": [
+      "information",
+      "introduction",
+      "issues",
+      "identify"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Include background information which is generally accepted as fact. It is usually presented in the present tense.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "In a ______ review you are required to present:.",
+     "options": [
+      "active",
+      "literature",
+      "habitat",
+      "consumed"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “In a literature review you are required to present:.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Why are you asked to write a literature ______?",
+     "options": [
+      "active",
+      "consumed",
+      "review",
+      "habitat"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Why are you asked to write a literature review?”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "The overall goal of the study was to test the hypothesis that habitat complexity was positively correlated with fish species diversity and density. Specifically, we sampled the fish community and physical features in two habitat units in each of three reaches of ______ and also measured the micro-habitat features where fish were caught. These data were used to. . . .",
+     "options": [
+      "sentence",
+      "stated",
+      "statement",
+      "stream"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The overall goal of the study was to test the hypothesis that habitat complexity was positively correlated with fish species diversity and density. Specifically, we sampled the fish community and physical features in two habitat units in each of three reaches of stream and also measured the micro-habitat features where fish were caught. These data were used to. . . .”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Begin with the broadest scope and get progressively narrower, leading steadily to the statement of objectives in the last sentence or paragraph of the ______.",
+     "options": [
+      "Introduction",
+      "Consumed",
+      "Habitat",
+      "Active"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Begin with the broadest scope and get progressively narrower, leading steadily to the statement of objectives in the last sentence or paragraph of the Introduction.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The clarity and effectiveness of your writing will improve dramatically as you increase the use of the ______ voice.",
+     "options": [
+      "consumed",
+      "active",
+      "higher",
+      "habitat"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The clarity and effectiveness of your writing will improve dramatically as you increase the use of the active voice.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Begin with the broadest scope and get progressively narrower, leading steadily to the statement of objectives in the last sentence or paragraph of the ______.",
+     "back": "Introduction",
+     "kind": "cloze"
+    },
+    {
+     "front": "What does a ______ review mean?",
+     "back": "Literature",
+     "kind": "cloze"
+    },
+    {
+     "front": "In a literature review you are required to ______:.",
+     "back": "Present",
+     "kind": "cloze"
+    },
+    {
+     "front": "Why are you asked to write a literature ______?",
+     "back": "Review",
+     "kind": "cloze"
+    },
+    {
+     "front": "Determine what has already been written on a topic ______ previous approaches to the topic identify central issues in the field integrate what previous researchers have found identify important issues still unresolved.",
+     "back": "Identify",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "tutorial-8-sw",
+   "subject": "Scientific Writing & communication Skills",
+   "title": "Scientific Writing - Tutorial 8",
+   "kind": "practical",
+   "category": "practical",
+   "pages": 22,
+   "words": 345,
+   "driveId": "1074GA9HY_vJJUsFTVrzXr3FQ_j2qyk75",
+   "driveUrl": "https://drive.google.com/file/d/1074GA9HY_vJJUsFTVrzXr3FQ_j2qyk75/view",
+   "topics": [
+    "Communication Skills",
+    "Lab 6",
+    "✓ Materials & Methods",
+    "✓ Results",
+    "Research Proposal",
+    "Research Paper",
+    "Case Report/ Case Series",
+    "(Basic Structure)"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Different types of scientific writing.",
+     "Give a clear overview of what was done.",
+     "Give enough information to replicate the study (like a recipe!).",
+     "Be complete but make life easy for your reader!",
+     "Break into smaller sections with subheadings.",
+     "Cite a reference for commonly used methods."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Display in a flow diagram or table where possible.",
+       "You may use jargon and the passive voice more liberally in the methods section.",
+       "Clear enough to be understood by non-technical reader."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Use flow diagrams or tables to help simplify explanations of methods.",
+       "Passive voice and jargon are OK.",
+       "Summarize what the data show."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Break into subsections, with headings (if needed).",
+       "Complement the information that is already in tables and figures.",
+       "Give precise values that are not available in the figure."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Reserve information about what you did for the methods section.",
+       "In particular, do not discuss the rationale for statistical analyses within the Results section.",
+       "Reserve comments on the meaning of your results for the discussion section."
+      ]
+     }
+    ],
+    "revision": [
+     "Display in a flow diagram or table where possible.",
+     "You may use jargon and the passive voice more liberally in the methods section.",
+     "Clear enough to be understood by non-technical reader.",
+     "Past tense to describe what you did in your study.",
+     "But use present tense to describe how data are presented in the paper.",
+     "Accurate and complete account of what you did in the lab and what materials you used.",
+     "Cite a reference for commonly used methods or previously used methods rather than explaining all the details.",
+     "Use flow diagrams or tables to help simplify explanations of methods."
+    ],
+    "definitions": []
+   },
+   "mcqs": [
+    {
+     "prompt": "Report the percent change or percent difference if absolute ______ are given in the table.",
+     "options": [
+      "already",
+      "values",
+      "break",
+      "available"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Report the percent change or percent difference if absolute values are given in the table.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "But use present tense to ______ how data are presented in the paper.",
+     "options": [
+      "already",
+      "available",
+      "describe",
+      "break"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “But use present tense to describe how data are presented in the paper.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Avoid simply repeating the numbers that are ______ available in tables and figures.",
+     "options": [
+      "available",
+      "break",
+      "clear",
+      "already"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Avoid simply repeating the numbers that are already available in tables and figures.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Complement the information that is already in tables and ______.",
+     "options": [
+      "figures",
+      "break",
+      "clear",
+      "available"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Complement the information that is already in tables and figures.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Give precise values that are not ______ in the figure.",
+     "options": [
+      "break",
+      "available",
+      "commonly",
+      "clear"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Give precise values that are not available in the figure.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Passive voice and ______ are OK.",
+     "options": [
+      "break",
+      "clear",
+      "jargon",
+      "commonly"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Passive voice and jargon are OK.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Use the ______ tense for assertions that continue to be true, such as what the tables show, what you believe, and what the data suggest:.",
+     "options": [
+      "paper",
+      "passive",
+      "percent",
+      "present"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Use the present tense for assertions that continue to be true, such as what the tables show, what you believe, and what the data suggest:.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Cite a reference for ______ used methods or previously used methods rather than explaining all the details.",
+     "options": [
+      "commonly",
+      "clear",
+      "complete",
+      "break"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Cite a reference for commonly used methods or previously used methods rather than explaining all the details.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Give enough ______ to replicate the study (like a recipe!).",
+     "back": "Information",
+     "kind": "cloze"
+    },
+    {
+     "front": "Cite a reference for commonly used ______.",
+     "back": "Methods",
+     "kind": "cloze"
+    },
+    {
+     "front": "But use ______ tense to describe how data are presented in the paper.",
+     "back": "Present",
+     "kind": "cloze"
+    },
+    {
+     "front": "Use flow diagrams or ______ to help simplify explanations of methods.",
+     "back": "Tables",
+     "kind": "cloze"
+    },
+    {
+     "front": "Cite ______ or tables that present supporting data.",
+     "back": "Figures",
+     "kind": "cloze"
+    },
+    {
+     "front": "Don’t forget to talk about negative and control ______.",
+     "back": "Results",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ the term “significant” for statistically significant.",
+     "back": "Reserve",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "tutorial-9-sw",
+   "subject": "Scientific Writing & communication Skills",
+   "title": "Scientific Writing - Tutorial 9",
+   "kind": "practical",
+   "category": "practical",
+   "pages": 21,
+   "words": 250,
+   "driveId": "1aWrdWM-XCbIsQ5sZmic8YkYBgaydI6EI",
+   "driveUrl": "https://drive.google.com/file/d/1aWrdWM-XCbIsQ5sZmic8YkYBgaydI6EI/view",
+   "topics": [
+    "Communication Skills",
+    "Lab 7",
+    "(Basic Structure)",
+    "Discussion & Conclusion",
+    "DISCUSSION SECTION",
+    "The Discussion Section",
+    "In Journal Articles",
+    "In Encyclopedia Article"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Dr. Ola Emad Elazazy, Ph. D.",
+     "Lecturer of Biochemistry and Molecular.",
+     "Writing prompts for discussion section.",
+     "Discussion (like a good story) has a beginning, middle, and end.",
+     "BEGINNING: States answer and summarizes main findings.",
+     "MIDDLE: Explains answer and how it fits in with previous work."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "One paragraph statement of the point of the paper.",
+       "Reference format varies widely depending on the journal style guidelines.",
+       "Vancouver: (Bhopal R, Rankin J, McColl E, Thomas L, Kaner E, Stacy R, et al. The vexed question of authorship: view of researchers in a British medical faculty. BMJ."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "American Psychological Association (APA): (Bhopal, R., Rankin, J., McColl, E.,.",
+       "Thomas, L., Kaner, E., Stacy, R., Pearson, P., Vernon, B., & Rodgers, H. (1997). The vexed question of authorship: views of researchers in a British medical faculty. BMJ.",
+       "Modern Language Association (MLA): (Bhopal, R et al. “The vexed question of authorship: views of researchers in a British medical faculty.” BMJ (Clinical research ed.) vol. 314,7086 (1997): 1009-12.)."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "The use of an electronic reference management database is an essential tool for any writer. Because such programs will readily produce reference lists in a variety of styles and formats.",
+       "In Journal Article – With Digital Object Identifier (DOI).",
+       "Journal article as accessed and downloaded."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "See top of the page on the right-hand side: information regarding volume, issue number, year of publication, and name of journal.",
+       "Use a suitable search engine (Pubmed or Google Scholar) to open the paper:.",
+       "Copy the paper’s reference in 3 different formats (APA, Vancouver, MLA)."
+      ]
+     }
+    ],
+    "revision": [
+     "One paragraph statement of the point of the paper.",
+     "Reference format varies widely depending on the journal style guidelines.",
+     "Vancouver: (Bhopal R, Rankin J, McColl E, Thomas L, Kaner E, Stacy R, et al. The vexed question of authorship: view of researchers in a British medical faculty. BMJ.",
+     "American Psychological Association (APA): (Bhopal, R., Rankin, J., McColl, E.,.",
+     "Thomas, L., Kaner, E., Stacy, R., Pearson, P., Vernon, B., & Rodgers, H. (1997). The vexed question of authorship: views of researchers in a British medical faculty. BMJ.",
+     "Modern Language Association (MLA): (Bhopal, R et al. “The vexed question of authorship: views of researchers in a British medical faculty.” BMJ (Clinical research ed.) vol. 314,7086 (1997): 1009-12.).",
+     "The use of an electronic reference management database is an essential tool for any writer. Because such programs will readily produce reference lists in a variety of styles and formats.",
+     "In Journal Article – With Digital Object Identifier (DOI)."
+    ],
+    "definitions": [
+     {
+      "term": "BEGINNING",
+      "definition": "States answer and summarizes main findings."
+     },
+     {
+      "term": "MIDDLE",
+      "definition": "Explains answer and how it fits in with previous work."
+     },
+     {
+      "term": "Vancouver",
+      "definition": "(Bhopal R, Rankin J, McColl E, Thomas L, Kaner E, Stacy R, et al. The vexed question of authorship: view of researchers in a British medical faculty. BMJ."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "The use of an electronic reference management database is an essential tool for any writer. Because such programs will readily produce reference lists in a variety of styles and ______.",
+     "options": [
+      "answer",
+      "formats",
+      "association",
+      "article"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The use of an electronic reference management database is an essential tool for any writer. Because such programs will readily produce reference lists in a variety of styles and formats.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Vancouver: (Bhopal R, Rankin J, McColl E, Thomas L, Kaner E, Stacy R, et al. The vexed question of ______: view of researchers in a British medical faculty. BMJ.",
+     "options": [
+      "answer",
+      "article",
+      "authorship",
+      "association"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Vancouver: (Bhopal R, Rankin J, McColl E, Thomas L, Kaner E, Stacy R, et al. The vexed question of authorship: view of researchers in a British medical faculty. BMJ.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Modern Language ______ (MLA): (Bhopal, R et al. “The vexed question of authorship: views of researchers in a British medical faculty.” BMJ (Clinical research ed.) vol. 314,7086 (1997): 1009-12.).",
+     "options": [
+      "Answer",
+      "Article",
+      "Bhopal",
+      "Association"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Modern Language Association (MLA): (Bhopal, R et al. “The vexed question of authorship: views of researchers in a British medical faculty.” BMJ (Clinical research ed.) vol. 314,7086 (1997): 1009-12.).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Thomas, L., Kaner, E., Stacy, R., Pearson, P., Vernon, B., & Rodgers, H. (1997). The vexed question of authorship: views of researchers in a ______ medical faculty. BMJ.",
+     "options": [
+      "British",
+      "Article",
+      "Bhopal",
+      "Answer"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Thomas, L., Kaner, E., Stacy, R., Pearson, P., Vernon, B., & Rodgers, H. (1997). The vexed question of authorship: views of researchers in a British medical faculty. BMJ.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "See top of the page on the right-hand side: information regarding volume, issue number, year of publication, and name of ______.",
+     "options": [
+      "answer",
+      "journal",
+      "bhopal",
+      "article"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “See top of the page on the right-hand side: information regarding volume, issue number, year of publication, and name of journal.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Use a suitable search engine (Pubmed or Google Scholar) to open the ______:.",
+     "options": [
+      "answer",
+      "article",
+      "paper",
+      "bhopal"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Use a suitable search engine (Pubmed or Google Scholar) to open the paper:.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ (like a good story) has a beginning, middle, and end.",
+     "options": [
+      "Answer",
+      "Article",
+      "Bhopal",
+      "Discussion"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Discussion (like a good story) has a beginning, middle, and end.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "MIDDLE: Explains ______ and how it fits in with previous work.",
+     "options": [
+      "answer",
+      "bhopal",
+      "faculty",
+      "article"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “MIDDLE: Explains answer and how it fits in with previous work.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "BEGINNING",
+     "back": "States answer and summarizes main findings.",
+     "kind": "definition"
+    },
+    {
+     "front": "MIDDLE",
+     "back": "Explains answer and how it fits in with previous work.",
+     "kind": "definition"
+    },
+    {
+     "front": "Vancouver",
+     "back": "(Bhopal R, Rankin J, McColl E, Thomas L, Kaner E, Stacy R, et al. The vexed question of authorship: view of researchers in a British medical faculty. BMJ.",
+     "kind": "definition"
+    },
+    {
+     "front": "______ format varies widely depending on the journal style guidelines.",
+     "back": "Reference",
+     "kind": "cloze"
+    },
+    {
+     "front": "Vancouver: (Bhopal R, Rankin J, McColl E, Thomas L, Kaner E, Stacy R, et al. The vexed question of authorship: view of ______ in a British medical faculty. BMJ.",
+     "back": "Researchers",
+     "kind": "cloze"
+    },
+    {
+     "front": "American Psychological Association (APA): (______, R., Rankin, J., McColl, E.,.",
+     "back": "Bhopal",
+     "kind": "cloze"
+    },
+    {
+     "front": "Thomas, L., Kaner, E., Stacy, R., Pearson, P., Vernon, B., & Rodgers, H. (1997). The vexed question of ______: views of researchers in a British medical faculty. BMJ.",
+     "back": "Authorship",
+     "kind": "cloze"
+    },
+    {
+     "front": "Modern Language Association (MLA): (Bhopal, R et al. “The vexed ______ of authorship: views of researchers in a British medical faculty.” BMJ (Clinical research ed.) vol. 314,7086 (1997): 1009-12.).",
+     "back": "Question",
+     "kind": "cloze"
+    },
+    {
+     "front": "In ______ Article – With Digital Object Identifier (DOI).",
+     "back": "Journal",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
   },
   {
    "id": "bank-pharmacognosy-ii-herbs-mcq-booklet",
