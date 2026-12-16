@@ -1,0 +1,321 @@
+#!/usr/bin/env python3
+"""Offline content builder for StudyAI.
+
+Reads the plain text extracted from Ahmed's semester-3 lecture PDFs and writes
+src/data/content.json: subjects, lectures, summaries, MCQs and flashcards.
+
+Everything runs at build time. The app never calls an AI service at runtime, so
+nothing shipped needs a key or an account.
+
+Usage:  python3 tools/build_content.py <text-dir> > src/data/content.js
+"""
+import json
+import os
+import re
+import subprocess
+import sys
+from collections import Counter
+
+MANIFEST = {
+    "Pathology - Lecture 1 - Circulatory Disturbances": ("Pathology", "Lecture 1 - Circulatory Disturbances", "lecture", "1nMl-7btOgQRGVM26lmWSmqjeDD3PtOlg"),
+    "Pathology - Lecture 1 - Circulatory Disturbances - Mind Map": ("Pathology", "Lecture 1 - Mind Map", "summary", "1b1IaK9NkFnTLgs-730VYenMu9lxpax7k"),
+    "Pathology - Lecture 2 - Pathology of Blood": ("Pathology", "Lecture 2 - Pathology of Blood", "lecture", "1xgwpNiTgrEgaROfKfE6K13OOgsjMQ2Mk"),
+    "Pathology - Lecture 3 - CVS Part 1": ("Pathology", "Lecture 3 - CVS Part 1", "lecture", "13_PUxjJSfLFbkk2jL6n8IBGIgAWhs3PG"),
+    "Pathology - Respiratory System - Revision Sheet": ("Pathology", "Respiratory System - Revision Sheet", "sheet", "1POwz0f0riOLM39MlHdytxT3XNYomREgp"),
+    "Pathology - GIT - Revision Sheet": ("Pathology", "GIT - Revision Sheet", "sheet", "1i3W8b89GDBh6vLNHhh3tslnT1lvw7-8g"),
+    "Pathology - CVS Part II - Revision Sheet": ("Pathology", "CVS Part II - Revision Sheet", "sheet", "1SJD7-rhZPuec3bpZdqyr661a8Aa2Uebl"),
+    "Pathology - Circulatory Disturbances - Practical Slides": ("Pathology", "Circulatory Disturbances - Practical Slides", "practical", "1-c9plUphosyfGEf8hQUCIKmT7hPJdwCE"),
+    "Pathology - Respiratory - Practical Slides": ("Pathology", "Respiratory - Practical Slides", "practical", "1U45y5VU1-VrOpLd5Dzk6C7vPDluimUBW"),
+    "Pathology - GIT - Practical Slides": ("Pathology", "GIT - Practical Slides", "practical", "1t-q75geY0OiUYOWzdQUfM4t0L-1qf1cj"),
+    "Pathology - Blood - Practical Slides": ("Pathology", "Blood - Practical Slides", "practical", "1T3FqYMn_yWALJLT9sBPhaT0gq3tTV8Qy"),
+    "Pathology - CVS - Practical Slides": ("Pathology", "CVS - Practical Slides", "practical", "1ANxTJGoWBYSuUqopiXwi6zwD1n72n3Q2"),
+    "Dosage Forms and Pharmaceutics - Pharmaceutics I - Practical Notes": ("Dosage Forms and Pharmaceutics", "Pharmaceutics I - Practical Notes", "practical", "1UYgijvtXfOy1nfR7_kaQ1O9KDCO6eo29"),
+    "Dosage Forms I - Practical Master Revision Sheet": ("Dosage Forms and Pharmaceutics", "Practical Master Revision Sheet", "sheet", "1FfjLxtTH-kqZMNDIhYEN72tCamEc0LfM"),
+    "Dosage Forms and Pharmaceutics - Surfactants and Emulsions - Quiz with Answers": ("Dosage Forms and Pharmaceutics", "Surfactants and Emulsions - Quiz with Answers", "quiz", "1ePlPAju7EFv0Rq2O5eIIjB-5eBZbdsjS"),
+    "Pharmaceutics-I - Practical Notes - Solved Assignments": ("Dosage Forms and Pharmaceutics", "Pharmaceutics I - Solved Assignments", "sheet", "1bVYB_0s8Af6ZQWAu7-BRyyeJjfxb4e-A"),
+    "Pharmacognosy - Unorganized Drugs - Summary": ("Pharmacognosy", "Unorganized Drugs - Summary", "summary", "1ZMB02XKy8x5T-iWU4lma6IBmkBAqLhE6"),
+    "Pharmacognosy - Anomalous Roots - Specimen Index": ("Pharmacognosy", "Anomalous Roots - Specimen Index", "sheet", "1QhcPrWTrcXLMX-2osBQBwv6QBaupXSzF"),
+    "Organic Chemistry - Lecture 6 - Practice Questions": ("Organic Chemistry", "Lecture 6 - Practice Questions", "quiz", "1fwZF72ugcPBUgABdO5DnkUh-G13ycDWY"),
+    "Organic Chemistry - Lecture 7 - Practice Questions": ("Organic Chemistry", "Lecture 7 - Practice Questions", "quiz", "1wr4wqdLo5gjObYVLjDNd8uSz6NZHJv_3"),
+    "Analytical Chemistry - Labs 6-7 - Practical Reports": ("Analytical Chemistry", "Labs 6-7 - Practical Reports", "practical", "1HPKl2v52pyAlwkdCm87aGaTKi96POzdO"),
+}
+
+SUBJECT_META = {
+    "Pathology": {"code": "PAT", "accent": "#8175E8"},
+    "Dosage Forms and Pharmaceutics": {"code": "PHM", "accent": "#3D7BFF"},
+    "Pharmacognosy": {"code": "PHG", "accent": "#2FA98C"},
+    "Organic Chemistry": {"code": "ORG", "accent": "#E2884A"},
+    "Analytical Chemistry": {"code": "ANC", "accent": "#C45C7C"},
+}
+
+STOP = set("""a about above after again against all am an and any are as at be because been before being below between both but by can cannot could did do does doing down during each few for from further had has have having he her here hers herself him himself his how i if in into is it its itself just me more most my myself no nor not now of off on once only or other our ours out over own same she should so some such than that the their theirs them themselves then there these they this those through to too under until up very was we were what when where which while who whom why will with you your yours also may might must shall would using used use one two three four five fig figure table chapter lecture slide slides dr prof eg ie etc vs within among upon due per via page part first second third name type types term meaning example examples point points cause causes process features feature key drugs drug notes note summary revision sheet
+""".split())
+
+ARABIC = re.compile(r"[\u0600-\u06FF]")
+
+
+def clean_lines(raw):
+    raw = raw.replace("\f", "\n").replace("\u00ad", "")
+    lines = [re.sub(r"\s{2,}", " ", ln).strip() for ln in raw.split("\n")]
+    counts = Counter(ln for ln in lines if 3 <= len(ln) <= 70)
+    out = []
+    for ln in lines:
+        if not ln:
+            continue
+        if ARABIC.search(ln):
+            letters = len(re.findall(r"[A-Za-z\u0600-\u06FF]", ln))
+            if letters == 0 or len(ARABIC.findall(ln)) > letters * 0.25:
+                continue
+        if counts[ln] >= 4 and len(ln) < 70:
+            continue
+        if re.search(r"\bpage\s*\d+\b", ln, re.I) and len(ln) < 40:
+            continue
+        if re.fullmatch(r"[\d\s./|–-]{1,14}", ln):
+            continue
+        if len(re.sub(r"[^A-Za-z]", "", ln)) < 3:
+            continue
+        out.append(ln)
+    # merge wrapped lines: a line that ends without punctuation and the next starts lowercase
+    merged = []
+    for ln in out:
+        if merged and not merged[-1].endswith((".", ":", ";", "?", "!", ")")) and ln[:1].islower():
+            merged[-1] = merged[-1] + " " + ln
+        else:
+            merged.append(ln)
+    return merged
+
+
+def make_points(lines):
+    points, headings = [], []
+    for ln in lines:
+        is_heading = (
+            2 <= len(ln.split()) <= 8
+            and len(ln) <= 60
+            and not ln.endswith((".", ";", ",", ":"))
+            and (ln.isupper() or ln.istitle())
+            and not re.match(r"^\d", ln)
+        )
+        if is_heading:
+            headings.append(ln)
+            continue
+        for seg in re.split(r"\s*·\s*|;\s*", ln):
+            seg = re.sub(r"^\s*(?:[•\-–]|\d+[A-Za-z]?\.?)\s+", "", seg).strip()
+            seg = re.sub(r"^\d+[A-Za-z]?\s+", "", seg).strip()
+            if len(seg.split()) < 5:
+                continue
+            letters = len(re.findall(r"[A-Za-z]", seg))
+            if letters < len(seg) * 0.55:
+                continue
+            if len(re.findall(r"\d", seg)) > len(seg) * 0.35:
+                continue
+            if not seg[0].isalpha():
+                continue
+            if "|" in seg or seg.count("·") > 0:
+                continue
+            if seg[0].islower():
+                seg = seg[0].upper() + seg[1:]
+            if not seg.endswith((".", "!", "?")):
+                seg += "."
+            points.append(seg)
+    seen, uniq = set(), []
+    for p in points:
+        k = p.lower()[:70]
+        if k in seen:
+            continue
+        seen.add(k)
+        uniq.append(p)
+    return uniq, headings
+
+
+def terms_from(points):
+    words = Counter()
+    for p in points:
+        for w in re.findall(r"\b[A-Za-z][A-Za-z-]{4,}\b", p):
+            lw = w.lower()
+            if lw in STOP or lw.endswith(("ing", "ally")):
+                continue
+            words[lw] += 1
+    return {w for w, c in words.items() if c >= 2}
+
+
+def score(point, terms, idx, total):
+    lw = re.findall(r"\b[A-Za-z][A-Za-z-]{3,}\b", point.lower())
+    if not lw:
+        return 0.0
+    hits = sum(1 for w in lw if w in terms)
+    density = hits / (len(lw) ** 0.5)
+    positional = 1.0 if idx < total * 0.35 else 0.75
+    length = 1.0 if 7 <= len(lw) <= 26 else 0.7
+    signal = 1.3 if re.search(r"\b(is|are|refers to|means|defined as|causes|results in|characterized by|due to)\b", point, re.I) else 1.0
+    return density * positional * length * signal
+
+
+DEF_PATTERNS = [
+    re.compile(r"^(?:The\s+)?([A-Z][A-Za-z0-9\- ]{2,42}?)\s*:\s*(.{25,300})$"),
+    re.compile(r"^(?:The\s+)?([A-Z][A-Za-z0-9\- ]{2,42}?)\s+(?:is|are|refers to|means|is defined as|are defined as)\s+(.{25,300})$"),
+    re.compile(r"^([A-Z][A-Za-z0-9\- ]{2,42}?)\s*[–—-]\s*(.{25,300})$"),
+]
+
+
+def definitions(points, limit=12):
+    out, seen = [], set()
+    for p in points:
+        for pat in DEF_PATTERNS:
+            m = pat.match(p)
+            if not m:
+                continue
+            term = m.group(1).strip(" ,.")
+            body = m.group(2).strip()
+            if len(term.split()) > 5 or term.lower() in STOP or term.lower() in seen:
+                continue
+            if len(body.split()) < 6:
+                continue
+            seen.add(term.lower())
+            out.append({"term": term, "definition": body[:300]})
+            break
+        if len(out) >= limit:
+            break
+    return out
+
+
+def build_mcqs(points, terms, seed, limit=8):
+    pool = sorted(t for t in terms if 5 <= len(t) <= 20)
+    rng, mcqs, used = seed, [], set()
+    ranked = sorted(points, key=lambda x: (0 if re.search(r"\b(is|are|refers to|means|defined as)\b", x, re.I) else 1, -len(x.split())))
+    for p in ranked:
+        if len(mcqs) >= limit:
+            break
+        if len(p.split()) < 7:
+            continue
+        low = p.lower()
+        for t in pool:
+            if t in used:
+                continue
+            hits = re.findall(r"\b%s\b" % re.escape(t), low)
+            if len(hits) != 1:
+                continue
+            m = re.search(r"\b%s\b" % re.escape(t), p, re.I)
+            shown = p[m.start():m.end()]
+            distract = [d for d in pool if d != t and abs(len(d) - len(t)) <= 5 and d[:1] == t[:1] and d not in used][:3]
+            if len(distract) < 3:
+                distract = [d for d in pool if d != t and abs(len(d) - len(t)) <= 9 and d not in used][:3]
+            if len(distract) < 3:
+                break
+            blanked = p[:m.start()] + "______" + p[m.end():]
+            options = distract + [t]
+            rng = (rng * 1103515245 + 12345) & 0x7FFFFFFF
+            correct = rng % 4
+            options[correct], options[3] = options[3], options[correct]
+            words = len(p.split())
+            mcqs.append({
+                "prompt": blanked,
+                "options": [o.capitalize() if shown[:1].isupper() else o for o in options],
+                "answer": correct,
+                "explanation": "From the lecture: \u201c%s\u201d" % p,
+                "difficulty": "easy" if words <= 12 else ("hard" if words >= 24 else "medium"),
+            })
+            used.add(t)
+            break
+    return mcqs
+
+
+def build_cards(points, defs, terms, limit=14):
+    cards = [{"front": d["term"], "back": d["definition"], "kind": "definition"} for d in defs]
+    used = {d["term"].lower() for d in defs}
+    for p in points:
+        if len(cards) >= limit:
+            break
+        low = p.lower()
+        for t in sorted(terms, key=len, reverse=True):
+            if not (6 <= len(t) <= 20) or t in used:
+                continue
+            m = re.search(r"\b%s\b" % re.escape(t), low, re.I)
+            if not m:
+                continue
+            blanked = p[:m.start()] + "______" + p[m.end():]
+            if len(blanked.split()) < 6:
+                continue
+            cards.append({"front": blanked, "back": p[m.start():m.end()].capitalize(), "kind": "cloze"})
+            used.add(t)
+            break
+    return cards[:limit]
+
+
+def summarise(points, terms):
+    total = max(1, len(points))
+    scored = sorted(((score(p, terms, i, total), i, p) for i, p in enumerate(points)), reverse=True)
+    picked, seen = [], set()
+    for sc, i, p in scored:
+        k = p.lower()[:60]
+        if k in seen:
+            continue
+        seen.add(k)
+        picked.append((i, p))
+    picked.sort()
+    ordered = [p for _, p in picked]
+    key_points = ordered[:6]
+    sections = []
+    remaining = ordered[6:]
+    if remaining:
+        size = max(2, len(remaining) // 4)
+        for n in range(0, min(len(remaining), size * 4), size):
+            sections.append({"title": "Key ideas %d" % (len(sections) + 1), "points": remaining[n:n + size][:3]})
+    return key_points, sections, ordered[6:14]
+
+
+def main():
+    text_dir = sys.argv[1] if len(sys.argv) > 1 else "/tmp/raw"
+    subjects, lectures = {}, []
+    for stem, (subject, title, kind, drive_id) in MANIFEST.items():
+        path = os.path.join(text_dir, stem + ".txt")
+        if not os.path.exists(path):
+            continue
+        raw = open(path, encoding="utf-8", errors="ignore").read()
+        points, headings = make_points(clean_lines(raw))
+        words = sum(len(p.split()) for p in points)
+        pages = 0
+        pdf = os.path.join("/downloads", stem + ".pdf")
+        if os.path.exists(pdf):
+            try:
+                info = subprocess.run(["pdfinfo", pdf], capture_output=True, text=True).stdout
+                pages = int(re.search(r"Pages:\s+(\d+)", info).group(1))
+            except Exception:
+                pages = 0
+        entry = {
+            "id": re.sub(r"[^a-z0-9]+", "-", stem.lower()).strip("-"),
+            "subject": subject,
+            "title": title,
+            "kind": kind,
+            "pages": pages,
+            "words": words,
+            "driveId": drive_id,
+            "driveUrl": "https://drive.google.com/file/d/%s/view" % drive_id,
+            "topics": headings[:8],
+            "ready": len(points) >= 12,
+        }
+        if entry["ready"]:
+            terms = terms_from(points)
+            defs = definitions(points)
+            key_points, sections, revision = summarise(points, terms)
+            entry["summary"] = {"keyPoints": key_points, "sections": sections, "revision": revision, "definitions": defs}
+            entry["mcqs"] = build_mcqs(points, terms, seed=abs(hash(stem)) % 9973)
+            entry["cards"] = build_cards(points, defs, terms)
+            entry["readingMinutes"] = max(2, round(words / 160))
+            entry["ready"] = bool(entry["mcqs"]) and bool(entry["cards"])
+        lectures.append(entry)
+        s = subjects.setdefault(subject, {"name": subject, "code": SUBJECT_META[subject]["code"], "accent": SUBJECT_META[subject]["accent"], "lectures": 0, "ready": 0})
+        s["lectures"] += 1
+        s["ready"] += 1 if entry["ready"] else 0
+
+    payload = {
+        "generatedAt": "2026-12-16",
+        "source": "Ahmed's semester-3 lecture PDFs in Google Drive. Derived study material only; the PDFs stay in Drive.",
+        "subjects": list(subjects.values()),
+        "lectures": lectures,
+    }
+    # Shipped as an ES module so the app stays build-free in the browser.
+    sys.stdout.write("export default " + json.dumps(payload, ensure_ascii=False, indent=1) + ";\n")
+
+
+if __name__ == "__main__":
+    main()
