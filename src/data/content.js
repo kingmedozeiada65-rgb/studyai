@@ -36,6 +36,34 @@ export default {
    "accent": "#C45C7C",
    "lectures": 1,
    "ready": 0
+  },
+  {
+   "name": "Pharmacognosy-II",
+   "code": "PG2",
+   "accent": "#2FA98C",
+   "lectures": 2,
+   "ready": 2
+  },
+  {
+   "name": "Physiology & Pathophysiology",
+   "code": "PHP",
+   "accent": "#C45C7C",
+   "lectures": 1,
+   "ready": 1
+  },
+  {
+   "name": "Pharmaceutics-I",
+   "code": "PH1",
+   "accent": "#3D7BFF",
+   "lectures": 1,
+   "ready": 1
+  },
+  {
+   "name": "Scientific Writing & communication Skills",
+   "code": "SWC",
+   "accent": "#E2884A",
+   "lectures": 1,
+   "ready": 1
   }
  ],
  "lectures": [
@@ -163,12 +191,12 @@ export default {
     {
      "prompt": "Thrombosis: formation of a solid mass of ______ elements and fibrin within any part of the cardiovascular system. The mass is a thrombus.",
      "options": [
-      "accumulation",
-      "arterial",
       "blood",
-      "arteries"
+      "arterial",
+      "arteries",
+      "accumulation"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Thrombosis: formation of a solid mass of blood elements and fibrin within any part of the cardiovascular system. The mass is a thrombus.”",
      "difficulty": "medium"
     },
@@ -176,23 +204,23 @@ export default {
      "prompt": "Venous ______ is the most common type.",
      "options": [
       "accumulation",
-      "arterial",
+      "thrombus",
       "arteries",
-      "thrombus"
+      "arterial"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Venous thrombus is the most common type.”",
      "difficulty": "easy"
     },
     {
      "prompt": "______ has 5 causes: OP in blood ↓, OP in tissue ↑, HP in blood ↑, lymphatic obstruction, ↑ permeability.",
      "options": [
-      "Edema",
+      "Accumulation",
       "Arterial",
-      "Arteries",
-      "Accumulation"
+      "Edema",
+      "Arteries"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Edema has 5 causes: OP in blood ↓, OP in tissue ↑, HP in blood ↑, lymphatic obstruction, ↑ permeability.”",
      "difficulty": "medium"
     },
@@ -200,23 +228,23 @@ export default {
      "prompt": "Ischemia: deficient ______ blood supply to an organ or tissue due to partial or complete occlusion of its artery.",
      "options": [
       "accumulation",
-      "arterial",
+      "arteries",
       "collaterals",
-      "arteries"
+      "arterial"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Ischemia: deficient arterial blood supply to an organ or tissue due to partial or complete occlusion of its artery.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Hyperemia: increase in blood flow in an organ or tissue due to dilatation of ______ or arterioles.",
      "options": [
-      "accumulation",
-      "collaterals",
       "arteries",
-      "congestion"
+      "collaterals",
+      "congestion",
+      "accumulation"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Hyperemia: increase in blood flow in an organ or tissue due to dilatation of arteries or arterioles.”",
      "difficulty": "medium"
     },
@@ -224,23 +252,23 @@ export default {
      "prompt": "______: an area of coagulative necrosis (liquefactive in the brain) caused by sudden ischemia.",
      "options": [
       "Increased",
-      "Injury",
+      "Infarct",
       "Ischemia",
-      "Infarct"
+      "Injury"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Infarct: an area of coagulative necrosis (liquefactive in the brain) caused by sudden ischemia.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______: passive hyperemia due to engorgement of veins and venules by blood.",
      "options": [
-      "Congestion",
+      "Accumulation",
       "Collaterals",
-      "Endothelial",
-      "Accumulation"
+      "Congestion",
+      "Endothelial"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Congestion: passive hyperemia due to engorgement of veins and venules by blood.”",
      "difficulty": "easy"
     },
@@ -248,11 +276,11 @@ export default {
      "prompt": "Edema: ______ of fluid in interstitial tissue, serous cavities or lung alveoli.",
      "options": [
       "collaterals",
-      "accumulation",
+      "endothelial",
       "fluid",
-      "endothelial"
+      "accumulation"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Edema: accumulation of fluid in interstitial tissue, serous cavities or lung alveoli.”",
      "difficulty": "easy"
     }
@@ -702,24 +730,24 @@ export default {
     {
      "prompt": "When total WBC ______ is high, the rise can reflect malignant myeloblasts rather than functioning WBCs.",
      "options": [
-      "anemia",
+      "count",
       "blood",
       "deficiency",
-      "count"
+      "anemia"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “When total WBC count is high, the rise can reflect malignant myeloblasts rather than functioning WBCs.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Iron handling: Diet → stomach → duodenal absorption → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone ______ (RBC synthesis).",
      "options": [
+      "anemia",
       "marrow",
-      "blood",
       "deficiency",
-      "anemia"
+      "blood"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Iron handling: Diet → stomach → duodenal absorption → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone marrow (RBC synthesis).”",
      "difficulty": "medium"
     },
@@ -727,11 +755,11 @@ export default {
      "prompt": "Clinical: Weakness from ______, sore beefy tongue, CNS defects. Subacute combined degeneration of the spinal cord.",
      "options": [
       "blood",
+      "deficiency",
       "anemia",
-      "granulocyte",
-      "deficiency"
+      "granulocyte"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Clinical: Weakness from anemia, sore beefy tongue, CNS defects. Subacute combined degeneration of the spinal cord.”",
      "difficulty": "medium"
     },
@@ -740,34 +768,34 @@ export default {
      "options": [
       "deficiency",
       "granulocyte",
-      "blood",
-      "infection"
+      "infection",
+      "blood"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Reduced oxygen-carrying capacity of blood due to fewer RBCs or lower hemoglobin (Hb) concentration.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______: Koilonychia (spoon-shaped nails), cheilosis (cracks at mouth corners), smooth atrophic tongue.",
      "options": [
-      "Deficiency",
+      "Severe",
       "Granulocyte",
       "Infection",
-      "Severe"
+      "Deficiency"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Severe: Koilonychia (spoon-shaped nails), cheilosis (cracks at mouth corners), smooth atrophic tongue.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Severe ______ loss: Agranulocytosis. Clinical: Infection risk, chills, fever, fatigue, ulcers.",
      "options": [
+      "deficiency",
       "granulocyte",
-      "infection",
       "neutrophilia",
-      "deficiency"
+      "infection"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Severe granulocyte loss: Agranulocytosis. Clinical: Infection risk, chills, fever, fatigue, ulcers.”",
      "difficulty": "easy"
     },
@@ -775,11 +803,11 @@ export default {
      "prompt": "Bacterial ______. A marked reactive rise may be a leukemoid reaction.",
      "options": [
       "deficiency",
+      "neutrophilia",
       "infection",
-      "reactive",
-      "neutrophilia"
+      "reactive"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Bacterial infection. A marked reactive rise may be a leukemoid reaction.”",
      "difficulty": "easy"
     },
@@ -788,10 +816,10 @@ export default {
      "options": [
       "Deficiency",
       "Reactive",
-      "Neutrophilia",
-      "Shift"
+      "Shift",
+      "Neutrophilia"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Leukocytosis: ↑ WBC count. Neutrophilia: ↑ neutrophils (a granulocyte).”",
      "difficulty": "easy"
     }
@@ -963,11 +991,11 @@ export default {
      "prompt": "Atheromatous plaques in the intima of large and medium ______ thicken and stiffen the wall and protrude into the lumen.",
      "options": [
       "aldosterone",
-      "cells",
       "arteries",
-      "disease"
+      "disease",
+      "cells"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Atheromatous plaques in the intima of large and medium arteries thicken and stiffen the wall and protrude into the lumen.”",
      "difficulty": "medium"
     },
@@ -976,34 +1004,34 @@ export default {
      "options": [
       "aldosterone",
       "fibrinoid",
-      "macrophages",
-      "arteriolosclerosis"
+      "arteriolosclerosis",
+      "macrophages"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Small arteries / arterioles: Hyaline arteriolosclerosis, especially in kidneys. Homogeneous pink wall thickening, loss of wall detail and lumen narrowing.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Platelet mitogens → smooth muscle ______ migrate media → intima and proliferate.",
      "options": [
-      "cells",
+      "aldosterone",
       "disease",
       "fibrinoid",
-      "aldosterone"
+      "cells"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Platelet mitogens → smooth muscle cells migrate media → intima and proliferate.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Primary / essential / idiopathic: ≈95%, no specific cause, ______ >40 years.",
      "options": [
-      "aldosterone",
       "often",
+      "disease",
       "fibrinoid",
-      "disease"
+      "aldosterone"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Primary / essential / idiopathic: ≈95%, no specific cause, often >40 years.”",
      "difficulty": "easy"
     },
@@ -1011,11 +1039,11 @@ export default {
      "prompt": "Hyperplastic arteriolosclerosis: Concentric onion-skin thickening narrows the ______.",
      "options": [
       "aldosterone",
-      "disease",
       "lumen",
-      "fibrinoid"
+      "fibrinoid",
+      "disease"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Hyperplastic arteriolosclerosis: Concentric onion-skin thickening narrows the lumen.”",
      "difficulty": "easy"
     },
@@ -1024,34 +1052,34 @@ export default {
      "options": [
       "Aldosterone",
       "Disease",
-      "Fibrinoid",
-      "Macrophages"
+      "Macrophages",
+      "Fibrinoid"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Macrophages/SMCs release PDGF, TNF, FGF and IL-1.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Secondary: ≈5%, identifiable underlying ______, often renal.",
      "options": [
-      "disease",
+      "aldosterone",
       "fibrinoid",
       "intima",
-      "aldosterone"
+      "disease"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Secondary: ≈5%, identifiable underlying disease, often renal.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Monocytes enter the ______ and become macrophages.",
      "options": [
-      "aldosterone",
       "intima",
+      "fibrinoid",
       "malignant",
-      "fibrinoid"
+      "aldosterone"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Monocytes enter the intima and become macrophages.”",
      "difficulty": "easy"
     }
@@ -1246,23 +1274,23 @@ export default {
      "prompt": "______ of lung tissue due to the presence of intra-alveolar inflammatory exudate of infective origin.",
      "options": [
       "Blood",
-      "Children",
+      "Consolidation",
       "Exudate",
-      "Consolidation"
+      "Children"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Consolidation of lung tissue due to the presence of intra-alveolar inflammatory exudate of infective origin.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Systemic effect: exotoxin spreads in the ______ → injury to different organs.",
      "options": [
-      "blood",
+      "children",
       "exudate",
-      "inflammation",
-      "children"
+      "blood",
+      "inflammation"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Systemic effect: exotoxin spreads in the blood → injury to different organs.”",
      "difficulty": "easy"
     },
@@ -1270,23 +1298,23 @@ export default {
      "prompt": "Microscopic: bronchi, bronchioles and adjacent alveoli full of suppurative ______.",
      "options": [
       "children",
-      "exudate",
+      "inflammation",
       "multiple",
-      "inflammation"
+      "exudate"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Microscopic: bronchi, bronchioles and adjacent alveoli full of suppurative exudate.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Diffuse suppurative ______ of the tonsil and surrounding tissue.",
      "options": [
-      "children",
-      "multiple",
       "inflammation",
-      "pseudomembrane"
+      "multiple",
+      "pseudomembrane",
+      "children"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Diffuse suppurative inflammation of the tonsil and surrounding tissue.”",
      "difficulty": "easy"
     },
@@ -1294,23 +1322,23 @@ export default {
      "prompt": "Local effect: ______ in the upper respiratory tract (URT).",
      "options": [
       "children",
-      "multiple",
+      "pseudomembrane",
       "spread",
-      "pseudomembrane"
+      "multiple"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Local effect: pseudomembrane in the upper respiratory tract (URT).”",
      "difficulty": "easy"
     },
     {
      "prompt": "Acute ______ = Group A betahemolytic streptococci (most common).",
      "options": [
-      "tonsillitis",
+      "children",
       "multiple",
-      "spread",
-      "children"
+      "tonsillitis",
+      "spread"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Acute tonsillitis = Group A betahemolytic streptococci (most common).”",
      "difficulty": "easy"
     },
@@ -1318,23 +1346,23 @@ export default {
      "prompt": "Yellowish dots on the ______ = acute follicular tonsillitis.",
      "options": [
       "children",
-      "tonsil",
+      "multiple",
       "spread",
-      "multiple"
+      "tonsil"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Yellowish dots on the tonsil = acute follicular tonsillitis.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Diphtheria = C. diphtheriae, droplet, ______, incubation 1–7 days.",
      "options": [
-      "multiple",
-      "spread",
       "children",
-      "suppurative"
+      "spread",
+      "suppurative",
+      "multiple"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Diphtheria = C. diphtheriae, droplet, children, incubation 1–7 days.”",
      "difficulty": "easy"
     }
@@ -1401,8 +1429,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Abscess in the tonsil and surrounding ______. Unilateral.",
-     "back": "Tissue",
+     "front": "Abscess in the ______ and surrounding tissue. Unilateral.",
+     "back": "Tonsil",
      "kind": "cloze"
     },
     {
@@ -1756,12 +1784,12 @@ export default {
     {
      "prompt": "LV free wall rupture is the most common type of ______ rupture.",
      "options": [
-      "angina",
-      "blood",
       "myocardial",
-      "coronary"
+      "blood",
+      "coronary",
+      "angina"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “LV free wall rupture is the most common type of myocardial rupture.”",
      "difficulty": "easy"
     },
@@ -1769,23 +1797,23 @@ export default {
      "prompt": "Atherosclerosis is the major cause of reduced coronary ______ flow.",
      "options": [
       "angina",
-      "coronary",
+      "blood",
       "death",
-      "blood"
+      "coronary"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Atherosclerosis is the major cause of reduced coronary blood flow.”",
      "difficulty": "easy"
     },
     {
      "prompt": "IHD is an imbalance between cardiac blood supply ______.",
      "options": [
-      "ischemia",
+      "angina",
       "coronary",
-      "death",
-      "angina"
+      "ischemia",
+      "death"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “IHD is an imbalance between cardiac blood supply ischemia.”",
      "difficulty": "easy"
     },
@@ -1793,23 +1821,23 @@ export default {
      "prompt": "______ pain is relieved by rest or sublingual nitroglycerine.",
      "options": [
       "Coronary",
-      "Angina",
+      "Death",
       "Decreased",
-      "Death"
+      "Angina"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Angina pain is relieved by rest or sublingual nitroglycerine.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Angina is transient ischemia without myocyte ______.",
      "options": [
-      "coronary",
-      "decreased",
       "death",
-      "dysfunction"
+      "decreased",
+      "dysfunction",
+      "coronary"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Angina is transient ischemia without myocyte death.”",
      "difficulty": "easy"
     },
@@ -1817,23 +1845,23 @@ export default {
      "prompt": "Sudden occlusion of big ______ artery → VF.",
      "options": [
       "decreased",
-      "dysfunction",
+      "coronary",
       "failure",
-      "coronary"
+      "dysfunction"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Sudden occlusion of big coronary artery → VF.”",
      "difficulty": "easy"
     },
     {
      "prompt": "______ blood and oxygen supply to the myocardium.",
      "options": [
-      "Decreased",
+      "Dysfunction",
       "Failure",
-      "Myocyte",
-      "Dysfunction"
+      "Decreased",
+      "Myocyte"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Decreased blood and oxygen supply to the myocardium.”",
      "difficulty": "easy"
     },
@@ -1841,11 +1869,11 @@ export default {
      "prompt": "Transient myocardial ischemia insufficient to cause ______ death.",
      "options": [
       "dysfunction",
-      "myocyte",
+      "failure",
       "necrosis",
-      "failure"
+      "myocyte"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Transient myocardial ischemia insufficient to cause myocyte death.”",
      "difficulty": "easy"
     }
@@ -2124,12 +2152,12 @@ export default {
     {
      "prompt": "Glycerin of ______ acid is an admixture of glyceryl borate and glycerin, mixed while hot, because glyceryl borate is too viscid to be used alone – so it is used together with glycerin for use as a throat paint.",
      "options": [
-      "balance",
-      "benzoate",
       "boric",
-      "borate"
+      "benzoate",
+      "borate",
+      "balance"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Glycerin of boric acid is an admixture of glyceryl borate and glycerin, mixed while hot, because glyceryl borate is too viscid to be used alone – so it is used together with glycerin for use as a throat paint.”",
      "difficulty": "hard"
     },
@@ -2137,23 +2165,23 @@ export default {
      "prompt": "The ______ dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.",
      "options": [
       "acacia",
-      "acidic",
+      "adult",
       "action",
-      "adult"
+      "acidic"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “The adult dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.”",
      "difficulty": "hard"
     },
     {
      "prompt": "When a formula specifies a total amount, we may ______ how much of each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor:.",
      "options": [
-      "determine",
+      "daily",
       "dilution",
-      "directed",
-      "daily"
+      "determine",
+      "directed"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “When a formula specifies a total amount, we may determine how much of each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor:.”",
      "difficulty": "hard"
     },
@@ -2161,23 +2189,23 @@ export default {
      "prompt": "When a ______ specifies a total amount, we may determine how much each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor.",
      "options": [
       "factor",
-      "formula",
+      "filter",
       "final",
-      "filter"
+      "formula"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “When a formula specifies a total amount, we may determine how much each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor.”",
      "difficulty": "hard"
     },
     {
      "prompt": "A sulpha drug suspension ______ 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?",
      "options": [
-      "calamine",
-      "calculate",
       "contains",
-      "calculated"
+      "calculate",
+      "calculated",
+      "calamine"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “A sulpha drug suspension contains 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?”",
      "difficulty": "hard"
     },
@@ -2185,23 +2213,23 @@ export default {
      "prompt": "At temperatures above 150°C, glycerin instead forms Acrolein (CH2=CHCHO) – a colorless liquid, b.p. 52°C, with an extremely unpleasant smell resembling burning fats – so the ______ step is kept at or below 150°C.",
      "options": [
       "effect",
-      "elixir",
+      "evaporation",
       "emulsion",
-      "evaporation"
+      "elixir"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “At temperatures above 150°C, glycerin instead forms Acrolein (CH2=CHCHO) – a colorless liquid, b.p. 52°C, with an extremely unpleasant smell resembling burning fats – so the evaporation step is kept at or below 150°C.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The nomogram is used to determine BSA (in m²) from weight and height: the BSA is read where a straight line connecting the height and weight of the ______ intersects the surface-area column.",
      "options": [
-      "child",
+      "calamine",
       "calculate",
-      "calculated",
-      "calamine"
+      "child",
+      "calculated"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “The nomogram is used to determine BSA (in m²) from weight and height: the BSA is read where a straight line connecting the height and weight of the child intersects the surface-area column.”",
      "difficulty": "hard"
     },
@@ -2209,11 +2237,11 @@ export default {
      "prompt": "The term “percent” and its sign (%) mean “by the hundred” or “in a hundred” percentage ______ “rate per hundred.” So 50 percent (or 50%) and a percentage of 50 are equivalent expressions.",
      "options": [
       "magnesium",
-      "means",
+      "meals",
       "measure",
-      "meals"
+      "means"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “The term “percent” and its sign (%) mean “by the hundred” or “in a hundred” percentage means “rate per hundred.” So 50 percent (or 50%) and a percentage of 50 are equivalent expressions.”",
      "difficulty": "hard"
     }
@@ -2421,12 +2449,12 @@ export default {
     {
      "prompt": "Special modification. Peppermint oil is not soluble in water, so it cannot simply be stirred in. Talc acts as a distributing (levigating) ______: the oil coats the powder, the water extracts the oil from it, and the talc is then removed by filtration. This is why the preparation is filtered at all — the filter keeps the talc back, not the drug.",
      "options": [
-      "acacia",
       "agent",
+      "added",
       "addition",
-      "added"
+      "acacia"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Special modification. Peppermint oil is not soluble in water, so it cannot simply be stirred in. Talc acts as a distributing (levigating) agent: the oil coats the powder, the water extracts the oil from it, and the talc is then removed by filtration. This is why the preparation is filtered at all — the filter keeps the talc back, not the drug.”",
      "difficulty": "hard"
     },
@@ -2434,11 +2462,11 @@ export default {
      "prompt": "How this sheet is organised. Each part gives the shared principle once, then every preparation in that family as a card: prescription, calculations, procedure, use, label and the one thing that makes it ______. Part 5 is the identification table for exam questions that give you only the ingredients.",
      "options": [
       "daily",
-      "diagram",
       "different",
-      "dilute"
+      "dilute",
+      "diagram"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “How this sheet is organised. Each part gives the shared principle once, then every preparation in that family as a card: prescription, calculations, procedure, use, label and the one thing that makes it different. Part 5 is the identification table for exam questions that give you only the ingredients.”",
      "difficulty": "hard"
     },
@@ -2447,34 +2475,34 @@ export default {
      "options": [
       "calculation",
       "carbonate",
-      "cardamom",
-      "calamine"
+      "calamine",
+      "cardamom"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “A liquid preparation in which an insoluble solid is dispersed throughout a vehicle — it is not dissolved. The liquid looks uniform while it is being shaken and separates on standing. Three preparations in this sheet: the white mixture, the kaolin suspension and the calamine lotion (the suspension type).”",
      "difficulty": "hard"
     },
     {
      "prompt": "A suspended solid settles to the bottom on standing. If the ______ is not shaken, the first spoonfuls are weak liquid and the last ones are almost solid drug — an overdose. The label tells the patient to redisperse it so that every dose is the same.",
      "options": [
-      "bottle",
+      "beaker",
       "bicarbonate",
       "borax",
-      "beaker"
+      "bottle"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “A suspended solid settles to the bottom on standing. If the bottle is not shaken, the first spoonfuls are weak liquid and the last ones are almost solid drug — an overdose. The label tells the patient to redisperse it so that every dose is the same.”",
      "difficulty": "hard"
     },
     {
      "prompt": "A preparation in which the drug is completely dissolved in a vehicle, so the liquid is clear and uniform. Eight of the thirteen preparations in this sheet belong here: simple mixture, effervescent solution, mouthwash, simple syrup, peppermint water, mercurochrome paint, iodine tincture, sodium ______ ear drops.",
      "options": [
-      "acacia",
       "bicarbonate",
+      "added",
       "addition",
-      "added"
+      "acacia"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “A preparation in which the drug is completely dissolved in a vehicle, so the liquid is clear and uniform. Eight of the thirteen preparations in this sheet belong here: simple mixture, effervescent solution, mouthwash, simple syrup, peppermint water, mercurochrome paint, iodine tincture, sodium bicarbonate ear drops.”",
      "difficulty": "hard"
     },
@@ -2482,11 +2510,11 @@ export default {
      "prompt": "Same bottle, two numbers. Both are draughts, both are labelled white with the shake instruction, both take 5 g of gum. What changes is the row of the ratio table — fixed 4:2:1 against mineral 3:2:1 — and that pulls ______ other number with it.",
      "options": [
       "eight",
-      "emulsion",
       "every",
-      "external"
+      "external",
+      "emulsion"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Same bottle, two numbers. Both are draughts, both are labelled white with the shake instruction, both take 5 g of gum. What changes is the row of the ratio table — fixed 4:2:1 against mineral 3:2:1 — and that pulls every other number with it.”",
      "difficulty": "hard"
     },
@@ -2495,22 +2523,22 @@ export default {
      "options": [
       "acacia",
       "added",
-      "addition",
-      "alcohol"
+      "alcohol",
+      "addition"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “A solution is filtered while it is thin, never shaken, and its water is always what is left after the other liquids. The only things that change are the order the liquids go in and whether the drug dissolves in water or in alcohol.”",
      "difficulty": "hard"
     },
     {
      "prompt": "A liquid preparation in which one liquid is dispersed as tiny droplets through another liquid it will not mix with — here oil through water. A third substance, the emulsifying agent (gum ______), coats the droplets so they stay apart.",
      "options": [
-      "acacia",
+      "added",
       "addition",
       "adjust",
-      "added"
+      "acacia"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “A liquid preparation in which one liquid is dispersed as tiny droplets through another liquid it will not mix with — here oil through water. A third substance, the emulsifying agent (gum acacia), coats the droplets so they stay apart.”",
      "difficulty": "hard"
     }
@@ -2688,23 +2716,23 @@ export default {
      "prompt": "The ______ dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.",
      "options": [
       "aspirin",
-      "bottle",
+      "adult",
       "calculate",
-      "adult"
+      "bottle"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “The adult dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.”",
      "difficulty": "hard"
     },
     {
      "prompt": "They do not react with each other in ______ (no free acid, so no eﬀervescence, and no precipitate forms). Each simply dissolves in the vehicle, so plain dissolution is enough and no special compounding technique is needed.",
      "options": [
-      "solution",
+      "sodium",
       "strength",
-      "substance",
-      "sodium"
+      "solution",
+      "substance"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “They do not react with each other in solution (no free acid, so no eﬀervescence, and no precipitate forms). Each simply dissolves in the vehicle, so plain dissolution is enough and no special compounding technique is needed.”",
      "difficulty": "hard"
     },
@@ -2712,23 +2740,23 @@ export default {
      "prompt": "A sulpha drug suspension ______ 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?",
      "options": [
       "calculate",
-      "contains",
+      "chemical",
       "child",
-      "chemical"
+      "contains"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “A sulpha drug suspension contains 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?”",
      "difficulty": "hard"
     },
     {
      "prompt": "How many grams of a chemical are left in a 1-oz. (avoir.) ______ after enough of it has been used to make 2000 tablets, each containing 1/200 gr of the chemical?",
      "options": [
-      "aspirin",
-      "calculate",
       "bottle",
-      "chemical"
+      "calculate",
+      "chemical",
+      "aspirin"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “How many grams of a chemical are left in a 1-oz. (avoir.) bottle after enough of it has been used to make 2000 tablets, each containing 1/200 gr of the chemical?”",
      "difficulty": "hard"
     },
@@ -2736,23 +2764,23 @@ export default {
      "prompt": "The dose of mitocin injection is 20 mg per day. Using the nomogram, determine the daily dose for a ______ who weighs 144 lb and measures 68 inches in height.",
      "options": [
       "pharmacist",
-      "phenyl",
+      "patient",
       "potassium",
-      "patient"
+      "phenyl"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “The dose of mitocin injection is 20 mg per day. Using the nomogram, determine the daily dose for a patient who weighs 144 lb and measures 68 inches in height.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The contents of two containers of ______ are weighed: 10℥, 5ʒ, 15 gr and 1 lb, 2℥, 2ʒ, 18 gr, respectively. What is the combined weight of the contents?",
      "options": [
-      "Aspirin",
+      "Calculate",
       "Chemical",
-      "Child",
-      "Calculate"
+      "Aspirin",
+      "Child"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “The contents of two containers of Aspirin are weighed: 10℥, 5ʒ, 15 gr and 1 lb, 2℥, 2ʒ, 18 gr, respectively. What is the combined weight of the contents?”",
      "difficulty": "hard"
     },
@@ -2760,23 +2788,23 @@ export default {
      "prompt": "If the adult dose of a drug is 100 mg, what would be the dose for a ______ with a BSA of 0.7 square meters?",
      "options": [
       "calculate",
-      "child",
+      "chemical",
       "citrate",
-      "chemical"
+      "child"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “If the adult dose of a drug is 100 mg, what would be the dose for a child with a BSA of 0.7 square meters?”",
      "difficulty": "hard"
     },
     {
      "prompt": "An alcoholic solution of a ______ has a specific gravity of 0.82. What is the ratio strength.",
      "options": [
-      "calculate",
-      "citrate",
       "chemical",
-      "elixir"
+      "citrate",
+      "elixir",
+      "calculate"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “An alcoholic solution of a chemical has a specific gravity of 0.82. What is the ratio strength.”",
      "difficulty": "medium"
     }
@@ -2823,8 +2851,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Aspirin ______ contain 325 mg of aspirin. How many tablets may be prepared from 5 kg of aspirin?",
-     "back": "Tablets",
+     "front": "______ tablets contain 325 mg of aspirin. How many tablets may be prepared from 5 kg of aspirin?",
+     "back": "Aspirin",
      "kind": "cloze"
     },
     {
@@ -3653,6 +3681,11142 @@ export default {
     "Corrected G (G’)"
    ],
    "ready": false
+  },
+  {
+   "id": "bank-pharmacognosy-ii-herbs-mcq-booklet",
+   "subject": "Pharmacognosy-II",
+   "title": "Pharmacognosy-II - Herbs MCQ Booklet",
+   "kind": "questionbank",
+   "category": "banks",
+   "pages": 0,
+   "words": 0,
+   "driveId": "1NzGAJ3NAHzHxviiT3CG-Tg2f5CI7MU3O",
+   "driveUrl": "https://drive.google.com/file/d/1NzGAJ3NAHzHxviiT3CG-Tg2f5CI7MU3O/view",
+   "sourceFile": "Herbs MCQ Booklet.pdf",
+   "topics": [],
+   "ready": true,
+   "courseAuthored": true,
+   "sections": [
+    {
+     "title": "Lecture 1 · Introduction to herbs",
+     "count": 37
+    },
+    {
+     "title": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,",
+     "count": 33
+    },
+    {
+     "title": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,",
+     "count": 44
+    },
+    {
+     "title": "Lecture 3 · Cannabis",
+     "count": 33
+    },
+    {
+     "title": "Lecture 3 · Miscellaneous herbs (Ruta, Milk thistle, Hypericum)",
+     "count": 19
+    },
+    {
+     "title": "Lecture 3 · Thallophytes: Ergot",
+     "count": 31
+    },
+    {
+     "title": "Lecture 4 · Marine natural products",
+     "count": 65
+    }
+   ],
+   "mcqs": [
+    {
+     "prompt": "In pharmacognosy, a herb is a drug formed of:",
+     "options": [
+      "only dried seeds",
+      "only the woody trunk and bark",
+      "a tender part of the plant axis (stem) together with leaves, flowers and fruits",
+      "only underground organs"
+     ],
+     "answer": 2,
+     "explanation": "a tender part of the plant axis (stem) together with leaves, flowers and fruits (Botany: non-woody stem that dies after fruiting.)",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "Which drug is an example of a whole undifferentiated plant body (thallus)?",
+     "options": [
+      "Cannabis",
+      "Lobelia",
+      "Mentha",
+      "Ergot"
+     ],
+     "answer": 3,
+     "explanation": "Ergot (Carrageen and Ergot are thallus herbs.)",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "Cannabis herb consists of:",
+     "options": [
+      "whole aerial parts",
+      "the upper part of the aerial shoot (tops)",
+      "the rhizome",
+      "the thallus"
+     ],
+     "answer": 1,
+     "explanation": "the upper part of the aerial shoot (tops) (Lobelia = whole aerial parts.)",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "Lobelia is an example of a herb consisting of:",
+     "options": [
+      "roots only",
+      "a thallus",
+      "whole aerial parts",
+      "tops only"
+     ],
+     "answer": 2,
+     "explanation": "whole aerial parts",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "Annual plants are also called:",
+     "options": [
+      "polycarpic",
+      "monocarpic",
+      "bicarpic",
+      "dicarpic"
+     ],
+     "answer": 1,
+     "explanation": "monocarpic",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "Which life-duration group has NO reserve food?",
+     "options": [
+      "perennial plants",
+      "biennial and perennial plants",
+      "annual plants",
+      "biennial plants"
+     ],
+     "answer": 2,
+     "explanation": "annual plants",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "Which pair are biennial plants (reserve food present)?",
+     "options": [
+      "Belladonna and Citrus",
+      "Mentha and Thyme",
+      "Umbelliferae and Citrus",
+      "Digitalis and sugar beet"
+     ],
+     "answer": 3,
+     "explanation": "Digitalis and sugar beet",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "Polycarpic plants that live for more than two years or indefinitely are:",
+     "options": [
+      "annual, e.g. sugar beet",
+      "perennial, e.g. Belladonna and Citrus",
+      "biennial, e.g. Digitalis",
+      "annual, e.g. Umbelliferae"
+     ],
+     "answer": 1,
+     "explanation": "perennial, e.g. Belladonna and Citrus",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "The points on the stem at which leaves arise are called:",
+     "options": [
+      "internodes",
+      "pith",
+      "nodes",
+      "stipes"
+     ],
+     "answer": 2,
+     "explanation": "nodes",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "A stem growing under the ground is termed:",
+     "options": [
+      "aerial",
+      "culm",
+      "runner",
+      "subterranean"
+     ],
+     "answer": 3,
+     "explanation": "subterranean",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "The quadrangular stem is characteristic of:",
+     "options": [
+      "Maize",
+      "Mentha",
+      "Thyme",
+      "Hyoscyamus"
+     ],
+     "answer": 1,
+     "explanation": "Mentha",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "A stem that is naturally winged (2-5 wings) is found in:",
+     "options": [
+      "Maize",
+      "Mentha",
+      "Thyme",
+      "Lobelia"
+     ],
+     "answer": 3,
+     "explanation": "Lobelia",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "Belladonna stem appears winged because of:",
+     "options": [
+      "dichotomous branching",
+      "secondary thickening",
+      "compression/shrinkage during drying",
+      "natural wings"
+     ],
+     "answer": 2,
+     "explanation": "compression/shrinkage during drying",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "A thick, fleshy stem due to stored water (succulent) is seen in:",
+     "options": [
+      "Mentha",
+      "Thyme",
+      "Hyoscyamus",
+      "Eucalyptus"
+     ],
+     "answer": 2,
+     "explanation": "Hyoscyamus",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "Woody stem covered with cork and with much secondary xylem is exemplified by:",
+     "options": [
+      "Mentha",
+      "Maize",
+      "Hyoscyamus",
+      "Eucalyptus"
+     ],
+     "answer": 3,
+     "explanation": "Eucalyptus",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "A small stem, woody below and herbaceous above, is called:",
+     "options": [
+      "suffruticose (e.g. Thyme)",
+      "succulent (e.g. Mentha)",
+      "culm (e.g. Maize)",
+      "runner (e.g. Strawberry)"
+     ],
+     "answer": 0,
+     "explanation": "suffruticose (e.g. Thyme)",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "A stem with hollow internodes and enlarged nodes (Graminae) is a:",
+     "options": [
+      "culm, e.g. Maize",
+      "creeping stem",
+      "runner, e.g. Strawberry",
+      "twining stem, e.g. Convolvulus"
+     ],
+     "answer": 0,
+     "explanation": "culm, e.g. Maize",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "A prostrate branch that roots at its end and gives a new shoot is a:",
+     "options": [
+      "climbing stem (Piper)",
+      "runner (Strawberry)",
+      "culm (Maize)",
+      "twining stem (Convolvulus)"
+     ],
+     "answer": 1,
+     "explanation": "runner (Strawberry)",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "A stem that attaches to a support by tendrils or hooks is:",
+     "options": [
+      "runner, e.g. Strawberry",
+      "climbing, e.g. Piper (pepper)",
+      "culm, e.g. Maize",
+      "twining, e.g. Convolvulus"
+     ],
+     "answer": 1,
+     "explanation": "climbing, e.g. Piper (pepper)",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "A stem that winds itself around a support is:",
+     "options": [
+      "runner (Strawberry)",
+      "climbing (Piper)",
+      "culm (Maize)",
+      "twining (Convolvulus)"
+     ],
+     "answer": 3,
+     "explanation": "twining (Convolvulus)",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "Monopodial branching is also known as:",
+     "options": [
+      "racemose or indefinite branching",
+      "dichotomous branching",
+      "cymose or definite branching",
+      "apical branching only"
+     ],
+     "answer": 0,
+     "explanation": "racemose or indefinite branching",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "In sympodial (cymose) branching:",
+     "options": [
+      "the main axis continues growing from the apical point",
+      "the main axis stops growing and axillary buds continue it",
+      "branches never form",
+      "the growing point splits into two equal branches"
+     ],
+     "answer": 1,
+     "explanation": "the main axis stops growing and axillary buds continue it",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "Dichotomous branching occurs in thallophytes such as:",
+     "options": [
+      "Maize",
+      "Mentha",
+      "Lobelia",
+      "Carrageen (Chondrus)"
+     ],
+     "answer": 3,
+     "explanation": "Carrageen (Chondrus)",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "A stem fracture that bends readily and breaks only by twisting is:",
+     "options": [
+      "splintery",
+      "flexible",
+      "fibrous",
+      "short"
+     ],
+     "answer": 1,
+     "explanation": "flexible",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "A fracture that breaks quickly and straight across with a smooth surface is:",
+     "options": [
+      "horny",
+      "short",
+      "fibrous",
+      "flexible"
+     ],
+     "answer": 1,
+     "explanation": "short",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "Which layer of the dicot stem has NO intercellular spaces?",
+     "options": [
+      "epidermis",
+      "outer cortex",
+      "pith",
+      "endodermis"
+     ],
+     "answer": 3,
+     "explanation": "endodermis",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "A starch sheath endodermis is typical of:",
+     "options": [
+      "Solanaceous herbs",
+      "Lobelia",
+      "Maize",
+      "Cinnamon"
+     ],
+     "answer": 0,
+     "explanation": "Solanaceous herbs",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "A Casparian strip (cutinised/lignified endodermis) is shown by:",
+     "options": [
+      "Lobelia",
+      "Solanaceous herbs",
+      "Mentha",
+      "Cannabis"
+     ],
+     "answer": 0,
+     "explanation": "Lobelia",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "The pericycle consists of isolated fibre groups in:",
+     "options": [
+      "Lobelia",
+      "Cinnamon",
+      "Maize",
+      "Solanum"
+     ],
+     "answer": 3,
+     "explanation": "Solanum (Cinnamon pericycle is occasionally sclerenchyma.)",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "The pericycle is occasionally sclerenchymatous in:",
+     "options": [
+      "Solanum",
+      "Cinnamon",
+      "Thyme",
+      "Lobelia"
+     ],
+     "answer": 1,
+     "explanation": "Cinnamon",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "All are types of vascular bundles EXCEPT:",
+     "options": [
+      "concentric",
+      "collateral",
+      "bicollateral",
+      "dichotomous"
+     ],
+     "answer": 3,
+     "explanation": "dichotomous",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "Regarding the monocot stem, which statement is correct?",
+     "options": [
+      "It has scattered vascular bundles",
+      "pericycle is the outer sheath of its vascular bundles",
+      "It has a distinct cortex",
+      "It has a single large vascular bundle"
+     ],
+     "answer": 0,
+     "explanation": "It has scattered vascular bundles (Monocot: scattered bundles, no distinct cortex, no pericycle.)",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "The cortex is narrow in dicots and is ______ in monocots:",
+     "options": [
+      "the only tissue present",
+      "very wide",
+      "absent",
+      "lignified only"
+     ],
+     "answer": 2,
+     "explanation": "absent",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "The stele includes:",
+     "options": [
+      "epidermis and cortex",
+      "endodermis and epidermis only",
+      "pericycle, vascular bundles and pith",
+      "cuticle and stomata"
+     ],
+     "answer": 2,
+     "explanation": "pericycle, vascular bundles and pith",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "The pith may contain all of the following EXCEPT:",
+     "options": [
+      "starch",
+      "calcium oxalate crystals",
+      "chlorophyll",
+      "mucilage or tannins"
+     ],
+     "answer": 2,
+     "explanation": "chlorophyll",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "The epidermis of the dicot stem is characterised by:",
+     "options": [
+      "cells without any cuticle",
+      "scattered bundles",
+      "polygonal axially elongated cells with cuticle, stomata and trichomes",
+      "an inner layer without intercellular spaces"
+     ],
+     "answer": 2,
+     "explanation": "polygonal axially elongated cells with cuticle, stomata and trichomes",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "Xylem is formed of:",
+     "options": [
+      "vessels, wood fibres, wood parenchyma and tracheids",
+      "collenchyma only",
+      "sieve tubes and phloem fibres",
+      "cambium only"
+     ],
+     "answer": 0,
+     "explanation": "vessels, wood fibres, wood parenchyma and tracheids",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction to herbs"
+    },
+    {
+     "prompt": "Peppermint consists of dried leaves and flowering tops of:",
+     "options": [
+      "Mentha viridis",
+      "Thymus vulgaris",
+      "Cymbopogon citratus",
+      "Mentha piperita"
+     ],
+     "answer": 3,
+     "explanation": "Mentha piperita",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Mentha and Thyme belong to family:",
+     "options": [
+      "Labiatae (Lamiaceae)",
+      "Solanaceae",
+      "Graminae",
+      "Apocynaceae"
+     ],
+     "answer": 0,
+     "explanation": "Labiatae (Lamiaceae)",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "The stem outline of Mentha is:",
+     "options": [
+      "quadrangular",
+      "winged",
+      "triangular",
+      "circular"
+     ],
+     "answer": 0,
+     "explanation": "quadrangular",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Which herb has a circular, greyish-brown or purplish hairy stem?",
+     "options": [
+      "Thyme",
+      "Lobelia",
+      "Mentha",
+      "Hyoscyamus"
+     ],
+     "answer": 0,
+     "explanation": "Thyme",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "The stem kind of Mentha is:",
+     "options": [
+      "woody",
+      "succulent",
+      "herbaceous",
+      "fruticose"
+     ],
+     "answer": 2,
+     "explanation": "herbaceous",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Thyme stem is described (Lecture 2) as:",
+     "options": [
+      "culm",
+      "succulent",
+      "fruticose",
+      "herbaceous"
+     ],
+     "answer": 2,
+     "explanation": "fruticose",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Leaves of both Mentha and Thyme are:",
+     "options": [
+      "whorled",
+      "spiral",
+      "opposite decussate",
+      "alternate"
+     ],
+     "answer": 2,
+     "explanation": "opposite decussate",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Which herb has sharply serrate leaf margins?",
+     "options": [
+      "Mentha",
+      "Half bar",
+      "Ephedra",
+      "Thyme"
+     ],
+     "answer": 0,
+     "explanation": "Mentha",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Thyme leaves have a(n) ______ margin:",
+     "options": [
+      "crenate",
+      "sharply serrate",
+      "dentate",
+      "entire"
+     ],
+     "answer": 3,
+     "explanation": "entire",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Mentha leaves are green with:",
+     "options": [
+      "a purplish tinge",
+      "a greyish tinge",
+      "red margins",
+      "yellow veins"
+     ],
+     "answer": 0,
+     "explanation": "a purplish tinge",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Histology of Mentha stem shows:",
+     "options": [
+      "no cortex",
+      "collenchyma in the corners, narrow xylem and wide pith",
+      "scattered bundles",
+      "continuous collenchyma, narrow pith and wide xylem"
+     ],
+     "answer": 1,
+     "explanation": "collenchyma in the corners, narrow xylem and wide pith",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Histology of Thyme stem shows:",
+     "options": [
+      "continuous collenchyma layer, narrow pith and wide xylem",
+      "collenchyma in corners with wide pith",
+      "scattered bundles",
+      "wide cortex only"
+     ],
+     "answer": 0,
+     "explanation": "continuous collenchyma layer, narrow pith and wide xylem",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Which is characteristic of Mentha powder?",
+     "options": [
+      "Labiaceous hair, capitate hair and diacytic stomata",
+      "shaggy glandular hair",
+      "clavate hair and anisocytic stomata",
+      "cystolith hair only"
+     ],
+     "answer": 0,
+     "explanation": "Labiaceous hair, capitate hair and diacytic stomata",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "The main volatile-oil constituents of Mentha are:",
+     "options": [
+      "carvone",
+      "citral",
+      "thymol and carvacrol",
+      "free menthol, menthol esters and menthone"
+     ],
+     "answer": 3,
+     "explanation": "free menthol, menthol esters and menthone",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Thyme volatile oil is rich in the phenolic compounds:",
+     "options": [
+      "menthol and menthone",
+      "geranial and neral",
+      "hyoscyamine and hyoscine",
+      "thymol and carvacrol"
+     ],
+     "answer": 3,
+     "explanation": "thymol and carvacrol",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Which herb is rich in volatile PHENOLIC compounds?",
+     "options": [
+      "Hyoscyamus",
+      "Thyme",
+      "Half bar",
+      "Mentha"
+     ],
+     "answer": 1,
+     "explanation": "Thyme",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Peppermint oil, to relieve colonic spasm and bowel irritability, is given as:",
+     "options": [
+      "eye drops",
+      "suppository only",
+      "injection",
+      "enteric-coated capsules"
+     ],
+     "answer": 3,
+     "explanation": "enteric-coated capsules",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Menthol acts locally on the skin by:",
+     "options": [
+      "blocking Na+ channels",
+      "inhibiting COX",
+      "dilating the pupil",
+      "stimulating cold-sensitive nerves (cooling, local anesthetic)"
+     ],
+     "answer": 3,
+     "explanation": "stimulating cold-sensitive nerves (cooling, local anesthetic)",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Which herb is antimicrobial and anthelmintic?",
+     "options": [
+      "Lemongrass",
+      "Ruta",
+      "Mentha",
+      "Thyme"
+     ],
+     "answer": 3,
+     "explanation": "Thyme",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Thyme is used as an expectorant in:",
+     "options": [
+      "epilepsy",
+      "hypertension",
+      "gout",
+      "whooping cough and bronchitis"
+     ],
+     "answer": 3,
+     "explanation": "whooping cough and bronchitis",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Volatile oil in the microchemical Sudan III test gives:",
+     "options": [
+      "red colour",
+      "no colour",
+      "violet colour",
+      "blue colour"
+     ],
+     "answer": 0,
+     "explanation": "red colour",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Menthol crystals + vanillin/H2SO4 give:",
+     "options": [
+      "orange-yellow colour (violet on adding water)",
+      "deep bluish green colour",
+      "violet-red colour",
+      "blue colour in acid layer"
+     ],
+     "answer": 0,
+     "explanation": "orange-yellow colour (violet on adding water)",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Thymol + glacial acetic acid + conc. H2SO4 gives violet; adding 1 drop HNO3 gives:",
+     "options": [
+      "red colour",
+      "blue precipitate",
+      "deep bluish green colour",
+      "yellow fluorescence"
+     ],
+     "answer": 2,
+     "explanation": "deep bluish green colour",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Japanese peppermint (Mentha canadensis var. piperascens) contains menthol but:",
+     "options": [
+      "does NOT give golden-yellow colour with glacial acetic acid + 0.3% HNO3",
+      "is free from menthol",
+      "contains 50% carvone",
+      "is bright green with no purple tinge"
+     ],
+     "answer": 0,
+     "explanation": "does NOT give golden-yellow colour with glacial acetic acid + 0.3% HNO3",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Menthene is:",
+     "options": [
+      "a tropane alkaloid",
+      "dementholized peppermint oil used as an adulterant",
+      "the active principle of spearmint",
+      "a piperidine alkaloid"
+     ],
+     "answer": 1,
+     "explanation": "dementholized peppermint oil used as an adulterant",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Spearmint (Mentha viridis / M. spicata) contains about 50% of:",
+     "options": [
+      "citral",
+      "thymol",
+      "carvone",
+      "menthol"
+     ],
+     "answer": 2,
+     "explanation": "carvone",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Spearmint is mainly used in:",
+     "options": [
+      "weight loss",
+      "toothpaste, mouthwash and chewing gum",
+      "leukemia therapy",
+      "labour induction"
+     ],
+     "answer": 1,
+     "explanation": "toothpaste, mouthwash and chewing gum",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Half bar is obtained from:",
+     "options": [
+      "Mentha piperita (Labiatae)",
+      "Cymbopogon citratus (Graminae)",
+      "Thymus vulgaris (Labiatae)",
+      "Cymbopogon proximus (Graminae)"
+     ],
+     "answer": 3,
+     "explanation": "Cymbopogon proximus (Graminae)",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Which herb is used for renal colic and removal of ureteric calculi?",
+     "options": [
+      "Hyoscyamus",
+      "Half bar",
+      "Thyme",
+      "Mentha"
+     ],
+     "answer": 1,
+     "explanation": "Half bar",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Half bar volatile oil is rich in:",
+     "options": [
+      "citral",
+      "sesquiterpenes and triterpenes",
+      "thymol",
+      "menthol"
+     ],
+     "answer": 1,
+     "explanation": "sesquiterpenes and triterpenes",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Lemongrass (Cymbopogon citratus) volatile oil is rich in:",
+     "options": [
+      "citral (geranial and neral)",
+      "menthone",
+      "carvacrol",
+      "carvone"
+     ],
+     "answer": 0,
+     "explanation": "citral (geranial and neral)",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Lemongrass is used as:",
+     "options": [
+      "respiratory stimulant in newborns",
+      "diuretic, emmenagogue, sedative and carminative",
+      "oxytocic",
+      "treatment of leukemia in children"
+     ],
+     "answer": 1,
+     "explanation": "diuretic, emmenagogue, sedative and carminative",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "All are CORRECT about Mentha EXCEPT:",
+     "options": [
+      "leaves are opposite decussate",
+      "stem outline is circular",
+      "leaves are sharply serrate",
+      "stem kind is herbaceous"
+     ],
+     "answer": 1,
+     "explanation": "stem outline is circular (Mentha stem is quadrangular.)",
+     "difficulty": "course",
+     "section": "Lecture 2 · Volatile-oil herbs (Mentha, Thyme, Half bar,"
+    },
+    {
+     "prompt": "Hyoscyamus muticus belongs to family:",
+     "options": [
+      "Campanulaceae",
+      "Ephedraceae",
+      "Solanaceae",
+      "Apocynaceae"
+     ],
+     "answer": 2,
+     "explanation": "Solanaceae",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Egyptian henbane consists of:",
+     "options": [
+      "dried whole plant",
+      "sclerotium of a fungus",
+      "dried leaves and flowering tops of Hyoscyamus muticus",
+      "dried young twigs"
+     ],
+     "answer": 2,
+     "explanation": "dried leaves and flowering tops of Hyoscyamus muticus",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Hyoscyamus stem is:",
+     "options": [
+      "quadrangular and purple",
+      "cylindrical, greyish yellow, hairy and hollow",
+      "circular and fruticose",
+      "winged with 2-5 wings"
+     ],
+     "answer": 1,
+     "explanation": "cylindrical, greyish yellow, hairy and hollow",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Hyoscyamus leaf venation is pinnate with main side veins at an angle of:",
+     "options": [
+      "parallel",
+      "10 degrees",
+      "90 degrees",
+      "45 degrees to the midrib"
+     ],
+     "answer": 3,
+     "explanation": "45 degrees to the midrib",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Which microscopical feature belongs to Hyoscyamus?",
+     "options": [
+      "non-glandular unicellular hairs as key feature",
+      "labiaceous hair and diacytic stomata",
+      "clavate hair, anisocytic stomata and twin prism",
+      "cystolith hair"
+     ],
+     "answer": 2,
+     "explanation": "clavate hair, anisocytic stomata and twin prism",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "The main alkaloids of Hyoscyamus are:",
+     "options": [
+      "tropane alkaloids (hyoscyamine, hyoscine, atropine)",
+      "indole alkaloids",
+      "piperidine alkaloids",
+      "phenylalkylamines"
+     ],
+     "answer": 0,
+     "explanation": "tropane alkaloids (hyoscyamine, hyoscine, atropine)",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Hyoscyamus has a ______ action:",
+     "options": [
+      "sympathomimetic",
+      "oxytocic",
+      "parasympatholytic",
+      "parasympathomimetic"
+     ],
+     "answer": 2,
+     "explanation": "parasympatholytic",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Hyoscyamus is combined with purgatives such as senna in order to:",
+     "options": [
+      "prevent diarrhea",
+      "increase their potency",
+      "stimulate the uterus",
+      "relieve their gripping effect"
+     ],
+     "answer": 3,
+     "explanation": "relieve their gripping effect",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Which constituent gives Hyoscyamus its cerebral and spinal sedative action?",
+     "options": [
+      "lobeline",
+      "hyoscine",
+      "ephedrine",
+      "atropine"
+     ],
+     "answer": 1,
+     "explanation": "hyoscine",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "The special test for Solanaceous alkaloids is:",
+     "options": [
+      "Chen's test",
+      "Vitali-Morin test (violet colour)",
+      "Van Urk test",
+      "Beam's test"
+     ],
+     "answer": 1,
+     "explanation": "Vitali-Morin test (violet colour)",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Vitali-Morin test involves:",
+     "options": [
+      "evaporation with conc. HNO3, cooling, then 1 drop 10% alcoholic KOH",
+      "acidified ether and Na2CO3",
+      "petroleum benzene and alc. KOH",
+      "CuSO4 and NaOH"
+     ],
+     "answer": 0,
+     "explanation": "evaporation with conc. HNO3, cooling, then 1 drop 10% alcoholic KOH",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Mayer's reagent gives with alkaloids:",
+     "options": [
+      "violet colour",
+      "tree-like crystals",
+      "blue colour",
+      "creamy white turbidity or precipitate"
+     ],
+     "answer": 3,
+     "explanation": "creamy white turbidity or precipitate",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Vinca herb is obtained from:",
+     "options": [
+      "Lobelia inflata, Campanulaceae",
+      "Catharanthus roseus (Vinca rosea), Apocynaceae",
+      "Ephedra sinica, Ephedraceae",
+      "Hyoscyamus muticus, Solanaceae"
+     ],
+     "answer": 1,
+     "explanation": "Catharanthus roseus (Vinca rosea), Apocynaceae",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "The main diagnostic key of Vinca is:",
+     "options": [
+      "labiaceous hair",
+      "clavate hairs",
+      "non-glandular unicellular hairs on stem and leaves",
+      "shaggy glandular hair"
+     ],
+     "answer": 2,
+     "explanation": "non-glandular unicellular hairs on stem and leaves",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Vinca contains mainly ______ alkaloids:",
+     "options": [
+      "phenylalkylamine",
+      "tropane",
+      "indole (terpenoid indole)",
+      "piperidine"
+     ],
+     "answer": 2,
+     "explanation": "indole (terpenoid indole)",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Which herb is rich in indole alkaloids?",
+     "options": [
+      "Lobelia",
+      "Vinca",
+      "Hyoscyamus",
+      "Ephedra"
+     ],
+     "answer": 1,
+     "explanation": "Vinca",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Vincristine is used for:",
+     "options": [
+      "hypertension",
+      "breast cancer",
+      "acute lymphoid leukemia in children",
+      "Hodgkin's disease only"
+     ],
+     "answer": 2,
+     "explanation": "acute lymphoid leukemia in children",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Vinblastine is used mainly for:",
+     "options": [
+      "asthma",
+      "acute lymphoid leukemia in children",
+      "cerebral circulation",
+      "neoplasms and Hodgkin's disease"
+     ],
+     "answer": 3,
+     "explanation": "neoplasms and Hodgkin's disease",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Vincamine has:",
+     "options": [
+      "vasoregulatory action on cerebral circulation",
+      "bronchodilator action",
+      "anti-smoking action",
+      "anticancer action"
+     ],
+     "answer": 0,
+     "explanation": "vasoregulatory action on cerebral circulation",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Ajmalicine (Vinca roots) is reported to treat:",
+     "options": [
+      "leukemia",
+      "migraine",
+      "hypertension",
+      "depression"
+     ],
+     "answer": 2,
+     "explanation": "hypertension",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Ajmalicine and serpentine are found mainly in Vinca:",
+     "options": [
+      "flowers",
+      "seeds",
+      "leaves only",
+      "roots"
+     ],
+     "answer": 3,
+     "explanation": "roots",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Vinblastine can be converted to vincristine:",
+     "options": [
+      "never",
+      "chemically or microbiologically",
+      "only by heating",
+      "only by extraction"
+     ],
+     "answer": 1,
+     "explanation": "chemically or microbiologically",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Rocidin in Vinca is:",
+     "options": [
+      "a coumarin",
+      "a volatile oil",
+      "an anthocyanin in the flower",
+      "an alkaloid in the root"
+     ],
+     "answer": 2,
+     "explanation": "an anthocyanin in the flower",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Vinca shows more than ______ alkaloids:",
+     "options": [
+      "50",
+      "150",
+      "1000",
+      "15"
+     ],
+     "answer": 1,
+     "explanation": "150",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Lobelia inflata belongs to family:",
+     "options": [
+      "Campanulaceae",
+      "Labiatae",
+      "Solanaceae",
+      "Apocynaceae"
+     ],
+     "answer": 0,
+     "explanation": "Campanulaceae",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Lobelia is collected:",
+     "options": [
+      "before flowering",
+      "from roots in autumn",
+      "towards the end of the flowering stage",
+      "at the seedling stage"
+     ],
+     "answer": 2,
+     "explanation": "towards the end of the flowering stage",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Lobelia stem is:",
+     "options": [
+      "green to yellowish, angular, with 2-5 narrow wings",
+      "quadrangular and glabrous",
+      "circular and fruticose",
+      "cylindrical and hollow"
+     ],
+     "answer": 0,
+     "explanation": "green to yellowish, angular, with 2-5 narrow wings",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Lobelia leaves have:",
+     "options": [
+      "palmate shape",
+      "irregularly crenate margin with scattered stiff hairs",
+      "entire margin",
+      "sharply serrate margin"
+     ],
+     "answer": 1,
+     "explanation": "irregularly crenate margin with scattered stiff hairs",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "The main alkaloid of Lobelia is ______, a ______ alkaloid:",
+     "options": [
+      "ephedrine, piperidine",
+      "lobeline, indole",
+      "lobeline, tropane",
+      "lobeline, piperidine"
+     ],
+     "answer": 3,
+     "explanation": "lobeline, piperidine",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Lobeline is a:",
+     "options": [
+      "solid crystalline alkaloid only",
+      "volatile oil",
+      "glycoside",
+      "liquid alkaloid"
+     ],
+     "answer": 3,
+     "explanation": "liquid alkaloid",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Lobelia is used in anti-smoking preparations because it:",
+     "options": [
+      "is a sedative",
+      "substitutes for nicotine but is not addictive",
+      "lowers blood pressure",
+      "blocks Na channels"
+     ],
+     "answer": 1,
+     "explanation": "substitutes for nicotine but is not addictive",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Lobeline HCl injection is used for:",
+     "options": [
+      "migraine",
+      "labour induction",
+      "treatment of Hodgkin's",
+      "resuscitation of newborn infants (respiratory stimulant)"
+     ],
+     "answer": 3,
+     "explanation": "resuscitation of newborn infants (respiratory stimulant)",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Large doses of Lobelia cause:",
+     "options": [
+      "gangrene",
+      "convulsions of ergotism",
+      "hallucinations only",
+      "vomiting and cardiovascular collapse"
+     ],
+     "answer": 3,
+     "explanation": "vomiting and cardiovascular collapse",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Lobelia also contains:",
+     "options": [
+      "hypericin",
+      "citral",
+      "lobelic acid, resin, gum, lipids, vitamins A and C, manganese",
+      "silymarin"
+     ],
+     "answer": 2,
+     "explanation": "lobelic acid, resin, gum, lipids, vitamins A and C, manganese",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Ephedra sinica belongs to family:",
+     "options": [
+      "Rutaceae",
+      "Solanaceae",
+      "Labiatae",
+      "Ephedraceae"
+     ],
+     "answer": 3,
+     "explanation": "Ephedraceae",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Ephedra drug consists of:",
+     "options": [
+      "dried whole plant",
+      "dried leaves and flowering tops",
+      "dried aerial parts with fruits",
+      "dried young twigs"
+     ],
+     "answer": 3,
+     "explanation": "dried young twigs",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Ephedra contains ______ alkaloids:",
+     "options": [
+      "tropane",
+      "phenylalkylamine",
+      "piperidine",
+      "indole"
+     ],
+     "answer": 1,
+     "explanation": "phenylalkylamine",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Ephedrine acts as:",
+     "options": [
+      "a sympathomimetic like adrenaline",
+      "a Na+ channel blocker",
+      "a parasympatholytic",
+      "an oxytocic"
+     ],
+     "answer": 0,
+     "explanation": "a sympathomimetic like adrenaline",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Compared with adrenaline, ephedrine as a bronchodilator:",
+     "options": [
+      "has more prolonged action and can be given orally",
+      "is a sedative",
+      "cannot be given orally",
+      "is shorter acting"
+     ],
+     "answer": 0,
+     "explanation": "has more prolonged action and can be given orally",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Ephedra is used as a thermogenic drug in:",
+     "options": [
+      "migraine",
+      "weight loss (increases metabolism)",
+      "depression",
+      "hypertension"
+     ],
+     "answer": 1,
+     "explanation": "weight loss (increases metabolism)",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Side effects of Ephedra include:",
+     "options": [
+      "dry gangrene",
+      "bradycardia and sedation",
+      "tachycardia, insomnia and restlessness",
+      "hypotension only"
+     ],
+     "answer": 2,
+     "explanation": "tachycardia, insomnia and restlessness",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Chen's test for ephedrine gives:",
+     "options": [
+      "creamy white ppt",
+      "violet colour (ether layer purple, aqueous layer blue)",
+      "blue colour in acid layer",
+      "orange-yellow colour"
+     ],
+     "answer": 1,
+     "explanation": "violet colour (ether layer purple, aqueous layer blue)",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Dragendorff's reagent with ephedrine gives:",
+     "options": [
+      "red fluorescence",
+      "tree-like crystals",
+      "effervescence",
+      "violet colour"
+     ],
+     "answer": 1,
+     "explanation": "tree-like crystals",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Which herb is used for renal colic and removal of ureteric calculi (Lecture 2 question)?",
+     "options": [
+      "Half bar",
+      "Hyoscyamus",
+      "Thyme",
+      "Mentha"
+     ],
+     "answer": 0,
+     "explanation": "Half bar",
+     "difficulty": "course",
+     "section": "Lecture 2 · Alkaloid herbs (Hyoscyamus, Vinca, Lobelia,"
+    },
+    {
+     "prompt": "Cannabis herb consists of dried flowering and fruiting tops of:",
+     "options": [
+      "wild Cannabis roots",
+      "male plants of Cannabis sativa",
+      "Cannabis seeds only",
+      "cultivated female plants of Cannabis sativa var. indica"
+     ],
+     "answer": 3,
+     "explanation": "cultivated female plants of Cannabis sativa var. indica",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Family of Cannabis (as in the lecture):",
+     "options": [
+      "Labiatae",
+      "Cannabinaceae",
+      "Graminae",
+      "Solanaceae"
+     ],
+     "answer": 1,
+     "explanation": "Cannabinaceae",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Which is NOT a synonym of Cannabis?",
+     "options": [
+      "Indian hemp",
+      "Bhang",
+      "Mahuang",
+      "Ganjah"
+     ],
+     "answer": 2,
+     "explanation": "Mahuang",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "The characteristic leaf of Cannabis is:",
+     "options": [
+      "opposite decussate ovate",
+      "palmate with five separate serrated leaflets",
+      "pinnate with entire margin",
+      "linear with parallel veins"
+     ],
+     "answer": 1,
+     "explanation": "palmate with five separate serrated leaflets",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Why are female plants collected?",
+     "options": [
+      "they are easier to grow",
+      "males contain more cannabinoids",
+      "they contain higher THC content",
+      "they contain no resin"
+     ],
+     "answer": 2,
+     "explanation": "they contain higher THC content",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "In temperate climates Cannabis sativa is grown mainly for:",
+     "options": [
+      "bast fibres (hemp) and hemp seeds",
+      "volatile oil",
+      "high resin yield",
+      "alkaloids"
+     ],
+     "answer": 0,
+     "explanation": "bast fibres (hemp) and hemp seeds",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "The cooler the climate, the ______ resin in the pistillate tops:",
+     "options": [
+      "less",
+      "equal",
+      "no change in",
+      "more"
+     ],
+     "answer": 0,
+     "explanation": "less",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Cannabis tops are collected in:",
+     "options": [
+      "September only",
+      "June-July",
+      "November-December",
+      "February-March"
+     ],
+     "answer": 3,
+     "explanation": "February-March",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Cannabis preparation includes:",
+     "options": [
+      "steam distillation",
+      "fermentation",
+      "sun drying on roofs",
+      "tying in bundles, pressing, shade drying and packing in wooden cases"
+     ],
+     "answer": 3,
+     "explanation": "tying in bundles, pressing, shade drying and packing in wooden cases",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Marijuana is prepared from:",
+     "options": [
+      "the dried resin only",
+      "dried flowering tops and leaves of the female plant",
+      "the roots",
+      "the seeds"
+     ],
+     "answer": 1,
+     "explanation": "dried flowering tops and leaves of the female plant",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "THC content of marijuana is:",
+     "options": [
+      "0.5-5%",
+      "20-30%",
+      "5-8%",
+      "none"
+     ],
+     "answer": 0,
+     "explanation": "0.5-5%",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Hashish is:",
+     "options": [
+      "dried leaves only",
+      "hemp fibre",
+      "seed oil",
+      "the dried cannabis resin, light brown to black"
+     ],
+     "answer": 3,
+     "explanation": "the dried cannabis resin, light brown to black",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "THC content of hashish is:",
+     "options": [
+      "0.01%",
+      "0.5-5%",
+      "50%",
+      "5-8%"
+     ],
+     "answer": 3,
+     "explanation": "5-8%",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "The glandular trichome of Cannabis has a head of:",
+     "options": [
+      "a single cell",
+      "a unicellular clavate hair",
+      "8-16 radiating club-shaped cells",
+      "2-4 cells"
+     ],
+     "answer": 2,
+     "explanation": "8-16 radiating club-shaped cells",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "The glandular shaggy hair of Cannabis contains:",
+     "options": [
+      "calcium oxalate",
+      "CaCO3",
+      "the active constituent THC",
+      "starch"
+     ],
+     "answer": 2,
+     "explanation": "the active constituent THC",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Cystolith hairs of Cannabis contain:",
+     "options": [
+      "silica",
+      "CaCO3",
+      "THC",
+      "Ca oxalate"
+     ],
+     "answer": 1,
+     "explanation": "CaCO3",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Leaf tissue of Cannabis shows:",
+     "options": [
+      "cluster crystals of calcium oxalate",
+      "prisms only",
+      "raphides",
+      "starch grains only"
+     ],
+     "answer": 0,
+     "explanation": "cluster crystals of calcium oxalate",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Reddish fragments of Cannabis powder are:",
+     "options": [
+      "pollen",
+      "cystoliths",
+      "glandular hair",
+      "papillose stigma"
+     ],
+     "answer": 3,
+     "explanation": "papillose stigma",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Cannabis powder also shows:",
+     "options": [
+      "sclereids of seed coat",
+      "laticiferous vessels and pericyclic fibres",
+      "diacytic stomata",
+      "twin prism"
+     ],
+     "answer": 1,
+     "explanation": "laticiferous vessels and pericyclic fibres",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "THC is most abundant on:",
+     "options": [
+      "roots",
+      "stems of male plants",
+      "the floral calyxes and bracts of female plants",
+      "male flowers"
+     ],
+     "answer": 2,
+     "explanation": "the floral calyxes and bracts of female plants",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "The euphoric principles of Cannabis are:",
+     "options": [
+      "cannabidiol only",
+      "silymarin",
+      "cannabinol and Δ9-THC",
+      "ephedrine"
+     ],
+     "answer": 2,
+     "explanation": "cannabinol and Δ9-THC",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Cannabis should be kept in tightly sealed containers because:",
+     "options": [
+      "it is volatile",
+      "it fluoresces",
+      "it absorbs water",
+      "its oxidase enzyme oxidizes cannabinoids"
+     ],
+     "answer": 3,
+     "explanation": "its oxidase enzyme oxidizes cannabinoids",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Effervescence of powdered Cannabis with HCl is due to:",
+     "options": [
+      "THC",
+      "calcium oxalate",
+      "calcium carbonate in cystoliths",
+      "resin"
+     ],
+     "answer": 2,
+     "explanation": "calcium carbonate in cystoliths",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Beam's test is performed with:",
+     "options": [
+      "Vitali-Morin reagents",
+      "petroleum benzene extract then alcoholic KOH",
+      "acidified ether and Na2CO3",
+      "PDMAB and FeCl3"
+     ],
+     "answer": 1,
+     "explanation": "petroleum benzene extract then alcoholic KOH",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Beam's test is specific to ______ and does not react with ______:",
+     "options": [
+      "THC; cannabidiol",
+      "ergotamine; THC",
+      "cannabinol; cannabidiol",
+      "cannabidiol; THC"
+     ],
+     "answer": 3,
+     "explanation": "cannabidiol; THC",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "The colour obtained in Beam's test is:",
+     "options": [
+      "orange-yellow",
+      "blue",
+      "bluish green",
+      "violet-red"
+     ],
+     "answer": 3,
+     "explanation": "violet-red",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Cannabis is used as a sedative in:",
+     "options": [
+      "asthma",
+      "hypertension",
+      "heart failure",
+      "hysteria and mania"
+     ],
+     "answer": 3,
+     "explanation": "hysteria and mania",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Cannabis is used as an analgesic in:",
+     "options": [
+      "neuralgia",
+      "gout",
+      "migraine",
+      "renal colic"
+     ],
+     "answer": 0,
+     "explanation": "neuralgia",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Cannabis is described as narcotic but:",
+     "options": [
+      "not addictive as morphine",
+      "free of CNS effects",
+      "a pure depressant",
+      "more addictive than morphine"
+     ],
+     "answer": 0,
+     "explanation": "not addictive as morphine",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Cannabis relieves:",
+     "options": [
+      "chemotherapy-induced nausea and vomiting",
+      "diarrhea only",
+      "cough",
+      "heart burn"
+     ],
+     "answer": 0,
+     "explanation": "chemotherapy-induced nausea and vomiting",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Cannabis stimulates the appetite of:",
+     "options": [
+      "hypertensive patients",
+      "leukemia patients only",
+      "diabetic patients",
+      "AIDS patients"
+     ],
+     "answer": 3,
+     "explanation": "AIDS patients",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Large doses of Cannabis cause:",
+     "options": [
+      "gangrene",
+      "bradycardia only",
+      "sedation without effect",
+      "delirium and hallucinations"
+     ],
+     "answer": 3,
+     "explanation": "delirium and hallucinations",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Cannabidiol is anti-inflammatory and is used in:",
+     "options": [
+      "leukemia and Hodgkin's",
+      "asthma and hay fever",
+      "multiple sclerosis and epilepsy",
+      "hepatitis"
+     ],
+     "answer": 2,
+     "explanation": "multiple sclerosis and epilepsy",
+     "difficulty": "course",
+     "section": "Lecture 3 · Cannabis"
+    },
+    {
+     "prompt": "Ruta graveolens belongs to family:",
+     "options": [
+      "Asteraceae",
+      "Labiatae",
+      "Solanaceae",
+      "Rutaceae"
+     ],
+     "answer": 3,
+     "explanation": "Rutaceae",
+     "difficulty": "course",
+     "section": "Lecture 3 · Miscellaneous herbs (Ruta, Milk thistle, Hypericum)"
+    },
+    {
+     "prompt": "Ruta drug consists of:",
+     "options": [
+      "the dried or fresh whole plant",
+      "dried leaves only",
+      "bark",
+      "sclerotium"
+     ],
+     "answer": 0,
+     "explanation": "the dried or fresh whole plant",
+     "difficulty": "course",
+     "section": "Lecture 3 · Miscellaneous herbs (Ruta, Milk thistle, Hypericum)"
+    },
+    {
+     "prompt": "The flavonoid glycoside of Ruta is:",
+     "options": [
+      "silymarin",
+      "rutin",
+      "lobeline",
+      "hypericin"
+     ],
+     "answer": 1,
+     "explanation": "rutin",
+     "difficulty": "course",
+     "section": "Lecture 3 · Miscellaneous herbs (Ruta, Milk thistle, Hypericum)"
+    },
+    {
+     "prompt": "Ruta contains coumarin derivatives such as:",
+     "options": [
+      "thymol",
+      "bergapten and pyranocoumarin",
+      "citral",
+      "silybin and silydianin"
+     ],
+     "answer": 1,
+     "explanation": "bergapten and pyranocoumarin",
+     "difficulty": "course",
+     "section": "Lecture 3 · Miscellaneous herbs (Ruta, Milk thistle, Hypericum)"
+    },
+    {
+     "prompt": "The alkaloid of Ruta is:",
+     "options": [
+      "graveoline",
+      "ephedrine",
+      "vincristine",
+      "lobeline"
+     ],
+     "answer": 0,
+     "explanation": "graveoline",
+     "difficulty": "course",
+     "section": "Lecture 3 · Miscellaneous herbs (Ruta, Milk thistle, Hypericum)"
+    },
+    {
+     "prompt": "Ruta is used for:",
+     "options": [
+      "hepatitis",
+      "depression",
+      "leukemia",
+      "strengthening capillaries and treating chronic venous insufficiency/varicose veins"
+     ],
+     "answer": 3,
+     "explanation": "strengthening capillaries and treating chronic venous insufficiency/varicose veins",
+     "difficulty": "course",
+     "section": "Lecture 3 · Miscellaneous herbs (Ruta, Milk thistle, Hypericum)"
+    },
+    {
+     "prompt": "Ruta also has ______ actions:",
+     "options": [
+      "anti-smoking",
+      "sedative and hypnotic",
+      "oxytocic",
+      "anti-inflammatory and diuretic"
+     ],
+     "answer": 3,
+     "explanation": "anti-inflammatory and diuretic",
+     "difficulty": "course",
+     "section": "Lecture 3 · Miscellaneous herbs (Ruta, Milk thistle, Hypericum)"
+    },
+    {
+     "prompt": "Milk thistle is obtained from:",
+     "options": [
+      "Hypericum perforatum",
+      "Ruta graveolens",
+      "Silybum marianum (Asteraceae/Compositae)",
+      "Cannabis sativa"
+     ],
+     "answer": 2,
+     "explanation": "Silybum marianum (Asteraceae/Compositae)",
+     "difficulty": "course",
+     "section": "Lecture 3 · Miscellaneous herbs (Ruta, Milk thistle, Hypericum)"
+    },
+    {
+     "prompt": "Milk thistle consists of:",
+     "options": [
+      "bark",
+      "roots",
+      "dried leaves only",
+      "dried aerial parts with the fruits"
+     ],
+     "answer": 3,
+     "explanation": "dried aerial parts with the fruits",
+     "difficulty": "course",
+     "section": "Lecture 3 · Miscellaneous herbs (Ruta, Milk thistle, Hypericum)"
+    },
+    {
+     "prompt": "The flavonoid complex of milk thistle is:",
+     "options": [
+      "rutin",
+      "silymarin",
+      "cannabidiol",
+      "hypericin"
+     ],
+     "answer": 1,
+     "explanation": "silymarin",
+     "difficulty": "course",
+     "section": "Lecture 3 · Miscellaneous herbs (Ruta, Milk thistle, Hypericum)"
+    },
+    {
+     "prompt": "Which is a flavonolignan of milk thistle?",
+     "options": [
+      "bergapten",
+      "rutin",
+      "silybin",
+      "graveoline"
+     ],
+     "answer": 2,
+     "explanation": "silybin",
+     "difficulty": "course",
+     "section": "Lecture 3 · Miscellaneous herbs (Ruta, Milk thistle, Hypericum)"
+    },
+    {
+     "prompt": "Which is NOT a flavonoid/flavonolignan of milk thistle?",
+     "options": [
+      "apigenin",
+      "quercetin",
+      "hypericin",
+      "silychristin"
+     ],
+     "answer": 2,
+     "explanation": "hypericin",
+     "difficulty": "course",
+     "section": "Lecture 3 · Miscellaneous herbs (Ruta, Milk thistle, Hypericum)"
+    },
+    {
+     "prompt": "Sterols in milk thistle include:",
+     "options": [
+      "menthol and menthone",
+      "thymol and carvacrol",
+      "stigmasterol and β-sitosterol",
+      "ergosterol only"
+     ],
+     "answer": 2,
+     "explanation": "stigmasterol and β-sitosterol",
+     "difficulty": "course",
+     "section": "Lecture 3 · Miscellaneous herbs (Ruta, Milk thistle, Hypericum)"
+    },
+    {
+     "prompt": "Milk thistle is a supportive treatment for:",
+     "options": [
+      "hepatitis and liver cirrhosis induced by alcohol and drugs",
+      "renal colic",
+      "hypertension",
+      "migraine"
+     ],
+     "answer": 0,
+     "explanation": "hepatitis and liver cirrhosis induced by alcohol and drugs",
+     "difficulty": "course",
+     "section": "Lecture 3 · Miscellaneous herbs (Ruta, Milk thistle, Hypericum)"
+    },
+    {
+     "prompt": "The antidote for mushroom poisoning is:",
+     "options": [
+      "Hypericum",
+      "Lobelia",
+      "milk thistle",
+      "Ruta"
+     ],
+     "answer": 2,
+     "explanation": "milk thistle",
+     "difficulty": "course",
+     "section": "Lecture 3 · Miscellaneous herbs (Ruta, Milk thistle, Hypericum)"
+    },
+    {
+     "prompt": "Milk thistle also:",
+     "options": [
+      "causes hyperglycemia",
+      "lowers cholesterol and improves blood sugar",
+      "stimulates uterine contractions",
+      "raises cholesterol"
+     ],
+     "answer": 1,
+     "explanation": "lowers cholesterol and improves blood sugar",
+     "difficulty": "course",
+     "section": "Lecture 3 · Miscellaneous herbs (Ruta, Milk thistle, Hypericum)"
+    },
+    {
+     "prompt": "Hypericum perforatum is known as:",
+     "options": [
+      "Indian tobacco",
+      "milk thistle",
+      "rue",
+      "St John's wort"
+     ],
+     "answer": 3,
+     "explanation": "St John's wort",
+     "difficulty": "course",
+     "section": "Lecture 3 · Miscellaneous herbs (Ruta, Milk thistle, Hypericum)"
+    },
+    {
+     "prompt": "The active constituent of Hypericum is:",
+     "options": [
+      "lobeline",
+      "rutin",
+      "silymarin (flavonoid)",
+      "hypericin (anthraquinone glycoside)"
+     ],
+     "answer": 3,
+     "explanation": "hypericin (anthraquinone glycoside)",
+     "difficulty": "course",
+     "section": "Lecture 3 · Miscellaneous herbs (Ruta, Milk thistle, Hypericum)"
+    },
+    {
+     "prompt": "Hypericum is used as:",
+     "options": [
+      "an oxytocic",
+      "a bronchodilator",
+      "an antidepressant in mild and moderate depression",
+      "an antihypertensive"
+     ],
+     "answer": 2,
+     "explanation": "an antidepressant in mild and moderate depression",
+     "difficulty": "course",
+     "section": "Lecture 3 · Miscellaneous herbs (Ruta, Milk thistle, Hypericum)"
+    },
+    {
+     "prompt": "Thallophytes are lower plants that:",
+     "options": [
+      "all contain chlorophyll and vessels",
+      "are flowering plants",
+      "have true roots and leaves",
+      "are not differentiated into root, stem and leaves"
+     ],
+     "answer": 3,
+     "explanation": "are not differentiated into root, stem and leaves",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "Thallophytes include:",
+     "options": [
+      "cereals only",
+      "bacteria, algae, fungi and lichens",
+      "trees only",
+      "ferns and mosses only"
+     ],
+     "answer": 1,
+     "explanation": "bacteria, algae, fungi and lichens",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "Ergot is a fungus belonging to class:",
+     "options": [
+      "Phaeophyta",
+      "Basidiomycetes",
+      "Ascomycetes",
+      "Chlorophyta"
+     ],
+     "answer": 2,
+     "explanation": "Ascomycetes",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "Ergot of rye is the ______ of the fungus Claviceps purpurea:",
+     "options": [
+      "rhizome",
+      "sclerotium",
+      "thallus of algae",
+      "spore only"
+     ],
+     "answer": 1,
+     "explanation": "sclerotium",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "Ergot develops in the ______ of the rye plant:",
+     "options": [
+      "root",
+      "leaf",
+      "stem",
+      "ovary"
+     ],
+     "answer": 3,
+     "explanation": "ovary",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "Rye (Secale cereale) belongs to family:",
+     "options": [
+      "Gramineae",
+      "Labiatae",
+      "Claviceps",
+      "Solanaceae"
+     ],
+     "answer": 0,
+     "explanation": "Gramineae",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "The hard finger-like structure of ergot is called:",
+     "options": [
+      "thallus",
+      "sclerotium",
+      "stipe",
+      "hypha"
+     ],
+     "answer": 1,
+     "explanation": "sclerotium",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "Ergot alkaloids are ______ alkaloids:",
+     "options": [
+      "phenylalkylamine",
+      "tropane",
+      "piperidine",
+      "indole"
+     ],
+     "answer": 3,
+     "explanation": "indole",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "The number of pairs of isomeric alkaloids in ergot is:",
+     "options": [
+      "2",
+      "6 (1 water-soluble + 5 water-insoluble)",
+      "12",
+      "3"
+     ],
+     "answer": 1,
+     "explanation": "6 (1 water-soluble + 5 water-insoluble)",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "The water-soluble alkaloids of ergot are:",
+     "options": [
+      "ergosine and ergosinine",
+      "ergocristine and ergocristinine",
+      "ergometrine and ergometrinine",
+      "ergotamine and ergotaminine"
+     ],
+     "answer": 2,
+     "explanation": "ergometrine and ergometrinine",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "The ergotamine group includes:",
+     "options": [
+      "ergocornine/ergocorninine",
+      "ergometrine/ergometrinine",
+      "ergocryptine/ergocryptinine",
+      "ergotamine/ergotaminine and ergosine/ergosinine"
+     ],
+     "answer": 3,
+     "explanation": "ergotamine/ergotaminine and ergosine/ergosinine",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "The ergotoxine group includes 3 pairs:",
+     "options": [
+      "ergotoxine only",
+      "ergosine, ergometrine, ergocornine",
+      "ergotamine, ergosine, ergometrine",
+      "ergocristine, ergocryptine, ergocornine"
+     ],
+     "answer": 3,
+     "explanation": "ergocristine, ergocryptine, ergocornine",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "All ergot alkaloids are derivatives of:",
+     "options": [
+      "tropic acid",
+      "citral",
+      "piperidine",
+      "lysergic acid and isolysergic acid"
+     ],
+     "answer": 3,
+     "explanation": "lysergic acid and isolysergic acid",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "Ergot should yield about ______ total alkaloids calculated as ergotoxine:",
+     "options": [
+      "0.15%",
+      "15%",
+      "0.015%",
+      "1.5%"
+     ],
+     "answer": 0,
+     "explanation": "0.15%",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "The red colouring matter of ergot is:",
+     "options": [
+      "hypericin",
+      "fucoxanthin",
+      "rocidin",
+      "sclererythrin"
+     ],
+     "answer": 3,
+     "explanation": "sclererythrin",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "Sclererythrin is useful for:",
+     "options": [
+      "treating migraine",
+      "oxytocic action",
+      "synthesis of LSD",
+      "detecting ergot in cereals/flour"
+     ],
+     "answer": 3,
+     "explanation": "detecting ergot in cereals/flour",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "The ergotamine group is used to relieve:",
+     "options": [
+      "hypertension",
+      "migraine (alone or with caffeine)",
+      "postpartum hemorrhage",
+      "depression"
+     ],
+     "answer": 1,
+     "explanation": "migraine (alone or with caffeine)",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "Caffeine is combined with ergotamine to:",
+     "options": [
+      "reduce vomiting only",
+      "increase water solubility only",
+      "enhance absorption and potentiate analgesia",
+      "cause gangrene"
+     ],
+     "answer": 2,
+     "explanation": "enhance absorption and potentiate analgesia",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "Which group is oxytocic and reduces postpartum hemorrhage?",
+     "options": [
+      "ergometrine group",
+      "ergosterol",
+      "ergotoxine group",
+      "ergotamine group"
+     ],
+     "answer": 0,
+     "explanation": "ergometrine group",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "The ergotoxine group has ______ action:",
+     "options": [
+      "anti-migraine",
+      "antihypertensive",
+      "oxytocic",
+      "psychomimetic"
+     ],
+     "answer": 1,
+     "explanation": "antihypertensive",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "Lysergic acid is used in the synthesis of:",
+     "options": [
+      "LSD (hallucinogen)",
+      "vitamin D",
+      "atropine",
+      "morphine"
+     ],
+     "answer": 0,
+     "explanation": "LSD (hallucinogen)",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "Ergosterol is used in the synthesis of:",
+     "options": [
+      "LSD",
+      "silymarin",
+      "vitamin C",
+      "vitamin D"
+     ],
+     "answer": 3,
+     "explanation": "vitamin D",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "Ergotism results from:",
+     "options": [
+      "inhaling Cannabis smoke",
+      "jellyfish sting",
+      "eating pufferfish",
+      "ingestion of ergotized rye bread"
+     ],
+     "answer": 3,
+     "explanation": "ingestion of ergotized rye bread",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "St Anthony's fire is the ______ type of ergotism:",
+     "options": [
+      "gangrenous",
+      "respiratory",
+      "nervous",
+      "convulsive"
+     ],
+     "answer": 0,
+     "explanation": "gangrenous",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "Dry gangrene of peripheral parts after pain of the extremities characterises:",
+     "options": [
+      "Hyoscyamus poisoning",
+      "Lobelia toxicity",
+      "gangrenous ergotism",
+      "nervous ergotism"
+     ],
+     "answer": 2,
+     "explanation": "gangrenous ergotism",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "Paroxysmal epileptic-form convulsions characterise:",
+     "options": [
+      "ephedrine side effects",
+      "lobeline toxicity",
+      "gangrenous ergotism",
+      "nervous (convulsive) ergotism"
+     ],
+     "answer": 3,
+     "explanation": "nervous (convulsive) ergotism",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "Sclererythrin test gives ______ in the aqueous layer:",
+     "options": [
+      "blue colour",
+      "creamy white ppt",
+      "orange-yellow colour",
+      "reddish-violet colour"
+     ],
+     "answer": 3,
+     "explanation": "reddish-violet colour",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "Ergot under UV light shows:",
+     "options": [
+      "red-coloured fluorescence",
+      "no fluorescence",
+      "green fluorescence",
+      "blue fluorescence"
+     ],
+     "answer": 0,
+     "explanation": "red-coloured fluorescence",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "The Van Urk test for ergotoxine uses:",
+     "options": [
+      "PDMAB with FeCl3 in H2SO4",
+      "alcoholic KOH",
+      "vanillin/H2SO4",
+      "Dragendorff's reagent"
+     ],
+     "answer": 0,
+     "explanation": "PDMAB with FeCl3 in H2SO4",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "Van Urk test gives:",
+     "options": [
+      "violet in the ether layer",
+      "orange-yellow colour",
+      "red ppt",
+      "blue colour in the acid layer"
+     ],
+     "answer": 3,
+     "explanation": "blue colour in the acid layer",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "PDMAB stands for:",
+     "options": [
+      "phenyl dimethylamine",
+      "p-dimethylaminobenzoate",
+      "p-dimethylaminobenzaldehyde",
+      "polydimethylaminoborane"
+     ],
+     "answer": 2,
+     "explanation": "p-dimethylaminobenzaldehyde",
+     "difficulty": "course",
+     "section": "Lecture 3 · Thallophytes: Ergot"
+    },
+    {
+     "prompt": "Why did natural-product chemists turn to marine sources?",
+     "options": [
+      "banning of herbs",
+      "high cost of morphine",
+      "lack of land plants",
+      "growing resistance to antibiotics, antivirals, anti-inflammatory and anticancer drugs"
+     ],
+     "answer": 3,
+     "explanation": "growing resistance to antibiotics, antivirals, anti-inflammatory and anticancer drugs",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Oceans represent more than ______ of the earth surface:",
+     "options": [
+      "90%",
+      "30%",
+      "50%",
+      "70%"
+     ],
+     "answer": 3,
+     "explanation": "70%",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Marine natural products science started in:",
+     "options": [
+      "the 2000s",
+      "the late 1970s",
+      "the 1800s",
+      "the 1920s"
+     ],
+     "answer": 1,
+     "explanation": "the late 1970s",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Why did the science start so late?",
+     "options": [
+      "lack of solvents",
+      "no chemists were interested",
+      "no SCUBA diving or submarines before the early 1970s",
+      "no oceans existed"
+     ],
+     "answer": 2,
+     "explanation": "no SCUBA diving or submarines before the early 1970s",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Number of marine biopharmaceuticals approved and marketed (per the lecture):",
+     "options": [
+      "10",
+      "50",
+      "5",
+      "22"
+     ],
+     "answer": 0,
+     "explanation": "10",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Number of marine compounds in late clinical trials (per the lecture):",
+     "options": [
+      "3",
+      "10",
+      "22",
+      "100"
+     ],
+     "answer": 2,
+     "explanation": "22",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Near-shore marine organisms are collected by:",
+     "options": [
+      "nets from ships",
+      "submersibles",
+      "SCUBA only",
+      "hand or snorkeling"
+     ],
+     "answer": 3,
+     "explanation": "hand or snorkeling",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "SCUBA diving is used for samples up to:",
+     "options": [
+      "100 feet",
+      "1000 feet",
+      "5000 feet",
+      "10 feet"
+     ],
+     "answer": 0,
+     "explanation": "100 feet",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "SCUBA stands for:",
+     "options": [
+      "Self-Controlled Under Breath Apparatus",
+      "Submarine Contained Underwater Breathing Aid",
+      "Self-Contained Underwater Breathing Apparatus",
+      "Sea Collection Underwater Biological Apparatus"
+     ],
+     "answer": 2,
+     "explanation": "Self-Contained Underwater Breathing Apparatus",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Divers going deeper than 100 ft suffer from (slide term):",
+     "options": [
+      "gangrene",
+      "ergotism",
+      "hypercalcemia",
+      "azotemia: high nitrogen gas in the blood, with narcosis"
+     ],
+     "answer": 3,
+     "explanation": "azotemia: high nitrogen gas in the blood, with narcosis",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Samples from depths that SCUBA cannot reach are collected by:",
+     "options": [
+      "hand picking",
+      "submersibles",
+      "snorkeling",
+      "fishing nets only"
+     ],
+     "answer": 1,
+     "explanation": "submersibles",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Marine creatures keep their active secondary metabolites:",
+     "options": [
+      "inside their bodies, not continuously secreted to water",
+      "only in their shells",
+      "secreted continuously into water",
+      "only in their eggs"
+     ],
+     "answer": 0,
+     "explanation": "inside their bodies, not continuously secreted to water",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Marine active metabolites are generally:",
+     "options": [
+      "ionic salts only",
+      "water soluble",
+      "water insoluble",
+      "gaseous"
+     ],
+     "answer": 2,
+     "explanation": "water insoluble",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Marine samples are extracted by:",
+     "options": [
+      "steam distillation only",
+      "drying in sunlight only",
+      "boiling in water",
+      "homogenizing then extracting with a suitable organic solvent"
+     ],
+     "answer": 3,
+     "explanation": "homogenizing then extracting with a suitable organic solvent",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "The most famous preliminary biological screening for marine extracts is:",
+     "options": [
+      "anti-HIV assay",
+      "blood pressure assay",
+      "toxicity to brine shrimp",
+      "gram staining"
+     ],
+     "answer": 2,
+     "explanation": "toxicity to brine shrimp",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "A brine-shrimp-toxic extract must contain:",
+     "options": [
+      "only salts",
+      "no active compounds",
+      "only sugars",
+      "pharmacologically active compounds"
+     ],
+     "answer": 3,
+     "explanation": "pharmacologically active compounds",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Which is a later assay after brine shrimp screening?",
+     "options": [
+      "Beam's test",
+      "cytotoxicity",
+      "Vitali-Morin test",
+      "Van Urk test"
+     ],
+     "answer": 1,
+     "explanation": "cytotoxicity",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "The three main types of marine plants are:",
+     "options": [
+      "ferns, mosses and lichens",
+      "seagrasses, mangroves and algae (seaweeds)",
+      "sponges, corals and mollusks",
+      "fungi, bacteria and viruses"
+     ],
+     "answer": 1,
+     "explanation": "seagrasses, mangroves and algae (seaweeds)",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Marine plants get their nutrients:",
+     "options": [
+      "from the surrounding water; roots only anchor them",
+      "from sponges",
+      "through their roots like land plants",
+      "from sunlight only"
+     ],
+     "answer": 0,
+     "explanation": "from the surrounding water; roots only anchor them",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Seaweeds belong to kingdom:",
+     "options": [
+      "Fungi",
+      "Animalia",
+      "Plantae",
+      "Protista (not plants)"
+     ],
+     "answer": 3,
+     "explanation": "Protista (not plants)",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Seaweeds differ from plants in having:",
+     "options": [
+      "flowers and seeds",
+      "vascular bundles",
+      "true roots",
+      "no vascular system, roots, stems, leaves or flowers"
+     ],
+     "answer": 3,
+     "explanation": "no vascular system, roots, stems, leaves or flowers",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Seaweeds resemble plants in:",
+     "options": [
+      "having flowers",
+      "having true leaves",
+      "using chlorophyll for photosynthesis (with other pigments)",
+      "having xylem"
+     ],
+     "answer": 2,
+     "explanation": "using chlorophyll for photosynthesis (with other pigments)",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Some seaweeds can grow up to:",
+     "options": [
+      "60 metres",
+      "6 cm",
+      "6 metres only",
+      "600 metres"
+     ],
+     "answer": 0,
+     "explanation": "60 metres",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Brown algae (Phaeophyta) are coloured by ______ and live in ______ water:",
+     "options": [
+      "fucoxanthin; cold or temperate",
+      "chlorophyll; warm",
+      "fucoxanthin; hot",
+      "phycoerythrin; warm"
+     ],
+     "answer": 0,
+     "explanation": "fucoxanthin; cold or temperate",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Red algae (Rhodophyta) are tinted by:",
+     "options": [
+      "hypericin",
+      "fucoxanthin",
+      "chlorophyll only",
+      "phycoerythrin"
+     ],
+     "answer": 3,
+     "explanation": "phycoerythrin",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "The most common marine plant is:",
+     "options": [
+      "sponges",
+      "green algae (Chlorophyta)",
+      "brown algae",
+      "red algae"
+     ],
+     "answer": 1,
+     "explanation": "green algae (Chlorophyta)",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Which prefer warm water?",
+     "options": [
+      "only brown and red algae",
+      "brown algae only",
+      "no algae",
+      "green and red algae"
+     ],
+     "answer": 3,
+     "explanation": "green and red algae",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Some red algae adhere to corals and:",
+     "options": [
+      "produce tetrodotoxin",
+      "build reefs",
+      "cause ergotism",
+      "make hashish"
+     ],
+     "answer": 1,
+     "explanation": "build reefs",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Phylum Porifera includes:",
+     "options": [
+      "tunicates",
+      "sponges",
+      "corals",
+      "jellyfish"
+     ],
+     "answer": 1,
+     "explanation": "sponges",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "'Porifera' means:",
+     "options": [
+      "light-bearer",
+      "toxin-bearer",
+      "pore-bearer",
+      "shell-bearer"
+     ],
+     "answer": 2,
+     "explanation": "pore-bearer",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Sponges are:",
+     "options": [
+      "sessile filter feeders with no mouth",
+      "plants",
+      "fast swimming predators",
+      "vascular organisms"
+     ],
+     "answer": 0,
+     "explanation": "sessile filter feeders with no mouth",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Why don't sponges react when disturbed?",
+     "options": [
+      "they have no nervous system",
+      "they are plants",
+      "they have a thick shell",
+      "they are poisonous"
+     ],
+     "answer": 0,
+     "explanation": "they have no nervous system",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Sponges are considered the ______ animal group alive:",
+     "options": [
+      "most advanced",
+      "most primitive",
+      "largest",
+      "fastest"
+     ],
+     "answer": 1,
+     "explanation": "most primitive",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Polyhalogenated monoterpenes (red algae) are:",
+     "options": [
+      "cytotoxic",
+      "oxytocic",
+      "antiviral",
+      "antidepressant"
+     ],
+     "answer": 0,
+     "explanation": "cytotoxic",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Nucleosides (adenine and cytosine derivatives) are obtained from:",
+     "options": [
+      "red algae, for inflammation",
+      "soft corals, for pain",
+      "jellyfish, for arrhythmia",
+      "sponges, and used for cancer"
+     ],
+     "answer": 3,
+     "explanation": "sponges, and used for cancer",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Polyethers/polyketides such as halichondrin B come from:",
+     "options": [
+      "soft corals",
+      "algae",
+      "tunicates",
+      "sponges"
+     ],
+     "answer": 3,
+     "explanation": "sponges",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Terpenoids from corals, sponges and green/brown algae are:",
+     "options": [
+      "anti-inflammatory",
+      "antiviral",
+      "cytotoxic only",
+      "anticancer only"
+     ],
+     "answer": 0,
+     "explanation": "anti-inflammatory",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Sterols are obtained from:",
+     "options": [
+      "sponges only",
+      "soft corals and green algae",
+      "red algae",
+      "jellyfish"
+     ],
+     "answer": 1,
+     "explanation": "soft corals and green algae",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Alkaloids are mainly the metabolites of:",
+     "options": [
+      "echinoderms",
+      "sponges",
+      "tunicates",
+      "algae"
+     ],
+     "answer": 2,
+     "explanation": "tunicates",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Tetrodotoxin is isolated from:",
+     "options": [
+      "red algae",
+      "pufferfish, octopuses and seastars",
+      "soft corals",
+      "sponges only"
+     ],
+     "answer": 1,
+     "explanation": "pufferfish, octopuses and seastars",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "The true producer of tetrodotoxin is:",
+     "options": [
+      "Streptomyces antibioticus",
+      "the pufferfish itself",
+      "Pseudoalteromonas, a gram-negative microorganism",
+      "a red alga"
+     ],
+     "answer": 2,
+     "explanation": "Pseudoalteromonas, a gram-negative microorganism",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Tetrodotoxin acts as a:",
+     "options": [
+      "K+ influx enhancer",
+      "voltage-gated Na+ channel blocker",
+      "microtubule stabilizer",
+      "COX inhibitor"
+     ],
+     "answer": 1,
+     "explanation": "voltage-gated Na+ channel blocker",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Tetrodotoxin is a potent ______ neurotoxin:",
+     "options": [
+      "tropane",
+      "indole",
+      "piperidine",
+      "guanidine"
+     ],
+     "answer": 3,
+     "explanation": "guanidine",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Tetrodotoxin (Halneuron, Wex) is used as a painkiller in:",
+     "options": [
+      "gout",
+      "cancer, at very low concentration",
+      "migraine",
+      "asthma"
+     ],
+     "answer": 1,
+     "explanation": "cancer, at very low concentration",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Tetrodotoxin is about ______ times more active than morphine:",
+     "options": [
+      "3000",
+      "300",
+      "30",
+      "3"
+     ],
+     "answer": 0,
+     "explanation": "3000",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Jellyfish toxins are:",
+     "options": [
+      "sterols",
+      "polyethers",
+      "alkaloids",
+      "polypeptides (main one: 47 amino acids)"
+     ],
+     "answer": 3,
+     "explanation": "polypeptides (main one: 47 amino acids)",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Jellyfish toxins act by:",
+     "options": [
+      "blocking Na+ channels",
+      "destabilizing microtubules",
+      "increasing K+ influx in nerves and cells",
+      "inhibiting DNA polymerase"
+     ],
+     "answer": 2,
+     "explanation": "increasing K+ influx in nerves and cells",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Jellyfish toxins may be lead drugs for:",
+     "options": [
+      "herpes",
+      "migraine",
+      "leukemia",
+      "cardiac arrhythmia"
+     ],
+     "answer": 3,
+     "explanation": "cardiac arrhythmia",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Cytarabine (Cytosar-U, Ara-C) is isolated from the sponge:",
+     "options": [
+      "Cryptotethya crypta",
+      "Pseudopterogorgia elisabethae",
+      "Halichondria",
+      "Chlamydomonas"
+     ],
+     "answer": 0,
+     "explanation": "Cryptotethya crypta",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Cytarabine is a(n) ______ derivative nucleoside:",
+     "options": [
+      "guanine",
+      "cytosine",
+      "adenine",
+      "thymine"
+     ],
+     "answer": 1,
+     "explanation": "cytosine",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Cytarabine is used in:",
+     "options": [
+      "breast cancer",
+      "chickenpox",
+      "acute myelocytic leukemia",
+      "herpes simplex"
+     ],
+     "answer": 2,
+     "explanation": "acute myelocytic leukemia",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Cytarabine's mechanism:",
+     "options": [
+      "antimetabolite that inhibits DNA polymerase",
+      "Na+ channel blockade",
+      "COX inhibition",
+      "microtubule destabilization"
+     ],
+     "answer": 0,
+     "explanation": "antimetabolite that inhibits DNA polymerase",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Vidarabine (Vira-A, Ara-A) is an ______ derivative:",
+     "options": [
+      "uracil",
+      "cytosine",
+      "guanine",
+      "adenine"
+     ],
+     "answer": 3,
+     "explanation": "adenine",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Vidarabine is isolated from ______ living on a Caribbean sponge:",
+     "options": [
+      "Claviceps purpurea",
+      "Streptomyces antibioticus",
+      "Pseudoalteromonas",
+      "Chlamydomonas"
+     ],
+     "answer": 1,
+     "explanation": "Streptomyces antibioticus",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Vidarabine is used for:",
+     "options": [
+      "acute myelocytic leukemia",
+      "breast cancer",
+      "arrhythmia",
+      "herpes simplex and varicella zoster (chickenpox) viruses"
+     ],
+     "answer": 3,
+     "explanation": "herpes simplex and varicella zoster (chickenpox) viruses",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Eribulin (Halaven) is inspired from:",
+     "options": [
+      "cytarabine",
+      "halichondrin B of Halichondria sponge",
+      "pseudopterosine",
+      "tetrodotoxin"
+     ],
+     "answer": 1,
+     "explanation": "halichondrin B of Halichondria sponge",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Eribulin is a:",
+     "options": [
+      "cytosine nucleoside for leukemia",
+      "peptide for arrhythmia",
+      "polyketide macrocyclic polyether for breast cancer",
+      "diterpene glycoside for skin care"
+     ],
+     "answer": 2,
+     "explanation": "polyketide macrocyclic polyether for breast cancer",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Eribulin acts by:",
+     "options": [
+      "inhibiting DNA polymerase",
+      "blocking Na+ channels",
+      "inhibiting COX",
+      "microtubule destabilization (anti-mitotic)"
+     ],
+     "answer": 3,
+     "explanation": "microtubule destabilization (anti-mitotic)",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Pseudopterosine A is a diterpene phenolic glycoside from:",
+     "options": [
+      "pufferfish",
+      "a sponge",
+      "red algae",
+      "the soft coral Pseudopterogorgia elisabethae (sea fan)"
+     ],
+     "answer": 3,
+     "explanation": "the soft coral Pseudopterogorgia elisabethae (sea fan)",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Pseudopterosine A:",
+     "options": [
+      "inhibits COX-I and COX-II (anti-inflammatory for skin care, analgesic)",
+      "destabilizes microtubules",
+      "blocks Na+ channels",
+      "inhibits DNA polymerase"
+     ],
+     "answer": 0,
+     "explanation": "inhibits COX-I and COX-II (anti-inflammatory for skin care, analgesic)",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "The 2026 Nobel Prize in Physiology or Medicine concerned:",
+     "options": [
+      "tetrodotoxin",
+      "light-gated ion channels (channelrhodopsin) and optogenetics",
+      "eribulin",
+      "cannabinoids"
+     ],
+     "answer": 1,
+     "explanation": "light-gated ion channels (channelrhodopsin) and optogenetics",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Channelrhodopsin was discovered in the green alga:",
+     "options": [
+      "Cryptotethya",
+      "Chondrus",
+      "Claviceps",
+      "Chlamydomonas"
+     ],
+     "answer": 3,
+     "explanation": "Chlamydomonas",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Channelrhodopsin acts as:",
+     "options": [
+      "a light sensor and ion channel opening in blue light",
+      "a COX enzyme",
+      "a DNA polymerase",
+      "a Na+ channel blocker"
+     ],
+     "answer": 0,
+     "explanation": "a light sensor and ion channel opening in blue light",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Chlamydomonas swims toward light using its:",
+     "options": [
+      "mouth",
+      "light-sensitive eyespot",
+      "roots",
+      "flagella-less body"
+     ],
+     "answer": 1,
+     "explanation": "light-sensitive eyespot",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    },
+    {
+     "prompt": "Optogenetics (Deisseroth) is being explored for:",
+     "options": [
+      "extracting menthol",
+      "treating ergotism",
+      "making hashish",
+      "restoring vision in retinal degeneration and studying epilepsy/Parkinson's"
+     ],
+     "answer": 3,
+     "explanation": "restoring vision in retinal degeneration and studying epilepsy/Parkinson's",
+     "difficulty": "course",
+     "section": "Lecture 4 · Marine natural products"
+    }
+   ],
+   "cards": [],
+   "summary": {
+    "keyPoints": [],
+    "sections": [],
+    "revision": [],
+    "definitions": []
+   }
+  },
+  {
+   "id": "bank-pharmacognosy-ii-barks-mcq-booklet",
+   "subject": "Pharmacognosy-II",
+   "title": "Pharmacognosy-II - Barks MCQ Booklet",
+   "kind": "questionbank",
+   "category": "banks",
+   "pages": 0,
+   "words": 0,
+   "driveId": "1ahvXV7G9iJAd-srhzFR5_7bqKhUfW-Vb",
+   "driveUrl": "https://drive.google.com/file/d/1ahvXV7G9iJAd-srhzFR5_7bqKhUfW-Vb/view",
+   "sourceFile": "Barks MCQ Booklet.pdf",
+   "topics": [],
+   "ready": true,
+   "courseAuthored": true,
+   "sections": [
+    {
+     "title": "Lecture 5 · Introduction to barks",
+     "count": 54
+    },
+    {
+     "title": "Lecture 5 · Cinchona and Pomegranate",
+     "count": 35
+    },
+    {
+     "title": "Lecture 5 · Cinnamon and Cassia",
+     "count": 29
+    },
+    {
+     "title": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis",
+     "count": 46
+    },
+    {
+     "title": "Lecture 6 · Wood, Quassia, Guaiacum and Galls",
+     "count": 50
+    }
+   ],
+   "mcqs": [
+    {
+     "prompt": "A bark is defined as:",
+     "options": [
+      "all tissues outside the cambium of woody plants",
+      "all tissues inside the cambium",
+      "the epidermis only",
+      "the pith and xylem"
+     ],
+     "answer": 0,
+     "explanation": "all tissues outside the cambium of woody plants",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Wood (lignum) is defined as:",
+     "options": [
+      "all tissues outside the cambium",
+      "all tissues inside the cambium",
+      "cork only",
+      "phloem and cortex"
+     ],
+     "answer": 1,
+     "explanation": "all tissues inside the cambium",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Which is the correct order of layers of a young stem (outside → in)?",
+     "options": [
+      "epidermis, primary cortex, pericycle, 1ry phloem, cambium, 1ry xylem, pith",
+      "pith, xylem, cambium, phloem, pericycle, cortex, epidermis",
+      "cortex, epidermis, phloem, xylem, cambium, pith, pericycle",
+      "epidermis, pericycle, cortex, cambium, phloem, xylem, pith"
+     ],
+     "answer": 0,
+     "explanation": "epidermis, primary cortex, pericycle, 1ry phloem, cambium, 1ry xylem, pith",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Activation of the cork cambium:",
+     "options": [
+      "forms the pith",
+      "forms the primary xylem",
+      "gives cork to protect the internal tissues",
+      "gives secondary thickening"
+     ],
+     "answer": 2,
+     "explanation": "gives cork to protect the internal tissues",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Activation of the vascular cambium:",
+     "options": [
+      "protects the internal tissues",
+      "forms the epidermis",
+      "gives secondary thickening and appears first",
+      "forms cork only"
+     ],
+     "answer": 2,
+     "explanation": "gives secondary thickening and appears first",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "The cork cambium may start in all of the following EXCEPT:",
+     "options": [
+      "pericycle",
+      "epidermis",
+      "primary cortex",
+      "the pith"
+     ],
+     "answer": 3,
+     "explanation": "the pith",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "The cork cambium produces:",
+     "options": [
+      "cork to the inside and secondary cortex to the outside",
+      "cork to the outside and secondary cortex to the inside",
+      "xylem to the inside and phloem to the outside",
+      "only secondary phloem"
+     ],
+     "answer": 1,
+     "explanation": "cork to the outside and secondary cortex to the inside",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "The periderm is formed of:",
+     "options": [
+      "rhytidoma and pericycle",
+      "primary cortex and pith",
+      "primary phloem and cambium",
+      "cork, cork cambium and secondary cortex (phelloderm)"
+     ],
+     "answer": 3,
+     "explanation": "cork, cork cambium and secondary cortex (phelloderm)",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "In the mature stem, the OUTER (shell) bark consists of:",
+     "options": [
+      "primary cortex and pericycle",
+      "primary and secondary phloem",
+      "secondary xylem and pith",
+      "rhytidoma and periderm"
+     ],
+     "answer": 3,
+     "explanation": "rhytidoma and periderm",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "The MIDDLE bark consists of:",
+     "options": [
+      "xylem and pith",
+      "primary cortex and pericycle",
+      "1ry and 2ry phloem",
+      "rhytidoma and periderm"
+     ],
+     "answer": 1,
+     "explanation": "primary cortex and pericycle",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "The INNER bark consists of:",
+     "options": [
+      "primary and secondary phloem",
+      "rhytidoma and cork",
+      "primary cortex and pericycle",
+      "pith and xylem"
+     ],
+     "answer": 0,
+     "explanation": "primary and secondary phloem",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "A bark in which all layers are present is:",
+     "options": [
+      "recurved bark",
+      "complete bark",
+      "decorticated bark",
+      "incomplete bark"
+     ],
+     "answer": 1,
+     "explanation": "complete bark",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "A bark from which any layer has been removed is:",
+     "options": [
+      "quill bark",
+      "incomplete bark",
+      "complete bark",
+      "root bark"
+     ],
+     "answer": 1,
+     "explanation": "incomplete bark",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Which drug is an incomplete bark?",
+     "options": [
+      "Cascara",
+      "Cinnamon",
+      "Cinchona",
+      "Quillaia"
+     ],
+     "answer": 3,
+     "explanation": "Quillaia",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Barks are best collected in:",
+     "options": [
+      "winter, when the tree is dormant",
+      "spring or early summer, when the cambium is active",
+      "autumn after leaf fall",
+      "any time, season is not important"
+     ],
+     "answer": 1,
+     "explanation": "spring or early summer, when the cambium is active",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Why are barks collected in spring or early summer?",
+     "options": [
+      "tannins are absent",
+      "the cambium is active and the bark is more easily torn",
+      "the bark is thicker",
+      "the cork is dry"
+     ],
+     "answer": 1,
+     "explanation": "the cambium is active and the bark is more easily torn",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Collection of barks after a period of rain gives:",
+     "options": [
+      "a low percentage of active constituents",
+      "no change",
+      "a high percentage of active constituents",
+      "more cork"
+     ],
+     "answer": 2,
+     "explanation": "a high percentage of active constituents",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Bark is removed by:",
+     "options": [
+      "steam distillation",
+      "only by hand without incisions",
+      "cutting the whole tree into planks",
+      "longitudinal incisions followed by horizontal ones, using a knife"
+     ],
+     "answer": 3,
+     "explanation": "longitudinal incisions followed by horizontal ones, using a knife",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "A disadvantage of removing bark with a knife is that:",
+     "options": [
+      "tannins are destroyed",
+      "wood may be present",
+      "bark becomes sterile",
+      "cork is always lost"
+     ],
+     "answer": 1,
+     "explanation": "wood may be present",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Methods of drying barks are:",
+     "options": [
+      "freeze drying only",
+      "chemical drying only",
+      "in the shade only",
+      "sun heat (natural) and artificial heat"
+     ],
+     "answer": 3,
+     "explanation": "sun heat (natural) and artificial heat",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Decortication of a bark means removal of:",
+     "options": [
+      "the pith",
+      "the secondary phloem only",
+      "cork, secondary cortex or all tissues outside the secondary phloem",
+      "the cambium and wood"
+     ],
+     "answer": 2,
+     "explanation": "cork, secondary cortex or all tissues outside the secondary phloem",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Decortication is done because the removed tissues:",
+     "options": [
+      "contain low % or no active constituents, and more undesirable tannins/colouring matter",
+      "contain only sugars",
+      "contain the highest % of active constituents",
+      "are living"
+     ],
+     "answer": 0,
+     "explanation": "contain low % or no active constituents, and more undesirable tannins/colouring matter",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "A bark slightly concave on the inner side is:",
+     "options": [
+      "channeled",
+      "recurved",
+      "curved",
+      "flat"
+     ],
+     "answer": 2,
+     "explanation": "curved",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "A bark deeply concave on its inner side is:",
+     "options": [
+      "flat",
+      "channeled",
+      "curved",
+      "recurved"
+     ],
+     "answer": 1,
+     "explanation": "channeled",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "In a recurved bark the concave side is the:",
+     "options": [
+      "pith side",
+      "outer side",
+      "inner side",
+      "cork side only"
+     ],
+     "answer": 1,
+     "explanation": "outer side",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Which bark is recurved?",
+     "options": [
+      "Cinnamon",
+      "Cinchona",
+      "Pomegranate",
+      "Quillaia"
+     ],
+     "answer": 2,
+     "explanation": "Pomegranate",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "A bark with deeply concave inner side and nearly overlapping edges is a:",
+     "options": [
+      "curved bark",
+      "single quill",
+      "compound quill",
+      "double quill"
+     ],
+     "answer": 1,
+     "explanation": "single quill",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "A bark with both edges separately inrolled is a:",
+     "options": [
+      "compound quill",
+      "single quill",
+      "channeled bark",
+      "double quill"
+     ],
+     "answer": 3,
+     "explanation": "double quill",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "A compound quill is formed when:",
+     "options": [
+      "a bark is flat",
+      "a bark is recurved",
+      "single or double quills are packed inside one another",
+      "a bark is incomplete"
+     ],
+     "answer": 2,
+     "explanation": "single or double quills are packed inside one another",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Which is a feature of ROOT bark?",
+     "options": [
+      "lenticels are present",
+      "cambium is located in the pericycle",
+      "epiphytes are present",
+      "it is thicker than stem bark"
+     ],
+     "answer": 1,
+     "explanation": "cambium is located in the pericycle",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Which is a feature of STEM bark?",
+     "options": [
+      "outer surface darker than the inner surface, with lenticels and epiphytes",
+      "no epiphytes",
+      "both surfaces the same colour",
+      "no lenticels"
+     ],
+     "answer": 0,
+     "explanation": "outer surface darker than the inner surface, with lenticels and epiphytes",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Compared with stem bark, root bark is:",
+     "options": [
+      "always incomplete",
+      "always channeled",
+      "thicker",
+      "thinner"
+     ],
+     "answer": 3,
+     "explanation": "thinner",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Lichens, as epiphytes on bark, are:",
+     "options": [
+      "breathing pores",
+      "cork cells",
+      "a type of fungus forming a grayish thalloid structure",
+      "foliaceous structures with small leaves"
+     ],
+     "answer": 2,
+     "explanation": "a type of fungus forming a grayish thalloid structure",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Liverworts and mosses are epiphytes that are:",
+     "options": [
+      "grayish thalloid fungi",
+      "calcium oxalate crystals",
+      "foliaceous with small stems bearing small leaves in one plane",
+      "pores for gas exchange"
+     ],
+     "answer": 2,
+     "explanation": "foliaceous with small stems bearing small leaves in one plane",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Lenticels are:",
+     "options": [
+      "fungi",
+      "breathing pores for gas exchange, larger in size and smaller in number than stomata",
+      "tannin cells",
+      "smaller and more numerous than stomata"
+     ],
+     "answer": 1,
+     "explanation": "breathing pores for gas exchange, larger in size and smaller in number than stomata",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Lenticels are placed:",
+     "options": [
+      "longitudinally only",
+      "only in the root",
+      "only in the pith",
+      "transversely"
+     ],
+     "answer": 3,
+     "explanation": "transversely",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "The shape and number of lenticels are used to:",
+     "options": [
+      "measure tannin",
+      "distinguish the bark type",
+      "determine the age of the bark",
+      "detect alkaloids"
+     ],
+     "answer": 1,
+     "explanation": "distinguish the bark type",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Wrinkles and furrows on bark result from:",
+     "options": [
+      "greater shrinkage of the softer tissues, as drying shrinkage occurs chiefly transversely",
+      "lichens",
+      "insect attack",
+      "cork cambium activity"
+     ],
+     "answer": 0,
+     "explanation": "greater shrinkage of the softer tissues, as drying shrinkage occurs chiefly transversely",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Cracks or fissures on bark are due to:",
+     "options": [
+      "shrinkage on drying only",
+      "epiphytes",
+      "tannins",
+      "continued growth and lack of elasticity"
+     ],
+     "answer": 3,
+     "explanation": "continued growth and lack of elasticity",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "The outermost layer of the bark, formed of dead collapsed tissue, is:",
+     "options": [
+      "phelloderm",
+      "rhytidoma",
+      "phellogen",
+      "phellem"
+     ],
+     "answer": 1,
+     "explanation": "rhytidoma",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "The cork is also called:",
+     "options": [
+      "pericycle",
+      "phellogen",
+      "phelloderm",
+      "phellem"
+     ],
+     "answer": 3,
+     "explanation": "phellem",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "The cork cambium is also called:",
+     "options": [
+      "phellogen",
+      "phellem",
+      "rhytidoma",
+      "phelloderm"
+     ],
+     "answer": 0,
+     "explanation": "phellogen",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "The secondary cortex is also called:",
+     "options": [
+      "phelloderm",
+      "rhytidoma",
+      "phellogen",
+      "phellem"
+     ],
+     "answer": 0,
+     "explanation": "phelloderm",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Cork cells are arranged in:",
+     "options": [
+      "a single layer of living cells",
+      "stratified layers with dark brown content",
+      "star-shaped groups",
+      "scattered clusters"
+     ],
+     "answer": 1,
+     "explanation": "stratified layers with dark brown content",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "The main source of the active ingredients of barks is the:",
+     "options": [
+      "rhytidoma",
+      "cortex",
+      "pith",
+      "cork"
+     ],
+     "answer": 1,
+     "explanation": "cortex",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "In the bark cortex, alkaloids are found in:",
+     "options": [
+      "Cascara",
+      "Cinchona",
+      "Quillaia",
+      "Cinnamon"
+     ],
+     "answer": 1,
+     "explanation": "Cinchona",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Volatile oil in the bark cortex is characteristic of:",
+     "options": [
+      "Cascara",
+      "Cinnamon",
+      "Quillaia",
+      "Cinchona"
+     ],
+     "answer": 1,
+     "explanation": "Cinnamon",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Saponins in the bark cortex are characteristic of:",
+     "options": [
+      "Cinchona",
+      "Quillaia",
+      "Cinnamon",
+      "Cascara"
+     ],
+     "answer": 1,
+     "explanation": "Quillaia",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Anthraquinones in the bark cortex are characteristic of:",
+     "options": [
+      "Quillaia",
+      "Cinchona",
+      "Cascara",
+      "Cinnamon"
+     ],
+     "answer": 2,
+     "explanation": "Cascara",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "The cortex contains starch in:",
+     "options": [
+      "Quillaia",
+      "Cinchona",
+      "Cascara",
+      "Cinnamon"
+     ],
+     "answer": 3,
+     "explanation": "Cinnamon",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Ca oxalate crystals in the bark cortex are typical of:",
+     "options": [
+      "Quillaia",
+      "Pomegranate",
+      "Cascara only",
+      "Cinnamon"
+     ],
+     "answer": 0,
+     "explanation": "Quillaia",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "The pericycle is occasionally sclerenchymatous in:",
+     "options": [
+      "Cinnamon",
+      "Pomegranate",
+      "Cinchona",
+      "Quillaia"
+     ],
+     "answer": 0,
+     "explanation": "Cinnamon",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "The pericycle may be all of the following EXCEPT:",
+     "options": [
+      "parenchymatous",
+      "formed of vessels only",
+      "occasionally sclerenchyma",
+      "isolated groups of fibres"
+     ],
+     "answer": 1,
+     "explanation": "formed of vessels only",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Phloem is formed of:",
+     "options": [
+      "vessels, tracheids and wood fibres",
+      "cork cells only",
+      "medullary rays only",
+      "sieve tubes, phloem parenchyma and phloem fibres"
+     ],
+     "answer": 3,
+     "explanation": "sieve tubes, phloem parenchyma and phloem fibres",
+     "difficulty": "course",
+     "section": "Lecture 5 · Introduction to barks"
+    },
+    {
+     "prompt": "Which is NOT a synonym of Cinchona bark?",
+     "options": [
+      "Quina",
+      "Sacred bark",
+      "Peruvian bark",
+      "Jesuit bark"
+     ],
+     "answer": 1,
+     "explanation": "Sacred bark",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "The family of Cinchona is:",
+     "options": [
+      "Lauraceae",
+      "Rosaceae",
+      "Rubiaceae",
+      "Rhamnaceae"
+     ],
+     "answer": 2,
+     "explanation": "Rubiaceae",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Red cinchona is:",
+     "options": [
+      "C. calisaya",
+      "C. ledgeriana",
+      "C. officinalis",
+      "Cinchona succirubra"
+     ],
+     "answer": 3,
+     "explanation": "Cinchona succirubra",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Yellow cinchona includes:",
+     "options": [
+      "C. officinalis only",
+      "C. ledgeriana and C. calisaya",
+      "C. succirubra",
+      "Punica granatum"
+     ],
+     "answer": 1,
+     "explanation": "C. ledgeriana and C. calisaya",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Pale cinchona is:",
+     "options": [
+      "C. succirubra",
+      "C. calisaya",
+      "C. ledgeriana",
+      "Cinchona officinalis"
+     ],
+     "answer": 3,
+     "explanation": "Cinchona officinalis",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "The drug Cinchona consists of:",
+     "options": [
+      "sap wood",
+      "root and stem barks",
+      "leaves",
+      "heart wood"
+     ],
+     "answer": 1,
+     "explanation": "root and stem barks",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Cinchona bark shapes are:",
+     "options": [
+      "compound quill only",
+      "double quill only",
+      "recurved only",
+      "flat, channeled and single quill"
+     ],
+     "answer": 3,
+     "explanation": "flat, channeled and single quill",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "The powder of Cinchona shows:",
+     "options": [
+      "oil cells and sclerides only",
+      "Ca oxalate crystals (idioblast), cork cells, phloem fibres and starch granules",
+      "styloid crystals only",
+      "calcium carbonate cystoliths"
+     ],
+     "answer": 1,
+     "explanation": "Ca oxalate crystals (idioblast), cork cells, phloem fibres and starch granules",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Cinchona contains about ______ alkaloids:",
+     "options": [
+      "300",
+      "3",
+      "1",
+      "30"
+     ],
+     "answer": 3,
+     "explanation": "30",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Cinchona alkaloids are of the ______ type:",
+     "options": [
+      "quinoline",
+      "tropane",
+      "isoquinoline",
+      "indole"
+     ],
+     "answer": 0,
+     "explanation": "quinoline",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "The total alkaloids of Cinchona are known as:",
+     "options": [
+      "cinchona red",
+      "quinic acid",
+      "pelletierine",
+      "totaquine"
+     ],
+     "answer": 3,
+     "explanation": "totaquine",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Quinine and quinidine are:",
+     "options": [
+      "tannins",
+      "different classes of alkaloids",
+      "stereoisomers",
+      "saponins"
+     ],
+     "answer": 2,
+     "explanation": "stereoisomers",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Cinchonine and cinchonidine are:",
+     "options": [
+      "tannins",
+      "volatile oils",
+      "stereoisomers",
+      "glycosides"
+     ],
+     "answer": 2,
+     "explanation": "stereoisomers",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Cinchona alkaloids occur as salts of:",
+     "options": [
+      "salicylic acid and acetic acid",
+      "oxalic acid and citric acid",
+      "gallic acid and tannic acid",
+      "quinic acid and cinchotannic acid"
+     ],
+     "answer": 3,
+     "explanation": "quinic acid and cinchotannic acid",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Cinchotannic acid is a:",
+     "options": [
+      "hydrolysable tannin",
+      "volatile oil",
+      "saponin",
+      "condensed tannin that decomposes to give cinchona red"
+     ],
+     "answer": 3,
+     "explanation": "condensed tannin that decomposes to give cinchona red",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "The cinchona red (sublimation) test gives:",
+     "options": [
+      "creamy white ppt",
+      "reddish fumes",
+      "emerald green colour",
+      "blue fluorescence"
+     ],
+     "answer": 1,
+     "explanation": "reddish fumes",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "The ferric chloride test for condensed tannins in Cinchona gives:",
+     "options": [
+      "red colour",
+      "blue colour",
+      "greenish black colour",
+      "emerald green colour"
+     ],
+     "answer": 2,
+     "explanation": "greenish black colour",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Mayer's reagent with Cinchona gives:",
+     "options": [
+      "reddish fumes",
+      "blue fluorescence",
+      "greenish black colour",
+      "creamy white ppt"
+     ],
+     "answer": 3,
+     "explanation": "creamy white ppt",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "The thaleoquine test gives:",
+     "options": [
+      "reddish fumes",
+      "emerald green colour",
+      "blue fluorescence",
+      "creamy white ppt"
+     ],
+     "answer": 1,
+     "explanation": "emerald green colour",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "The thaleoquine test is special for:",
+     "options": [
+      "quinine only",
+      "cinchonine only",
+      "pelletierine",
+      "quinine and quinidine"
+     ],
+     "answer": 3,
+     "explanation": "quinine and quinidine",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Blue fluorescence is the special test for:",
+     "options": [
+      "tannins",
+      "cinchonine",
+      "quinine and quinidine",
+      "quinine only"
+     ],
+     "answer": 3,
+     "explanation": "quinine only",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Quinine blue fluorescence is the basis for the fluorescence of:",
+     "options": [
+      "tonic water",
+      "mineral water",
+      "milk",
+      "olive oil"
+     ],
+     "answer": 0,
+     "explanation": "tonic water",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "The antimalarial alkaloid of Cinchona is:",
+     "options": [
+      "cinchonine",
+      "quinine",
+      "quinidine",
+      "pelletierine"
+     ],
+     "answer": 1,
+     "explanation": "quinine",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Quinine is also used to:",
+     "options": [
+      "treat tapeworm",
+      "cause purgation",
+      "lower cholesterol",
+      "stimulate hair growth"
+     ],
+     "answer": 3,
+     "explanation": "stimulate hair growth",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Quinidine is used as:",
+     "options": [
+      "antimalarial only",
+      "anthelmintic",
+      "antiarrhythmic in atrial fibrillation",
+      "laxative"
+     ],
+     "answer": 2,
+     "explanation": "antiarrhythmic in atrial fibrillation",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Cinchonine and cinchonidine are used as:",
+     "options": [
+      "anthelmintic",
+      "antimalarial only",
+      "antiarrhythmic",
+      "antirheumatic and antipyretic"
+     ],
+     "answer": 3,
+     "explanation": "antirheumatic and antipyretic",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "The tincture of Cinchona total extract is used as:",
+     "options": [
+      "emulsifier",
+      "purgative",
+      "bitter tonic and stomachic",
+      "expectorant"
+     ],
+     "answer": 2,
+     "explanation": "bitter tonic and stomachic",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Cinchona decoction is used as gargle because of its:",
+     "options": [
+      "quinidine",
+      "volatile oil",
+      "tannin",
+      "saponins"
+     ],
+     "answer": 2,
+     "explanation": "tannin",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Pomegranate bark is obtained from:",
+     "options": [
+      "Punica granatum, Punicaceae",
+      "Rhamnus purshianus, Rhamnaceae",
+      "Cinchona officinalis, Rubiaceae",
+      "Quillaia saponaria, Rosaceae"
+     ],
+     "answer": 0,
+     "explanation": "Punica granatum, Punicaceae",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Pomegranate bark consists of:",
+     "options": [
+      "fruit rind only",
+      "leaves only",
+      "dried stem and root barks",
+      "seeds"
+     ],
+     "answer": 2,
+     "explanation": "dried stem and root barks",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Pomegranate bark is:",
+     "options": [
+      "recurved",
+      "channeled",
+      "single quill",
+      "compound quill"
+     ],
+     "answer": 0,
+     "explanation": "recurved",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "The alkaloids of Pomegranate are:",
+     "options": [
+      "liquid: pelletierine and isopelletierine",
+      "cinchonine and cinchonidine",
+      "tropane alkaloids",
+      "solid: quinine and quinidine"
+     ],
+     "answer": 0,
+     "explanation": "liquid: pelletierine and isopelletierine",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Pomegranate bark is used as an anthelmintic for:",
+     "options": [
+      "lice",
+      "threadworms",
+      "tapeworm",
+      "malaria"
+     ],
+     "answer": 2,
+     "explanation": "tapeworm",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Other uses of Pomegranate bark include:",
+     "options": [
+      "astringent, antioxidant, decreasing cardiac risk factors",
+      "emulsifier",
+      "emmenagogue",
+      "laxative"
+     ],
+     "answer": 0,
+     "explanation": "astringent, antioxidant, decreasing cardiac risk factors",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Which tests are done for Pomegranate bark?",
+     "options": [
+      "Phloroglucin test only",
+      "Sudan III and ruthenium red",
+      "Mayer's test and ferric chloride test",
+      "Thaleoquine and froth tests"
+     ],
+     "answer": 2,
+     "explanation": "Mayer's test and ferric chloride test",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinchona and Pomegranate"
+    },
+    {
+     "prompt": "Cinnamon (Ceylon cinnamon) is obtained from:",
+     "options": [
+      "Rhamnus frangula",
+      "Cinnamomum zeylanicum",
+      "Cinnamomum cassia",
+      "Salix alba"
+     ],
+     "answer": 1,
+     "explanation": "Cinnamomum zeylanicum",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "Cassia (Chinese cinnamon) is obtained from:",
+     "options": [
+      "Quercus infectoria",
+      "Punica granatum",
+      "Cinnamomum zeylanicum",
+      "Cinnamomum cassia"
+     ],
+     "answer": 3,
+     "explanation": "Cinnamomum cassia",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "Cinnamon and Cassia belong to family:",
+     "options": [
+      "Rhamnaceae",
+      "Rosaceae",
+      "Rubiaceae",
+      "Lauraceae"
+     ],
+     "answer": 3,
+     "explanation": "Lauraceae",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "Cinnamon consists of the dried stem bark of:",
+     "options": [
+      "the leaves",
+      "the roots of old trees",
+      "the shoots of coppiced trees, deprived of most of its cortex",
+      "the heart wood"
+     ],
+     "answer": 2,
+     "explanation": "the shoots of coppiced trees, deprived of most of its cortex",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "Cinnamon appears as:",
+     "options": [
+      "single or double compound quill",
+      "channeled pieces",
+      "flat chips",
+      "recurved pieces"
+     ],
+     "answer": 0,
+     "explanation": "single or double compound quill",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "Cassia appears as:",
+     "options": [
+      "channeled pieces or single quill",
+      "single or double compound quill",
+      "powder only",
+      "large flat pieces"
+     ],
+     "answer": 0,
+     "explanation": "channeled pieces or single quill",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "The volatile oil of Cinnamon contains:",
+     "options": [
+      "cinnamic aldehyde only",
+      "quassin",
+      "cinnamic aldehyde and eugenol",
+      "menthol and thymol"
+     ],
+     "answer": 2,
+     "explanation": "cinnamic aldehyde and eugenol",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "The volatile oil of Cassia contains cinnamic aldehyde but NO:",
+     "options": [
+      "tannins",
+      "eugenol",
+      "starch",
+      "mucilage"
+     ],
+     "answer": 1,
+     "explanation": "eugenol",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "Which is richer in condensed tannins?",
+     "options": [
+      "Cassia",
+      "Cinnamon",
+      "neither contains tannins",
+      "both equal"
+     ],
+     "answer": 0,
+     "explanation": "Cassia",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "Cinnamic aldehyde content in Cinnamon is about:",
+     "options": [
+      "80%",
+      "65%",
+      "100%",
+      "20%"
+     ],
+     "answer": 1,
+     "explanation": "65%",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "Cinnamic aldehyde content in Cassia is about:",
+     "options": [
+      "80%",
+      "10%",
+      "50%",
+      "65%"
+     ],
+     "answer": 0,
+     "explanation": "80%",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "Cinnamon colour is ______, Cassia is ______:",
+     "options": [
+      "red; green",
+      "white; black",
+      "yellowish brown; dark brown",
+      "dark brown; yellowish brown"
+     ],
+     "answer": 2,
+     "explanation": "yellowish brown; dark brown",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "Taste of Cinnamon is:",
+     "options": [
+      "tasteless",
+      "bitter only",
+      "warm, sweet and aromatic",
+      "more astringent and mucilaginous"
+     ],
+     "answer": 2,
+     "explanation": "warm, sweet and aromatic",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "Taste of Cassia is:",
+     "options": [
+      "sweet only",
+      "tasteless",
+      "warm, sweet and aromatic",
+      "more astringent and more mucilaginous"
+     ],
+     "answer": 3,
+     "explanation": "more astringent and more mucilaginous",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "Cork and cortex in Cinnamon are:",
+     "options": [
+      "present",
+      "the main tissue",
+      "very rare",
+      "thick"
+     ],
+     "answer": 2,
+     "explanation": "very rare",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "Cork and cortex in Cassia are:",
+     "options": [
+      "present",
+      "absent",
+      "replaced by pith",
+      "very rare"
+     ],
+     "answer": 0,
+     "explanation": "present",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "Fibre diameter is ______ in Cinnamon and ______ in Cassia:",
+     "options": [
+      "fibres absent in both",
+      "less than 30 µ; more than 30 µ",
+      "equal in both",
+      "more than 30 µ; less than 30 µ"
+     ],
+     "answer": 1,
+     "explanation": "less than 30 µ; more than 30 µ",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "Starch diameter is ______ in Cinnamon and ______ in Cassia:",
+     "options": [
+      "more than 10 µ; less than 10 µ",
+      "less than 10 µ; more than 10 µ",
+      "equal in both",
+      "absent in both"
+     ],
+     "answer": 1,
+     "explanation": "less than 10 µ; more than 10 µ",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "The Sudan III test (volatile oil) gives:",
+     "options": [
+      "needle crystals",
+      "blue colour",
+      "red colour",
+      "green colour"
+     ],
+     "answer": 2,
+     "explanation": "red colour",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "The eugenol test gives:",
+     "options": [
+      "red colour",
+      "needle-shaped crystals",
+      "blue fluorescence",
+      "green colour"
+     ],
+     "answer": 1,
+     "explanation": "needle-shaped crystals",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "The eugenol test is positive in:",
+     "options": [
+      "Cassia only",
+      "Cinnamon only",
+      "both",
+      "neither"
+     ],
+     "answer": 1,
+     "explanation": "Cinnamon only",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "The ferric chloride test for tannins in Cinnamon gives:",
+     "options": [
+      "greenish black ppt only in cassia",
+      "red colour",
+      "blue colour",
+      "green colour"
+     ],
+     "answer": 3,
+     "explanation": "green colour",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "Ruthenium red test (mucilage) gives:",
+     "options": [
+      "red colour",
+      "blue colour",
+      "needle crystals",
+      "green colour"
+     ],
+     "answer": 0,
+     "explanation": "red colour",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "The powder of Cinnamon shows:",
+     "options": [
+      "clavate hair",
+      "starch, oil cells, phloem fibres, sclereids and Ca oxalate crystals",
+      "cystoliths",
+      "styloids only"
+     ],
+     "answer": 1,
+     "explanation": "starch, oil cells, phloem fibres, sclereids and Ca oxalate crystals",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "Cinnamon volatile oil is used as:",
+     "options": [
+      "antispasmodic in mild cramps, carminative and flavouring agent",
+      "anthelmintic for tapeworm",
+      "purgative",
+      "antimalarial"
+     ],
+     "answer": 0,
+     "explanation": "antispasmodic in mild cramps, carminative and flavouring agent",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "The aromatic antiseptic action of Cinnamon is due to:",
+     "options": [
+      "mucilage",
+      "eugenol",
+      "cinnamic aldehyde",
+      "tannin"
+     ],
+     "answer": 1,
+     "explanation": "eugenol",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "Cinnamon total extract is used as:",
+     "options": [
+      "laxative",
+      "antiarrhythmic",
+      "anthelmintic",
+      "warming stimulant in cold conditions and emmenagogue"
+     ],
+     "answer": 3,
+     "explanation": "warming stimulant in cold conditions and emmenagogue",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "An emmenagogue is a drug that:",
+     "options": [
+      "kills worms",
+      "lowers blood pressure",
+      "stimulates the uterus and encourages menstrual bleeding",
+      "relieves cough"
+     ],
+     "answer": 2,
+     "explanation": "stimulates the uterus and encourages menstrual bleeding",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "Tannins of Cinnamon act as:",
+     "options": [
+      "emulsifier",
+      "analgesic",
+      "laxative",
+      "mild astringent"
+     ],
+     "answer": 3,
+     "explanation": "mild astringent",
+     "difficulty": "course",
+     "section": "Lecture 5 · Cinnamon and Cassia"
+    },
+    {
+     "prompt": "Cascara is obtained from:",
+     "options": [
+      "Rhamnus frangula",
+      "Rhamnus purshianus",
+      "Salix alba",
+      "Quillaia saponaria"
+     ],
+     "answer": 1,
+     "explanation": "Rhamnus purshianus",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Frangula is obtained from:",
+     "options": [
+      "Rhamnus purshianus",
+      "Rhamnus frangula",
+      "Cinchona officinalis",
+      "Hamamelis virginiana"
+     ],
+     "answer": 1,
+     "explanation": "Rhamnus frangula",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Cascara and Frangula belong to family:",
+     "options": [
+      "Salicaceae",
+      "Lauraceae",
+      "Rosaceae",
+      "Rhamnaceae"
+     ],
+     "answer": 3,
+     "explanation": "Rhamnaceae",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Which is a synonym of Cascara?",
+     "options": [
+      "Sacred bark",
+      "Willow bark",
+      "Soap bark",
+      "Witch hazel"
+     ],
+     "answer": 0,
+     "explanation": "Sacred bark",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Alder buckthorn bark is a synonym of:",
+     "options": [
+      "Cascara",
+      "Quillaia",
+      "Salix",
+      "Frangula"
+     ],
+     "answer": 3,
+     "explanation": "Frangula",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Cascara and Frangula barks are:",
+     "options": [
+      "root barks",
+      "heart woods",
+      "dried stem barks",
+      "galls"
+     ],
+     "answer": 2,
+     "explanation": "dried stem barks",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Cascara and Frangula are used after storage for at least:",
+     "options": [
+      "1 week",
+      "1 year",
+      "10 years",
+      "1 month"
+     ],
+     "answer": 1,
+     "explanation": "1 year",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "The bark should NOT be used after ______ of collection:",
+     "options": [
+      "1 year",
+      "6 months",
+      "4 years",
+      "10 days"
+     ],
+     "answer": 2,
+     "explanation": "4 years",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Why is fresh Cascara bark unsuitable?",
+     "options": [
+      "it contains no anthraquinones",
+      "it contains an irritant substance causing gripping and nausea",
+      "it contains too much starch",
+      "it is sterile"
+     ],
+     "answer": 1,
+     "explanation": "it contains an irritant substance causing gripping and nausea",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "During storage of Cascara:",
+     "options": [
+      "enzymatic hydrolysis and oxidation modify the anthraquinones and cathartic activity",
+      "the cork thickens",
+      "alkaloids are formed",
+      "the bark loses all active constituents"
+     ],
+     "answer": 0,
+     "explanation": "enzymatic hydrolysis and oxidation modify the anthraquinones and cathartic activity",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "The powder of Cascara shows:",
+     "options": [
+      "sclereids, crystal sheath and cork cells",
+      "clavate hairs",
+      "styloids only",
+      "oil cells and starch"
+     ],
+     "answer": 0,
+     "explanation": "sclereids, crystal sheath and cork cells",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Cascara active constituents are:",
+     "options": [
+      "anthraquinone glycosides (cascarosides A and B) and free anthraquinones",
+      "glucofrangulin and frangulin",
+      "alkaloids",
+      "saponins"
+     ],
+     "answer": 0,
+     "explanation": "anthraquinone glycosides (cascarosides A and B) and free anthraquinones",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Frangula active constituents are:",
+     "options": [
+      "quillajic acid",
+      "glucofrangulin and frangulin, with free anthraquinone",
+      "salicin",
+      "cascarosides A and B"
+     ],
+     "answer": 1,
+     "explanation": "glucofrangulin and frangulin, with free anthraquinone",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Cascara is used as:",
+     "options": [
+      "laxative and purgative",
+      "antimalarial",
+      "emulsifying agent",
+      "anthelmintic"
+     ],
+     "answer": 0,
+     "explanation": "laxative and purgative",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Cascara acts by:",
+     "options": [
+      "dissolving stones",
+      "stimulating the muscular coat of the large intestine",
+      "blocking acid secretion",
+      "inhibiting intestinal movement"
+     ],
+     "answer": 1,
+     "explanation": "stimulating the muscular coat of the large intestine",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Cascara is also used in:",
+     "options": [
+      "ink",
+      "hair preparations",
+      "mouthwash",
+      "slimming herbal teas"
+     ],
+     "answer": 3,
+     "explanation": "slimming herbal teas",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Which is NOT a contraindication of Cascara?",
+     "options": [
+      "pregnancy",
+      "inflammatory conditions of the alimentary tract",
+      "intestinal obstruction",
+      "constipation"
+     ],
+     "answer": 3,
+     "explanation": "constipation",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Cascara is contraindicated in:",
+     "options": [
+      "adults with constipation",
+      "pregnant and lactating women and children",
+      "athletes",
+      "diabetics only"
+     ],
+     "answer": 1,
+     "explanation": "pregnant and lactating women and children",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Quillaia is also known as:",
+     "options": [
+      "sacred bark",
+      "willow bark",
+      "soap bark or Panama wood",
+      "bitter wood"
+     ],
+     "answer": 2,
+     "explanation": "soap bark or Panama wood",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Quillaia is obtained from:",
+     "options": [
+      "Punica granatum, Punicaceae",
+      "Rhamnus purshianus, Rhamnaceae",
+      "Salix alba, Salicaceae",
+      "Quillaia saponaria, Rosaceae"
+     ],
+     "answer": 3,
+     "explanation": "Quillaia saponaria, Rosaceae",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Quillaia consists of the dried:",
+     "options": [
+      "inner bark (an incomplete bark)",
+      "heart wood",
+      "stem and root barks",
+      "sap wood"
+     ],
+     "answer": 0,
+     "explanation": "inner bark (an incomplete bark)",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Quillaia shape is:",
+     "options": [
+      "large flat pieces and chips",
+      "channeled quills",
+      "recurved pieces",
+      "single quill"
+     ],
+     "answer": 0,
+     "explanation": "large flat pieces and chips",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "The key element of Quillaia powder is:",
+     "options": [
+      "styloids or prisms of Ca oxalate",
+      "oil cells",
+      "tannin plates",
+      "cystolith of CaCO3"
+     ],
+     "answer": 0,
+     "explanation": "styloids or prisms of Ca oxalate",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "The active constituents of Quillaia are:",
+     "options": [
+      "about 10% saponin glycosides (quillajic acid, quillaia-sapotoxin)",
+      "anthraquinone glycosides",
+      "quinoline alkaloids",
+      "volatile oil"
+     ],
+     "answer": 0,
+     "explanation": "about 10% saponin glycosides (quillajic acid, quillaia-sapotoxin)",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "The froth test in Quillaia gives:",
+     "options": [
+      "red colour",
+      "emerald green colour",
+      "blue colour",
+      "persistent froth"
+     ],
+     "answer": 3,
+     "explanation": "persistent froth",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Haemolysis test is positive for:",
+     "options": [
+      "tannins",
+      "volatile oils",
+      "alkaloids",
+      "saponins"
+     ],
+     "answer": 3,
+     "explanation": "saponins",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Quillaia is used as:",
+     "options": [
+      "laxative",
+      "antimalarial",
+      "anthelmintic",
+      "emulsifying and foaming agent"
+     ],
+     "answer": 3,
+     "explanation": "emulsifying and foaming agent",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Quillaia in low doses is an:",
+     "options": [
+      "antiarrhythmic",
+      "purgative",
+      "expectorant",
+      "antipyretic"
+     ],
+     "answer": 2,
+     "explanation": "expectorant",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Quillaia saponins are used in the manufacture of:",
+     "options": [
+      "cortisone and sex hormones",
+      "ink",
+      "quinine",
+      "salicylic acid"
+     ],
+     "answer": 0,
+     "explanation": "cortisone and sex hormones",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Quillaia is used in hair preparations as:",
+     "options": [
+      "shampoo and anti-dandruff",
+      "hair growth stimulant",
+      "hair remover",
+      "hair dye"
+     ],
+     "answer": 0,
+     "explanation": "shampoo and anti-dandruff",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Salix bark is also known as:",
+     "options": [
+      "sacred bark",
+      "witch hazel",
+      "soap bark",
+      "willow bark"
+     ],
+     "answer": 3,
+     "explanation": "willow bark",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Salix bark is obtained from branches of age:",
+     "options": [
+      "10 years old",
+      "2-3 years old",
+      "more than 30 years",
+      "less than 1 month"
+     ],
+     "answer": 1,
+     "explanation": "2-3 years old",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Salix belongs to family:",
+     "options": [
+      "Rhamnaceae",
+      "Rosaceae",
+      "Salicaceae",
+      "Lauraceae"
+     ],
+     "answer": 2,
+     "explanation": "Salicaceae",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "The main phenolic glycosides of Salix are:",
+     "options": [
+      "quinine and quinidine",
+      "salicin and salicortin",
+      "cascarosides",
+      "quassin"
+     ],
+     "answer": 1,
+     "explanation": "salicin and salicortin",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Tannins of Salix include:",
+     "options": [
+      "none",
+      "catechins, gallotannins and condensed tannins (procyanidins)",
+      "cinchotannic acid only",
+      "hamamelitannin only"
+     ],
+     "answer": 1,
+     "explanation": "catechins, gallotannins and condensed tannins (procyanidins)",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Flavonoids of Salix are:",
+     "options": [
+      "silymarin",
+      "isoquercitrin and naringin",
+      "rutin only",
+      "quercetin only"
+     ],
+     "answer": 1,
+     "explanation": "isoquercitrin and naringin",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "The ammonia test in Salix is for:",
+     "options": [
+      "flavonoids",
+      "alkaloids",
+      "saponins",
+      "tannins"
+     ],
+     "answer": 0,
+     "explanation": "flavonoids",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "In Salix the ferric chloride test is for:",
+     "options": [
+      "tannins",
+      "saponins",
+      "anthraquinones",
+      "flavonoids"
+     ],
+     "answer": 0,
+     "explanation": "tannins",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Salicin is converted by intestinal flora to:",
+     "options": [
+      "gallic acid",
+      "eugenol",
+      "salicylic acid",
+      "quinine"
+     ],
+     "answer": 2,
+     "explanation": "salicylic acid",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Salix is used in:",
+     "options": [
+      "malaria",
+      "tapeworm",
+      "constipation",
+      "fever, rheumatic ailments, headaches and toothache"
+     ],
+     "answer": 3,
+     "explanation": "fever, rheumatic ailments, headaches and toothache",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Salix bark is used in:",
+     "options": [
+      "arrhythmia",
+      "the treatment of common cold or influenza",
+      "piles",
+      "lice infestation"
+     ],
+     "answer": 1,
+     "explanation": "the treatment of common cold or influenza",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Hamamelis (witch hazel) is obtained from:",
+     "options": [
+      "Rhamnus frangula",
+      "Hamamelis virginiana, Hamamelidaceae",
+      "Salix alba",
+      "Quercus infectoria"
+     ],
+     "answer": 1,
+     "explanation": "Hamamelis virginiana, Hamamelidaceae",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Hamamelis contains up to ______ tannins:",
+     "options": [
+      "1%",
+      "10%",
+      "50%",
+      "90%"
+     ],
+     "answer": 1,
+     "explanation": "10%",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Hydrolysable tannins of Hamamelis include:",
+     "options": [
+      "cinchotannic acid",
+      "gallic acid and hamamelitannin",
+      "catechins only",
+      "proanthocyanidins"
+     ],
+     "answer": 1,
+     "explanation": "gallic acid and hamamelitannin",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Condensed tannins of Hamamelis are:",
+     "options": [
+      "gallic acid",
+      "hamamelitannin",
+      "salicin",
+      "proanthocyanidins"
+     ],
+     "answer": 3,
+     "explanation": "proanthocyanidins",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Hamamelis is used topically for:",
+     "options": [
+      "tapeworm",
+      "malaria",
+      "inflammatory skin conditions (acne), hemorrhoids and varicose veins",
+      "laxative effect"
+     ],
+     "answer": 2,
+     "explanation": "inflammatory skin conditions (acne), hemorrhoids and varicose veins",
+     "difficulty": "course",
+     "section": "Lecture 6 · Cascara, Frangula, Quillaia, Salix, Hamamelis"
+    },
+    {
+     "prompt": "Composition of wood includes:",
+     "options": [
+      "cork and cambium",
+      "rhytidoma and pericycle",
+      "secondary xylem, primary xylem and pith",
+      "phloem and cortex"
+     ],
+     "answer": 2,
+     "explanation": "secondary xylem, primary xylem and pith",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Which is NOT an element of wood?",
+     "options": [
+      "tracheids",
+      "vessels",
+      "medullary rays",
+      "sieve tubes"
+     ],
+     "answer": 3,
+     "explanation": "sieve tubes",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Elements of wood are:",
+     "options": [
+      "sieve tubes, companion cells and fibres",
+      "cork cells and phelloderm",
+      "tracheids, vessels, medullary rays, wood parenchyma and fibres",
+      "epidermis and trichomes"
+     ],
+     "answer": 2,
+     "explanation": "tracheids, vessels, medullary rays, wood parenchyma and fibres",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Sapwood is:",
+     "options": [
+      "the pith",
+      "the cork",
+      "the outer, lighter, newly formed and still living wood",
+      "the inner dark dead wood"
+     ],
+     "answer": 2,
+     "explanation": "the outer, lighter, newly formed and still living wood",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Heartwood is:",
+     "options": [
+      "the phloem",
+      "the cambium",
+      "the inner and central darker dead portion",
+      "the outer living portion"
+     ],
+     "answer": 2,
+     "explanation": "the inner and central darker dead portion",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Function of sapwood:",
+     "options": [
+      "support only",
+      "no function",
+      "storage of resin only",
+      "water transport (conducting and support)"
+     ],
+     "answer": 3,
+     "explanation": "water transport (conducting and support)",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Function of heartwood:",
+     "options": [
+      "support only; vessels are blocked by resin and colouring matter",
+      "photosynthesis",
+      "food transport",
+      "water conduction"
+     ],
+     "answer": 0,
+     "explanation": "support only; vessels are blocked by resin and colouring matter",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "An example of sapwood drug is:",
+     "options": [
+      "Cinchona",
+      "Guaiacum wood",
+      "Galls",
+      "Quassia wood"
+     ],
+     "answer": 3,
+     "explanation": "Quassia wood",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "An example of heartwood drug is:",
+     "options": [
+      "Guaiacum wood",
+      "Cascara",
+      "Quassia wood",
+      "Quillaia"
+     ],
+     "answer": 0,
+     "explanation": "Guaiacum wood",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Xylem vessels in which thickening is in the form of separate rings are:",
+     "options": [
+      "pitted",
+      "annular",
+      "spiral",
+      "reticulate"
+     ],
+     "answer": 1,
+     "explanation": "annular",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Xylem vessels in which thickening is spirally coiled are:",
+     "options": [
+      "annular",
+      "pitted",
+      "spiral",
+      "reticulate"
+     ],
+     "answer": 2,
+     "explanation": "spiral",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Xylem vessels in which thickenings meet to form a network are:",
+     "options": [
+      "spiral",
+      "pitted",
+      "reticulate",
+      "annular"
+     ],
+     "answer": 2,
+     "explanation": "reticulate",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Xylem vessels with thickening leaving very small pits are:",
+     "options": [
+      "pitted",
+      "spiral",
+      "annular",
+      "reticulate"
+     ],
+     "answer": 0,
+     "explanation": "pitted",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Xylem vessels are formed from cells placed:",
+     "options": [
+      "side by side only",
+      "randomly",
+      "end to end",
+      "in a single cell"
+     ],
+     "answer": 2,
+     "explanation": "end to end",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Tyloses are:",
+     "options": [
+      "crystals in the pith",
+      "types of fibres",
+      "resin ducts",
+      "outgrowths of parenchyma through the pits that block a non-functioning vessel"
+     ],
+     "answer": 3,
+     "explanation": "outgrowths of parenchyma through the pits that block a non-functioning vessel",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Tyloses are found in:",
+     "options": [
+      "Galls",
+      "Quassia wood",
+      "Guaiacum wood",
+      "Cinnamon"
+     ],
+     "answer": 2,
+     "explanation": "Guaiacum wood",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Annual rings are formed because:",
+     "options": [
+      "the cambium shows periodic seasonal activity in wet and dry seasons",
+      "insects attack the wood",
+      "the pith expands",
+      "the cork cambium dies yearly"
+     ],
+     "answer": 0,
+     "explanation": "the cambium shows periodic seasonal activity in wet and dry seasons",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Each annual ring corresponds to:",
+     "options": [
+      "one season only",
+      "one year of growth",
+      "one month",
+      "ten years"
+     ],
+     "answer": 1,
+     "explanation": "one year of growth",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Annual rings are used to determine:",
+     "options": [
+      "the family",
+      "the age of the plant",
+      "the alkaloid content",
+      "tannin content"
+     ],
+     "answer": 1,
+     "explanation": "the age of the plant",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Quassia wood is also known as:",
+     "options": [
+      "bitter wood or Jamaica wood",
+      "soap bark",
+      "witch hazel",
+      "sacred bark"
+     ],
+     "answer": 0,
+     "explanation": "bitter wood or Jamaica wood",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Quassia consists of the dried:",
+     "options": [
+      "bark of Quillaia",
+      "heart wood of Guaiacum",
+      "sap wood of trunk and branches of Picrasma excelsa",
+      "galls of Quercus"
+     ],
+     "answer": 2,
+     "explanation": "sap wood of trunk and branches of Picrasma excelsa",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Quassia (Jamaica quassia) belongs to family:",
+     "options": [
+      "Rosaceae",
+      "Simaroubaceae",
+      "Fagaceae",
+      "Zygophyllaceae"
+     ],
+     "answer": 1,
+     "explanation": "Simaroubaceae",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "The bitter principles of Quassia are:",
+     "options": [
+      "cascarosides",
+      "salicin",
+      "quinine and quinidine",
+      "picrasmin, quassin and neoquassin"
+     ],
+     "answer": 3,
+     "explanation": "picrasmin, quassin and neoquassin",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "The test for lignified elements in Quassia powder (phloroglucin test) gives:",
+     "options": [
+      "blue colour",
+      "green colour",
+      "red colour",
+      "emerald green colour"
+     ],
+     "answer": 2,
+     "explanation": "red colour",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Quassia is used as:",
+     "options": [
+      "astringent",
+      "non-astringent bitter tonic",
+      "emulsifier",
+      "laxative"
+     ],
+     "answer": 1,
+     "explanation": "non-astringent bitter tonic",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Quassia is used as a parasiticide for:",
+     "options": [
+      "head and body lice",
+      "malaria",
+      "arrhythmia",
+      "tapeworm"
+     ],
+     "answer": 0,
+     "explanation": "head and body lice",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Quassia is used as an anthelmintic for:",
+     "options": [
+      "lice only",
+      "tapeworm",
+      "threadworms",
+      "malaria"
+     ],
+     "answer": 2,
+     "explanation": "threadworms",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "The microscopy of Quassia shows:",
+     "options": [
+      "styloids of Quillaia",
+      "crystal sheath, Ca oxalate prisms, starch granules and wood fibres",
+      "oil cells",
+      "clavate hair"
+     ],
+     "answer": 1,
+     "explanation": "crystal sheath, Ca oxalate prisms, starch granules and wood fibres",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Guaiacum wood consists of the dried:",
+     "options": [
+      "heart wood of Guaiacum officinale and G. sanctum",
+      "sap wood of Picrasma",
+      "bark of Salix",
+      "galls of Quercus"
+     ],
+     "answer": 0,
+     "explanation": "heart wood of Guaiacum officinale and G. sanctum",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Guaiacum belongs to family:",
+     "options": [
+      "Rosaceae",
+      "Zygophyllaceae",
+      "Fagaceae",
+      "Simaroubaceae"
+     ],
+     "answer": 1,
+     "explanation": "Zygophyllaceae",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Active constituents of Guaiacum are:",
+     "options": [
+      "quassin",
+      "guaiacum resin (guaiac blue) and saponins",
+      "anthraquinones",
+      "salicin"
+     ],
+     "answer": 1,
+     "explanation": "guaiacum resin (guaiac blue) and saponins",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "The guaiac blue test on the tincture gives:",
+     "options": [
+      "red colour",
+      "emerald green colour",
+      "green colour",
+      "blue colour"
+     ],
+     "answer": 3,
+     "explanation": "blue colour",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Guaiacum is used as a local antibacterial in:",
+     "options": [
+      "sore throat (mouth wash)",
+      "malaria",
+      "piles",
+      "tapeworm"
+     ],
+     "answer": 0,
+     "explanation": "sore throat (mouth wash)",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Guaiacum resin is used in folk medicine for:",
+     "options": [
+      "malaria",
+      "chronic gout and rheumatism",
+      "constipation",
+      "lice"
+     ],
+     "answer": 1,
+     "explanation": "chronic gout and rheumatism",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Which is a use of Guaiacum?",
+     "options": [
+      "fungistatic and for bed sores",
+      "laxative",
+      "antimalarial",
+      "emulsifying agent"
+     ],
+     "answer": 0,
+     "explanation": "fungistatic and for bed sores",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Galls are:",
+     "options": [
+      "a type of wood",
+      "normal bark",
+      "roots",
+      "pathological outgrowths (excrescences)"
+     ],
+     "answer": 3,
+     "explanation": "pathological outgrowths (excrescences)",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Galls are produced on the twigs of:",
+     "options": [
+      "Quercus infectoria, Fagaceae",
+      "Picrasma excelsa",
+      "Salix alba",
+      "Cinchona"
+     ],
+     "answer": 0,
+     "explanation": "Quercus infectoria, Fagaceae",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "The insect responsible for galls is:",
+     "options": [
+      "Rhamnus",
+      "Adleria gallae tinctoria (gall wasp), Cynipidae",
+      "Aphis only",
+      "Picrasma"
+     ],
+     "answer": 1,
+     "explanation": "Adleria gallae tinctoria (gall wasp), Cynipidae",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Galls are collected:",
+     "options": [
+      "after the escape of the insect",
+      "before the escape of the insect (blue galls)",
+      "in winter only",
+      "after rain only"
+     ],
+     "answer": 1,
+     "explanation": "before the escape of the insect (blue galls)",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "In gall formation, the hydrolytic enzymes cause:",
+     "options": [
+      "formation of cork",
+      "formation of resin",
+      "synthesis of alkaloids",
+      "rapid hydrolysis of starch into sugar"
+     ],
+     "answer": 3,
+     "explanation": "rapid hydrolysis of starch into sugar",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "The sequence of gall formation is:",
+     "options": [
+      "gall, eggs, puncture",
+      "insect punctures twig, deposits eggs, larva hatches, tissues grow rapidly, gall encloses larva, pupa, insect",
+      "pupa, eggs, larva, insect",
+      "larva, puncture, eggs"
+     ],
+     "answer": 1,
+     "explanation": "insect punctures twig, deposits eggs, larva hatches, tissues grow rapidly, gall encloses larva, pupa, insect",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Blue galls are ______ than white galls:",
+     "options": [
+      "lighter and poorer in tannins",
+      "heavier and richer in tannins",
+      "yellowish and floating",
+      "collected after escape of the insect"
+     ],
+     "answer": 1,
+     "explanation": "heavier and richer in tannins",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "White galls:",
+     "options": [
+      "float in water, are yellowish and collected after escape of the insect",
+      "are dark bluish green",
+      "sink in water",
+      "contain higher tannins"
+     ],
+     "answer": 0,
+     "explanation": "float in water, are yellowish and collected after escape of the insect",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Blue galls in water:",
+     "options": [
+      "sink",
+      "float",
+      "burn",
+      "dissolve"
+     ],
+     "answer": 0,
+     "explanation": "sink",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "The powder of Galls shows:",
+     "options": [
+      "starch granules, lignin bodies, sclereids, Ca oxalate and tannin plates",
+      "clavate hair",
+      "cystoliths",
+      "oil cells"
+     ],
+     "answer": 0,
+     "explanation": "starch granules, lignin bodies, sclereids, Ca oxalate and tannin plates",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Galls contain:",
+     "options": [
+      "50-70% hydrolysable tannins",
+      "10% saponins",
+      "30 alkaloids",
+      "volatile oil"
+     ],
+     "answer": 0,
+     "explanation": "50-70% hydrolysable tannins",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "The ferric chloride test of Galls gives:",
+     "options": [
+      "blue colour",
+      "green colour",
+      "greenish black ppt",
+      "red colour"
+     ],
+     "answer": 0,
+     "explanation": "blue colour",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Galls are used as local astringent in:",
+     "options": [
+      "malaria",
+      "tapeworm",
+      "constipation",
+      "piles and hemorrhoids (suppository or ointment)"
+     ],
+     "answer": 3,
+     "explanation": "piles and hemorrhoids (suppository or ointment)",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Galls are used in:",
+     "options": [
+      "manufacture of cortisone",
+      "laxatives",
+      "treatment of malaria",
+      "alkaloid poisoning, tanning, dyeing and manufacture of ink and leather"
+     ],
+     "answer": 3,
+     "explanation": "alkaloid poisoning, tanning, dyeing and manufacture of ink and leather",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    },
+    {
+     "prompt": "Galls are also:",
+     "options": [
+      "antioxidant and anti-inflammatory",
+      "emulsifying",
+      "anthelmintic",
+      "laxative"
+     ],
+     "answer": 0,
+     "explanation": "antioxidant and anti-inflammatory",
+     "difficulty": "course",
+     "section": "Lecture 6 · Wood, Quassia, Guaiacum and Galls"
+    }
+   ],
+   "cards": [],
+   "summary": {
+    "keyPoints": [],
+    "sections": [],
+    "revision": [],
+    "definitions": []
+   }
+  },
+  {
+   "id": "bank-physiology-mcq-questionbank",
+   "subject": "Physiology & Pathophysiology",
+   "title": "Physiology - MCQ QuestionBank",
+   "kind": "questionbank",
+   "category": "banks",
+   "pages": 0,
+   "words": 0,
+   "driveId": "1HQPFfjZmXCEOR_-OmVJZdVdGX6lZ80ov",
+   "driveUrl": "https://drive.google.com/file/d/1HQPFfjZmXCEOR_-OmVJZdVdGX6lZ80ov/view",
+   "sourceFile": "Mcq QuestionBank.pdf",
+   "topics": [],
+   "ready": true,
+   "courseAuthored": true,
+   "sections": [
+    {
+     "title": "Lecture 1 – Part 1: Homeostasis & Body Fluids",
+     "count": 16
+    },
+    {
+     "title": "Lecture 1 – Part 2: Blood",
+     "count": 35
+    },
+    {
+     "title": "Lecture 2: Autonomic Nervous System",
+     "count": 27
+    },
+    {
+     "title": "Lecture 3: Respiratory Physiology",
+     "count": 40
+    },
+    {
+     "title": "Lecture 4: Cardiovascular Physiology",
+     "count": 52
+    },
+    {
+     "title": "Lecture 5: GIT Physiology",
+     "count": 48
+    }
+   ],
+   "mcqs": [
+    {
+     "prompt": "Total body water (TBW) in an adult male represents about what % of body weight?",
+     "options": [
+      "73%",
+      "40%",
+      "60%",
+      "45%"
+     ],
+     "answer": 2,
+     "explanation": "60%",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 1: Homeostasis & Body Fluids"
+    },
+    {
+     "prompt": "Which group has the highest TBW percentage?",
+     "options": [
+      "Adult males (60%)",
+      "Adult females (40–50%)",
+      "Old age (45%)",
+      "Infants (73%)"
+     ],
+     "answer": 3,
+     "explanation": "Infants (73%)",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 1: Homeostasis & Body Fluids"
+    },
+    {
+     "prompt": "The MAIN functions of body water are:",
+     "options": [
+      "Joint lubrication and cushioning",
+      "Solvent and transport",
+      "Buffering and defense",
+      "Shape of cells and heat production"
+     ],
+     "answer": 1,
+     "explanation": "Solvent and transport",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 1: Homeostasis & Body Fluids"
+    },
+    {
+     "prompt": "Which of the following is NOT part of the extracellular fluid?",
+     "options": [
+      "Cerebrospinal fluid (transcellular)",
+      "Interstitial fluid",
+      "Cytoplasm of cells",
+      "Plasma"
+     ],
+     "answer": 2,
+     "explanation": "Cytoplasm of cells",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 1: Homeostasis & Body Fluids"
+    },
+    {
+     "prompt": "TBW of a 70 kg adult male is approximately:",
+     "options": [
+      "35 L",
+      "42 L",
+      "28 L",
+      "50 L"
+     ],
+     "answer": 1,
+     "explanation": "42 L",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 1: Homeostasis & Body Fluids"
+    },
+    {
+     "prompt": "The main intracellular cation is:",
+     "options": [
+      "Ca²⁺",
+      "Cl⁻",
+      "K⁺",
+      "Na⁺"
+     ],
+     "answer": 2,
+     "explanation": "K⁺",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 1: Homeostasis & Body Fluids"
+    },
+    {
+     "prompt": "The main compositional difference between plasma and interstitial fluid is:",
+     "options": [
+      "Na⁺ concentration",
+      "HPO₄²⁻ concentration",
+      "Cl⁻ concentration",
+      "Protein concentration"
+     ],
+     "answer": 3,
+     "explanation": "Protein concentration",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 1: Homeostasis & Body Fluids"
+    },
+    {
+     "prompt": "The \"internal environment\" of the body is:",
+     "options": [
+      "The transcellular fluid only",
+      "The extracellular fluid",
+      "Total body water only",
+      "The intracellular fluid"
+     ],
+     "answer": 1,
+     "explanation": "The extracellular fluid",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 1: Homeostasis & Body Fluids"
+    },
+    {
+     "prompt": "In water deprivation, the correct sequence is:",
+     "options": [
+      "↓ plasma osmolality → ↑ ADH → water excretion",
+      "↑ plasma osmolality → ↓ ADH → diuresis",
+      "↑ plasma osmolality → osmoreceptor stimulation → ↑ ADH → water retention + thirst",
+      "↓ plasma osmolality → osmoreceptor block → thirst"
+     ],
+     "answer": 2,
+     "explanation": "↑ plasma osmolality → osmoreceptor stimulation → ↑ ADH → water retention + thirst",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 1: Homeostasis & Body Fluids"
+    },
+    {
+     "prompt": "Large water diuresis occurs after water intake because:",
+     "options": [
+      "ADH release is increased",
+      "Thirst is stimulated",
+      "Plasma osmolality increases",
+      "ADH release is blocked"
+     ],
+     "answer": 3,
+     "explanation": "ADH release is blocked",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 1: Homeostasis & Body Fluids"
+    },
+    {
+     "prompt": "Overhydration is defined as:",
+     "options": [
+      "Decrease of plasma protein",
+      "Abnormal increase of total body water",
+      "Abnormal reduction of major fluid volumes",
+      "Increase of intracellular K⁺"
+     ],
+     "answer": 1,
+     "explanation": "Abnormal increase of total body water",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 1: Homeostasis & Body Fluids"
+    },
+    {
+     "prompt": "Homeostasis is best defined as:",
+     "options": [
+      "Increasing output over input",
+      "Keeping the external environment constant",
+      "Absolute lack of change in body variables",
+      "Keeping the internal environment constant (dynamic steady state)"
+     ],
+     "answer": 3,
+     "explanation": "Keeping the internal environment constant (dynamic steady state)",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 1: Homeostasis & Body Fluids"
+    },
+    {
+     "prompt": "Normal set point of arterial blood pH is:",
+     "options": [
+      "7.8",
+      "7.2",
+      "7.4",
+      "7.0"
+     ],
+     "answer": 2,
+     "explanation": "7.4",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 1: Homeostasis & Body Fluids"
+    },
+    {
+     "prompt": "Normal plasma osmolarity (set point) is:",
+     "options": [
+      "142 mosm/L",
+      "390 mosm/L",
+      "290 mosm/L",
+      "190 mosm/L"
+     ],
+     "answer": 2,
+     "explanation": "290 mosm/L",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 1: Homeostasis & Body Fluids"
+    },
+    {
+     "prompt": "Which pair of set points is correct?",
+     "options": [
+      "Heart rate 16/min, respiratory rate 70/min",
+      "Blood pressure 80/120 mmHg, Na⁺ 290 mEq/L",
+      "Body temperature 38 °C, pH 7.0",
+      "Heart rate 70/min, respiratory rate 16/min"
+     ],
+     "answer": 3,
+     "explanation": "Heart rate 70/min, respiratory rate 16/min",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 1: Homeostasis & Body Fluids"
+    },
+    {
+     "prompt": "Homeostatic control systems mostly work by:",
+     "options": [
+      "Negative feedback (action opposes the change)",
+      "Positive feedback",
+      "Feed-forward only",
+      "Random regulation"
+     ],
+     "answer": 0,
+     "explanation": "Negative feedback (action opposes the change) MCQ Question Bank – Lectures 1–5 Page 22",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 1: Homeostasis & Body Fluids"
+    },
+    {
+     "prompt": "Normal blood pH is:",
+     "options": [
+      "7.35–7.45",
+      "7.6–7.8",
+      "6.8–7.0",
+      "7.0–7.2"
+     ],
+     "answer": 0,
+     "explanation": "7.35–7.45",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Blood accounts for approximately what % of body weight?",
+     "options": [
+      "25%",
+      "8%",
+      "2%",
+      "15%"
+     ],
+     "answer": 1,
+     "explanation": "8%",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Average blood volume in males is:",
+     "options": [
+      "7–8 L",
+      "5–6 L",
+      "4–5 L",
+      "2–3 L"
+     ],
+     "answer": 1,
+     "explanation": "5–6 L",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Which is NOT one of the 3 main functions of blood?",
+     "options": [
+      "Protection",
+      "Distribution",
+      "Regulation",
+      "Digestion of food"
+     ],
+     "answer": 3,
+     "explanation": "Digestion of food",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Blood maintains body temperature by:",
+     "options": [
+      "Absorbing and distributing heat",
+      "Sweating",
+      "Producing heat in RBCs",
+      "Synthesizing antibodies"
+     ],
+     "answer": 0,
+     "explanation": "Absorbing and distributing heat",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "The plasma protein with the highest concentration and greatest contribution to colloid osmotic pressure is:",
+     "options": [
+      "Fibrinogen",
+      "Albumin",
+      "Prothrombin",
+      "Globulin"
+     ],
+     "answer": 1,
+     "explanation": "Albumin",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Fibrinogen is converted during clotting to:",
+     "options": [
+      "Albumin",
+      "Thrombin",
+      "Prothrombin",
+      "Fibrin"
+     ],
+     "answer": 3,
+     "explanation": "Fibrin",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Gamma globulins act as:",
+     "options": [
+      "Oxygen carriers",
+      "Circulating antibodies",
+      "Osmotic regulators",
+      "Clotting factors"
+     ],
+     "answer": 1,
+     "explanation": "Circulating antibodies",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Which statement about RBCs is correct?",
+     "options": [
+      "Their life span is about 5–9 days",
+      "Biconcave, anucleate, no organelles, filled with hemoglobin",
+      "They have a nucleus and many organelles",
+      "They are produced in the spleen"
+     ],
+     "answer": 1,
+     "explanation": "Biconcave, anucleate, no organelles, filled with hemoglobin",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "RBC life span is about:",
+     "options": [
+      "1 year",
+      "5–9 days",
+      "30 days",
+      "120 days"
+     ],
+     "answer": 3,
+     "explanation": "120 days",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Each hemoglobin molecule can transport:",
+     "options": [
+      "4 molecules of O₂",
+      "1 molecule of O₂",
+      "8 molecules of O₂",
+      "2 molecules of O₂"
+     ],
+     "answer": 0,
+     "explanation": "4 molecules of O₂",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Hemoglobin consists of globin made of:",
+     "options": [
+      "2 alpha + 2 beta chains, each bound to heme",
+      "4 alpha chains only",
+      "2 alpha + 2 gamma chains only",
+      "1 heme with 4 iron atoms"
+     ],
+     "answer": 0,
+     "explanation": "2 alpha + 2 beta chains, each bound to heme",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Erythropoietin is mainly released by the:",
+     "options": [
+      "Bone marrow",
+      "Liver only",
+      "Spleen",
+      "Kidneys"
+     ],
+     "answer": 3,
+     "explanation": "Kidneys",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Which is a stimulus for erythropoietin release?",
+     "options": [
+      "Polycythemia",
+      "Hypoxia",
+      "Increased blood O₂ level",
+      "Decreased tissue O₂ demand"
+     ],
+     "answer": 1,
+     "explanation": "Hypoxia",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Which is NOT required for normal erythropoiesis?",
+     "options": [
+      "Vitamin B group",
+      "Iron",
+      "Folic acid",
+      "Vitamin K"
+     ],
+     "answer": 3,
+     "explanation": "Vitamin K",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Anemia is:",
+     "options": [
+      "Reduced RBC count or decreased hemoglobin content",
+      "Reduced platelets",
+      "Excess RBCs",
+      "Excess WBCs"
+     ],
+     "answer": 0,
+     "explanation": "Reduced RBC count or decreased hemoglobin content",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Polycythemia causes:",
+     "options": [
+      "Bleeding tendency",
+      "Decreased blood viscosity",
+      "Increased blood viscosity",
+      "Decreased hematocrit"
+     ],
+     "answer": 2,
+     "explanation": "Increased blood viscosity",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "The most abundant WBC is:",
+     "options": [
+      "Lymphocyte",
+      "Eosinophil",
+      "Neutrophil",
+      "Monocyte"
+     ],
+     "answer": 2,
+     "explanation": "Neutrophil",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Which WBC is involved in destroying parasitic worms?",
+     "options": [
+      "Neutrophil",
+      "Basophil",
+      "Eosinophil",
+      "Monocyte"
+     ],
+     "answer": 2,
+     "explanation": "Eosinophil",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Which WBC contains histamine?",
+     "options": [
+      "Eosinophil",
+      "Lymphocyte",
+      "Basophil",
+      "Neutrophil"
+     ],
+     "answer": 2,
+     "explanation": "Basophil",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "The largest leukocyte that becomes a macrophage in tissues is the:",
+     "options": [
+      "Monocyte",
+      "Neutrophil",
+      "Lymphocyte",
+      "Basophil"
+     ],
+     "answer": 0,
+     "explanation": "Monocyte",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Which is an agranulocyte?",
+     "options": [
+      "Eosinophil",
+      "Neutrophil",
+      "Basophil",
+      "Lymphocyte"
+     ],
+     "answer": 3,
+     "explanation": "Lymphocyte",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Normal WBC count is:",
+     "options": [
+      "4,000–11,000 per mm³",
+      "130,000–400,000 per mm³",
+      "4.5–6.5 million per mm³",
+      "500–1,000 per mm³"
+     ],
+     "answer": 0,
+     "explanation": "4,000–11,000 per mm³",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Leukocytes leave capillaries by a process called:",
+     "options": [
+      "Diapedesis",
+      "Hemolysis",
+      "Erythropoiesis",
+      "Phagocytosis"
+     ],
+     "answer": 0,
+     "explanation": "Diapedesis",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Platelets are fragments of:",
+     "options": [
+      "Megakaryocytes",
+      "Erythroblasts",
+      "Lymphocytes",
+      "Monocytes"
+     ],
+     "answer": 0,
+     "explanation": "Megakaryocytes",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Normal platelet count and life span are:",
+     "options": [
+      "130,000–400,000/mm³ and 120 days",
+      "5 million/mm³ and 120 days",
+      "130,000–400,000/mm³ and 5–9 days",
+      "4,000–11,000/mm³ and 120 days"
+     ],
+     "answer": 2,
+     "explanation": "130,000–400,000/mm³ and 5–9 days",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "The correct sequence of hemostasis is:",
+     "options": [
+      "Vascular spasm → coagulation → platelet plug",
+      "Platelet plug → coagulation → vascular spasm",
+      "Vascular spasm → platelet plug → coagulation",
+      "Coagulation → platelet plug → vascular spasm"
+     ],
+     "answer": 2,
+     "explanation": "Vascular spasm → platelet plug → coagulation",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Which of the following causes vasoconstriction after vessel injury?",
+     "options": [
+      "Plasmin",
+      "Albumin",
+      "Thromboxane A₂",
+      "Heparin"
+     ],
+     "answer": 2,
+     "explanation": "Thromboxane A₂",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Platelets adhere to ___ exposed on damaged endothelium:",
+     "options": [
+      "Collagen",
+      "Elastin",
+      "Albumin",
+      "Fibrin"
+     ],
+     "answer": 0,
+     "explanation": "Collagen",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Platelets release ___ to attract more platelets:",
+     "options": [
+      "Thrombin and fibrin",
+      "Histamine and heparin",
+      "Insulin and glucagon",
+      "Serotonin and ADP"
+     ],
+     "answer": 3,
+     "explanation": "Serotonin and ADP",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "The final steps of coagulation are:",
+     "options": [
+      "Prothrombin activator → prothrombin to thrombin → fibrinogen to fibrin",
+      "Fibrin to fibrinogen → thrombin to prothrombin",
+      "Prothrombin to fibrin directly",
+      "Thrombin activator → fibrin to thrombin"
+     ],
+     "answer": 0,
+     "explanation": "Prothrombin activator → prothrombin to thrombin → fibrinogen to fibrin",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "The extrinsic pathway is activated by:",
+     "options": [
+      "Factor VIII complex",
+      "Tissue thromboplastin (tissue factor)",
+      "Factor XII",
+      "Collagen and glass"
+     ],
+     "answer": 1,
+     "explanation": "Tissue thromboplastin (tissue factor)",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "The two coagulation pathways converge on:",
+     "options": [
+      "Factor X",
+      "Factor VII",
+      "Factor XII",
+      "Factor VIII"
+     ],
+     "answer": 0,
+     "explanation": "Factor X",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Hemophilia is a hereditary lack of:",
+     "options": [
+      "Clotting factor VIII",
+      "Factor X",
+      "Platelets",
+      "Fibrinogen only"
+     ],
+     "answer": 0,
+     "explanation": "Clotting factor VIII",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "Thrombocytopenia is:",
+     "options": [
+      "Excess platelets",
+      "Excess RBCs",
+      "A lack of factor VIII",
+      "A lack of platelets"
+     ],
+     "answer": 3,
+     "explanation": "A lack of platelets MCQ Question Bank – Lectures 1–5 Page 23",
+     "difficulty": "course",
+     "section": "Lecture 1 – Part 2: Blood"
+    },
+    {
+     "prompt": "The central nervous system consists of:",
+     "options": [
+      "Cranial and spinal nerves",
+      "Brain and cranial nerves",
+      "Spinal cord and ganglia",
+      "Brain and spinal cord"
+     ],
+     "answer": 3,
+     "explanation": "Brain and spinal cord",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "How many pairs of spinal nerves are there?",
+     "options": [
+      "30",
+      "31",
+      "33",
+      "12"
+     ],
+     "answer": 1,
+     "explanation": "",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "Which cranial nerves carry parasympathetic fibers?",
+     "options": [
+      "IV, V, VI, XI",
+      "II, III, V, X",
+      "I, II, VIII, XII",
+      "III, VII, IX, X"
+     ],
+     "answer": 3,
+     "explanation": "III, VII, IX, X",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "Which statement about the somatic motor pathway is correct?",
+     "options": [
+      "Two-neuron chain; excitation or inhibition",
+      "Supplies smooth muscle; excitation only",
+      "Supplies glands; inhibition only",
+      "A single neuron to skeletal muscle; excitation only"
+     ],
+     "answer": 3,
+     "explanation": "A single neuron to skeletal muscle; excitation only",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "The autonomic motor pathway:",
+     "options": [
+      "Supplies skeletal muscle",
+      "Is always excitatory",
+      "Has a single neuron to the effector",
+      "Has a 2-neuron chain synapsing in a ganglion"
+     ],
+     "answer": 3,
+     "explanation": "Has a 2-neuron chain synapsing in a ganglion",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "Sympathetic outflow originates from:",
+     "options": [
+      "S2–S4 segments",
+      "Cranial nerves III, VII, IX, X",
+      "C1–C8 segments",
+      "T1–L2/L3 spinal segments"
+     ],
+     "answer": 3,
+     "explanation": "T1–L2/L3 spinal segments",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "Parasympathetic outflow is:",
+     "options": [
+      "Craniosacral",
+      "Lumbosacral only",
+      "Cervicothoracic",
+      "Thoracolumbar"
+     ],
+     "answer": 0,
+     "explanation": "Craniosacral",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "In the sympathetic system the neurons are:",
+     "options": [
+      "Short preganglionic, long postganglionic",
+      "Long preganglionic, short postganglionic",
+      "Both short",
+      "Both long"
+     ],
+     "answer": 0,
+     "explanation": "Short preganglionic, long postganglionic",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "In the parasympathetic system the neurons are:",
+     "options": [
+      "Short preganglionic, long postganglionic",
+      "Both short",
+      "Long preganglionic, short postganglionic",
+      "No preganglionic neuron"
+     ],
+     "answer": 2,
+     "explanation": "Long preganglionic, short postganglionic",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "The neurotransmitter of ALL preganglionic autonomic neurons is:",
+     "options": [
+      "Acetylcholine",
+      "Epinephrine",
+      "Norepinephrine",
+      "Dopamine"
+     ],
+     "answer": 0,
+     "explanation": "Acetylcholine",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "The postganglionic sympathetic neurotransmitter (except sweat glands) is:",
+     "options": [
+      "Histamine",
+      "Norepinephrine",
+      "Acetylcholine",
+      "Serotonin"
+     ],
+     "answer": 1,
+     "explanation": "Norepinephrine",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "Sympathetic postganglionic fibers to sweat glands release:",
+     "options": [
+      "Epinephrine acting on β2 receptors",
+      "ACh acting on nicotinic receptors",
+      "Acetylcholine acting on muscarinic receptors",
+      "Norepinephrine acting on α1 receptors"
+     ],
+     "answer": 2,
+     "explanation": "Acetylcholine acting on muscarinic receptors",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "Nicotinic receptors are found on:",
+     "options": [
+      "Skin blood vessels",
+      "Postganglionic neurons, skeletal muscle and adrenal medulla",
+      "All parasympathetic effectors",
+      "Heart and bronchioles"
+     ],
+     "answer": 1,
+     "explanation": "Postganglionic neurons, skeletal muscle and adrenal medulla",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "Muscarinic receptors are found on:",
+     "options": [
+      "Skeletal muscle",
+      "Autonomic ganglia",
+      "Adrenal medulla",
+      "Parasympathetic effectors (and some sweat glands)"
+     ],
+     "answer": 3,
+     "explanation": "Parasympathetic effectors (and some sweat glands)",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "The adrenal medulla secretes mainly:",
+     "options": [
+      "Cortisol",
+      "Epinephrine (80%) and norepinephrine (20%)",
+      "Acetylcholine only",
+      "Norepinephrine (80%) and epinephrine (20%)"
+     ],
+     "answer": 1,
+     "explanation": "Epinephrine (80%) and norepinephrine (20%)",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "Lateral (chain) and collateral ganglia belong to the:",
+     "options": [
+      "Parasympathetic system",
+      "Sympathetic system",
+      "Both equally",
+      "Somatic system"
+     ],
+     "answer": 1,
+     "explanation": "Sympathetic system",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "Terminal ganglia belong to the:",
+     "options": [
+      "Parasympathetic system",
+      "Sympathetic system",
+      "Enteric system only",
+      "Somatic system"
+     ],
+     "answer": 0,
+     "explanation": "Parasympathetic system",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "A collection of nerve cell bodies inside the CNS is called a:",
+     "options": [
+      "Nerve",
+      "Nucleus",
+      "Plexus",
+      "Ganglion"
+     ],
+     "answer": 1,
+     "explanation": "Nucleus",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "Sympathetic stimulation causes:",
+     "options": [
+      "Pupil constriction and ↓ heart rate",
+      "Pupil dilation and ↑ heart rate",
+      "Pupil constriction and ↑ digestion",
+      "Pupil dilation and ↓ heart rate"
+     ],
+     "answer": 1,
+     "explanation": "Pupil dilation and ↑ heart rate",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "Parasympathetic stimulation of the heart (M receptors) causes:",
+     "options": [
+      "↑ contractility of ventricles",
+      "No effect",
+      "↓ heart rate and ↓ AV conduction",
+      "↑ heart rate"
+     ],
+     "answer": 2,
+     "explanation": "↓ heart rate and ↓ AV conduction",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "Sympathetic effect on the heart is mediated by:",
+     "options": [
+      "M receptors",
+      "N receptors",
+      "β₁ receptors",
+      "α₁ receptors"
+     ],
+     "answer": 2,
+     "explanation": "β₁ receptors",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "Sympathetic bronchiolar effect is:",
+     "options": [
+      "Constriction via α₁",
+      "Dilation via β₂ receptors",
+      "Dilation via M",
+      "Constriction via M"
+     ],
+     "answer": 1,
+     "explanation": "Dilation via β₂ receptors",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "Sympathetic stimulation of skin and splanchnic vessels causes:",
+     "options": [
+      "No effect",
+      "Vasodilation via M",
+      "Vasodilation via β₂",
+      "Vasoconstriction via α₁"
+     ],
+     "answer": 3,
+     "explanation": "Vasoconstriction via α₁",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "GIT sphincters are ___ by sympathetic and ___ by parasympathetic stimulation:",
+     "options": [
+      "Relaxed; relaxed",
+      "Relaxed; contracted",
+      "Contracted; relaxed",
+      "Contracted; contracted"
+     ],
+     "answer": 2,
+     "explanation": "Contracted; relaxed",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "Which function is stimulated by the parasympathetic system?",
+     "options": [
+      "Digestion, salivation and bladder contraction",
+      "Ejaculation",
+      "Sweating",
+      "Release of adrenaline"
+     ],
+     "answer": 0,
+     "explanation": "Digestion, salivation and bladder contraction",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "Which tissue receives NO parasympathetic supply (except external genitalia)?",
+     "options": [
+      "Heart",
+      "Salivary glands",
+      "Limbs and body wall",
+      "Stomach"
+     ],
+     "answer": 2,
+     "explanation": "Limbs and body wall",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "The sympathetic system is described as:",
+     "options": [
+      "Voluntary",
+      "\"Rest and digest\"",
+      "Somatic",
+      "\"Fight or flight\""
+     ],
+     "answer": 3,
+     "explanation": "\"Fight or flight\" MCQ Question Bank – Lectures 1–5 Page 24",
+     "difficulty": "course",
+     "section": "Lecture 2: Autonomic Nervous System"
+    },
+    {
+     "prompt": "Normal respiratory rate in an adult is:",
+     "options": [
+      "20–40/min",
+      "12–16/min",
+      "15–25/min",
+      "30–60/min"
+     ],
+     "answer": 1,
+     "explanation": "12–16/min",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Normal respiratory rate in a newborn is:",
+     "options": [
+      "12–16/min",
+      "30–60/min",
+      "15–25/min",
+      "5–10/min"
+     ],
+     "answer": 1,
+     "explanation": "30–60/min",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "External respiration is the exchange of respiratory gases between:",
+     "options": [
+      "Lungs and blood",
+      "Blood and tissues",
+      "Atmosphere and trachea",
+      "Alveoli and bronchioles only"
+     ],
+     "answer": 0,
+     "explanation": "Lungs and blood",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Internal respiration is the exchange of gases between:",
+     "options": [
+      "Lungs and blood",
+      "Alveoli and alveolar ducts",
+      "Atmosphere and lungs",
+      "Blood and tissues"
+     ],
+     "answer": 3,
+     "explanation": "Blood and tissues",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "During normal quiet breathing:",
+     "options": [
+      "Both are active",
+      "Inspiration is active and expiration is passive",
+      "Inspiration is passive and expiration is active",
+      "Both are passive"
+     ],
+     "answer": 1,
+     "explanation": "Inspiration is active and expiration is passive",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "The visceral layer of the pleura is attached to:",
+     "options": [
+      "The diaphragm only",
+      "The wall of the thoracic cavity",
+      "The surface of the lungs",
+      "The pericardium"
+     ],
+     "answer": 2,
+     "explanation": "The surface of the lungs",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "The parietal pleura is attached to:",
+     "options": [
+      "The alveoli",
+      "The surface of the lungs",
+      "The wall of the thoracic cavity",
+      "The bronchi"
+     ],
+     "answer": 2,
+     "explanation": "The wall of the thoracic cavity",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "The intrapleural fluid functions to:",
+     "options": [
+      "Warm the inspired air",
+      "Lubricate the pleural surfaces so they slide over each other",
+      "Secrete surfactant",
+      "Exchange gases"
+     ],
+     "answer": 1,
+     "explanation": "Lubricate the pleural surfaces so they slide over each other",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "The intrapleural pressure causes:",
+     "options": [
+      "Air flow by diffusion",
+      "Gas exchange across the membrane",
+      "The lungs and thoracic wall to move in and out together",
+      "The alveoli to collapse"
+     ],
+     "answer": 2,
+     "explanation": "The lungs and thoracic wall to move in and out together",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Which of the following is a LOWER airway?",
+     "options": [
+      "Pharynx",
+      "Nose",
+      "Larynx",
+      "Trachea"
+     ],
+     "answer": 3,
+     "explanation": "Trachea",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "A bronchiole with a diameter of 1 mm or less is called:",
+     "options": [
+      "Terminal bronchiole",
+      "Alveolar duct",
+      "Tertiary bronchus",
+      "Respiratory bronchiole"
+     ],
+     "answer": 0,
+     "explanation": "Terminal bronchiole",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Gas exchange occurs only in the:",
+     "options": [
+      "Trachea",
+      "Primary bronchi",
+      "Respiratory unit (starting from respiratory bronchioles)",
+      "Terminal bronchioles"
+     ],
+     "answer": 2,
+     "explanation": "Respiratory unit (starting from respiratory bronchioles)",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Which structure is NOT part of the respiratory unit?",
+     "options": [
+      "Respiratory bronchiole",
+      "Alveolar duct",
+      "Alveolar sac",
+      "Terminal bronchiole"
+     ],
+     "answer": 3,
+     "explanation": "Terminal bronchiole",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Type I alveolar cells:",
+     "options": [
+      "Are ≈ 5% of cells and secrete alveolar fluid",
+      "Are squamous, ≈ 95% of cells, and are the site of gas exchange",
+      "Are macrophages",
+      "Are cuboidal and secrete surfactant"
+     ],
+     "answer": 1,
+     "explanation": "Are squamous, ≈ 95% of cells, and are the site of gas exchange",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Type II alveolar cells:",
+     "options": [
+      "Make up 95% of alveolar cells",
+      "Produce mucus only",
+      "Are cuboidal (≈ 5%) and secrete alveolar fluid and surfactant",
+      "Are squamous and form the site of gas exchange"
+     ],
+     "answer": 2,
+     "explanation": "Are cuboidal (≈ 5%) and secrete alveolar fluid and surfactant",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Pulmonary surfactant is a mixture of:",
+     "options": [
+      "Cholesterol and bile salts",
+      "Phospholipids and protein",
+      "Mucin and lysozyme",
+      "Carbohydrates and protein"
+     ],
+     "answer": 1,
+     "explanation": "Phospholipids and protein",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "The function of surfactant is to:",
+     "options": [
+      "Lower surface tension so the lungs expand more easily",
+      "Warm inspired air",
+      "Increase surface tension",
+      "Increase lung recoil"
+     ],
+     "answer": 0,
+     "explanation": "Lower surface tension so the lungs expand more easily",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Surfactant secretion is increased by:",
+     "options": [
+      "Breath holding",
+      "Early gestation only",
+      "A deep breath (stretching type II cells)",
+      "Small shallow breaths"
+     ],
+     "answer": 2,
+     "explanation": "A deep breath (stretching type II cells)",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Surfactant production in the fetal lung occurs in:",
+     "options": [
+      "Late gestation",
+      "Early gestation",
+      "The first month",
+      "Only after birth"
+     ],
+     "answer": 0,
+     "explanation": "Late gestation",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "The respiratory membrane has a surface area and thickness of about:",
+     "options": [
+      "70 m² and 5 mm",
+      "70 m² and 0.5 micron",
+      "700 m² and 0.5 mm",
+      "7 m² and 5 micron"
+     ],
+     "answer": 1,
+     "explanation": "70 m² and 0.5 micron",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "The medullary respiratory centers are:",
+     "options": [
+      "Cortical and cerebellar groups",
+      "Carotid and aortic groups",
+      "Apneustic and pneumotaxic only",
+      "Dorsal and ventral respiratory groups"
+     ],
+     "answer": 3,
+     "explanation": "Dorsal and ventral respiratory groups",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "The most important inspiratory muscle in quiet breathing is the:",
+     "options": [
+      "External oblique",
+      "Sternocleidomastoid",
+      "Rectus abdominis",
+      "Diaphragm"
+     ],
+     "answer": 3,
+     "explanation": "Diaphragm",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "When the diaphragm contracts:",
+     "options": [
+      "The thorax becomes smaller",
+      "Its dome moves downward and the thorax enlarges",
+      "The ribs move downward",
+      "Its dome moves upward"
+     ],
+     "answer": 1,
+     "explanation": "Its dome moves downward and the thorax enlarges",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Contraction of inspiratory intercostal muscles causes:",
+     "options": [
+      "Closure of the glottis",
+      "Elevation of the diaphragm",
+      "Downward and inward movement of the ribs",
+      "Upward and outward movement of the ribs"
+     ],
+     "answer": 3,
+     "explanation": "Upward and outward movement of the ribs",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "During inspiration the alveolar pressure is:",
+     "options": [
+      "Greater than atmospheric pressure",
+      "Equal to intrapleural pressure",
+      "Equal to atmospheric pressure throughout",
+      "Less than atmospheric pressure"
+     ],
+     "answer": 3,
+     "explanation": "Less than atmospheric pressure",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "At the end of inspiration the alveolar pressure:",
+     "options": [
+      "Is lower than atmospheric and air enters",
+      "Is zero",
+      "Equals atmospheric pressure and air flow ceases",
+      "Is greater than atmospheric and air leaves"
+     ],
+     "answer": 2,
+     "explanation": "Equals atmospheric pressure and air flow ceases",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Quiet expiration occurs by:",
+     "options": [
+      "Contraction of inspiratory intercostals",
+      "Active contraction of the diaphragm",
+      "Increased firing of phrenic nerves",
+      "Relaxation of inspiratory muscles and passive recoil"
+     ],
+     "answer": 3,
+     "explanation": "Relaxation of inspiratory muscles and passive recoil",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Which blood changes stimulate chemoreceptors?",
+     "options": [
+      "Hypoxia and ↓ H⁺",
+      "Hyperoxia and hypocapnia",
+      "Hypercapnia and alkalosis only",
+      "Hypoxia, hypercapnia and ↑ H⁺ concentration"
+     ],
+     "answer": 3,
+     "explanation": "Hypoxia, hypercapnia and ↑ H⁺ concentration",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Central chemoreceptors are located in the:",
+     "options": [
+      "Carotid bodies",
+      "Medulla oblongata",
+      "Pons only",
+      "Aortic bodies"
+     ],
+     "answer": 1,
+     "explanation": "Medulla oblongata",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Central chemoreceptors are stimulated by:",
+     "options": [
+      "Increased H⁺ concentration in the CSF",
+      "Increased blood pressure",
+      "Decreased PO₂",
+      "Decreased H⁺ in the CSF"
+     ],
+     "answer": 0,
+     "explanation": "Increased H⁺ concentration in the CSF",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Peripheral chemoreceptors are located in the:",
+     "options": [
+      "Aortic and carotid bodies",
+      "Diaphragm",
+      "Lungs",
+      "Medulla oblongata"
+     ],
+     "answer": 0,
+     "explanation": "Aortic and carotid bodies",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Peripheral chemoreceptors are stimulated mainly by ___ and send impulses via:",
+     "options": [
+      "Low O₂; trigeminal nerve",
+      "Low O₂; vagus (X) and glossopharyngeal (IX) nerves",
+      "High CO₂ only; vagus nerve",
+      "High O₂; phrenic nerve"
+     ],
+     "answer": 1,
+     "explanation": "Low O₂; vagus (X) and glossopharyngeal (IX) nerves",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Normal alveolar air has approximately:",
+     "options": [
+      "PO₂ 40 and PCO₂ 46 mmHg",
+      "PO₂ 160 and PCO₂ 0 mmHg",
+      "PO₂ 100 and PCO₂ 40 mmHg",
+      "PO₂ 150 and PCO₂ 0 mmHg"
+     ],
+     "answer": 2,
+     "explanation": "PO₂ 100 and PCO₂ 40 mmHg",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Mixed venous blood (entering the pulmonary capillary) has approximately:",
+     "options": [
+      "PO₂ 160 and PCO₂ 0 mmHg",
+      "PO₂ 40 and PCO₂ 46 mmHg",
+      "PO₂ 100 and PCO₂ 40 mmHg",
+      "PO₂ 100 and PCO₂ 46 mmHg"
+     ],
+     "answer": 1,
+     "explanation": "PO₂ 40 and PCO₂ 46 mmHg",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Dry inspired air has approximately:",
+     "options": [
+      "PO₂ 150 and PCO₂ 40 mmHg",
+      "PO₂ 160 and PCO₂ 0 mmHg",
+      "PO₂ 40 and PCO₂ 46 mmHg",
+      "PO₂ 100 and PCO₂ 40 mmHg"
+     ],
+     "answer": 1,
+     "explanation": "PO₂ 160 and PCO₂ 0 mmHg",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Hypoxia is defined as:",
+     "options": [
+      "Deficiency of oxygen at the tissue level",
+      "Low blood pressure",
+      "Excess oxygen in the blood",
+      "Excess CO₂ in the blood"
+     ],
+     "answer": 0,
+     "explanation": "Deficiency of oxygen at the tissue level",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Hypoxic hypoxia is caused by:",
+     "options": [
+      "Cyanide poisoning",
+      "Anemia",
+      "Reduced blood flow",
+      "Low arterial PO₂ (e.g., high altitude, hypoventilation, lung fibrosis)"
+     ],
+     "answer": 3,
+     "explanation": "Low arterial PO₂ (e.g., high altitude, hypoventilation, lung fibrosis)",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Anemic hypoxia is caused by:",
+     "options": [
+      "Cyanide",
+      "Too few RBCs, abnormal Hb, or carbon monoxide binding Hb",
+      "Vessel blockage",
+      "High altitude"
+     ],
+     "answer": 1,
+     "explanation": "Too few RBCs, abnormal Hb, or carbon monoxide binding Hb",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Stagnant hypoxia is caused by:",
+     "options": [
+      "Low arterial PO₂",
+      "Carbon monoxide",
+      "Reduced blood flow (↓ cardiac output or vessel blockage)",
+      "Cyanide"
+     ],
+     "answer": 2,
+     "explanation": "Reduced blood flow (↓ cardiac output or vessel blockage)",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "Histotoxic hypoxia is caused by:",
+     "options": [
+      "Reduced blood flow",
+      "Cyanide, which prevents tissues from using O₂",
+      "Low arterial PO₂",
+      "Anemia"
+     ],
+     "answer": 1,
+     "explanation": "Cyanide, which prevents tissues from using O₂ MCQ Question Bank – Lectures 1–5 Page 25",
+     "difficulty": "course",
+     "section": "Lecture 3: Respiratory Physiology"
+    },
+    {
+     "prompt": "The function of the atria is to:",
+     "options": [
+      "Allow unidirectional flow",
+      "Initiate the heartbeat only",
+      "Receive blood and pump it to the ventricles",
+      "Pump blood to the organs"
+     ],
+     "answer": 2,
+     "explanation": "Receive blood and pump it to the ventricles",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "The function of the ventricles is to:",
+     "options": [
+      "Pump blood to the organs",
+      "Prevent backflow",
+      "Receive blood from veins only",
+      "Exchange gases"
+     ],
+     "answer": 0,
+     "explanation": "Pump blood to the organs",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "The function of the heart valves is to:",
+     "options": [
+      "Allow unidirectional flow of blood",
+      "Supply the myocardium",
+      "Store blood",
+      "Generate the heartbeat"
+     ],
+     "answer": 0,
+     "explanation": "Allow unidirectional flow of blood",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "The right AV valve is the ___ and the left AV valve is the ___:",
+     "options": [
+      "Pulmonary; aortic",
+      "Mitral; tricuspid",
+      "Aortic; pulmonary",
+      "Tricuspid; mitral"
+     ],
+     "answer": 3,
+     "explanation": "Tricuspid; mitral",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "The semilunar valves are:",
+     "options": [
+      "Tricuspid and pulmonary valves",
+      "Mitral and aortic valves",
+      "Tricuspid and mitral valves",
+      "Pulmonary and aortic valves"
+     ],
+     "answer": 3,
+     "explanation": "Pulmonary and aortic valves",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Semilunar valves prevent blood from moving backward during:",
+     "options": [
+      "Ventricular contraction",
+      "Ventricular relaxation",
+      "Atrial contraction",
+      "Atrial relaxation only"
+     ],
+     "answer": 1,
+     "explanation": "Ventricular relaxation",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "The systemic circulation starts from the ___ and ends in the ___:",
+     "options": [
+      "Left ventricle; right atrium",
+      "Left atrium; right ventricle",
+      "Right ventricle; left atrium",
+      "Right atrium; left ventricle"
+     ],
+     "answer": 0,
+     "explanation": "Left ventricle; right atrium",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "The pulmonary circulation starts from the ___ and ends in the ___:",
+     "options": [
+      "Left ventricle; right atrium",
+      "Right atrium; left ventricle",
+      "Left atrium; aorta",
+      "Right ventricle; left atrium"
+     ],
+     "answer": 3,
+     "explanation": "Right ventricle; left atrium",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Which circulation is a high-pressure circulation?",
+     "options": [
+      "Both equally",
+      "Pulmonary",
+      "Neither",
+      "Systemic"
+     ],
+     "answer": 3,
+     "explanation": "Systemic",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "The pulmonary veins carry:",
+     "options": [
+      "Deoxygenated blood to the lungs",
+      "Oxygenated blood to the lungs",
+      "Oxygenated blood from the lungs to the heart",
+      "Deoxygenated blood from the lungs"
+     ],
+     "answer": 2,
+     "explanation": "Oxygenated blood from the lungs to the heart",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "The pulmonary artery carries:",
+     "options": [
+      "Deoxygenated blood from lungs to heart",
+      "Oxygenated blood from the heart to the lungs",
+      "Deoxygenated blood from the heart to the lungs",
+      "Oxygenated blood from lungs to heart"
+     ],
+     "answer": 2,
+     "explanation": "Deoxygenated blood from the heart to the lungs",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "The right side of the heart carries:",
+     "options": [
+      "Only lymph",
+      "Deoxygenated blood",
+      "Oxygenated blood",
+      "Mixed blood equally"
+     ],
+     "answer": 1,
+     "explanation": "Deoxygenated blood",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "The normal sequence of the cardiac cycle is:",
+     "options": [
+      "Atrial systole → ventricular systole → diastole",
+      "Ventricular systole → atrial systole → diastole",
+      "Diastole → ventricular systole → atrial systole",
+      "Atrial and ventricular systole together"
+     ],
+     "answer": 0,
+     "explanation": "Atrial systole → ventricular systole → diastole",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "During diastole:",
+     "options": [
+      "Only the ventricles contract",
+      "Atria contract",
+      "Only the atria are relaxed",
+      "All four chambers are relaxed"
+     ],
+     "answer": 3,
+     "explanation": "All four chambers are relaxed",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "The correct order of the conduction system is:",
+     "options": [
+      "SA node → AV node → Purkinje → bundle of His",
+      "SA node → internodal pathways → AV node → bundle of His → Purkinje system",
+      "Purkinje → bundle of His → AV node → SA node",
+      "AV node → SA node → bundle of His → Purkinje system"
+     ],
+     "answer": 1,
+     "explanation": "SA node → internodal pathways → AV node → bundle of His → Purkinje system",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "The normal pacemaker of the heart is the:",
+     "options": [
+      "AV node",
+      "Purkinje fibers",
+      "SA node",
+      "Bundle of His"
+     ],
+     "answer": 2,
+     "explanation": "SA node",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "The heart is stimulated by the ___ and inhibited by the ___:",
+     "options": [
+      "Parasympathetic cardioacceleratory center; sympathetic cardioinhibitory center",
+      "Somatic center; vagal center",
+      "Sympathetic cardioacceleratory center; parasympathetic cardioinhibitory center",
+      "Sympathetic center for both"
+     ],
+     "answer": 2,
+     "explanation": "Sympathetic cardioacceleratory center; parasympathetic cardioinhibitory center",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "The coronary arteries exit from:",
+     "options": [
+      "The left atrium",
+      "The vena cava",
+      "The pulmonary trunk",
+      "The very first part of the aorta"
+     ],
+     "answer": 3,
+     "explanation": "The very first part of the aorta",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "The myocardium receives its nutrients from:",
+     "options": [
+      "The pulmonary veins only",
+      "The blood within the heart chambers",
+      "Coronary blood flow, not the blood in the chambers",
+      "The lymphatic system"
+     ],
+     "answer": 2,
+     "explanation": "Coronary blood flow, not the blood in the chambers",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Normal systolic blood pressure is:",
+     "options": [
+      "93 mmHg",
+      "120 mmHg (110–140)",
+      "80 mmHg (60–90)",
+      "40 mmHg"
+     ],
+     "answer": 1,
+     "explanation": "120 mmHg (110–140)",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Normal diastolic blood pressure is:",
+     "options": [
+      "120 mmHg (110–140)",
+      "93 mmHg",
+      "40 mmHg",
+      "80 mmHg (60–90)"
+     ],
+     "answer": 3,
+     "explanation": "80 mmHg (60–90)",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Pulse pressure is:",
+     "options": [
+      "The average pressure in arteries",
+      "Systolic + diastolic pressure",
+      "Diastolic pressure only",
+      "Systolic pressure − diastolic pressure (normally 40 mmHg)"
+     ],
+     "answer": 3,
+     "explanation": "Systolic pressure − diastolic pressure (normally 40 mmHg)",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Mean arterial pressure is calculated as:",
+     "options": [
+      "Systolic pressure + 1/3 of pulse pressure",
+      "Diastolic pressure + 2/3 of pulse pressure",
+      "Systolic pressure − 1/3 of pulse pressure",
+      "Diastolic pressure + 1/3 of pulse pressure"
+     ],
+     "answer": 3,
+     "explanation": "Diastolic pressure + 1/3 of pulse pressure",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "For a blood pressure of 120/80 mmHg, the mean arterial pressure is approximately:",
+     "options": [
+      "93 mmHg",
+      "100 mmHg",
+      "80 mmHg",
+      "40 mmHg"
+     ],
+     "answer": 0,
+     "explanation": "93 mmHg",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Blood pressure equals:",
+     "options": [
+      "Cardiac output × peripheral resistance",
+      "Cardiac output ÷ peripheral resistance",
+      "Blood volume × heart rate only",
+      "Cardiac output + peripheral resistance"
+     ],
+     "answer": 0,
+     "explanation": "Cardiac output × peripheral resistance",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Peripheral resistance mainly depends on:",
+     "options": [
+      "The diameter of the arterioles",
+      "The size of the atria",
+      "The heart rate only",
+      "The diameter of the veins"
+     ],
+     "answer": 0,
+     "explanation": "The diameter of the arterioles",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "The vasomotor center is located in the:",
+     "options": [
+      "Cerebellum",
+      "Spinal cord",
+      "Cerebral cortex",
+      "Reticular formation of the medulla oblongata and lower pons"
+     ],
+     "answer": 3,
+     "explanation": "Reticular formation of the medulla oblongata and lower pons",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "The vasoconstrictor (pressor) area:",
+     "options": [
+      "Is medial and causes vasodilation",
+      "Causes cardioinhibition",
+      "Is the sensory area",
+      "Is lateral, sends sympathetic vasoconstrictor fibers, ↑ BP and accelerates the heart"
+     ],
+     "answer": 3,
+     "explanation": "Is lateral, sends sympathetic vasoconstrictor fibers, ↑ BP and accelerates the heart",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "The vasodilator (depressor) area:",
+     "options": [
+      "Accelerates the heart rate",
+      "Is lateral and causes vasoconstriction",
+      "Is medial, suppresses the vasoconstrictor area and causes cardioinhibition",
+      "Receives baroreceptor impulses directly"
+     ],
+     "answer": 2,
+     "explanation": "Is medial, suppresses the vasoconstrictor area and causes cardioinhibition",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "The sensory area of the vasomotor center is in the:",
+     "options": [
+      "Pons only",
+      "Hypothalamus",
+      "Thalamus",
+      "Nucleus of tractus solitarius"
+     ],
+     "answer": 3,
+     "explanation": "Nucleus of tractus solitarius",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "The sensory area receives impulses via the:",
+     "options": [
+      "Glossopharyngeal and vagus nerves",
+      "Trigeminal and facial nerves",
+      "Oculomotor and vagus nerves",
+      "Spinal nerves"
+     ],
+     "answer": 0,
+     "explanation": "Glossopharyngeal and vagus nerves",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Baroreceptors are:",
+     "options": [
+      "Chemoreceptors stimulated by low O₂",
+      "Stretch receptors stimulated by increased BP",
+      "Pain receptors",
+      "Receptors stimulated by decreased BP only"
+     ],
+     "answer": 1,
+     "explanation": "Stretch receptors stimulated by increased BP",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Baroreceptors are located in the:",
+     "options": [
+      "Pulmonary artery",
+      "Carotid sinus and aortic arch",
+      "Renal arteries",
+      "Right atrium only"
+     ],
+     "answer": 1,
+     "explanation": "Carotid sinus and aortic arch",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "When BP increases, the baroreceptor reflex causes:",
+     "options": [
+      "Inhibition of vasoconstrictor area, stimulation of vasodilator area → vasodilation and bradycardia",
+      "Vasodilation and tachycardia",
+      "No change in vagal tone",
+      "Vasoconstriction and tachycardia"
+     ],
+     "answer": 0,
+     "explanation": "Inhibition of vasoconstrictor area, stimulation of vasodilator area → vasodilation and bradycardia",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "In the renin–angiotensin mechanism, renin is released from the:",
+     "options": [
+      "Liver",
+      "Lungs",
+      "Adrenal cortex",
+      "Kidney, in response to a drop in BP"
+     ],
+     "answer": 3,
+     "explanation": "Kidney, in response to a drop in BP",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Angiotensinogen is produced by the:",
+     "options": [
+      "Adrenal medulla",
+      "Kidney",
+      "Lungs",
+      "Liver"
+     ],
+     "answer": 3,
+     "explanation": "Liver",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Angiotensin-converting enzyme (ACE) converts:",
+     "options": [
+      "Angiotensinogen to angiotensin I in the kidney",
+      "Angiotensin II to angiotensin I",
+      "Angiotensin I to angiotensin II (in the lungs)",
+      "Renin to angiotensinogen"
+     ],
+     "answer": 2,
+     "explanation": "Angiotensin I to angiotensin II (in the lungs)",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Angiotensin II raises blood pressure by:",
+     "options": [
+      "Decreasing thirst",
+      "Vasodilation and diuresis",
+      "Inhibiting aldosterone",
+      "Vasoconstriction, aldosterone release (Na⁺ and water retention) and thirst"
+     ],
+     "answer": 3,
+     "explanation": "Vasoconstriction, aldosterone release (Na⁺ and water retention) and thirst",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Aldosterone is secreted by the:",
+     "options": [
+      "Adrenal medulla",
+      "Adrenal cortex",
+      "Posterior pituitary",
+      "Kidney"
+     ],
+     "answer": 1,
+     "explanation": "Adrenal cortex",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Which hormone INCREASES arterial blood pressure?",
+     "options": [
+      "Prostaglandin",
+      "Bradykinin",
+      "Vasopressin",
+      "Atrial natriuretic peptide"
+     ],
+     "answer": 2,
+     "explanation": "Vasopressin",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Which hormone DECREASES arterial blood pressure?",
+     "options": [
+      "Angiotensin",
+      "Aldosterone",
+      "Atrial natriuretic peptide",
+      "Adrenaline"
+     ],
+     "answer": 2,
+     "explanation": "Atrial natriuretic peptide",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Which pair both increase arterial BP?",
+     "options": [
+      "VIP and acetylcholine",
+      "Histamine and bradykinin",
+      "Noradrenaline and thyroxine",
+      "Serotonin and BNP"
+     ],
+     "answer": 2,
+     "explanation": "Noradrenaline and thyroxine",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Local vasoconstrictors (EDCF) are:",
+     "options": [
+      "Endothelins (ET1, ET2, ET3)",
+      "Lactate",
+      "Nitric oxide",
+      "Adenosine"
+     ],
+     "answer": 0,
+     "explanation": "Endothelins (ET1, ET2, ET3) MCQ Question Bank – Lectures 1–5 Page 26",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Local vasodilators include:",
+     "options": [
+      "Angiotensin and vasopressin",
+      "Noradrenaline and adrenaline",
+      "CO₂, lactate, H⁺, adenosine and nitric oxide (EDRF)",
+      "Endothelins ET1–ET3"
+     ],
+     "answer": 2,
+     "explanation": "CO₂, lactate, H⁺, adenosine and nitric oxide (EDRF)",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Essential (primary) hypertension accounts for about:",
+     "options": [
+      "50% of cases",
+      "90% of hypertension cases",
+      "25% of cases",
+      "10% of cases"
+     ],
+     "answer": 1,
+     "explanation": "90% of hypertension cases",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "A universal characteristic of essential hypertension is:",
+     "options": [
+      "Decreased cardiac output in all cases",
+      "Decreased blood volume",
+      "Decreased peripheral resistance",
+      "Increased total peripheral resistance"
+     ],
+     "answer": 3,
+     "explanation": "Increased total peripheral resistance",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Which factors act synergistically in developing hypertension?",
+     "options": [
+      "Low stress and high salt intake",
+      "High potassium intake and exercise",
+      "Low stress and low salt intake",
+      "Sustained high stress and high salt intake"
+     ],
+     "answer": 3,
+     "explanation": "Sustained high stress and high salt intake",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Which is a cause of secondary hypertension?",
+     "options": [
+      "Normal aldosterone level",
+      "Hypotension",
+      "Kidney disease or renal artery disease",
+      "Healthy kidneys"
+     ],
+     "answer": 2,
+     "explanation": "Kidney disease or renal artery disease",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Excess aldosterone (Conn's syndrome) causes hypertension by:",
+     "options": [
+      "Decreased cardiac output",
+      "Vasodilation",
+      "Increased urine output",
+      "Excess salt and water retention by the kidneys"
+     ],
+     "answer": 3,
+     "explanation": "Excess salt and water retention by the kidneys",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Which is a lifestyle modification for hypertension?",
+     "options": [
+      "Weight gain",
+      "Stopping smoking, weight reduction and reducing sodium intake",
+      "Starting smoking",
+      "Increasing sodium intake"
+     ],
+     "answer": 1,
+     "explanation": "Stopping smoking, weight reduction and reducing sodium intake",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Diuretics lower blood pressure by:",
+     "options": [
+      "Increasing heart rate",
+      "Increasing blood volume",
+      "Increasing urine volume, decreasing blood volume",
+      "Constricting arterioles"
+     ],
+     "answer": 2,
+     "explanation": "Increasing urine volume, decreasing blood volume",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Atenolol (β₁ blocker) lowers blood pressure by:",
+     "options": [
+      "Increasing the cardiac rate",
+      "Decreasing the cardiac rate",
+      "Blocking ACE",
+      "Increasing urine volume"
+     ],
+     "answer": 1,
+     "explanation": "Decreasing the cardiac rate MCQ Question Bank – Lectures 1–5 Page 27",
+     "difficulty": "course",
+     "section": "Lecture 4: Cardiovascular Physiology"
+    },
+    {
+     "prompt": "Peristalsis is:",
+     "options": [
+      "Chewing and mixing of food",
+      "Movement of nutrients into blood",
+      "Enzymatic breakdown of food",
+      "Waves of contraction and relaxation of muscles in organ walls"
+     ],
+     "answer": 3,
+     "explanation": "Waves of contraction and relaxation of muscles in organ walls",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Mechanical digestion in the small intestine is mainly by:",
+     "options": [
+      "Segmentation",
+      "Chewing",
+      "Churning",
+      "Peristalsis only"
+     ],
+     "answer": 0,
+     "explanation": "Segmentation",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Absorption is the movement of nutrients from the GI tract to:",
+     "options": [
+      "The lumen",
+      "Blood or lymph",
+      "The feces",
+      "The liver only"
+     ],
+     "answer": 1,
+     "explanation": "Blood or lymph",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Saliva is:",
+     "options": [
+      "Free of enzymes",
+      "Hyperosmotic and strongly alkaline",
+      "Isotonic and strongly acidic",
+      "Hypo-osmotic and slightly acidic, 97–99.5% water"
+     ],
+     "answer": 3,
+     "explanation": "Hypo-osmotic and slightly acidic, 97–99.5% water",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "The enzyme in saliva is:",
+     "options": [
+      "Trypsin",
+      "Salivary amylase",
+      "Lipase",
+      "Pepsin"
+     ],
+     "answer": 1,
+     "explanation": "Salivary amylase",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Which salivary proteins have antibacterial action?",
+     "options": [
+      "Pepsin and lipase",
+      "Urea and uric acid",
+      "Lysozyme, defensins and IgA",
+      "Mucin and amylase"
+     ],
+     "answer": 2,
+     "explanation": "Lysozyme, defensins and IgA",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Parasympathetic stimulation of salivary glands:",
+     "options": [
+      "Causes only vasoconstriction",
+      "Decreases salivary secretion",
+      "Has no effect",
+      "Increases true salivary secretion"
+     ],
+     "answer": 3,
+     "explanation": "Increases true salivary secretion",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "The afferent of the unconditioned salivary reflex is carried by:",
+     "options": [
+      "Spinal nerves S2–S4",
+      "Cranial nerves I and II",
+      "Cranial nerves III and X",
+      "Cranial nerves VII and IX"
+     ],
+     "answer": 3,
+     "explanation": "Cranial nerves VII and IX",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "The conditioned salivary reflex is:",
+     "options": [
+      "Inherent; triggered by mechanical stimulation only",
+      "Present only in infants",
+      "Dependent on the spinal cord only",
+      "Acquired by learning; triggered by sight, smell or thought of food"
+     ],
+     "answer": 3,
+     "explanation": "Acquired by learning; triggered by sight, smell or thought of food",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Which stage of deglutition is voluntary?",
+     "options": [
+      "Buccal",
+      "Esophageal",
+      "All three",
+      "Pharyngeal"
+     ],
+     "answer": 0,
+     "explanation": "Buccal",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Closure of the epiglottis and elevation of the soft palate occur in the ___ stage:",
+     "options": [
+      "Esophageal",
+      "Gastric",
+      "Buccal",
+      "Pharyngeal"
+     ],
+     "answer": 3,
+     "explanation": "Pharyngeal",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Swallowing is regulated by:",
+     "options": [
+      "The cerebellum",
+      "The hypothalamus",
+      "The spinal cord only",
+      "The swallowing center in the brain stem"
+     ],
+     "answer": 3,
+     "explanation": "The swallowing center in the brain stem",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Which is NOT a function of the stomach?",
+     "options": [
+      "Starting protein digestion",
+      "Absorption of most nutrients",
+      "Storing food",
+      "Killing bacteria with acid"
+     ],
+     "answer": 1,
+     "explanation": "Absorption of most nutrients",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Parietal cells secrete:",
+     "options": [
+      "Pepsinogen",
+      "Gastrin",
+      "HCl and intrinsic factor",
+      "Histamine"
+     ],
+     "answer": 2,
+     "explanation": "HCl and intrinsic factor",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Chief cells secrete:",
+     "options": [
+      "Pepsinogen",
+      "Somatostatin",
+      "Mucus",
+      "HCl"
+     ],
+     "answer": 0,
+     "explanation": "Pepsinogen",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "ECL cells secrete:",
+     "options": [
+      "Somatostatin",
+      "Histamine",
+      "Gastrin",
+      "Intrinsic factor"
+     ],
+     "answer": 1,
+     "explanation": "Histamine",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "G cells (pyloric glands) secrete:",
+     "options": [
+      "Gastrin",
+      "Somatostatin",
+      "Histamine",
+      "Pepsinogen"
+     ],
+     "answer": 0,
+     "explanation": "Gastrin",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "D cells secrete:",
+     "options": [
+      "Gastrin",
+      "CCK",
+      "Secretin",
+      "Somatostatin"
+     ],
+     "answer": 3,
+     "explanation": "Somatostatin",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Which is a function of gastric HCl?",
+     "options": [
+      "Digests fats",
+      "Inhibits iron absorption",
+      "Emulsifies fats",
+      "Activates pepsinogen into pepsin"
+     ],
+     "answer": 3,
+     "explanation": "Activates pepsinogen into pepsin",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Hydrogen ions are secreted into the gastric lumen by:",
+     "options": [
+      "H⁺/K⁺ ATPase (primary active transport)",
+      "Cl⁻/HCO₃⁻ exchanger",
+      "Na⁺/K⁺ ATPase",
+      "Facilitated diffusion of H⁺"
+     ],
+     "answer": 0,
+     "explanation": "H⁺/K⁺ ATPase (primary active transport)",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Which substance INHIBITS gastric acid secretion?",
+     "options": [
+      "Gastrin",
+      "Acetylcholine",
+      "Somatostatin",
+      "Histamine"
+     ],
+     "answer": 2,
+     "explanation": "Somatostatin",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "The cephalic phase accounts for about ___ of gastric acid secretion:",
+     "options": [
+      "90%",
+      "60%",
+      "10%",
+      "30%"
+     ],
+     "answer": 3,
+     "explanation": "30%",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "The gastric phase (≈ 60%) is stimulated by:",
+     "options": [
+      "Sight and smell of food",
+      "Fats in the duodenum",
+      "Acid in the duodenum",
+      "Gastric distension via the vagovagal reflex"
+     ],
+     "answer": 3,
+     "explanation": "Gastric distension via the vagovagal reflex",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "The intestinal phase of gastric regulation:",
+     "options": [
+      "Inhibits gastric acid secretion",
+      "Stimulates pepsinogen only",
+      "Stimulates gastric acid secretion",
+      "Has no effect on the stomach"
+     ],
+     "answer": 0,
+     "explanation": "Inhibits gastric acid secretion",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Which intestinal hormones inhibit gastric function?",
+     "options": [
+      "Secretin, CCK, GIP",
+      "Insulin, glucagon",
+      "Gastrin, histamine, ACh",
+      "Intrinsic factor, mucin"
+     ],
+     "answer": 0,
+     "explanation": "Secretin, CCK, GIP",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Pancreatic juice is:",
+     "options": [
+      "Acidic (pH 2), ≈ 500 mL/day",
+      "Free of enzymes",
+      "Alkaline, ≈ 100 mL/day",
+      "Alkaline (pH 8), rich in bicarbonate, ≈ 1500 mL/day"
+     ],
+     "answer": 3,
+     "explanation": "Alkaline (pH 8), rich in bicarbonate, ≈ 1500 mL/day",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Bicarbonate in pancreatic juice:",
+     "options": [
+      "Activates pepsin",
+      "Digests proteins",
+      "Protects duodenal mucosa from HCl and gives optimum pH for enzymes",
+      "Emulsifies fat"
+     ],
+     "answer": 2,
+     "explanation": "Protects duodenal mucosa from HCl and gives optimum pH for enzymes",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Pancreatic enzyme for fat digestion is:",
+     "options": [
+      "Chymotrypsin",
+      "Trypsin",
+      "Pancreatic amylase",
+      "Pancreatic lipase"
+     ],
+     "answer": 3,
+     "explanation": "Pancreatic lipase",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Pancreatic enzymes for protein digestion include:",
+     "options": [
+      "Maltase and sucrase",
+      "Amylase and lipase",
+      "Pepsin and lipase",
+      "Trypsin and chymotrypsin"
+     ],
+     "answer": 3,
+     "explanation": "Trypsin and chymotrypsin",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Secretin is released when:",
+     "options": [
+      "Blood glucose rises",
+      "Highly acid chyme enters the small intestine",
+      "Fatty food enters the stomach",
+      "The vagus is stimulated"
+     ],
+     "answer": 1,
+     "explanation": "Highly acid chyme enters the small intestine",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "CCK is released by the duodenal mucosa when:",
+     "options": [
+      "Carbohydrate is in the mouth",
+      "The sphincter of Oddi contracts",
+      "Food (especially fat) enters the small intestine",
+      "Acid only enters the stomach"
+     ],
+     "answer": 2,
+     "explanation": "Food (especially fat) enters the small intestine",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "The endocrine part of the pancreas is the:",
+     "options": [
+      "Islets of Langerhans (insulin, glucagon)",
+      "Duodenal papilla",
+      "Pancreatic duct",
+      "Acinar cells"
+     ],
+     "answer": 0,
+     "explanation": "Islets of Langerhans (insulin, glucagon)",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Liver bile volume per day is about:",
+     "options": [
+      "3000 mL",
+      "100–200 mL",
+      "600–1000 mL",
+      "1500 mL"
+     ],
+     "answer": 2,
+     "explanation": "600–1000 mL",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Bile acids function in:",
+     "options": [
+      "Activating pepsin",
+      "Digesting proteins",
+      "Digesting starch",
+      "Emulsifying fat and aiding its absorption"
+     ],
+     "answer": 3,
+     "explanation": "Emulsifying fat and aiding its absorption",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Which is excreted in bile?",
+     "options": [
+      "Bilirubin, heavy metals, toxins and excess cholesterol",
+      "Glucose",
+      "Amino acids",
+      "Urea only"
+     ],
+     "answer": 0,
+     "explanation": "Bilirubin, heavy metals, toxins and excess cholesterol",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Between meals the sphincter of Oddi is:",
+     "options": [
+      "Relaxed, so bile enters the duodenum",
+      "Absent",
+      "Tonically contracted, so bile flows to the gallbladder",
+      "Contracted only by CCK"
+     ],
+     "answer": 2,
+     "explanation": "Tonically contracted, so bile flows to the gallbladder",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "The maximum volume of the gallbladder is:",
+     "options": [
+      "1500 mL",
+      "600–1000 mL",
+      "300–600 mL",
+      "30–60 mL"
+     ],
+     "answer": 3,
+     "explanation": "30–60 mL",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Acidification of bile in the gallbladder prevents:",
+     "options": [
+      "Bile flow",
+      "Calcium precipitation and gallstone formation",
+      "Fat emulsification",
+      "Bilirubin excretion"
+     ],
+     "answer": 1,
+     "explanation": "Calcium precipitation and gallstone formation",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Gallbladder emptying is caused by:",
+     "options": [
+      "CCK and vagal stimulation",
+      "Sympathetic stimulation",
+      "Secretin and gastrin",
+      "Somatostatin"
+     ],
+     "answer": 0,
+     "explanation": "CCK and vagal stimulation",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Vagal stimulation of the biliary system causes:",
+     "options": [
+      "No effect",
+      "Gallbladder relaxation and sphincter contraction",
+      "Gallbladder contraction and sphincter of Oddi relaxation",
+      "Only gallbladder relaxation"
+     ],
+     "answer": 2,
+     "explanation": "Gallbladder contraction and sphincter of Oddi relaxation",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Carbohydrate digestion begins in the:",
+     "options": [
+      "Ileum by trypsin",
+      "Duodenum by lipase",
+      "Stomach by pepsin",
+      "Mouth by salivary amylase"
+     ],
+     "answer": 3,
+     "explanation": "Mouth by salivary amylase",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Pancreatic amylase produces:",
+     "options": [
+      "Glucose only",
+      "Amino acids",
+      "Maltose, maltotriose and oligosaccharides",
+      "Fatty acids"
+     ],
+     "answer": 2,
+     "explanation": "Maltose, maltotriose and oligosaccharides",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Brush-border enzymes hydrolyze maltose, maltotriose and oligosaccharides into:",
+     "options": [
+      "Starch",
+      "Polypeptides",
+      "Monoglycerides",
+      "Monosaccharides"
+     ],
+     "answer": 3,
+     "explanation": "Monosaccharides MCQ Question Bank – Lectures 1–5 Page 28",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Protein digestion begins in the stomach with:",
+     "options": [
+      "Lipase, producing fatty acids",
+      "Pepsin, producing short-chain polypeptides",
+      "Trypsin, producing amino acids",
+      "Amylase, producing maltose"
+     ],
+     "answer": 1,
+     "explanation": "Pepsin, producing short-chain polypeptides",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Aminopeptidase is found in:",
+     "options": [
+      "Saliva",
+      "Intestinal juice",
+      "Pancreatic juice",
+      "Bile"
+     ],
+     "answer": 1,
+     "explanation": "Intestinal juice",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "Emulsification of fat is performed by:",
+     "options": [
+      "Bile salt micelles",
+      "Salivary amylase",
+      "Pancreatic lipase",
+      "Pepsin"
+     ],
+     "answer": 0,
+     "explanation": "Bile salt micelles",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "The end products of fat digestion that form mixed micelles are:",
+     "options": [
+      "Triglycerides and cholesterol",
+      "Monosaccharides and fatty acids",
+      "Glycerol and amino acids",
+      "Free fatty acids and monoglycerides"
+     ],
+     "answer": 3,
+     "explanation": "Free fatty acids and monoglycerides",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    },
+    {
+     "prompt": "The absorbable products of carbohydrates, fats and proteins are respectively:",
+     "options": [
+      "Monosaccharides; glycerol; polypeptides",
+      "Disaccharides; triglycerides; peptides",
+      "Amino acids; monosaccharides; FA",
+      "Monosaccharides; FA + monoglycerides; amino acids"
+     ],
+     "answer": 3,
+     "explanation": "Monosaccharides; FA + monoglycerides; amino acids MCQ Question Bank – Lectures 1–5 Page 29",
+     "difficulty": "course",
+     "section": "Lecture 5: GIT Physiology"
+    }
+   ],
+   "cards": [],
+   "summary": {
+    "keyPoints": [],
+    "sections": [],
+    "revision": [],
+    "definitions": []
+   }
+  },
+  {
+   "id": "bank-pharmaceutics-i-lectures-1-5-mcq-questionbank",
+   "subject": "Pharmaceutics-I",
+   "title": "Pharmaceutics-I - Lectures 1-5 MCQ QuestionBank",
+   "kind": "questionbank",
+   "category": "banks",
+   "pages": 0,
+   "words": 0,
+   "driveId": "1uaYZ2tBRLXGj68Zu7WluCgKOFas8ya-n",
+   "driveUrl": "https://drive.google.com/file/d/1uaYZ2tBRLXGj68Zu7WluCgKOFas8ya-n/view",
+   "sourceFile": "Lecture 1-5 - Mcq QuestionBank.pdf",
+   "topics": [],
+   "ready": true,
+   "courseAuthored": true,
+   "sections": [
+    {
+     "title": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols (45 questions)",
+     "count": 9
+    },
+    {
+     "title": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7) (24 questions)",
+     "count": 9
+    },
+    {
+     "title": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations (37 questions)",
+     "count": 9
+    },
+    {
+     "title": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44",
+     "count": 9
+    },
+    {
+     "title": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41",
+     "count": 9
+    }
+   ],
+   "mcqs": [
+    {
+     "prompt": "A solution is best defined as:",
+     "options": [
+      "Liquid droplets dispersed in another immiscible liquid",
+      "A heterogeneous two-phase system",
+      "A homogeneous one-phase system of two or more components",
+      "A coarse dispersion of solid particles in a liquid"
+     ],
+     "answer": 1,
+     "explanation": "The square of the average particle diameter (d²) ‫الفكرة‬",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols (45 questions)"
+    },
+    {
+     "prompt": "The component dispersed as molecules or ions in a solution is the:",
+     "options": [
+      "Solvent",
+      "Vehicle",
+      "Propellant",
+      "Solute"
+     ],
+     "answer": 0,
+     "explanation": "A fourfold increase in sedimentation rate",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols (45 questions)"
+    },
+    {
+     "prompt": "Which preparation is an exception to the rule that the solvent is present in the greater amount?",
+     "options": [
+      "Aromatic water",
+      "Syrup BP (66.7% w/w sucrose)",
+      "Tincture",
+      "Spirit"
+     ],
+     "answer": 3,
+     "explanation": "Controlled precipitation (chemical) or milling (physical)",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols (45 questions)"
+    },
+    {
+     "prompt": "Solid dispersions (solid in solid) are used to:",
+     "options": [
+      "Preserve aqueous solutions",
+      "Increase the viscosity of syrups",
+      "Improve the bioavailability of poorly soluble drugs",
+      "Mask the taste of bitter drugs"
+     ],
+     "answer": 3,
+     "explanation": "Small particles dissolve and the drug recrystallizes on larger particles, increasing the average size",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols (45 questions)"
+    },
+    {
+     "prompt": "Carbonated water is an example of:",
+     "options": [
+      "Liquid dissolved in liquid",
+      "Gas dissolved in liquid",
+      "Solid dissolved in liquid",
+      "Gas dissolved in gas"
+     ],
+     "answer": 2,
+     "explanation": "Hydrophilic polymers adsorbed on the drug particles",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols (45 questions)"
+    },
+    {
+     "prompt": "Which pair is correctly matched?",
+     "options": [
+      "Sweet tea – gas in liquid",
+      "Amalgam – solid in solid",
+      "Vinegar – liquid in liquid",
+      "Dry air – solid in gas"
+     ],
+     "answer": 3,
+     "explanation": "Monitor changes in particle size and physical stability",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols (45 questions)"
+    },
+    {
+     "prompt": "Which of the following is a polyphasic liquid dosage form?",
+     "options": [
+      "Aqueous solution",
+      "Elixir",
+      "Non-aqueous solution",
+      "Emulsion"
+     ],
+     "answer": 1,
+     "explanation": "Low",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols (45 questions)"
+    },
+    {
+     "prompt": "An emulsion is a dispersion of:",
+     "options": [
+      "A drug dissolved in a single phase",
+      "A liquid drug in a liquid vehicle",
+      "A gas in a solid",
+      "A solid drug in a liquid vehicle"
+     ],
+     "answer": 2,
+     "explanation": "Surface-active agents that decrease interfacial tension",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols (45 questions)"
+    },
+    {
+     "prompt": "In an aerosol, after actuation of the valve the propellant:",
+     "options": [
+      "Remains dissolved in the product",
+      "Solidifies in the container",
+      "Evaporates, leaving the active agent as droplets, particles or foam",
+      "Is absorbed with the drug"
+     ],
+     "answer": 2,
+     "explanation": "Aggregate spontaneously to lower the free energy",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols (45 questions)"
+    },
+    {
+     "prompt": "Glycerin dissolves solutes slowly unless heated because it is:",
+     "options": [
+      "Immiscible with water",
+      "Volatile",
+      "Non-polar",
+      "Viscous"
+     ],
+     "answer": 1,
+     "explanation": "The square of the average particle diameter (d²) ‫الفكرة‬",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7) (24 questions)"
+    },
+    {
+     "prompt": "Which solvent is frequently substituted for glycerin in modern formulations?",
+     "options": [
+      "Propylene glycol",
+      "Ethyl ether",
+      "DMSO",
+      "Liquid paraffin"
+     ],
+     "answer": 0,
+     "explanation": "A fourfold increase in sedimentation rate",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7) (24 questions)"
+    },
+    {
+     "prompt": "Almond oil is used as a solvent for oily phenol injections because water is unsuitable due to:",
+     "options": [
+      "Its low pH",
+      "The caustic nature of aqueous phenol solutions",
+      "Its alcohol content",
+      "Its high viscosity"
+     ],
+     "answer": 3,
+     "explanation": "Controlled precipitation (chemical) or milling (physical)",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7) (24 questions)"
+    },
+    {
+     "prompt": "DMSO is used mainly because it:",
+     "options": [
+      "Aids penetration of drugs through the skin (e.g. carrier for idoxuridine)",
+      "Is sweet",
+      "Is a preservative",
+      "Is non-polar"
+     ],
+     "answer": 3,
+     "explanation": "Small particles dissolve and the drug recrystallizes on larger particles, increasing the average size",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7) (24 questions)"
+    },
+    {
+     "prompt": "Ethyl ether is NOT used for internal preparations because:",
+     "options": [
+      "It has its own therapeutic activity",
+      "It is a solid",
+      "It is insoluble in alcohol",
+      "It is non-volatile"
+     ],
+     "answer": 2,
+     "explanation": "Hydrophilic polymers adsorbed on the drug particles",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7) (24 questions)"
+    },
+    {
+     "prompt": "Light liquid paraffin oily nasal drops are rarely used now because of the risk of:",
+     "options": [
+      "Corneal damage",
+      "Hypertension",
+      "Allergic rhinitis",
+      "Lipoid pneumonia"
+     ],
+     "answer": 3,
+     "explanation": "Monitor changes in particle size and physical stability",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7) (24 questions)"
+    },
+    {
+     "prompt": "70% isopropyl alcohol is commonly used by diabetic patients for:",
+     "options": [
+      "Oral insulin delivery",
+      "Sweetening oral insulin",
+      "Preserving insulin by ingestion",
+      "Preparing needles and syringes and disinfecting the skin before insulin injection"
+     ],
+     "answer": 1,
+     "explanation": "Low",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7) (24 questions)"
+    },
+    {
+     "prompt": "Different salt forms of a drug have different solubility mainly because of differences in their:",
+     "options": [
+      "Taste",
+      "Crystal properties",
+      "Packaging",
+      "Color"
+     ],
+     "answer": 2,
+     "explanation": "Surface-active agents that decrease interfacial tension",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7) (24 questions)"
+    },
+    {
+     "prompt": "The acceptable pH range for oral solutions is about:",
+     "options": [
+      "9 to 12",
+      "0 to 2",
+      "1 to 3",
+      "5 to 8"
+     ],
+     "answer": 2,
+     "explanation": "Aggregate spontaneously to lower the free energy",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7) (24 questions)"
+    },
+    {
+     "prompt": "Which antioxidant is suitable for oil-based solutions?",
+     "options": [
+      "Sodium metabisulphite",
+      "Butylated hydroxytoluene (BHT)",
+      "Sodium sulphite",
+      "Ascorbic acid"
+     ],
+     "answer": 1,
+     "explanation": "The square of the average particle diameter (d²) ‫الفكرة‬",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations (37 questions)"
+    },
+    {
+     "prompt": "Chelating agents such as EDTA are combined with antioxidants to:",
+     "options": [
+      "Mask taste",
+      "Adjust tonicity",
+      "Complex heavy-metal ions that catalyze oxidation",
+      "Increase viscosity"
+     ],
+     "answer": 0,
+     "explanation": "A fourfold increase in sedimentation rate",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations (37 questions)"
+    },
+    {
+     "prompt": "Antioxidants are typically used at concentrations below:",
+     "options": [
+      "10% w/w",
+      "25% w/w",
+      "0.2% w/w",
+      "5% w/w"
+     ],
+     "answer": 3,
+     "explanation": "Controlled precipitation (chemical) or milling (physical)",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations (37 questions)"
+    },
+    {
+     "prompt": "The usual ratio of methyl to propyl parahydroxybenzoate is:",
+     "options": [
+      "1 : 1",
+      "9 : 1",
+      "5 : 5",
+      "1 : 9"
+     ],
+     "answer": 3,
+     "explanation": "Small particles dissolve and the drug recrystallizes on larger particles, increasing the average size",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations (37 questions)"
+    },
+    {
+     "prompt": "Which is NOT a factor affecting preservative efficacy in oral solutions?",
+     "options": [
+      "Presence of hydrophilic polymers",
+      "Presence of micelles",
+      "pH of the formulation",
+      "Color of the formulation"
+     ],
+     "answer": 2,
+     "explanation": "Hydrophilic polymers adsorbed on the drug particles",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations (37 questions)"
+    },
+    {
+     "prompt": "A flavor suitable for masking a bitter taste is:",
+     "options": [
+      "Raspberry",
+      "Butterscotch",
+      "Cherry, mint or anise",
+      "Citrus"
+     ],
+     "answer": 3,
+     "explanation": "Monitor changes in particle size and physical stability",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations (37 questions)"
+    },
+    {
+     "prompt": "Flavor adjuncts such as menthol and chloroform act by:",
+     "options": [
+      "Desensitizing the taste receptors",
+      "Increasing viscosity",
+      "Preserving the solution",
+      "Chelating metals"
+     ],
+     "answer": 1,
+     "explanation": "Low",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations (37 questions)"
+    },
+    {
+     "prompt": "The color of a formulation should:",
+     "options": [
+      "Be black",
+      "Be omitted always",
+      "Match its flavor (e.g. green for mint)",
+      "Contradict the flavor"
+     ],
+     "answer": 2,
+     "explanation": "Surface-active agents that decrease interfacial tension",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations (37 questions)"
+    },
+    {
+     "prompt": "Unflavored syrup is an aqueous solution containing:",
+     "options": [
+      "10% sucrose",
+      "35% sucrose",
+      "50% dextrose",
+      "85% sucrose"
+     ],
+     "answer": 2,
+     "explanation": "Aggregate spontaneously to lower the free energy",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations (37 questions)"
+    },
+    {
+     "prompt": "An elixir is:",
+     "options": [
+      "A viscous high-sucrose preparation for cough",
+      "A clear, sweetened hydroalcoholic solution for oral use",
+      "A suspension of a solid in oil",
+      "An aqueous solution for rectal use"
+     ],
+     "answer": 1,
+     "explanation": "The square of the average particle diameter (d²) ‫الفكرة‬",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "The alcohol concentration in an elixir is:",
+     "options": [
+      "Unique to each formulation, enough to keep all components in solution",
+      "Zero",
+      "Always 5%",
+      "Always 95%"
+     ],
+     "answer": 0,
+     "explanation": "A fourfold increase in sedimentation rate",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Polyol co-solvents (glycerol, propylene glycol) are added to elixirs to:",
+     "options": [
+      "Enhance solubility and allow the alcohol concentration to be reduced",
+      "Precipitate the drug",
+      "Act as propellants",
+      "Increase the alcohol content"
+     ],
+     "answer": 3,
+     "explanation": "Controlled precipitation (chemical) or milling (physical)",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "The alcohol concentration of most elixirs is generally greater than:",
+     "options": [
+      "0.5% v/v",
+      "10% v/v",
+      "2% v/v",
+      "1% v/v"
+     ],
+     "answer": 3,
+     "explanation": "Small particles dissolve and the drug recrystallizes on larger particles, increasing the average size",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Elixirs need added sweetening agents because:",
+     "options": [
+      "They are suspensions",
+      "They contain no water",
+      "Their sucrose concentration is lower than in syrups",
+      "They are acidic"
+     ],
+     "answer": 2,
+     "explanation": "Hydrophilic polymers adsorbed on the drug particles",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Saccharin sodium is preferred in elixirs because it:",
+     "options": [
+      "Is a polyol",
+      "Is used in small quantities and is soluble in the highalcohol vehicle",
+      "Is insoluble in alcohol",
+      "Is a viscosity enhancer"
+     ],
+     "answer": 3,
+     "explanation": "Monitor changes in particle size and physical stability",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Elixirs containing more than about 12% v/v alcohol:",
+     "options": [
+      "Must contain sugar",
+      "Do not require a preservative",
+      "Must be refrigerated",
+      "Require two preservatives"
+     ],
+     "answer": 1,
+     "explanation": "Low",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Essential oils can be used as flavors in elixirs because:",
+     "options": [
+      "Alcohol dissolves flavors that are poorly soluble in water",
+      "They are sweet",
+      "They are non-volatile",
+      "They are water-soluble"
+     ],
+     "answer": 2,
+     "explanation": "Surface-active agents that decrease interfacial tension",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Elixirs should be packaged in tight containers because:",
+     "options": [
+      "They are suspensions",
+      "They are sterile",
+      "They are hygroscopic",
+      "Some components are volatile"
+     ],
+     "answer": 2,
+     "explanation": "Aggregate spontaneously to lower the free energy",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "According to Stokes' law, the sedimentation rate is directly proportional to:",
+     "options": [
+      "The vehicle density only",
+      "The square of the average particle diameter (d²)",
+      "The particle diameter (d)",
+      "The viscosity of the medium"
+     ],
+     "answer": 1,
+     "explanation": "The square of the average particle diameter (d²) ‫الفكرة‬",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Doubling the particle diameter results in:",
+     "options": [
+      "A fourfold increase in sedimentation rate",
+      "No change",
+      "A fourfold decrease",
+      "A twofold increase"
+     ],
+     "answer": 0,
+     "explanation": "A fourfold increase in sedimentation rate",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Particle size of a suspended drug can be reduced by:",
+     "options": [
+      "Heating only",
+      "Adding alcohol",
+      "Adding electrolytes",
+      "Controlled precipitation (chemical) or milling (physical)"
+     ],
+     "answer": 3,
+     "explanation": "Controlled precipitation (chemical) or milling (physical)",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Ostwald ripening (crystal growth) means that:",
+     "options": [
+      "The suspension becomes sterile",
+      "Large particles break down into small ones",
+      "Particles stop dissolving",
+      "Small particles dissolve and the drug recrystallizes on larger particles, increasing the average size"
+     ],
+     "answer": 3,
+     "explanation": "Small particles dissolve and the drug recrystallizes on larger particles, increasing the average size",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Crystal growth in suspensions can be reduced by:",
+     "options": [
+      "Increasing particle size range",
+      "Heating the product",
+      "Hydrophilic polymers adsorbed on the drug particles",
+      "Removing the vehicle"
+     ],
+     "answer": 2,
+     "explanation": "Hydrophilic polymers adsorbed on the drug particles",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Temperature cycling (freeze–thaw) in suspension development is used to:",
+     "options": [
+      "Reduce density",
+      "Sterilize the product",
+      "Increase viscosity",
+      "Monitor changes in particle size and physical stability"
+     ],
+     "answer": 3,
+     "explanation": "Monitor changes in particle size and physical stability",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "For good wetting with an aqueous vehicle, the contact angle should be:",
+     "options": [
+      "High (more than 90°)",
+      "Low",
+      "Irrelevant",
+      "Exactly 180°"
+     ],
+     "answer": 1,
+     "explanation": "Low",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "The contact angle is reduced by incorporating:",
+     "options": [
+      "Oils",
+      "Electrolytes only",
+      "Surface-active agents that decrease interfacial tension",
+      "More solid"
+     ],
+     "answer": 2,
+     "explanation": "Surface-active agents that decrease interfacial tension",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Poorly wetted insoluble particles tend to:",
+     "options": [
+      "Dissolve",
+      "Float as a gas",
+      "Aggregate spontaneously to lower the free energy",
+      "Disperse perfectly"
+     ],
+     "answer": 2,
+     "explanation": "Aggregate spontaneously to lower the free energy",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    }
+   ],
+   "cards": [],
+   "summary": {
+    "keyPoints": [],
+    "sections": [],
+    "revision": [],
+    "definitions": []
+   }
+  },
+  {
+   "id": "bank-scientific-writing-lectures-1-5-mcq-questionbank",
+   "subject": "Scientific Writing & communication Skills",
+   "title": "Scientific Writing - Lectures 1-5 MCQ QuestionBank",
+   "kind": "questionbank",
+   "category": "banks",
+   "pages": 0,
+   "words": 0,
+   "driveId": "12M_nRW_lrg3f2iOJu2nf6KvkNooDQ03C",
+   "driveUrl": "https://drive.google.com/file/d/12M_nRW_lrg3f2iOJu2nf6KvkNooDQ03C/view",
+   "sourceFile": "Lecture 1-5 - Mcq QuestionBank.pdf",
+   "topics": [],
+   "ready": true,
+   "courseAuthored": true,
+   "sections": [
+    {
+     "title": "Lecture 1 – Foundations & principles",
+     "count": 20
+    },
+    {
+     "title": "Lecture 2 – Plagiarism, paraphrasing, title & abstract",
+     "count": 20
+    },
+    {
+     "title": "Lecture 3 – Title, abstract, introduction & headings",
+     "count": 22
+    },
+    {
+     "title": "Lecture 4 – Methods, results, tables & figures",
+     "count": 22
+    },
+    {
+     "title": "Lecture 5 – Discussion, conclusion, references & finishing",
+     "count": 15
+    }
+   ],
+   "mcqs": [
+    {
+     "prompt": "The narrow definition of 'scientific writing' is:",
+     "options": [
+      "Writing posters for conferences",
+      "Writing newspaper science columns",
+      "Writing emails between scientists",
+      "The reporting of original research in journals"
+     ],
+     "answer": 0,
+     "explanation": "Paragraph 1 of the Discussion (L5) Intro objective → Discussion → Conclusion.",
+     "difficulty": "course",
+     "section": "Lecture 1 – Foundations & principles"
+    },
+    {
+     "prompt": "Writing as a skill is best described as:",
+     "options": [
+      "Inborn talent",
+      "Limited to native English speakers",
+      "Learnable, like most skills – not inborn",
+      "Needed by journal editors"
+     ],
+     "answer": 2,
+     "explanation": "Title = face, Abstract = heart Introduction = hands, headings = skeleton, visuals = voice, discussion = drop in the ocean, conclusion = smile.",
+     "difficulty": "course",
+     "section": "Lecture 1 – Foundations & principles"
+    },
+    {
+     "prompt": "In the course assessment (100 marks), the final exam carries:",
+     "options": [
+      "10 marks",
+      "40 marks",
+      "50 marks",
+      "60 marks"
+     ],
+     "answer": 0,
+     "explanation": "Specific → general The Discussion ties data to what is known.",
+     "difficulty": "course",
+     "section": "Lecture 1 – Foundations & principles"
+    },
+    {
+     "prompt": "Which is NOT listed as a type of scientific writing in L1?",
+     "options": [
+      "Newspaper column",
+      "Oral presentation",
+      "Journal article",
+      "Poster presentation"
+     ],
+     "answer": 1,
+     "explanation": "L2 and L5 (plus L3 for in-text citing) Paraphrase and cite → in-text citation → reference list → plagiarism check.",
+     "difficulty": "course",
+     "section": "Lecture 1 – Foundations & principles"
+    },
+    {
+     "prompt": "Which is a reason to publish given in L1?",
+     "options": [
+      "It guarantees a patent",
+      "It removes the need for peer review",
+      "It replaces the need for ethical approval",
+      "It is unethical to conduct a study and not report the findings"
+     ],
+     "answer": 3,
+     "explanation": "Methods L1 and L3: the process matters more than the actor.",
+     "difficulty": "course",
+     "section": "Lecture 1 – Foundations & principles"
+    },
+    {
+     "prompt": "The first step of the writing process is:",
+     "options": [
+      "Improve and publish",
+      "Ideas",
+      "Feedback",
+      "Write a draft"
+     ],
+     "answer": 0,
+     "explanation": "Publishing ethics – it is unethical not to publish, and unethical to publish twice Both concern ethical reporting.",
+     "difficulty": "course",
+     "section": "Lecture 1 – Foundations & principles"
+    },
+    {
+     "prompt": "The writing process has how many steps, and when does the first feedback occur?",
+     "options": [
+      "6 steps; after writing a structure",
+      "5 steps; after the draft",
+      "4 steps; after publication",
+      "6 steps; before ideas"
+     ],
+     "answer": 2,
+     "explanation": "The abstract (as IMRaD in miniature) L3 abstract at a glance; L1 IMRaD.",
+     "difficulty": "course",
+     "section": "Lecture 1 – Foundations & principles"
+    },
+    {
+     "prompt": "IMRaD stands for:",
+     "options": [
+      "Introduction, Materials, References and Discussion",
+      "Introduction, Method, Review and Abstract",
+      "Introduction, Methodology, Results and Discussion",
+      "Index, Methods, Review and Data"
+     ],
+     "answer": 1,
+     "explanation": "Cited in order Revision checklist: all tables and figures cited in order.",
+     "difficulty": "course",
+     "section": "Lecture 1 – Foundations & principles"
+    },
+    {
+     "prompt": "In a policy recommendation memo, recommendations appear:",
+     "options": [
+      "In the final paragraph",
+      "After the feasibility section",
+      "In the abstract",
+      "In the first paragraph"
+     ],
+     "answer": 1,
+     "explanation": "Tense of the abstract: present in L2, past in L3 Follow the lecture the question is based on, or ask. MCQ Question Bank – Lectures 1–5 Page 19",
+     "difficulty": "course",
+     "section": "Lecture 1 – Foundations & principles"
+    },
+    {
+     "prompt": "Direct quotations should be used only when:",
+     "options": [
+      "You cannot find a reference",
+      "Meaning might be lost by paraphrasing",
+      "The source is a textbook",
+      "You want a longer paper"
+     ],
+     "answer": 1,
+     "explanation": "Meaning might be lost by paraphrasing Paraphrasing shows comprehension and synthesis.",
+     "difficulty": "course",
+     "section": "Lecture 1 – Foundations & principles"
+    },
+    {
+     "prompt": "Passive voice is preferable when:",
+     "options": [
+      "You want to show agency",
+      "You want to sound more complicated",
+      "You are writing the introduction",
+      "The action is more important than who performed it"
+     ],
+     "answer": 3,
+     "explanation": "The action is more important than who performed it Typical in methodology sections.",
+     "difficulty": "course",
+     "section": "Lecture 1 – Foundations & principles"
+    },
+    {
+     "prompt": "'Mothers were interviewed in early and late pregnancy' is written in:",
+     "options": [
+      "Past tense, appropriate for methods",
+      "Present tense for general truths",
+      "Future tense",
+      "Present perfect"
+     ],
+     "answer": 0,
+     "explanation": "Past tense, appropriate for methods Past tense is used for actions performed in the past.",
+     "difficulty": "course",
+     "section": "Lecture 1 – Foundations & principles"
+    },
+    {
+     "prompt": "'No previous study has reported the simultaneous effect of…' uses:",
+     "options": [
+      "Present perfect – past research connected to the present",
+      "Future perfect",
+      "Simple present",
+      "Simple past"
+     ],
+     "answer": 0,
+     "explanation": "Present perfect – past research connected to the present Present perfect = past action that is ongoing or connected to the present.",
+     "difficulty": "course",
+     "section": "Lecture 1 – Foundations & principles"
+    },
+    {
+     "prompt": "Which should be avoided to remove redundancy?",
+     "options": [
+      "Precise action verbs",
+      "Hedging verbs such as appear and seem",
+      "Necessary detail",
+      "Concise sentences"
+     ],
+     "answer": 1,
+     "explanation": "Hedging verbs such as appear and seem Also avoid useless qualifiers (very, quite, basically, actually…).",
+     "difficulty": "course",
+     "section": "Lecture 1 – Foundations & principles"
+    },
+    {
+     "prompt": "'End focus' means:",
+     "options": [
+      "The last paragraph is the longest",
+      "New or important information is placed at the end of the sentence",
+      "Every sentence ends with a citation",
+      "The paper ends with the conclusion"
+     ],
+     "answer": 1,
+     "explanation": "New or important information is placed at the end of the sentence Start with known information, finish with new information.",
+     "difficulty": "course",
+     "section": "Lecture 1 – Foundations & principles"
+    },
+    {
+     "prompt": "Why should sentences be kept simple in science?",
+     "options": [
+      "Readers dislike technical words",
+      "Scientific concepts are already complex and easily confused",
+      "Passive voice is forbidden",
+      "Journals ban long sentences"
+     ],
+     "answer": 1,
+     "explanation": "Scientific concepts are already complex and easily confused Over-complication to sound objective should be avoided.",
+     "difficulty": "course",
+     "section": "Lecture 1 – Foundations & principles"
+    },
+    {
+     "prompt": "MEDLINE records are indexed with:",
+     "options": [
+      "Impact factors",
+      "Digital object identifiers (DOIs)",
+      "Cochrane codes",
+      "Medical Subject Headings (MeSH)"
+     ],
+     "answer": 3,
+     "explanation": "Medical Subject Headings (MeSH) MEDLINE is NLM's premier database and the primary component of PubMed.",
+     "difficulty": "course",
+     "section": "Lecture 1 – Foundations & principles"
+    },
+    {
+     "prompt": "Which source is NOT a database named in L1?",
+     "options": [
+      "Google Scholar",
+      "PubMed",
+      "Wikipedia",
+      "Cochrane Library"
+     ],
+     "answer": 2,
+     "explanation": "Wikipedia L1 lists PubMed, Google Scholar, MEDLINE and the Cochrane Library.",
+     "difficulty": "course",
+     "section": "Lecture 1 – Foundations & principles"
+    },
+    {
+     "prompt": "Which journal article type is NOT peer-reviewed?",
+     "options": [
+      "Case study",
+      "Original research",
+      "Editorial",
+      "Review article"
+     ],
+     "answer": 2,
+     "explanation": "Editorial Book reviews and editorials are not peer-reviewed.",
+     "difficulty": "course",
+     "section": "Lecture 1 – Foundations & principles"
+    },
+    {
+     "prompt": "Journals differ from newspapers and magazines because they are intended for:",
+     "options": [
+      "An academic or technical audience",
+      "Advertisers",
+      "General readers",
+      "University students"
+     ],
+     "answer": 0,
+     "explanation": "An academic or technical audience Journals focus on a specific discipline. MCQ Question Bank – Lectures 1–5 Page 14",
+     "difficulty": "course",
+     "section": "Lecture 1 – Foundations & principles"
+    },
+    {
+     "prompt": "Plagiarism is defined as:",
+     "options": [
+      "Citing a source in the wrong style",
+      "Unauthorized use or close imitation of another author's language and thoughts presented as one's own",
+      "Publishing in a low-impact journal",
+      "Using statistical software"
+     ],
+     "answer": 1,
+     "explanation": "Unauthorized use or close imitation of another author's language and thoughts presented as one's own",
+     "difficulty": "course",
+     "section": "Lecture 2 – Plagiarism, paraphrasing, title & abstract"
+    },
+    {
+     "prompt": "Plagiarism is considered a form of:",
+     "options": [
+      "Peer review",
+      "Fraud",
+      "Negligence in the laboratory",
+      "Poor grammar"
+     ],
+     "answer": 1,
+     "explanation": "Fraud We must credit the creators of the works we use.",
+     "difficulty": "course",
+     "section": "Lecture 2 – Plagiarism, paraphrasing, title & abstract"
+    },
+    {
+     "prompt": "Which is an example of plagiarism?",
+     "options": [
+      "Quoting with a citation",
+      "A sequence of words used without quotation marks",
+      "Citing five sources for a claim",
+      "Paraphrasing and citing"
+     ],
+     "answer": 1,
+     "explanation": "A sequence of words used without quotation marks Unacknowledged paraphrases and others' images/data also count.",
+     "difficulty": "course",
+     "section": "Lecture 2 – Plagiarism, paraphrasing, title & abstract"
+    },
+    {
+     "prompt": "Plagiarism can be:",
+     "options": [
+      "Intentional or unintentional",
+      "A legal matter, not an ethical one",
+      "Always intentional",
+      "Always unintentional"
+     ],
+     "answer": 0,
+     "explanation": "Intentional or unintentional Even unintentional plagiarism is a serious charge.",
+     "difficulty": "course",
+     "section": "Lecture 2 – Plagiarism, paraphrasing, title & abstract"
+    },
+    {
+     "prompt": "Which is a plagiarism-checking software shown in L2?",
+     "options": [
+      "PubMed",
+      "Mendeley",
+      "Zotero",
+      "Turnitin"
+     ],
+     "answer": 3,
+     "explanation": "Turnitin Also iThenticate and Plagiarism Checker X.",
+     "difficulty": "course",
+     "section": "Lecture 2 – Plagiarism, paraphrasing, title & abstract"
+    },
+    {
+     "prompt": "Which is NOT one of the four types of plagiarism in L2?",
+     "options": [
+      "Copying images",
+      "Duplicate publication (self-plagiarism)",
+      "Citing too many sources",
+      "Copying ideas"
+     ],
+     "answer": 2,
+     "explanation": "Citing too many sources The four: ideas, images, words, duplicate publication.",
+     "difficulty": "course",
+     "section": "Lecture 2 – Plagiarism, paraphrasing, title & abstract"
+    },
+    {
+     "prompt": "Duplicate (redundant) publication occurs when an author:",
+     "options": [
+      "Submits a case report",
+      "Reuses substantial parts of their own published work without appropriate references",
+      "Cites their own work correctly",
+      "Publishes a review article"
+     ],
+     "answer": 1,
+     "explanation": "Reuses substantial parts of their own published work without appropriate references It ranges from identical papers in several journals to adding a small amount of new data.",
+     "difficulty": "course",
+     "section": "Lecture 2 – Plagiarism, paraphrasing, title & abstract"
+    },
+    {
+     "prompt": "A reason duplicate publication is wrong is that it:",
+     "options": [
+      "Speeds up peer review",
+      "Wastes the time of readers, reviewers and editors and saturates the literature",
+      "Reduces the citation count of the journal",
+      "Is legal but impolite"
+     ],
+     "answer": 1,
+     "explanation": "Wastes the time of readers, reviewers and editors and saturates the literature It undermines the integrity of the scientific literature.",
+     "difficulty": "course",
+     "section": "Lecture 2 – Plagiarism, paraphrasing, title & abstract"
+    },
+    {
+     "prompt": "A paraphrase is:",
+     "options": [
+      "A word-for-word copy in quotation marks",
+      "A summary with new opinions",
+      "A shortened title",
+      "A restatement in your own words without altering the original meaning"
+     ],
+     "answer": 3,
+     "explanation": "A restatement in your own words without altering the original meaning It shows you understood the text.",
+     "difficulty": "course",
+     "section": "Lecture 2 – Plagiarism, paraphrasing, title & abstract"
+    },
+    {
+     "prompt": "The first step of paraphrasing is to:",
+     "options": [
+      "Copy the passage",
+      "Replace words with synonyms",
+      "Read the passage several times to understand it",
+      "Cite the source"
+     ],
+     "answer": 2,
+     "explanation": "Read the passage several times to understand it Then note key concepts and write without looking.",
+     "difficulty": "course",
+     "section": "Lecture 2 – Plagiarism, paraphrasing, title & abstract"
+    },
+    {
+     "prompt": "After writing your version, you should:",
+     "options": [
+      "Delete the citation",
+      "Publish immediately",
+      "Add quotation marks to everything",
+      "Compare it with the original and adjust phrases that remain too similar"
+     ],
+     "answer": 3,
+     "explanation": "Compare it with the original and adjust phrases that remain too similar Step 4 of 5.",
+     "difficulty": "course",
+     "section": "Lecture 2 – Plagiarism, paraphrasing, title & abstract"
+    },
+    {
+     "prompt": "The last step of paraphrasing is to:",
+     "options": [
+      "Cite the source of the idea",
+      "Remove key concepts",
+      "Translate it",
+      "Read the passage again"
+     ],
+     "answer": 0,
+     "explanation": "Cite the source of the idea A paraphrase still needs a citation.",
+     "difficulty": "course",
+     "section": "Lecture 2 – Plagiarism, paraphrasing, title & abstract"
+    },
+    {
+     "prompt": "The basic structure of a research article in L2 has how many parts?",
+     "options": [
+      "Four",
+      "Six",
+      "Eight",
+      "Ten"
+     ],
+     "answer": 2,
+     "explanation": "Eight Abstract, Introduction, Materials & Methods, Results, Discussion, Conclusion, Disclosures, References.",
+     "difficulty": "course",
+     "section": "Lecture 2 – Plagiarism, paraphrasing, title & abstract"
+    },
+    {
+     "prompt": "In L2 the title is called:",
+     "options": [
+      "The hands of your paper",
+      "The heart of your paper",
+      "The face of your paper",
+      "The skeleton of your paper"
+     ],
+     "answer": 2,
+     "explanation": "The face of your paper The title gives the first impression in less than 2 seconds.",
+     "difficulty": "course",
+     "section": "Lecture 2 – Plagiarism, paraphrasing, title & abstract"
+    },
+    {
+     "prompt": "Which quality means avoiding the word 'new' in a title?",
+     "options": [
+      "Lasting",
+      "Unique",
+      "Catchy",
+      "Concise"
+     ],
+     "answer": 0,
+     "explanation": "Lasting A title may outlive you.",
+     "difficulty": "course",
+     "section": "Lecture 2 – Plagiarism, paraphrasing, title & abstract"
+    },
+    {
+     "prompt": "A title that differentiates your paper from all others is:",
+     "options": [
+      "Unique",
+      "Clear",
+      "Lasting",
+      "Easy to find"
+     ],
+     "answer": 0,
+     "explanation": "Unique Unique, lasting, concise, clear, easy to find, honest, catchy.",
+     "difficulty": "course",
+     "section": "Lecture 2 – Plagiarism, paraphrasing, title & abstract"
+    },
+    {
+     "prompt": "The abstract is compared in L2 to:",
+     "options": [
+      "The heart – with four parts",
+      "The face",
+      "The smile",
+      "The hands"
+     ],
+     "answer": 0,
+     "explanation": "The heart – with four parts The heart has four chambers; the abstract has four parts.",
+     "difficulty": "course",
+     "section": "Lecture 2 – Plagiarism, paraphrasing, title & abstract"
+    },
+    {
+     "prompt": "According to L2 the first sentence of the abstract should contain:",
+     "options": [
+      "All the references",
+      "Exactly half of the title words",
+      "No title words",
+      "At least one third of the title words"
+     ],
+     "answer": 3,
+     "explanation": "At least one third of the title words Coherence is achieved through repetition of words.",
+     "difficulty": "course",
+     "section": "Lecture 2 – Plagiarism, paraphrasing, title & abstract"
+    },
+    {
+     "prompt": "The abstract is NOT used to:",
+     "options": [
+      "Report the results",
+      "State usefulness",
+      "Mention the work of other researchers",
+      "State the methodology"
+     ],
+     "answer": 2,
+     "explanation": "Mention the work of other researchers Nor to justify why the problem is important.",
+     "difficulty": "course",
+     "section": "Lecture 2 – Plagiarism, paraphrasing, title & abstract"
+    },
+    {
+     "prompt": "The abstract should concentrate on the importance of:",
+     "options": [
+      "The problem",
+      "Other researchers",
+      "The journal",
+      "The results, not the problem"
+     ],
+     "answer": 3,
+     "explanation": "The results, not the problem Justification of the research is best done through significant results. MCQ Question Bank – Lectures 1–5 Page 15",
+     "difficulty": "course",
+     "section": "Lecture 2 – Plagiarism, paraphrasing, title & abstract"
+    },
+    {
+     "prompt": "A strong title consists of:",
+     "options": [
+      "The method used",
+      "Contribution + context",
+      "Authors + journal",
+      "Abstract + conclusion"
+     ],
+     "answer": 1,
+     "explanation": "Contribution + context Context = topic, population or setting.",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "Which is the strongest title?",
+     "options": [
+      "Vitamin D research",
+      "Interesting results on bones",
+      "Effect of 12-week vitamin D supplementation on bone density in postmenopausal women",
+      "A study of vitamin D"
+     ],
+     "answer": 2,
+     "explanation": "Effect of 12-week vitamin D supplementation on bone density in postmenopausal women It states the contribution and the context.",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "'A study of …' at the start of a title is an example of:",
+     "options": [
+      "A keyword",
+      "Context",
+      "Filler",
+      "Contribution"
+     ],
+     "answer": 2,
+     "explanation": "Filler The title checklist asks for no filler.",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "Which is NOT part of the title checklist?",
+     "options": [
+      "Do key words reappear in the abstract and headings?",
+      "Does it contain the journal name?",
+      "Does it state the contribution?",
+      "Does it give the context?"
+     ],
+     "answer": 1,
+     "explanation": "Does it contain the journal name? Also: free of filler/unexplained abbreviations; as short as accuracy allows.",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "The four parts of an abstract in L3 are:",
+     "options": [
+      "Objective, Methods, Results, Conclusions",
+      "Background, Hypothesis, Tables, References",
+      "Aim, Review, Data, Citations",
+      "Title, Methods, Figures, Disclosures"
+     ],
+     "answer": 0,
+     "explanation": "Objective, Methods, Results, Conclusions It mirrors IMRaD in miniature.",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "The L3 limit for an abstract is:",
+     "options": [
+      "1000 words",
+      "250 words at most (check the journal's limit)",
+      "50 words",
+      "No limit"
+     ],
+     "answer": 1,
+     "explanation": "250 words at most (check the journal's limit) One paragraph, no references.",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "According to L3, an abstract is written in:",
+     "options": [
+      "Past tense",
+      "Present tense",
+      "Future tense",
+      "Present perfect tense"
+     ],
+     "answer": 0,
+     "explanation": "Past tense It reports work already done. (L2 says present – see the Connections page.)",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "Which is TRUE of an abstract in L3?",
+     "options": [
+      "It may contain new data not in the paper",
+      "Abbreviations are defined in the title",
+      "No references are cited",
+      "References must be numbered"
+     ],
+     "answer": 2,
+     "explanation": "No references are cited Only information that appears in the paper; define abbreviations at first use.",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "Which abstract type outlines purpose, goal and methods in ~100–200 words?",
+     "options": [
+      "Descriptive",
+      "Critical",
+      "Graphical",
+      "Informative"
+     ],
+     "answer": 0,
+     "explanation": "Descriptive Informative = one paragraph up to a page.",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "A 'graphical abstract':",
+     "options": [
+      "Evaluates the work against the writer's own research",
+      "Lists the references used",
+      "Is a long structured text",
+      "Presents key findings visually"
+     ],
+     "answer": 3,
+     "explanation": "Presents key findings visually The critical abstract is the evaluative one.",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "In L3 the introduction is likened to:",
+     "options": [
+      "Face",
+      "Hands",
+      "Voice",
+      "Heart"
+     ],
+     "answer": 1,
+     "explanation": "Hands It greets, guides and points.",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "Which are the three roles of the introduction as 'hands'?",
+     "options": [
+      "Greets, guides, points",
+      "Reports, proves, concludes",
+      "Cites, lists, thanks",
+      "Titles, labels, numbers"
+     ],
+     "answer": 0,
+     "explanation": "Greets, guides, points Greets the new reader, guides step by step, points to related work and your contribution.",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "The correct order of the introduction stages is:",
+     "options": [
+      "Known → Value → Field → Gap",
+      "Purpose → Gap → Known → Field",
+      "Field → Known → Gap → Purpose → Value",
+      "Gap → Field → Purpose → Known"
+     ],
+     "answer": 2,
+     "explanation": "Field → Known → Gap → Purpose → Value General to specific.",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "Which stage of the introduction is optional?",
+     "options": [
+      "Purpose",
+      "Value",
+      "Field",
+      "Gap"
+     ],
+     "answer": 1,
+     "explanation": "Value Value = why the study is worth doing.",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "The last sentences of the introduction should state:",
+     "options": [
+      "The limitations",
+      "The conclusion",
+      "The results",
+      "The objective and hypothesis"
+     ],
+     "answer": 3,
+     "explanation": "The objective and hypothesis This gives a smooth transition into Methods.",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "Which in-text citation is correct for three or more authors?",
+     "options": [
+      "Campbell (1997) et al",
+      "(Campbell 1997 and others)",
+      "Campbell, Smith and Lee (1997)",
+      "Campbell et al. (1997)"
+     ],
+     "answer": 3,
+     "explanation": "Campbell et al. (1997) First author's last name + et al.",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "Which should be AVOIDED as sources in the introduction?",
+     "options": [
+      "General reference works such as textbooks",
+      "More than one source for a key claim",
+      "Scholarly reviews",
+      "Peer-reviewed literature"
+     ],
+     "answer": 0,
+     "explanation": "General reference works such as textbooks Cite peer-reviewed literature or scholarly reviews.",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "In SMART objectives, 'M' stands for:",
+     "options": [
+      "Measurable",
+      "Moderate",
+      "Multiple",
+      "Meaningful"
+     ],
+     "answer": 0,
+     "explanation": "Measurable Specific, Measurable, Achievable, Realistic, Time-bound.",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "Which is a signal phrase for the study question?",
+     "options": [
+      "Figure 1 shows …",
+      "It is well known that …",
+      "In conclusion …",
+      "The purpose of this study was to …"
+     ],
+     "answer": 3,
+     "explanation": "The purpose of this study was to … Others: to determine whether…, this study tests the hypothesis that…, was undertaken to…",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "According to L3, 'Penicillin treats strep throat' uses present tense because it is:",
+     "options": [
+      "Your own study",
+      "An established fact",
+      "A future prediction",
+      "A result of the experiment"
+     ],
+     "answer": 1,
+     "explanation": "An established fact Past tense is for your own study: 'We tested a new antibiotic…'.",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "A poorly written introduction typically:",
+     "options": [
+      "Ends with a prediction",
+      "Defines all terms",
+      "Builds up to a gap",
+      "Has no hypothesis and gives an aim without a reason"
+     ],
+     "answer": 3,
+     "explanation": "Has no hypothesis and gives an aim without a reason Fix: define terms, build the gap, then state the aim and a prediction.",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "In headings and structure, the heading with the most depth usually holds:",
+     "options": [
+      "The references",
+      "The title",
+      "Your contribution",
+      "The disclosures"
+     ],
+     "answer": 2,
+     "explanation": "Your contribution Title words should also recur in the headings. MCQ Question Bank – Lectures 1–5 Page 16",
+     "difficulty": "course",
+     "section": "Lecture 3 – Title, abstract, introduction & headings"
+    },
+    {
+     "prompt": "The Methods section is written in:",
+     "options": [
+      "Present tense",
+      "Future tense",
+      "Present perfect tense",
+      "Past tense"
+     ],
+     "answer": 3,
+     "explanation": "Past tense It describes what you already did.",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "The test of a good Methods section is whether:",
+     "options": [
+      "It contains interpretation",
+      "It is shorter than the Results",
+      "A colleague could repeat the study from it alone",
+      "It cites no references"
+     ],
+     "answer": 2,
+     "explanation": "A colleague could repeat the study from it alone Reproducibility.",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "For microbes, Methods should identify:",
+     "options": [
+      "Genus, species and strain",
+      "The common name",
+      "The supplier's address",
+      "The date of purchase"
+     ],
+     "answer": 0,
+     "explanation": "Genus, species and strain For animals: handling guidelines; for humans: enrollment and consent.",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "For chemicals, Methods should give:",
+     "options": [
+      "The weight of the box",
+      "The price",
+      "The colour of the bottle",
+      "Catalog numbers and relevant details"
+     ],
+     "answer": 3,
+     "explanation": "Catalog numbers and relevant details So others can obtain the same materials.",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "For a published method you should:",
+     "options": [
+      "Rewrite the full method differently",
+      "Copy the original text",
+      "Give a short title",
+      "Cite the reference and add a short identification of the technique"
+     ],
+     "answer": 3,
+     "explanation": "Cite the reference and add a short identification of the technique 'Cells were broken by ultrasonic treatment as previously described by…' is better than 'as previously described'.",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "Regarding statistics in Methods:",
+     "options": [
+      "State them in the Results",
+      "Mention them in the abstract",
+      "Cite literature for ordinary tests",
+      "Always state the methods; cite literature for advanced or unusual tests"
+     ],
+     "answer": 3,
+     "explanation": "Always state the methods; cite literature for advanced or unusual tests Ordinary tests need no comment.",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "Which is the strongest method sentence?",
+     "options": [
+      "Data were analyzed",
+      "Groups were compared by one-way ANOVA followed by Tukey's test; p < 0.05 was significant",
+      "Statistics were done",
+      "The groups seemed different"
+     ],
+     "answer": 1,
+     "explanation": "Groups were compared by one-way ANOVA followed by Tukey's test; p < 0.05 was significant It answers 'how' and 'how much'.",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "The Results section is:",
+     "options": [
+      "The most condensed and standardized section",
+      "The longest section",
+      "Optional",
+      "The most interpretive section"
+     ],
+     "answer": 0,
+     "explanation": "The most condensed and standardized section Findings in a logical sequence.",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "The Results should contain:",
+     "options": [
+      "Findings and data, without interpretation",
+      "Repeated methods",
+      "Interpretation and speculation",
+      "Recommendations"
+     ],
+     "answer": 0,
+     "explanation": "Findings and data, without interpretation Interpretation belongs to the Discussion.",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "A negative result:",
+     "options": [
+      "Should be omitted",
+      "Belongs in the abstract",
+      "Is also a result and should be reported",
+      "Is a method error"
+     ],
+     "answer": 2,
+     "explanation": "Is also a result and should be reported Remember: a negative result is also a result.",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "Which tense pair is correct in Results?",
+     "options": [
+      "Past for figures, future for findings",
+      "Future for both",
+      "Past for findings; present to refer to tables/figures",
+      "Present for findings; past for figures"
+     ],
+     "answer": 2,
+     "explanation": "Past for findings; present to refer to tables/figures 'Patients in group A lost more weight (Figure 1). Figure 1 shows…'",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "The text of the Results should be organized around:",
+     "options": [
+      "The tables and figures",
+      "The disclosures",
+      "The references",
+      "The abstract"
+     ],
+     "answer": 0,
+     "explanation": "The tables and figures Mention table values selectively.",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "'This suggests the drug acts by relaxing blood vessels' belongs to:",
+     "options": [
+      "Disclosures",
+      "Discussion",
+      "Results",
+      "Methods"
+     ],
+     "answer": 1,
+     "explanation": "Discussion It interprets rather than reports.",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "'Of 120 patients, 8 withdrew before week 4' belongs to:",
+     "options": [
+      "Discussion",
+      "Results",
+      "Introduction",
+      "Conclusion"
+     ],
+     "answer": 1,
+     "explanation": "Results It reports a finding.",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "A table is best when:",
+     "options": [
+      "Showing apparatus appearance",
+      "There are many exact values or complicated data",
+      "Showing proportions of a whole",
+      "Showing trends over time"
+     ],
+     "answer": 1,
+     "explanation": "There are many exact values or complicated data Figures show trends, patterns and relationships.",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "You should NEVER:",
+     "options": [
+      "Show the same information in both a table and a figure",
+      "Label axes",
+      "Cite a table in the text",
+      "Use a legend"
+     ],
+     "answer": 0,
+     "explanation": "Show the same information in both a table and a figure Also never include a table/figure the text does not mention.",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "In a table, the row stubs:",
+     "options": [
+      "Name the categories",
+      "Describe the data in each column",
+      "Give the source",
+      "Explain abbreviations"
+     ],
+     "answer": 0,
+     "explanation": "Name the categories Column headers describe data; footnotes explain abbreviations and units.",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "A good table has:",
+     "options": [
+      "Many vertical lines",
+      "No vertical lines and three horizontal rules",
+      "Multi-colour shading",
+      "No title"
+     ],
+     "answer": 1,
+     "explanation": "No vertical lines and three horizontal rules The poor example was covered in lines and multi-coloured.",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "A figure legend should include:",
+     "options": [
+      "The colours used",
+      "The abstract",
+      "The title and sample size",
+      "The journal name"
+     ],
+     "answer": 2,
+     "explanation": "The title and sample size Axes need labels with units.",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "Which figure type best shows proportions of a whole?",
+     "options": [
+      "Line graph",
+      "Photograph",
+      "Pie chart",
+      "Bar chart"
+     ],
+     "answer": 2,
+     "explanation": "Pie chart Line = trends over time; bar = comparing discrete items.",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "Which is a principle for good visuals?",
+     "options": [
+      "It is designed for ease of creation",
+      "It needs no external text beyond its caption",
+      "It uses maximum complexity",
+      "It asks more questions than it answers"
+     ],
+     "answer": 1,
+     "explanation": "It needs no external text beyond its caption Design for the paper's contribution, not ease of creation.",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "Readers explore visuals by:",
+     "options": [
+      "Checking the references first",
+      "Ignoring titles",
+      "Reading the abstract",
+      "Probing with silent questions answered by the title and caption"
+     ],
+     "answer": 3,
+     "explanation": "Probing with silent questions answered by the title and caption So titles and captions must answer them. MCQ Question Bank – Lectures 1–5 Page 17",
+     "difficulty": "course",
+     "section": "Lecture 4 – Methods, results, tables & figures"
+    },
+    {
+     "prompt": "The Discussion mainly:",
+     "options": [
+      "Lists the references",
+      "Lists the disclosures",
+      "Repeats the methods",
+      "Interprets findings in the context of established knowledge"
+     ],
+     "answer": 3,
+     "explanation": "Interprets findings in the context of established knowledge",
+     "difficulty": "course",
+     "section": "Lecture 5 – Discussion, conclusion, references & finishing"
+    },
+    {
+     "prompt": "Paragraph 1 of the Discussion should:",
+     "options": [
+      "Answer the question or hypothesis",
+      "Describe the materials",
+      "Thank the funders",
+      "List the references"
+     ],
+     "answer": 0,
+     "explanation": "Answer the question or hypothesis Address the aims stated in the Introduction.",
+     "difficulty": "course",
+     "section": "Lecture 5 – Discussion, conclusion, references & finishing"
+    },
+    {
+     "prompt": "Paragraph 2 of the Discussion covers:",
+     "options": [
+      "Acknowledgements",
+      "Future directions",
+      "Strengths and limitations of the methods",
+      "Abstract"
+     ],
+     "answer": 2,
+     "explanation": "Strengths and limitations of the methods Final paragraph = future directions.",
+     "difficulty": "course",
+     "section": "Lecture 5 – Discussion, conclusion, references & finishing"
+    },
+    {
+     "prompt": "The final paragraph of the Discussion covers:",
+     "options": [
+      "Plagiarism",
+      "Future directions: so what? where next?",
+      "The methods",
+      "The ethics"
+     ],
+     "answer": 1,
+     "explanation": "Future directions: so what? where next? Impact on current thinking or practice.",
+     "difficulty": "course",
+     "section": "Lecture 5 – Discussion, conclusion, references & finishing"
+    },
+    {
+     "prompt": "The Discussion should NOT:",
+     "options": [
+      "State limitations",
+      "Compare with the literature",
+      "Go beyond what the results directly support",
+      "Recommend future research"
+     ],
+     "answer": 2,
+     "explanation": "Go beyond what the results directly support Avoid undue speculation.",
+     "difficulty": "course",
+     "section": "Lecture 5 – Discussion, conclusion, references & finishing"
+    },
+    {
+     "prompt": "The hardest section to write is the:",
+     "options": [
+      "References",
+      "Discussion",
+      "Disclosures",
+      "Title"
+     ],
+     "answer": 1,
+     "explanation": "Discussion Its purpose is to show relationships among facts.",
+     "difficulty": "course",
+     "section": "Lecture 5 – Discussion, conclusion, references & finishing"
+    },
+    {
+     "prompt": "The four parts of a discussion are:",
+     "options": [
+      "Aim, Method, Result, Cite",
+      "Define, Show, Prove, Thank",
+      "Recap, List, Compare, Recommend",
+      "Title, Abstract, Intro, Methods"
+     ],
+     "answer": 2,
+     "explanation": "Recap, List, Compare, Recommend Recap, list similar reports, compare, recommend + limitations.",
+     "difficulty": "course",
+     "section": "Lecture 5 – Discussion, conclusion, references & finishing"
+    },
+    {
+     "prompt": "In the Discussion, the 'Generalize' route means:",
+     "options": [
+      "Describing an empirical rule that fits many results",
+      "Listing the exceptions",
+      "Predicting the next paper",
+      "Copying others' conclusions"
+     ],
+     "answer": 0,
+     "explanation": "Describing an empirical rule that fits many results It is the first step in building a theory.",
+     "difficulty": "course",
+     "section": "Lecture 5 – Discussion, conclusion, references & finishing"
+    },
+    {
+     "prompt": "In the Discussion, established facts and interpretation use:",
+     "options": [
+      "Present tense",
+      "Future tense",
+      "Past perfect tense",
+      "Past tense"
+     ],
+     "answer": 0,
+     "explanation": "Present tense Past for your findings/earlier studies; modal/future for further research.",
+     "difficulty": "course",
+     "section": "Lecture 5 – Discussion, conclusion, references & finishing"
+    },
+    {
+     "prompt": "Which tense suits 'Further studies are necessary to determine…'?",
+     "options": [
+      "Simple past",
+      "Present/modal (further research)",
+      "Past continuous",
+      "Past perfect"
+     ],
+     "answer": 1,
+     "explanation": "Present/modal (further research) Use may, should, will need for future work.",
+     "difficulty": "course",
+     "section": "Lecture 5 – Discussion, conclusion, references & finishing"
+    },
+    {
+     "prompt": "In L5 the conclusion is called:",
+     "options": [
+      "The face",
+      "The heart",
+      "The voice",
+      "The smile of your paper"
+     ],
+     "answer": 3,
+     "explanation": "The smile of your paper It summarizes the ideas in one succinct paragraph.",
+     "difficulty": "course",
+     "section": "Lecture 5 – Discussion, conclusion, references & finishing"
+    },
+    {
+     "prompt": "One quality of a conclusion is being 'predictable', meaning:",
+     "options": [
+      "No surprises – everything was stated earlier",
+      "It is very long",
+      "It uses unusual words",
+      "It contains new data"
+     ],
+     "answer": 0,
+     "explanation": "No surprises – everything was stated earlier Positively charged, predictable, concise, coherent.",
+     "difficulty": "course",
+     "section": "Lecture 5 – Discussion, conclusion, references & finishing"
+    },
+    {
+     "prompt": "A conclusion should be consistent with:",
+     "options": [
+      "The figures",
+      "The disclosures",
+      "The reference list",
+      "The title, abstract and introduction"
+     ],
+     "answer": 3,
+     "explanation": "The title, abstract and introduction One story.",
+     "difficulty": "course",
+     "section": "Lecture 5 – Discussion, conclusion, references & finishing"
+    },
+    {
+     "prompt": "The difference between Discussion and Conclusion is that the conclusion:",
+     "options": [
+      "Describes materials",
+      "Interprets results and links them to the literature",
+      "Restates the most important findings in a few sentences",
+      "Lists funding"
+     ],
+     "answer": 2,
+     "explanation": "Restates the most important findings in a few sentences The Discussion interprets.",
+     "difficulty": "course",
+     "section": "Lecture 5 – Discussion, conclusion, references & finishing"
+    },
+    {
+     "prompt": "A 'summary' is:",
+     "options": [
+      "The abstract",
+      "The reference list",
+      "The title",
+      "An extended conclusion that justifies and explains it"
+     ],
+     "answer": 3,
+     "explanation": "An extended conclusion that justifies and explains it Conclusion = few sentences; abstract = structured key ideas.",
+     "difficulty": "course",
+     "section": "Lecture 5 – Discussion, conclusion, references & finishing"
+    }
+   ],
+   "cards": [],
+   "summary": {
+    "keyPoints": [],
+    "sections": [],
+    "revision": [],
+    "definitions": []
+   }
   }
  ]
 };

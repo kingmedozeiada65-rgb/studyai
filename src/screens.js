@@ -8,11 +8,14 @@ import { esc, icon, ring, barChart, meter, initials, timeAgo, kindLabel, thumbSt
 const CATEGORY_LABEL = {
   lectures: 'Lecture',
   summaries: 'Summary',
-  questions: 'Question bank',
+  banks: 'Course question bank',
+  questions: 'Question sheet',
   flashcards: 'Flashcards',
   practical: 'Practical',
 };
-const CATEGORY_ORDER = ['lectures', 'summaries', 'questions', 'flashcards', 'practical'];
+const CATEGORY_ORDER = ['lectures', 'summaries', 'banks', 'questions', 'flashcards', 'practical'];
+// short form for the chip that sits inside a card
+const CATEGORY_CHIP = { banks: 'Course bank', questions: 'Question sheet' };
 
 const SHORT = {
   'Dosage Forms and Pharmaceutics': 'Pharmaceutics',
@@ -48,15 +51,18 @@ const tabbar = (active) => {
 const lectureItem = (lecture, sub = null) => {
   const accent = subjectOf(lecture.subject).accent;
   const deck = deckStats(lecture);
-  const subtitle = sub || `${kindLabel[lecture.kind] || 'Lecture'} · ${lecture.pages} page${lecture.pages === 1 ? '' : 's'}${isReady(lecture) ? ` · ${deck.total} cards` : ' · slides only'}`;
+  const isBank = lecture.category === 'banks';
+  const subtitle = sub || (isBank
+    ? `${lecture.mcqs.length} questions · course answer key`
+    : `${kindLabel[lecture.kind] || 'Lecture'} · ${lecture.pages} page${lecture.pages === 1 ? '' : 's'}${isReady(lecture) ? ` · ${deck.total} cards` : ' · slides only'}`);
   const cat = lecture.category || 'lectures';
   return `<button class="item" data-act="open-lecture" data-id="${esc(lecture.id)}">
     <div class="item__thumb" style="${thumbStyle(accent)}">${esc(subjectOf(lecture.subject).code)}</div>
     <div class="grow">
       <div class="item__title clamp2">${esc(lecture.title)}</div>
-      <div class="item__sub"><span class="typechip typechip--${cat}">${esc(CATEGORY_LABEL[cat] || 'Lectures')}</span> ${esc(subtitle)}</div>
+      <div class="item__sub"><span class="typechip typechip--${cat}">${esc(CATEGORY_CHIP[cat] || CATEGORY_LABEL[cat] || 'Lecture')}</span> ${esc(subtitle)}</div>
     </div>
-    ${isReady(lecture) ? `<span class="pill pill--purple">${deck.known}/${deck.total}</span>` : '<span class="pill pill--muted">PDF</span>'}
+    ${isBank ? `<span class="pill pill--amber">${lecture.mcqs.length} Q</span>` : isReady(lecture) ? `<span class="pill pill--purple">${deck.known}/${deck.total}</span>` : '<span class="pill pill--muted">PDF</span>'}
   </button>`;
 };
 
@@ -142,7 +148,8 @@ export function renderHome() {
   const days = activityDays(7);
   const tp = todayProgress();
   const lib = libraryLectures();
-  const ready = lib.filter(isReady);
+  const ready = lib.filter((l) => isReady(l) && l.category !== 'banks');
+  const banks = lib.filter((l) => l.category === 'banks');
   const recent = [...state.progress.quizzes].slice(0, 3);
   const name = (state.user && state.user.name ? state.user.name.split(' ')[0] : 'there');
   const continueWith = ready
@@ -164,6 +171,7 @@ export function renderHome() {
         <div class="hero__meta">
           <span class="hero__chip">${icon('flame', 'ic ic--sm')} ${streak()} day streak</span>
           <span class="hero__chip">${icon('book', 'ic ic--sm')} ${ready.length} lectures ready</span>
+          ${banks.length ? `<span class="hero__chip">${icon('quiz', 'ic ic--sm')} ${banks.reduce((n, b) => n + b.mcqs.length, 0)} course questions</span>` : ''}
         </div>
       </div>
     </section>
@@ -326,10 +334,59 @@ export function renderLibrary(v) {
   ${tabbar('library')}`;
 }
 
+/* ------------------------------------------------------- course question bank */
+function renderBank(v, lecture) {
+  const accent = subjectOf(lecture.subject).accent;
+  const quiz = quizStats(lecture.id);
+  const notes = (state.library[lecture.id] && state.library[lecture.id].notes) || '';
+  const tab = v.tab === 'notes' ? 'notes' : 'questions';
+  const sections = lecture.sections || [];
+  return `${appbar(lecture.subject, { back: true, action: `<a class="iconbtn" href="${esc(lecture.driveUrl)}" target="_blank" rel="noopener" aria-label="Open the original bank">${icon('doc')}</a>` })}
+  <main class="screen">
+    <div class="card" style="margin-bottom:16px">
+      <div class="row" style="align-items:flex-start">
+        <div class="item__thumb" style="${thumbStyle(accent)}">${esc(subjectOf(lecture.subject).code)}</div>
+        <div class="grow">
+          <div class="item__title" style="font-size:16px">${esc(lecture.title)}</div>
+          <div class="item__sub">${esc(lecture.subject)}${lecture.sourceFile ? ' · ' + esc(lecture.sourceFile) : ''}</div>
+          <span class="typechip typechip--banks" style="margin-top:6px">Course questions</span>
+        </div>
+      </div>
+      <p class="small" style="margin-top:12px">These are your course's own questions with the course's answer key, not generated ones. ${lecture.mcqs.length} questions${sections.length ? ' in ' + sections.length + ' sections' : ''}.</p>
+      <div class="row" style="margin-top:14px;gap:8px">
+        <button class="btn btn--block" data-act="start-quiz" data-id="${esc(lecture.id)}">${icon('quiz', 'ic ic--sm')} Practise 8 random</button>
+      </div>
+      ${quiz.attempts ? `<p class="small" style="margin-top:10px">${quiz.attempts} attempt${quiz.attempts === 1 ? '' : 's'} so far, average ${quiz.average}%</p>` : ''}
+    </div>
+    <div class="tabs" style="margin-bottom:18px">
+      <button data-act="tab" data-tab="questions" aria-pressed="${tab === 'questions'}">Sections</button>
+      <button data-act="tab" data-tab="notes" aria-pressed="${tab === 'notes'}">Notes</button>
+    </div>
+    ${tab === 'notes'
+      ? `<section class="card">
+          <div class="tiny" style="margin-bottom:8px">Your notes</div>
+          <textarea class="input" id="lecture-notes" placeholder="Anything you want to remember about this bank..." data-act="notes-input" data-id="${esc(lecture.id)}">${esc(notes)}</textarea>
+          <button class="btn btn--soft btn--block btn--sm" style="margin-top:10px" data-act="save-notes" data-id="${esc(lecture.id)}">Save note</button>
+        </section>`
+      : `<div class="stack">${sections
+          .map(
+            (sec, i) => `<div class="card card--tight">
+              <div class="row row--between">
+                <div class="grow"><div class="item__title" style="font-size:14px">${esc(sec.title)}</div>
+                <div class="item__sub">${sec.count} question${sec.count === 1 ? '' : 's'}</div></div>
+                <button class="btn btn--soft btn--sm" data-act="start-quiz" data-id="${esc(lecture.id)}" data-section="${esc(sec.title)}">Practise</button>
+              </div>
+            </div>`,
+          )
+          .join('')}</div>`}
+  </main>`;
+}
+
 /* ---------------------------------------------------------------- lecture */
 export function renderLecture(v, id) {
   const lecture = lectureById(id);
   if (!lecture) return `${appbar('Not found', { back: true })}<main class="screen"><p class="body">That lecture is no longer in your library.</p></main>`;
+  if (lecture.category === 'banks') return renderBank(v, lecture);
   const tab = v.tab || 'summary';
   const accent = subjectOf(lecture.subject).accent;
   const deck = deckStats(lecture);
@@ -502,10 +559,10 @@ export function renderQuiz(v, id) {
   <main class="screen">
     <div class="progressbar" style="margin-bottom:20px"><span style="width:${Math.round((session.index / session.total) * 100)}%"></span></div>
     <div class="row" style="margin-bottom:14px;gap:8px">
-      <span class="pill pill--purple">${esc(q.difficulty)}</span>
+      <span class="pill pill--purple">${q.difficulty === 'course' ? 'Course question' : esc(q.difficulty)}</span>
       <span class="pill pill--muted">${session.correct} correct so far</span>
     </div>
-    <div class="card" style="margin-bottom:16px"><p style="font-size:16px;line-height:1.55;font-weight:600">${esc(q.prompt)}</p></div>
+    <div class="card" style="margin-bottom:16px">${q.section ? `<div class="tiny" style="margin-bottom:8px">${esc(q.section)}</div>` : ''}<p style="font-size:16px;line-height:1.55;font-weight:600">${esc(q.prompt)}</p></div>
     <div class="stack">
       ${q.options
         .map((opt, i) => {

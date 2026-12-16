@@ -1,7 +1,7 @@
 /* StudyAI app shell: routing, events, and the bits of state that only matter
    while a screen is open. */
 import {
-  load, state, seedLibrary, lectureById, libraryLectures, addCustomLecture, recordQuiz, setCard,
+  load, state, seedLibrary, seedMissing, lectureById, libraryLectures, addCustomLecture, recordQuiz, setCard,
   markSummaryRead, saveNote, setSetting, setUser, setOnboarded, resetAll, removeLecture, isReady,
 } from './store.js';
 import { generateStudySet } from './gen.js';
@@ -126,10 +126,11 @@ function shuffle(list) {
   return arr;
 }
 
-function startQuiz(lectureId, mode = 'practice') {
+function startQuiz(lectureId, mode = 'practice', section = null) {
   const lecture = lectureById(lectureId);
   if (!lecture || !isReady(lecture)) return;
-  const questions = shuffle(lecture.mcqs).slice(0, 8);
+  const pool = section ? lecture.mcqs.filter((q) => q.section === section) : lecture.mcqs;
+  const questions = shuffle(pool).slice(0, 8);
   view.quiz = {
     lectureId,
     questions,
@@ -220,7 +221,7 @@ document.addEventListener('click', async (event) => {
   if (act === 'open-lecture') { view.tab = 'summary'; navigate('lecture/' + el.dataset.id); return; }
   if (act === 'tab') { view.tab = el.dataset.tab; render(); return; }
   if (act === 'filter-subject') { view.subject = el.dataset.subject; render(); return; }
-  if (act === 'start-quiz') { startQuiz(el.dataset.id, el.dataset.mode || 'practice'); return; }
+  if (act === 'start-quiz') { startQuiz(el.dataset.id, el.dataset.mode || 'practice', el.dataset.section || null); return; }
   if (act === 'start-cards') { startCards(el.dataset.id); return; }
   if (act === 'mark-read') { markSummaryRead(el.dataset.id); toast('Summary marked as read'); render(); return; }
   if (act === 'save-notes') {
@@ -294,7 +295,7 @@ document.addEventListener('click', async (event) => {
     return;
   }
   if (act === 'quick') {
-    const lecture = libraryLectures().find(isReady);
+    const lecture = libraryLectures().find((l) => isReady(l) && l.category !== 'banks');
     if (!lecture) { navigate('upload'); return; }
     if (el.dataset.kind === 'mcq') startQuiz(lecture.id);
     else if (el.dataset.kind === 'cards') startCards(lecture.id);
@@ -437,6 +438,7 @@ document.addEventListener('submit', async (event) => {
 
 /* --- boot ---------------------------------------------------------------- */
 load();
+seedMissing();
 applyTheme();
 if (!state.onboarded) view.authMode = 'signup';
 if (state.user && Object.keys(state.library).length === 0) seedLibrary();

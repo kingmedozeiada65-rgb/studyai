@@ -40,6 +40,19 @@ MANIFEST = {
     "Analytical Chemistry - Labs 6-7 - Practical Reports": ("Analytical Chemistry", "Labs 6-7 - Practical Reports", "practical", "1HPKl2v52pyAlwkdCm87aGaTKi96POzdO"),
 }
 
+BANKS_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "banks_parsed.json")
+
+
+def course_banks():
+    """The course's own MCQ booklets, parsed by tools/parse_banks.py. These are
+    the course's questions with the course's answer key, so they are kept apart
+    from anything generated."""
+    if not os.path.exists(BANKS_PATH):
+        return []
+    with open(BANKS_PATH, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
 HANDWRITTEN_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "handwritten.json")
 
 
@@ -65,6 +78,10 @@ CATEGORY = {
 }
 
 SUBJECT_META = {
+    "Pharmacognosy-II": {"code": "PG2", "accent": "#2FA98C"},
+    "Physiology & Pathophysiology": {"code": "PHP", "accent": "#C45C7C"},
+    "Pharmaceutics-I": {"code": "PH1", "accent": "#3D7BFF"},
+    "Scientific Writing & communication Skills": {"code": "SWC", "accent": "#E2884A"},
     "Pathology": {"code": "PAT", "accent": "#8175E8"},
     "Dosage Forms and Pharmaceutics": {"code": "PHM", "accent": "#3D7BFF"},
     "Pharmacognosy": {"code": "PHG", "accent": "#2FA98C"},
@@ -410,6 +427,33 @@ def main():
         s = subjects.setdefault(subject, {"name": subject, "code": SUBJECT_META[subject]["code"], "accent": SUBJECT_META[subject]["accent"], "lectures": 0, "ready": 0})
         s["lectures"] += 1
         s["ready"] += 1 if entry["ready"] else 0
+
+    for bank in course_banks():
+        subject = bank["subject"]
+        if subject not in subjects:
+            meta = SUBJECT_META.get(subject, {"code": "GEN", "accent": "#8175E8"})
+            subjects[subject] = {"name": subject, "code": meta["code"], "accent": meta["accent"], "lectures": 0, "ready": 0}
+        subjects[subject]["lectures"] += 1
+        subjects[subject]["ready"] += 1
+        lectures.append({
+            "id": bank["id"],
+            "subject": subject,
+            "title": bank["title"],
+            "kind": "questionbank",
+            "category": "banks",
+            "pages": 0,
+            "words": 0,
+            "driveId": bank.get("driveId"),
+            "driveUrl": bank.get("driveUrl", ""),
+            "sourceFile": bank.get("sourceFile", ""),
+            "topics": [],
+            "ready": True,
+            "courseAuthored": True,
+            "sections": bank.get("sections", []),
+            "mcqs": bank.get("questions", []),
+            "cards": [],
+            "summary": {"keyPoints": [], "sections": [], "revision": [], "definitions": []},
+        })
 
     payload = {
         "generatedAt": "2026-12-16",

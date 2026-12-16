@@ -172,6 +172,17 @@ export function seedLibrary() {
   });
 }
 
+/** Add newly shipped material to a library that already exists on the device. */
+export function seedMissing() {
+  const missing = seedContent.lectures.filter((l) => !state.library[l.id]);
+  if (!missing.length) return;
+  update((s) => {
+    missing.forEach((l) => {
+      s.library[l.id] = { addedAt: new Date().toISOString(), notes: '' };
+    });
+  });
+}
+
 export function logActivity(patch) {
   update((s) => {
     const key = todayKey();
