@@ -163,23 +163,23 @@ export default {
      "prompt": "Thrombosis: formation of a solid mass of ______ elements and fibrin within any part of the cardiovascular system. The mass is a thrombus.",
      "options": [
       "accumulation",
-      "blood",
+      "arterial",
       "arteries",
-      "arterial"
+      "blood"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Thrombosis: formation of a solid mass of blood elements and fibrin within any part of the cardiovascular system. The mass is a thrombus.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Venous ______ is the most common type.",
      "options": [
-      "accumulation",
-      "arterial",
       "thrombus",
-      "arteries"
+      "arterial",
+      "arteries",
+      "accumulation"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Venous thrombus is the most common type.”",
      "difficulty": "easy"
     },
@@ -187,23 +187,23 @@ export default {
      "prompt": "______ has 5 causes: OP in blood ↓, OP in tissue ↑, HP in blood ↑, lymphatic obstruction, ↑ permeability.",
      "options": [
       "Accumulation",
-      "Arterial",
+      "Edema",
       "Arteries",
-      "Edema"
+      "Arterial"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Edema has 5 causes: OP in blood ↓, OP in tissue ↑, HP in blood ↑, lymphatic obstruction, ↑ permeability.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Ischemia: deficient ______ blood supply to an organ or tissue due to partial or complete occlusion of its artery.",
      "options": [
-      "arterial",
+      "accumulation",
       "arteries",
-      "collaterals",
-      "accumulation"
+      "arterial",
+      "collaterals"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Ischemia: deficient arterial blood supply to an organ or tissue due to partial or complete occlusion of its artery.”",
      "difficulty": "medium"
     },
@@ -211,23 +211,23 @@ export default {
      "prompt": "Hyperemia: increase in blood flow in an organ or tissue due to dilatation of ______ or arterioles.",
      "options": [
       "accumulation",
-      "arteries",
+      "collaterals",
       "congestion",
-      "collaterals"
+      "arteries"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Hyperemia: increase in blood flow in an organ or tissue due to dilatation of arteries or arterioles.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______: an area of coagulative necrosis (liquefactive in the brain) caused by sudden ischemia.",
      "options": [
-      "Increased",
-      "Injury",
       "Infarct",
-      "Ischemia"
+      "Injury",
+      "Ischemia",
+      "Increased"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Infarct: an area of coagulative necrosis (liquefactive in the brain) caused by sudden ischemia.”",
      "difficulty": "medium"
     },
@@ -235,23 +235,23 @@ export default {
      "prompt": "______: passive hyperemia due to engorgement of veins and venules by blood.",
      "options": [
       "Accumulation",
-      "Collaterals",
+      "Congestion",
       "Endothelial",
-      "Congestion"
+      "Collaterals"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Congestion: passive hyperemia due to engorgement of veins and venules by blood.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Edema: ______ of fluid in interstitial tissue, serous cavities or lung alveoli.",
      "options": [
-      "accumulation",
+      "collaterals",
       "endothelial",
-      "fluid",
-      "collaterals"
+      "accumulation",
+      "fluid"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Edema: accumulation of fluid in interstitial tissue, serous cavities or lung alveoli.”",
      "difficulty": "easy"
     }
@@ -431,24 +431,24 @@ export default {
     {
      "prompt": "Source: Lecture 1 – ______ disturbances, Prof. Marwa Mosaad (slides 3–10: normal circulation, hyperaemia & congestion, lt/rt ventricular failure, systemic venous congestion, oedema). Thrombosis and everything after it are outside this map.",
      "options": [
-      "Circulatory",
+      "Arterioles",
       "Blood",
       "Capillaries",
-      "Arterioles"
+      "Circulatory"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Source: Lecture 1 – Circulatory disturbances, Prof. Marwa Mosaad (slides 3–10: normal circulation, hyperaemia & congestion, lt/rt ventricular failure, systemic venous congestion, oedema). Thrombosis and everything after it are outside this map.”",
      "difficulty": "hard"
     },
     {
      "prompt": "SELF-TEST — ______ answer is on the slides above cover the page and answer from memory.",
      "options": [
-      "arterioles",
       "every",
+      "blood",
       "capillaries",
-      "blood"
+      "arterioles"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “SELF-TEST — every answer is on the slides above cover the page and answer from memory.”",
      "difficulty": "medium"
     },
@@ -456,11 +456,11 @@ export default {
      "prompt": "Which generalized oedema is most ______ in the face & eye lids, and which as ascites?",
      "options": [
       "arterioles",
-      "blood",
       "obvious",
-      "capillaries"
+      "capillaries",
+      "blood"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Which generalized oedema is most obvious in the face & eye lids, and which as ascites?”",
      "difficulty": "medium"
     },
@@ -469,34 +469,34 @@ export default {
      "options": [
       "arterioles",
       "capillaries",
-      "congestion",
-      "blood"
+      "blood",
+      "congestion"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Congestion: is passive hyperaemia due to engorgement of veins and venules by blood.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Define hyperaemia and ______. Which one is active and which is passive?",
      "options": [
-      "congestion",
+      "arterioles",
       "capillaries",
       "failure",
-      "arterioles"
+      "congestion"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Define hyperaemia and congestion. Which one is active and which is passive?”",
      "difficulty": "easy"
     },
     {
      "prompt": "Physiological: in skeletal & cardiac muscles in ______ artery muscular exercise, in GIT after eating.",
      "options": [
-      "arterioles",
       "pulmonary",
+      "capillaries",
       "failure",
-      "capillaries"
+      "arterioles"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Physiological: in skeletal & cardiac muscles in pulmonary artery muscular exercise, in GIT after eating.”",
      "difficulty": "medium"
     },
@@ -504,11 +504,11 @@ export default {
      "prompt": "Name the two types of venous congestion and the side of heart ______ behind each.",
      "options": [
       "arterioles",
-      "capillaries",
       "failure",
-      "heart"
+      "heart",
+      "capillaries"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Name the two types of venous congestion and the side of heart failure behind each.”",
      "difficulty": "medium"
     },
@@ -517,10 +517,10 @@ export default {
      "options": [
       "arterioles",
       "capillaries",
-      "heart",
-      "systemic"
+      "systemic",
+      "heart"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “If the right ventricle fails → systemic venous lymphatic obstruction as in elephantiasis.”",
      "difficulty": "medium"
     }
@@ -701,34 +701,34 @@ export default {
      "options": [
       "anemia",
       "blood",
-      "count",
-      "deficiency"
+      "deficiency",
+      "count"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “When total WBC count is high, the rise can reflect malignant myeloblasts rather than functioning WBCs.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Iron handling: Diet → stomach → duodenal absorption → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone ______ (RBC synthesis).",
      "options": [
-      "anemia",
+      "marrow",
       "blood",
       "deficiency",
-      "marrow"
+      "anemia"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Iron handling: Diet → stomach → duodenal absorption → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone marrow (RBC synthesis).”",
      "difficulty": "medium"
     },
     {
      "prompt": "Clinical: Weakness from ______, sore beefy tongue, CNS defects. Subacute combined degeneration of the spinal cord.",
      "options": [
+      "blood",
       "anemia",
-      "deficiency",
       "granulocyte",
-      "blood"
+      "deficiency"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Clinical: Weakness from anemia, sore beefy tongue, CNS defects. Subacute combined degeneration of the spinal cord.”",
      "difficulty": "medium"
     },
@@ -736,11 +736,11 @@ export default {
      "prompt": "Reduced oxygen-carrying capacity of ______ due to fewer RBCs or lower hemoglobin (Hb) concentration.",
      "options": [
       "deficiency",
+      "granulocyte",
       "blood",
-      "infection",
-      "granulocyte"
+      "infection"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Reduced oxygen-carrying capacity of blood due to fewer RBCs or lower hemoglobin (Hb) concentration.”",
      "difficulty": "medium"
     },
@@ -749,34 +749,34 @@ export default {
      "options": [
       "Deficiency",
       "Granulocyte",
-      "Severe",
-      "Infection"
+      "Infection",
+      "Severe"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Severe: Koilonychia (spoon-shaped nails), cheilosis (cracks at mouth corners), smooth atrophic tongue.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Severe ______ loss: Agranulocytosis. Clinical: Infection risk, chills, fever, fatigue, ulcers.",
      "options": [
-      "deficiency",
+      "granulocyte",
       "infection",
       "neutrophilia",
-      "granulocyte"
+      "deficiency"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Severe granulocyte loss: Agranulocytosis. Clinical: Infection risk, chills, fever, fatigue, ulcers.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Bacterial ______. A marked reactive rise may be a leukemoid reaction.",
      "options": [
+      "deficiency",
       "infection",
-      "neutrophilia",
       "reactive",
-      "deficiency"
+      "neutrophilia"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Bacterial infection. A marked reactive rise may be a leukemoid reaction.”",
      "difficulty": "easy"
     },
@@ -784,11 +784,11 @@ export default {
      "prompt": "Leukocytosis: ↑ WBC count. ______: ↑ neutrophils (a granulocyte).",
      "options": [
       "Deficiency",
+      "Reactive",
       "Neutrophilia",
-      "Shift",
-      "Reactive"
+      "Shift"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Leukocytosis: ↑ WBC count. Neutrophilia: ↑ neutrophils (a granulocyte).”",
      "difficulty": "easy"
     }
@@ -959,11 +959,11 @@ export default {
      "prompt": "Atheromatous plaques in the intima of large and medium ______ thicken and stiffen the wall and protrude into the lumen.",
      "options": [
       "aldosterone",
+      "cells",
       "arteries",
-      "disease",
-      "cells"
+      "disease"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Atheromatous plaques in the intima of large and medium arteries thicken and stiffen the wall and protrude into the lumen.”",
      "difficulty": "medium"
     },
@@ -972,34 +972,34 @@ export default {
      "options": [
       "aldosterone",
       "fibrinoid",
-      "arteriolosclerosis",
-      "macrophages"
+      "macrophages",
+      "arteriolosclerosis"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Small arteries / arterioles: Hyaline arteriolosclerosis, especially in kidneys. Homogeneous pink wall thickening, loss of wall detail and lumen narrowing.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Platelet mitogens → smooth muscle ______ migrate media → intima and proliferate.",
      "options": [
-      "aldosterone",
+      "cells",
       "disease",
       "fibrinoid",
-      "cells"
+      "aldosterone"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Platelet mitogens → smooth muscle cells migrate media → intima and proliferate.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Primary / essential / idiopathic: ≈95%, no specific cause, ______ >40 years.",
      "options": [
+      "aldosterone",
       "often",
-      "disease",
       "fibrinoid",
-      "aldosterone"
+      "disease"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Primary / essential / idiopathic: ≈95%, no specific cause, often >40 years.”",
      "difficulty": "easy"
     },
@@ -1007,11 +1007,11 @@ export default {
      "prompt": "Hyperplastic arteriolosclerosis: Concentric onion-skin thickening narrows the ______.",
      "options": [
       "aldosterone",
+      "disease",
       "lumen",
-      "fibrinoid",
-      "disease"
+      "fibrinoid"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Hyperplastic arteriolosclerosis: Concentric onion-skin thickening narrows the lumen.”",
      "difficulty": "easy"
     },
@@ -1020,34 +1020,34 @@ export default {
      "options": [
       "Aldosterone",
       "Disease",
-      "Macrophages",
-      "Fibrinoid"
+      "Fibrinoid",
+      "Macrophages"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Macrophages/SMCs release PDGF, TNF, FGF and IL-1.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Secondary: ≈5%, identifiable underlying ______, often renal.",
      "options": [
-      "aldosterone",
+      "disease",
       "fibrinoid",
       "intima",
-      "disease"
+      "aldosterone"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Secondary: ≈5%, identifiable underlying disease, often renal.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Monocytes enter the ______ and become macrophages.",
      "options": [
+      "aldosterone",
       "intima",
-      "fibrinoid",
       "malignant",
-      "aldosterone"
+      "fibrinoid"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Monocytes enter the intima and become macrophages.”",
      "difficulty": "easy"
     }
@@ -1495,12 +1495,12 @@ export default {
     {
      "prompt": "Greater curvature / non-antral ______ are more likely duodenum and jejunum due to excess gastrin secretion by a tumor.",
      "options": [
-      "ulcers",
+      "blood",
       "cancer",
-      "colon",
-      "blood"
+      "ulcers",
+      "colon"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Greater curvature / non-antral ulcers are more likely duodenum and jejunum due to excess gastrin secretion by a tumor.”",
      "difficulty": "medium"
     },
@@ -1508,23 +1508,23 @@ export default {
      "prompt": "It is the most ______ cause of esophagitis.",
      "options": [
       "blood",
-      "common",
+      "cancer",
       "colon",
-      "cancer"
+      "common"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “It is the most common cause of esophagitis.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Esophageal squamous ______ is prone to acid.",
      "options": [
-      "blood",
-      "cancer",
       "epithelium",
-      "colon"
+      "cancer",
+      "colon",
+      "blood"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Esophageal squamous epithelium is prone to acid.”",
      "difficulty": "easy"
     },
@@ -1532,23 +1532,23 @@ export default {
      "prompt": "______ ulcer pain occurs about 3 hours after meals and may wake the patient from sleep.",
      "options": [
       "Blood",
-      "Cancer",
+      "Duodenal",
       "Colon",
-      "Duodenal"
+      "Cancer"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Duodenal ulcer pain occurs about 3 hours after meals and may wake the patient from sleep.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Duodenal ulcer → pain relieved by food, and pain may occur 3 ______ after meals.",
      "options": [
-      "hours",
+      "blood",
       "cancer",
-      "colon",
-      "blood"
+      "hours",
+      "colon"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Duodenal ulcer → pain relieved by food, and pain may occur 3 hours after meals.”",
      "difficulty": "medium"
     },
@@ -1556,23 +1556,23 @@ export default {
      "prompt": "Weight gain may ______ in duodenal ulcer because eating relieves pain.",
      "options": [
       "blood",
-      "occur",
+      "cancer",
       "colon",
-      "cancer"
+      "occur"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Weight gain may occur in duodenal ulcer because eating relieves pain.”",
      "difficulty": "easy"
     },
     {
      "prompt": "H. pylori damages the mucosa, while ______ reduce its protective mechanisms.",
      "options": [
-      "Blood",
-      "Cancer",
       "Nsaids",
-      "Colon"
+      "Cancer",
+      "Colon",
+      "Blood"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “H. pylori damages the mucosa, while NSAIDs reduce its protective mechanisms.”",
      "difficulty": "easy"
     },
@@ -1580,11 +1580,11 @@ export default {
      "prompt": "Peptic ______: chronic erosion of GI epithelium due to acid-.",
      "options": [
       "blood",
-      "cancer",
+      "ulcer",
       "colon",
-      "ulcer"
+      "cancer"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Peptic ulcer: chronic erosion of GI epithelium due to acid-.”",
      "difficulty": "easy"
     }
@@ -1749,24 +1749,24 @@ export default {
     {
      "prompt": "LV free wall rupture is the most common type of ______ rupture.",
      "options": [
-      "myocardial",
+      "angina",
       "blood",
       "coronary",
-      "angina"
+      "myocardial"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “LV free wall rupture is the most common type of myocardial rupture.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Atherosclerosis is the major cause of reduced coronary ______ flow.",
      "options": [
-      "angina",
       "blood",
+      "coronary",
       "death",
-      "coronary"
+      "angina"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Atherosclerosis is the major cause of reduced coronary blood flow.”",
      "difficulty": "easy"
     },
@@ -1774,11 +1774,11 @@ export default {
      "prompt": "IHD is an imbalance between cardiac blood supply ______.",
      "options": [
       "angina",
-      "coronary",
       "ischemia",
-      "death"
+      "death",
+      "coronary"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “IHD is an imbalance between cardiac blood supply ischemia.”",
      "difficulty": "easy"
     },
@@ -1787,34 +1787,34 @@ export default {
      "options": [
       "Coronary",
       "Death",
-      "Decreased",
-      "Angina"
+      "Angina",
+      "Decreased"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Angina pain is relieved by rest or sublingual nitroglycerine.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Angina is transient ischemia without myocyte ______.",
      "options": [
-      "death",
+      "coronary",
       "decreased",
       "dysfunction",
-      "coronary"
+      "death"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Angina is transient ischemia without myocyte death.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Sudden occlusion of big ______ artery → VF.",
      "options": [
-      "decreased",
       "coronary",
+      "dysfunction",
       "failure",
-      "dysfunction"
+      "decreased"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Sudden occlusion of big coronary artery → VF.”",
      "difficulty": "easy"
     },
@@ -1822,11 +1822,11 @@ export default {
      "prompt": "______ blood and oxygen supply to the myocardium.",
      "options": [
       "Dysfunction",
-      "Failure",
       "Decreased",
-      "Myocyte"
+      "Myocyte",
+      "Failure"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Decreased blood and oxygen supply to the myocardium.”",
      "difficulty": "easy"
     },
@@ -1835,10 +1835,10 @@ export default {
      "options": [
       "dysfunction",
       "failure",
-      "necrosis",
-      "myocyte"
+      "myocyte",
+      "necrosis"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Transient myocardial ischemia insufficient to cause myocyte death.”",
      "difficulty": "easy"
     }
@@ -2113,34 +2113,34 @@ export default {
      "options": [
       "balance",
       "benzoate",
-      "boric",
-      "borate"
+      "borate",
+      "boric"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Glycerin of boric acid is an admixture of glyceryl borate and glycerin, mixed while hot, because glyceryl borate is too viscid to be used alone – so it is used together with glycerin for use as a throat paint.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The ______ dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.",
      "options": [
-      "acacia",
+      "adult",
       "acidic",
       "action",
-      "adult"
+      "acacia"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “The adult dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.”",
      "difficulty": "hard"
     },
     {
      "prompt": "When a formula specifies a total amount, we may ______ how much of each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor:.",
      "options": [
+      "daily",
       "determine",
-      "dilution",
       "directed",
-      "daily"
+      "dilution"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “When a formula specifies a total amount, we may determine how much of each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor:.”",
      "difficulty": "hard"
     },
@@ -2148,11 +2148,11 @@ export default {
      "prompt": "When a ______ specifies a total amount, we may determine how much each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor.",
      "options": [
       "factor",
+      "filter",
       "formula",
-      "final",
-      "filter"
+      "final"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “When a formula specifies a total amount, we may determine how much each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor.”",
      "difficulty": "hard"
     },
@@ -2161,34 +2161,34 @@ export default {
      "options": [
       "calamine",
       "calculate",
-      "contains",
-      "calculated"
+      "calculated",
+      "contains"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “A sulpha drug suspension contains 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?”",
      "difficulty": "hard"
     },
     {
      "prompt": "At temperatures above 150°C, glycerin instead forms Acrolein (CH2=CHCHO) – a colorless liquid, b.p. 52°C, with an extremely unpleasant smell resembling burning fats – so the ______ step is kept at or below 150°C.",
      "options": [
-      "effect",
+      "evaporation",
       "elixir",
       "emulsion",
-      "evaporation"
+      "effect"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “At temperatures above 150°C, glycerin instead forms Acrolein (CH2=CHCHO) – a colorless liquid, b.p. 52°C, with an extremely unpleasant smell resembling burning fats – so the evaporation step is kept at or below 150°C.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The nomogram is used to determine BSA (in m²) from weight and height: the BSA is read where a straight line connecting the height and weight of the ______ intersects the surface-area column.",
      "options": [
+      "calamine",
       "child",
-      "calculate",
       "calculated",
-      "calamine"
+      "calculate"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “The nomogram is used to determine BSA (in m²) from weight and height: the BSA is read where a straight line connecting the height and weight of the child intersects the surface-area column.”",
      "difficulty": "hard"
     },
@@ -2196,11 +2196,11 @@ export default {
      "prompt": "The term “percent” and its sign (%) mean “by the hundred” or “in a hundred” percentage ______ “rate per hundred.” So 50 percent (or 50%) and a percentage of 50 are equivalent expressions.",
      "options": [
       "magnesium",
+      "meals",
       "means",
-      "measure",
-      "meals"
+      "measure"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “The term “percent” and its sign (%) mean “by the hundred” or “in a hundred” percentage means “rate per hundred.” So 50 percent (or 50%) and a percentage of 50 are equivalent expressions.”",
      "difficulty": "hard"
     }
@@ -2807,8 +2807,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Aspirin ______ contain 325 mg of aspirin. How many tablets may be prepared from 5 kg of aspirin?",
-     "back": "Tablets",
+     "front": "______ tablets contain 325 mg of aspirin. How many tablets may be prepared from 5 kg of aspirin?",
+     "back": "Aspirin",
      "kind": "cloze"
     },
     {
@@ -3023,12 +3023,12 @@ export default {
     {
      "prompt": "Stellate cambium, little xylem, wide ______, wide medullary rays, well-developed pith.",
      "options": [
+      "cambia",
       "phloem",
-      "parenchyma",
       "tertiary",
-      "cambia"
+      "parenchyma"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Stellate cambium, little xylem, wide phloem, wide medullary rays, well-developed pith.”",
      "difficulty": "easy"
     },
@@ -3036,11 +3036,11 @@ export default {
      "prompt": "Tertiary ______ in the xylem as circles, curves or concentric rings.",
      "options": [
       "parenchyma",
+      "tertiary",
       "cambia",
-      "xylem",
-      "tertiary"
+      "xylem"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Tertiary cambia in the xylem as circles, curves or concentric rings.”",
      "difficulty": "easy"
     }

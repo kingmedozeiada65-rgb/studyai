@@ -370,7 +370,7 @@ def main():
             entry["mcqs"] = build_mcqs(points, terms, seed=abs(hash(stem)) % 9973, counts=counts)
             entry["cards"] = build_cards(points, defs, terms, term_counts=counts)
             entry["readingMinutes"] = max(2, round(words / 160))
-            entry["ready"] = len(entry["mcqs"]) >= 5 and len(entry["cards"]) >= 8
+            entry["ready"] = len(entry["mcqs"]) >= 4 and len(entry["cards"]) >= 6
         lectures.append(entry)
         s = subjects.setdefault(subject, {"name": subject, "code": SUBJECT_META[subject]["code"], "accent": SUBJECT_META[subject]["accent"], "lectures": 0, "ready": 0})
         s["lectures"] += 1
