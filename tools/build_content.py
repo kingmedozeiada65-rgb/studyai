@@ -59,7 +59,27 @@ MANIFEST = {
     "Pathology Practical OnePage": ("Physiology & Pathophysiology", "Pathology Practical - One Page Summary", "sheet", "1R1DenWemEZV3dFfsqwoW5G-38FhCsxY3"),
     "Pathology Practical OnePageA3": ("Physiology & Pathophysiology", "Pathology Practical - One Page (A3)", "sheet", "19gzD6_ih0D6cDO3G_4jF0BaUHuZuR4AR"),
     "EDITED Pathology Practical Revision": ("Physiology & Pathophysiology", "Pathology Practical - Edited Revision", "sheet", "1yP14KYly0qhzZOrQ7zikWqBFCKhUZVuv"),
+    # Semester 4: Pharmacognosy-II
+    "Lecture 1 - Herbs": ("Pharmacognosy-II", "Pharmacognosy-II - Lecture 1 - Herbs", "lecture", "1o1qJZZI-Fyh1_jOOqIR2m30q-UfPmGL2"),
+    "Lecture 2 - Herbs Containing Volatile Oil and Alkaloids": ("Pharmacognosy-II", "Pharmacognosy-II - Lecture 2 - Volatile Oil and Alkaloid Herbs", "lecture", "1x7rUV8p3lNErgvD556OVHhCqluIUKkiH"),
+    "Lecture 3 - Herbs containing Cannabis": ("Pharmacognosy-II", "Pharmacognosy-II - Lecture 3 - Cannabis", "lecture", "1ApNS9gOsEdvU2FQ4taR8DrgGGsNt1fha"),
+    "Lecture 4 - Herbs Marines": ("Pharmacognosy-II", "Pharmacognosy-II - Lecture 4 - Marine Herbs", "lecture", "1i6lwDzFFHtBuUxDfB3GNtn5OQiHQzIDK"),
+    "Lecture 5 - Barks pt.I": ("Pharmacognosy-II", "Pharmacognosy-II - Lecture 5 - Barks Part 1", "lecture", "1SAPRKxeM_A0edyNQ7HH6gWn5KHgWoi2Z"),
+    "Lecture 6 - Barks pt.II": ("Pharmacognosy-II", "Pharmacognosy-II - Lecture 6 - Barks Part 2", "lecture", "1u-p3KUWH0gvXGSHlDBPXRme5NQH8Tzep"),
+    "Lecture 7- Subterranean Organs": ("Pharmacognosy-II", "Pharmacognosy-II - Lecture 7 - Subterranean Organs 1", "lecture", "15Vt_o5Y5TKyBDen4Y4kXo0VLgfqDm1Bg"),
+    "Lecture 8 - Subterranean Organs": ("Pharmacognosy-II", "Pharmacognosy-II - Lecture 8 - Subterranean Organs 2", "lecture", "1h0qvbzXlYR6_VVtEnyukY0Y30wKf1jXl"),
+    "Lecture 9 - Subterranean Organs": ("Pharmacognosy-II", "Pharmacognosy-II - Lecture 9 - Subterranean Organs 3", "lecture", "1NZcRMJ3cMc4ZbPdrmIZoNnk22U4XNfAX"),
+    "Lecture 10 - Unorganized Drugs": ("Pharmacognosy-II", "Pharmacognosy-II - Lecture 10 - Unorganized Drugs", "lecture", "1Ea2_pQb7rfska6dzLklrBCTkPqoLCxQb"),
+    "Herbs StudyGuide": ("Pharmacognosy-II", "Pharmacognosy-II - Herbs Study Guide", "sheet", "1oZeesKbYBdyJlrVcqaKX80J7Smaz4EPF"),
+    "Barks StudyGuide": ("Pharmacognosy-II", "Pharmacognosy-II - Barks Study Guide", "sheet", "1wj6dQxXpo-kfg0CApQFLXGrL0oiNkRfd"),
+    "Herbs MasterTable": ("Pharmacognosy-II", "Pharmacognosy-II - Herbs Master Table", "sheet", "1iKfQw3kzMJ0u8d4-qzPH2Cu6v2QtEa4R"),
+    "Barks MasterTable": ("Pharmacognosy-II", "Pharmacognosy-II - Barks Master Table", "sheet", "1cxI5Y6e0QHDO4pOco8-Vpefr34LUv-oE"),
+    "Anomalous Root Comparison": ("Pharmacognosy-II", "Pharmacognosy-II - Anomalous Root Comparison", "sheet", "1W4xArkHmCK9VC7r6tvQsfmxW8DxfP-zS"),
+    "Herbs Chemical tests": ("Pharmacognosy-II", "Pharmacognosy-II - Herbs Chemical Tests", "sheet", "1FYBA2aC-m8zbteijQEeO9658ZzM4jfxW"),
+    "Pharmacognosy-II - Practical Manual": ("Pharmacognosy-II", "Pharmacognosy-II - Practical Manual", "practical", "1c0lyVpnZZvbXSc9EAvG_TjtpBRkvAcFb"),
+    "Cogno-II Practical Sheet Revision": ("Pharmacognosy-II", "Pharmacognosy-II - Practical Sheet Revision", "practical", "1phpqpE4qZHQhwNeDH5EdKvIWr6JNkRJA"),
 }
+
 
 
 BANKS_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "banks_parsed.json")
@@ -434,7 +454,7 @@ def main():
             "driveId": drive_id,
             "driveUrl": "https://drive.google.com/file/d/%s/view" % drive_id,
             "topics": headings[:8],
-            "ready": len(points) >= 12,
+            "ready": len(points) >= 8,
         }
         signature = " ".join(points[:6]).lower()[:240]
         if signature and signature in seen_signatures:
@@ -450,7 +470,7 @@ def main():
             entry["mcqs"] = build_mcqs(points, terms, seed=abs(hash(stem)) % 9973, counts=counts)
             entry["cards"] = build_cards(points, defs, terms, term_counts=counts)
             entry["readingMinutes"] = max(2, round(words / 160))
-            entry["ready"] = len(entry["mcqs"]) >= 4 and len(entry["cards"]) >= 6
+            entry["ready"] = len(entry["mcqs"]) >= 4 and (len(entry["cards"]) >= 4 or len(entry["mcqs"]) >= 6)
         hand = handwritten.get(entry["id"])
         if hand:
             entry["summary"] = hand["summary"]

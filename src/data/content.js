@@ -7,7 +7,7 @@ export default {
    "code": "PAT",
    "accent": "#8175E8",
    "lectures": 12,
-   "ready": 7
+   "ready": 9
   },
   {
    "name": "Dosage Forms and Pharmaceutics",
@@ -48,8 +48,8 @@ export default {
    "name": "Pharmacognosy-II",
    "code": "PG2",
    "accent": "#2FA98C",
-   "lectures": 2,
-   "ready": 2
+   "lectures": 20,
+   "ready": 16
   },
   {
    "name": "Pharmaceutics-I",
@@ -463,34 +463,34 @@ export default {
      "options": [
       "Arterioles",
       "Blood",
-      "Capillaries",
-      "Circulatory"
+      "Circulatory",
+      "Capillaries"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Source: Lecture 1 – Circulatory disturbances, Prof. Marwa Mosaad (slides 3–10: normal circulation, hyperaemia & congestion, lt/rt ventricular failure, systemic venous congestion, oedema). Thrombosis and everything after it are outside this map.”",
      "difficulty": "hard"
     },
     {
      "prompt": "SELF-TEST — ______ answer is on the slides above cover the page and answer from memory.",
      "options": [
-      "every",
+      "arterioles",
       "blood",
       "capillaries",
-      "arterioles"
+      "every"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “SELF-TEST — every answer is on the slides above cover the page and answer from memory.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Which generalized oedema is most ______ in the face & eye lids, and which as ascites?",
      "options": [
-      "arterioles",
       "obvious",
+      "blood",
       "capillaries",
-      "blood"
+      "arterioles"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Which generalized oedema is most obvious in the face & eye lids, and which as ascites?”",
      "difficulty": "medium"
     },
@@ -498,11 +498,11 @@ export default {
      "prompt": "Congestion: is passive hyperaemia due to engorgement of veins and venules by ______.",
      "options": [
       "arterioles",
-      "capillaries",
       "blood",
-      "congestion"
+      "congestion",
+      "capillaries"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Congestion: is passive hyperaemia due to engorgement of veins and venules by blood.”",
      "difficulty": "medium"
     },
@@ -511,34 +511,34 @@ export default {
      "options": [
       "arterioles",
       "capillaries",
-      "failure",
-      "congestion"
+      "congestion",
+      "failure"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Define hyperaemia and congestion. Which one is active and which is passive?”",
      "difficulty": "easy"
     },
     {
      "prompt": "Physiological: in skeletal & cardiac muscles in ______ artery muscular exercise, in GIT after eating.",
      "options": [
-      "pulmonary",
+      "arterioles",
       "capillaries",
       "failure",
-      "arterioles"
+      "pulmonary"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Physiological: in skeletal & cardiac muscles in pulmonary artery muscular exercise, in GIT after eating.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Name the two types of venous congestion and the side of heart ______ behind each.",
      "options": [
-      "arterioles",
       "failure",
+      "capillaries",
       "heart",
-      "capillaries"
+      "arterioles"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Name the two types of venous congestion and the side of heart failure behind each.”",
      "difficulty": "medium"
     },
@@ -546,11 +546,11 @@ export default {
      "prompt": "If the right ventricle fails → ______ venous lymphatic obstruction as in elephantiasis.",
      "options": [
       "arterioles",
-      "capillaries",
       "systemic",
-      "heart"
+      "heart",
+      "capillaries"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “If the right ventricle fails → systemic venous lymphatic obstruction as in elephantiasis.”",
      "difficulty": "medium"
     }
@@ -730,24 +730,24 @@ export default {
     {
      "prompt": "When total WBC ______ is high, the rise can reflect malignant myeloblasts rather than functioning WBCs.",
      "options": [
-      "cancer",
+      "count",
       "capacity",
       "cells",
-      "count"
+      "cancer"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “When total WBC count is high, the rise can reflect malignant myeloblasts rather than functioning WBCs.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Dietary ______ is rare (lecture).",
      "options": [
+      "absorption",
       "deficiency",
-      "agranulocytosis",
       "anemia",
-      "absorption"
+      "agranulocytosis"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Dietary deficiency is rare (lecture).”",
      "difficulty": "easy"
     },
@@ -755,11 +755,11 @@ export default {
      "prompt": "Iron handling: Diet → stomach → duodenal ______ → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone marrow (RBC synthesis).",
      "options": [
       "agranulocytosis",
+      "anemia",
       "absorption",
-      "average",
-      "anemia"
+      "average"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Iron handling: Diet → stomach → duodenal absorption → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone marrow (RBC synthesis).”",
      "difficulty": "medium"
     },
@@ -768,34 +768,34 @@ export default {
      "options": [
       "malignant",
       "marked",
-      "microcytic",
-      "marrow"
+      "marrow",
+      "microcytic"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Slide 5 lists microcytic as >80 fL, which conflicts with the normocytic range. Verify with the lecturer.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Clinical: Weakness from ______, sore beefy tongue, CNS defects. Subacute combined degeneration of the spinal cord.",
      "options": [
-      "agranulocytosis",
+      "anemia",
       "average",
       "blood",
-      "anemia"
+      "agranulocytosis"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Clinical: Weakness from anemia, sore beefy tongue, CNS defects. Subacute combined degeneration of the spinal cord.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Reduced oxygen-carrying capacity of ______ due to fewer RBCs or lower hemoglobin (Hb) concentration.",
      "options": [
+      "average",
       "blood",
-      "cancer",
       "capacity",
-      "average"
+      "cancer"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Reduced oxygen-carrying capacity of blood due to fewer RBCs or lower hemoglobin (Hb) concentration.”",
      "difficulty": "medium"
     },
@@ -803,11 +803,11 @@ export default {
      "prompt": "Pathogenesis in the lecture: Neoplastic myeloblasts proliferate in ______ → replace normal hematopoietic elements.",
      "options": [
       "malignant",
+      "marked",
       "marrow",
-      "myeloblasts",
-      "marked"
+      "myeloblasts"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Pathogenesis in the lecture: Neoplastic myeloblasts proliferate in marrow → replace normal hematopoietic elements.”",
      "difficulty": "medium"
     },
@@ -816,10 +816,10 @@ export default {
      "options": [
       "Agranulocytosis",
       "Average",
-      "Severe",
-      "Cancer"
+      "Cancer",
+      "Severe"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Severe: Koilonychia (spoon-shaped nails), cheilosis (cracks at mouth corners), smooth atrophic tongue.”",
      "difficulty": "easy"
     }
@@ -992,34 +992,34 @@ export default {
      "options": [
       "aldosterone",
       "arterioles",
-      "arteries",
-      "benign"
+      "benign",
+      "arteries"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Atheromatous plaques in the intima of large and medium arteries thicken and stiffen the wall and protrude into the lumen.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Small arteries / ______: Hyaline arteriolosclerosis, especially in kidneys. Homogeneous pink wall thickening, loss of wall detail and lumen narrowing.",
      "options": [
-      "aldosterone",
+      "arterioles",
       "arteriolosclerosis",
       "benign",
-      "arterioles"
+      "aldosterone"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Small arteries / arterioles: Hyaline arteriolosclerosis, especially in kidneys. Homogeneous pink wall thickening, loss of wall detail and lumen narrowing.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Proposed pathway: Genetic changes affecting aldosterone metabolism → ↑ aldosterone → salt and water retention → ______ volume expansion.",
      "options": [
+      "plaque",
       "plasma",
-      "platelet",
       "pressure",
-      "plaque"
+      "platelet"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Proposed pathway: Genetic changes affecting aldosterone metabolism → ↑ aldosterone → salt and water retention → plasma volume expansion.”",
      "difficulty": "medium"
     },
@@ -1027,11 +1027,11 @@ export default {
      "prompt": "Macrophage free radicals oxidize LDL → ______ toxicity → exposed connective tissue → platelet adhesion and microthrombi.",
      "options": [
       "aldosterone",
+      "arteriolosclerosis",
       "endothelial",
-      "benign",
-      "arteriolosclerosis"
+      "benign"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Macrophage free radicals oxidize LDL → endothelial toxicity → exposed connective tissue → platelet adhesion and microthrombi.”",
      "difficulty": "medium"
     },
@@ -1040,34 +1040,34 @@ export default {
      "options": [
       "aldosterone",
       "benign",
-      "cells",
-      "chronic"
+      "chronic",
+      "cells"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Platelet mitogens → smooth muscle cells migrate media → intima and proliferate.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Primary / essential / idiopathic: ≈95%, no specific cause, ______ >40 years.",
      "options": [
-      "aldosterone",
+      "often",
       "benign",
       "chronic",
-      "often"
+      "aldosterone"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Primary / essential / idiopathic: ≈95%, no specific cause, often >40 years.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Dyslipidemia (important under 45 in lecture), hypertension, ______, smoking, inactivity, stress.",
      "options": [
+      "aldosterone",
       "diabetes",
-      "benign",
       "chronic",
-      "aldosterone"
+      "benign"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Dyslipidemia (important under 45 in lecture), hypertension, diabetes, smoking, inactivity, stress.”",
      "difficulty": "easy"
     },
@@ -1075,11 +1075,11 @@ export default {
      "prompt": "Endothelial injury → oxidized LDL → foam cells → ______.",
      "options": [
       "platelet",
+      "pressure",
       "plaque",
-      "primary",
-      "pressure"
+      "primary"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Endothelial injury → oxidized LDL → foam cells → plaque.”",
      "difficulty": "easy"
     }
@@ -1274,11 +1274,11 @@ export default {
      "prompt": "______ of lung tissue due to the presence of intra-alveolar inflammatory exudate of infective origin.",
      "options": [
       "Blood",
-      "Children",
       "Consolidation",
-      "Exudate"
+      "Exudate",
+      "Children"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Consolidation of lung tissue due to the presence of intra-alveolar inflammatory exudate of infective origin.”",
      "difficulty": "medium"
     },
@@ -1287,34 +1287,34 @@ export default {
      "options": [
       "children",
       "exudate",
-      "inflammation",
-      "blood"
+      "blood",
+      "inflammation"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Systemic effect: exotoxin spreads in the blood → injury to different organs.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Microscopic: bronchi, bronchioles and adjacent alveoli full of suppurative ______.",
      "options": [
-      "exudate",
+      "children",
       "inflammation",
       "multiple",
-      "children"
+      "exudate"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Microscopic: bronchi, bronchioles and adjacent alveoli full of suppurative exudate.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Diffuse suppurative ______ of the tonsil and surrounding tissue.",
      "options": [
-      "children",
       "inflammation",
+      "multiple",
       "pseudomembrane",
-      "multiple"
+      "children"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Diffuse suppurative inflammation of the tonsil and surrounding tissue.”",
      "difficulty": "easy"
     },
@@ -1322,11 +1322,11 @@ export default {
      "prompt": "Local effect: ______ in the upper respiratory tract (URT).",
      "options": [
       "children",
-      "multiple",
       "pseudomembrane",
-      "spread"
+      "spread",
+      "multiple"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Local effect: pseudomembrane in the upper respiratory tract (URT).”",
      "difficulty": "easy"
     },
@@ -1335,34 +1335,34 @@ export default {
      "options": [
       "children",
       "multiple",
-      "spread",
-      "tonsillitis"
+      "tonsillitis",
+      "spread"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Acute tonsillitis = Group A betahemolytic streptococci (most common).”",
      "difficulty": "easy"
     },
     {
      "prompt": "Yellowish dots on the ______ = acute follicular tonsillitis.",
      "options": [
-      "tonsil",
+      "children",
       "multiple",
       "spread",
-      "children"
+      "tonsil"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Yellowish dots on the tonsil = acute follicular tonsillitis.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Diphtheria = C. diphtheriae, droplet, ______, incubation 1–7 days.",
      "options": [
-      "multiple",
       "children",
+      "spread",
       "suppurative",
-      "spread"
+      "multiple"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Diphtheria = C. diphtheriae, droplet, children, incubation 1–7 days.”",
      "difficulty": "easy"
     }
@@ -1529,24 +1529,24 @@ export default {
     {
      "prompt": "Greater curvature / non-antral ______ are more likely duodenum and jejunum due to excess gastrin secretion by a tumor.",
      "options": [
-      "ulcers",
+      "blood",
       "cancer",
       "colon",
-      "blood"
+      "ulcers"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Greater curvature / non-antral ulcers are more likely duodenum and jejunum due to excess gastrin secretion by a tumor.”",
      "difficulty": "medium"
     },
     {
      "prompt": "It is the most ______ cause of esophagitis.",
      "options": [
-      "blood",
       "common",
+      "cancer",
       "colon",
-      "cancer"
+      "blood"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “It is the most common cause of esophagitis.”",
      "difficulty": "easy"
     },
@@ -1554,11 +1554,11 @@ export default {
      "prompt": "Esophageal squamous ______ is prone to acid.",
      "options": [
       "blood",
-      "cancer",
       "epithelium",
-      "colon"
+      "colon",
+      "cancer"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Esophageal squamous epithelium is prone to acid.”",
      "difficulty": "easy"
     },
@@ -1567,34 +1567,34 @@ export default {
      "options": [
       "Blood",
       "Cancer",
-      "Colon",
-      "Duodenal"
+      "Duodenal",
+      "Colon"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Duodenal ulcer pain occurs about 3 hours after meals and may wake the patient from sleep.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Duodenal ulcer → pain relieved by food, and pain may occur 3 ______ after meals.",
      "options": [
-      "hours",
+      "blood",
       "cancer",
       "colon",
-      "blood"
+      "hours"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Duodenal ulcer → pain relieved by food, and pain may occur 3 hours after meals.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Weight gain may ______ in duodenal ulcer because eating relieves pain.",
      "options": [
-      "blood",
       "occur",
+      "cancer",
       "colon",
-      "cancer"
+      "blood"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Weight gain may occur in duodenal ulcer because eating relieves pain.”",
      "difficulty": "easy"
     },
@@ -1602,11 +1602,11 @@ export default {
      "prompt": "H. pylori damages the mucosa, while ______ reduce its protective mechanisms.",
      "options": [
       "Blood",
-      "Cancer",
       "Nsaids",
-      "Colon"
+      "Colon",
+      "Cancer"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “H. pylori damages the mucosa, while NSAIDs reduce its protective mechanisms.”",
      "difficulty": "easy"
     },
@@ -1615,10 +1615,10 @@ export default {
      "options": [
       "blood",
       "cancer",
-      "colon",
-      "ulcer"
+      "ulcer",
+      "colon"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Peptic ulcer: chronic erosion of GI epithelium due to acid-.”",
      "difficulty": "easy"
     }
@@ -1786,34 +1786,34 @@ export default {
      "options": [
       "changes",
       "congestion",
-      "common",
-      "coronary"
+      "coronary",
+      "common"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Arrhythmia is the most common complication of acute MI according to the lecture.”",
      "difficulty": "medium"
     },
     {
      "prompt": "LV free wall rupture is the most common type of ______ rupture.",
      "options": [
-      "adequate",
+      "myocardial",
       "angina",
       "blood",
-      "myocardial"
+      "adequate"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “LV free wall rupture is the most common type of myocardial rupture.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Atherosclerosis is the major cause of reduced coronary ______ flow.",
      "options": [
+      "adequate",
       "blood",
-      "angina",
       "changes",
-      "adequate"
+      "angina"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Atherosclerosis is the major cause of reduced coronary blood flow.”",
      "difficulty": "easy"
     },
@@ -1821,11 +1821,11 @@ export default {
      "prompt": "IHD is an ______ between cardiac blood supply ischemia.",
      "options": [
       "impaired",
+      "ischemia",
       "imbalance",
-      "ischemic",
-      "ischemia"
+      "ischemic"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “IHD is an imbalance between cardiac blood supply ischemia.”",
      "difficulty": "easy"
     },
@@ -1834,34 +1834,34 @@ export default {
      "options": [
       "Adequate",
       "Changes",
-      "Angina",
-      "Congestion"
+      "Congestion",
+      "Angina"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Angina pain is relieved by rest or sublingual nitroglycerine.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Angina is transient ischemia without myocyte ______.",
      "options": [
-      "decreased",
+      "death",
       "demand",
       "diastolic",
-      "death"
+      "decreased"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Angina is transient ischemia without myocyte death.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Early ischemic ______ are potentially reversible.",
      "options": [
+      "adequate",
       "changes",
-      "congestion",
       "coronary",
-      "adequate"
+      "congestion"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Early ischemic changes are potentially reversible.”",
      "difficulty": "easy"
     },
@@ -1869,11 +1869,11 @@ export default {
      "prompt": "Heart failure: Failure of the ventricular myocardium to maintain ______ circulation for the needs of the body.",
      "options": [
       "congestion",
+      "coronary",
       "adequate",
-      "decreased",
-      "coronary"
+      "decreased"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Heart failure: Failure of the ventricular myocardium to maintain adequate circulation for the needs of the body.”",
      "difficulty": "medium"
     }
@@ -1963,7 +1963,189 @@ export default {
    "driveId": "1-c9plUphosyfGEf8hQUCIKmT7hPJdwCE",
    "driveUrl": "https://drive.google.com/file/d/1-c9plUphosyfGEf8hQUCIKmT7hPJdwCE/view",
    "topics": [],
-   "ready": false
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.",
+     "Diagnosis: chronic venous congestion of the liver.",
+     "Centrilobular zone: congested CV and liver sinusoids.",
+     "Hepatocytes normal in periportal zone (well nourished and away form hypoxia).",
+     "Mural thrombus of left ventricle.",
+     "Comment: the left ventricle shows a large mural thrombus irregular in shape measuring ….x…cm with rough surface. The underlying myocardium shows irregular whitish area of fibrosis (blue arrow) indicating that the thrombus was on top of healed myocardial infarction."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Infective endocaritis (vegetations on mitral valve).",
+       "Comment: the left ventricle of the heart is opened to multiple polypoid large bulky vegetations on the mitral valve ranging in size from ….to …..cm."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Diagnosis: Infective endocaritis (vegetations on mitral valve).",
+       "Lines of zahn: pale areas of platelets alternating with dark areas of RBCs and WBCs on fibrin background."
+      ]
+     }
+    ],
+    "revision": [
+     "Infective endocaritis (vegetations on mitral valve).",
+     "Comment: the left ventricle of the heart is opened to multiple polypoid large bulky vegetations on the mitral valve ranging in size from ….to …..cm.",
+     "Diagnosis: Infective endocaritis (vegetations on mitral valve).",
+     "Lines of zahn: pale areas of platelets alternating with dark areas of RBCs and WBCs on fibrin background."
+    ],
+    "definitions": [
+     {
+      "term": "Diagnosis",
+      "definition": "chronic venous congestion of the liver."
+     },
+     {
+      "term": "Diagnosis (comment)",
+      "definition": "the left ventricle shows a large mural thrombus irregular in shape measuring ….x…cm with rough surface. The underlying myocardium shows irregular whitish area of fibrosis (blue arrow) indicating that the thrombus was on top of healed myocardial infarction."
+     },
+     {
+      "term": "Lines of zahn",
+      "definition": "pale areas of platelets alternating with dark areas of RBCs and WBCs on fibrin background."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "______: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.",
+     "options": [
+      "Comment",
+      "Congestion",
+      "Diagnosis",
+      "Areas"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Comment: the left ventricle of the heart is opened to multiple polypoid ______ bulky vegetations on the mitral valve ranging in size from ….to …..cm.",
+     "options": [
+      "areas",
+      "large",
+      "diagnosis",
+      "congestion"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Comment: the left ventricle of the heart is opened to multiple polypoid large bulky vegetations on the mitral valve ranging in size from ….to …..cm.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Comment: the left ventricle shows a large ______ thrombus irregular in shape measuring ….x…cm with rough surface. The underlying myocardium shows irregular whitish area of fibrosis (blue arrow) indicating that the thrombus was on top of healed myocardial infarction.",
+     "options": [
+      "areas",
+      "congestion",
+      "mural",
+      "diagnosis"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Comment: the left ventricle shows a large mural thrombus irregular in shape measuring ….x…cm with rough surface. The underlying myocardium shows irregular whitish area of fibrosis (blue arrow) indicating that the thrombus was on top of healed myocardial infarction.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Diagnosis: chronic venous ______ of the liver.",
+     "options": [
+      "areas",
+      "diagnosis",
+      "endocaritis",
+      "congestion"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Diagnosis: chronic venous congestion of the liver.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Centrilobular zone: congested CV and ______ sinusoids.",
+     "options": [
+      "liver",
+      "diagnosis",
+      "endocaritis",
+      "areas"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Centrilobular zone: congested CV and liver sinusoids.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "______: Infective endocaritis (vegetations on mitral valve).",
+     "options": [
+      "Areas",
+      "Diagnosis",
+      "Infective",
+      "Endocaritis"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Diagnosis: Infective endocaritis (vegetations on mitral valve).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Infective ______ (vegetations on mitral valve).",
+     "options": [
+      "areas",
+      "infective",
+      "endocaritis",
+      "irregular"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Infective endocaritis (vegetations on mitral valve).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Mural ______ of left ventricle.",
+     "options": [
+      "areas",
+      "infective",
+      "irregular",
+      "thrombus"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Mural thrombus of left ventricle.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Diagnosis",
+     "back": "chronic venous congestion of the liver.",
+     "kind": "definition"
+    },
+    {
+     "front": "Diagnosis (comment)",
+     "back": "the left ventricle shows a large mural thrombus irregular in shape measuring ….x…cm with rough surface. The underlying myocardium shows irregular whitish area of fibrosis (blue arrow) indicating that the thrombus was on top of healed myocardial infarction.",
+     "kind": "definition"
+    },
+    {
+     "front": "Lines of zahn",
+     "back": "pale areas of platelets alternating with dark areas of RBCs and WBCs on fibrin background.",
+     "kind": "definition"
+    },
+    {
+     "front": "______: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.",
+     "back": "Comment",
+     "kind": "cloze"
+    },
+    {
+     "front": "Comment: the left ______ shows a large mural thrombus irregular in shape measuring ….x…cm with rough surface. The underlying myocardium shows irregular whitish area of fibrosis (blue arrow) indicating that the thrombus was on top of healed myocardial infarction.",
+     "back": "Ventricle",
+     "kind": "cloze"
+    },
+    {
+     "front": "Infective endocaritis (______ on mitral valve).",
+     "back": "Vegetations",
+     "kind": "cloze"
+    },
+    {
+     "front": "Comment: the left ventricle of the heart is opened to multiple polypoid large bulky vegetations on the ______ valve ranging in size from ….to …..cm.",
+     "back": "Mitral",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
   },
   {
    "id": "pathology-respiratory-practical-slides",
@@ -2008,7 +2190,122 @@ export default {
     "• ↑↑ MCV",
     "• ↑↑ MCH"
    ],
-   "ready": false
+   "ready": false,
+   "summary": {
+    "keyPoints": [
+     "Ilos at the end of this lesson you will be able to :.",
+     "Read cbc report for microcytic hypochromic anemia.",
+     "Read cbc report for megaloblastic anemia.",
+     "Identify blast cell in blood smear for leukemic patient.",
+     "Reduction of oxygen carrying capacity of the blood due to decrease number of RBCs or decrease HB concentration in RBCs.",
+     "Mean corpuscular volume : The average volume of a red blood corpuscle:."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Mean corpuscular hemoglobin (MCH):is the average mass of Hb per red blood cell (RBC) in a sample of blood.",
+       "Leukemia is a cancer of the blood or bone marrow. Leukemia can develop due to a problem with blood cell production. It usually affects the leukocytes."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "CBC: pancytopenia, increased total leukocytic count formed of malignant myeloblasts."
+      ]
+     }
+    ],
+    "revision": [
+     "Mean corpuscular hemoglobin (MCH):is the average mass of Hb per red blood cell (RBC) in a sample of blood.",
+     "Leukemia is a cancer of the blood or bone marrow. Leukemia can develop due to a problem with blood cell production. It usually affects the leukocytes.",
+     "CBC: pancytopenia, increased total leukocytic count formed of malignant myeloblasts."
+    ],
+    "definitions": [
+     {
+      "term": "Leukemia",
+      "definition": "a cancer of the blood or bone marrow. Leukemia can develop due to a problem with blood cell production. It usually affects the leukocytes."
+     },
+     {
+      "term": "CBC",
+      "definition": "pancytopenia, increased total leukocytic count formed of malignant myeloblasts."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Mean corpuscular hemoglobin (MCH):is the ______ mass of Hb per red blood cell (RBC) in a sample of blood.",
+     "options": [
+      "average",
+      "blood",
+      "corpuscular",
+      "anemia"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Mean corpuscular hemoglobin (MCH):is the average mass of Hb per red blood cell (RBC) in a sample of blood.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Reduction of oxygen carrying capacity of the ______ due to decrease number of RBCs or decrease HB concentration in RBCs.",
+     "options": [
+      "anemia",
+      "blood",
+      "decrease",
+      "corpuscular"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Reduction of oxygen carrying capacity of the blood due to decrease number of RBCs or decrease HB concentration in RBCs.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Mean ______ volume : The average volume of a red blood corpuscle:.",
+     "options": [
+      "anemia",
+      "decrease",
+      "corpuscular",
+      "leukemia"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Mean corpuscular volume : The average volume of a red blood corpuscle:.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Read cbc report for microcytic hypochromic ______.",
+     "options": [
+      "decrease",
+      "leukemia",
+      "report",
+      "anemia"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Read cbc report for microcytic hypochromic anemia.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Read cbc ______ for megaloblastic anemia.",
+     "options": [
+      "report",
+      "leukemia",
+      "volume",
+      "decrease"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Read cbc report for megaloblastic anemia.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Leukemia",
+     "back": "a cancer of the blood or bone marrow. Leukemia can develop due to a problem with blood cell production. It usually affects the leukocytes.",
+     "kind": "definition"
+    },
+    {
+     "front": "CBC",
+     "back": "pancytopenia, increased total leukocytic count formed of malignant myeloblasts.",
+     "kind": "definition"
+    }
+   ],
+   "readingMinutes": 2
   },
   {
    "id": "pathology-cvs-practical-slides",
@@ -2021,7 +2318,158 @@ export default {
    "driveId": "1ANxTJGoWBYSuUqopiXwi6zwD1n72n3Q2",
    "driveUrl": "https://drive.google.com/file/d/1ANxTJGoWBYSuUqopiXwi6zwD1n72n3Q2/view",
    "topics": [],
-   "ready": false
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "At the end of this lesson you will be able to :.",
+     "Describe gross &microscopic picture of CVC of liver.",
+     "Describe microscopic picture of CVC of lung.",
+     "Describe gross picture of left ventricular hypertrophy.",
+     "Describe gross picture of atherosclerosis.",
+     "Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Diagnosis: chronic venous congestion of the liver.",
+       "Centrilobular zone: congested CV and liver sinusoids."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Hepatocytes normal in periportal zone (well nourished and away form hypoxia).",
+       "Comment: the left ventricular wall is thickened > 2cm due to hypertrophy. This is typical for hypertensive heart disease."
+      ]
+     }
+    ],
+    "revision": [
+     "Diagnosis: chronic venous congestion of the liver.",
+     "Centrilobular zone: congested CV and liver sinusoids.",
+     "Hepatocytes normal in periportal zone (well nourished and away form hypoxia).",
+     "Comment: the left ventricular wall is thickened > 2cm due to hypertrophy. This is typical for hypertensive heart disease."
+    ],
+    "definitions": [
+     {
+      "term": "Diagnosis",
+      "definition": "chronic venous congestion of the liver."
+     },
+     {
+      "term": "Diagnosis (comment)",
+      "definition": "the left ventricular wall is thickened > 2cm due to hypertrophy. This is typical for hypertensive heart disease."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "______: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.",
+     "options": [
+      "Areas",
+      "Congestion",
+      "Comment",
+      "Describe"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Comment: the left ventricular wall is thickened > 2cm due to ______. This is typical for hypertensive heart disease.",
+     "options": [
+      "areas",
+      "congestion",
+      "describe",
+      "hypertrophy"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Comment: the left ventricular wall is thickened > 2cm due to hypertrophy. This is typical for hypertensive heart disease.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ gross &microscopic picture of CVC of liver.",
+     "options": [
+      "Describe",
+      "Congestion",
+      "Gross",
+      "Areas"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Describe gross &microscopic picture of CVC of liver.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Describe ______ picture of CVC of lung.",
+     "options": [
+      "areas",
+      "microscopic",
+      "gross",
+      "congestion"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Describe microscopic picture of CVC of lung.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Describe ______ picture of left ventricular hypertrophy.",
+     "options": [
+      "areas",
+      "congestion",
+      "gross",
+      "liver"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Describe gross picture of left ventricular hypertrophy.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Diagnosis: chronic venous ______ of the liver.",
+     "options": [
+      "areas",
+      "liver",
+      "picture",
+      "congestion"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Diagnosis: chronic venous congestion of the liver.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Centrilobular zone: congested CV and ______ sinusoids.",
+     "options": [
+      "liver",
+      "picture",
+      "ventricular",
+      "areas"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Centrilobular zone: congested CV and liver sinusoids.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Diagnosis",
+     "back": "chronic venous congestion of the liver.",
+     "kind": "definition"
+    },
+    {
+     "front": "Diagnosis (comment)",
+     "back": "the left ventricular wall is thickened > 2cm due to hypertrophy. This is typical for hypertensive heart disease.",
+     "kind": "definition"
+    },
+    {
+     "front": "______ gross &microscopic picture of CVC of liver.",
+     "back": "Describe",
+     "kind": "cloze"
+    },
+    {
+     "front": "Describe microscopic ______ of CVC of lung.",
+     "back": "Picture",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
   },
   {
    "id": "dosage-forms-and-pharmaceutics-pharmaceutics-i-practical-notes",
@@ -2153,23 +2601,23 @@ export default {
      "prompt": "Glycerin of ______ acid is an admixture of glyceryl borate and glycerin, mixed while hot, because glyceryl borate is too viscid to be used alone – so it is used together with glycerin for use as a throat paint.",
      "options": [
       "balance",
-      "boric",
+      "benzoate",
       "borate",
-      "benzoate"
+      "boric"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Glycerin of boric acid is an admixture of glyceryl borate and glycerin, mixed while hot, because glyceryl borate is too viscid to be used alone – so it is used together with glycerin for use as a throat paint.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The ______ dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.",
      "options": [
-      "acacia",
-      "acidic",
       "adult",
-      "action"
+      "acidic",
+      "action",
+      "acacia"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “The adult dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.”",
      "difficulty": "hard"
     },
@@ -2177,23 +2625,23 @@ export default {
      "prompt": "When a formula specifies a total amount, we may ______ how much of each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor:.",
      "options": [
       "daily",
-      "dilution",
+      "determine",
       "directed",
-      "determine"
+      "dilution"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “When a formula specifies a total amount, we may determine how much of each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor:.”",
      "difficulty": "hard"
     },
     {
      "prompt": "When a ______ specifies a total amount, we may determine how much each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor.",
      "options": [
-      "formula",
+      "factor",
       "filter",
-      "final",
-      "factor"
+      "formula",
+      "final"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “When a formula specifies a total amount, we may determine how much each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor.”",
      "difficulty": "hard"
     },
@@ -2201,23 +2649,23 @@ export default {
      "prompt": "A sulpha drug suspension ______ 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?",
      "options": [
       "calamine",
-      "contains",
+      "calculate",
       "calculated",
-      "calculate"
+      "contains"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “A sulpha drug suspension contains 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?”",
      "difficulty": "hard"
     },
     {
      "prompt": "At temperatures above 150°C, glycerin instead forms Acrolein (CH2=CHCHO) – a colorless liquid, b.p. 52°C, with an extremely unpleasant smell resembling burning fats – so the ______ step is kept at or below 150°C.",
      "options": [
-      "effect",
-      "elixir",
       "evaporation",
-      "emulsion"
+      "elixir",
+      "emulsion",
+      "effect"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “At temperatures above 150°C, glycerin instead forms Acrolein (CH2=CHCHO) – a colorless liquid, b.p. 52°C, with an extremely unpleasant smell resembling burning fats – so the evaporation step is kept at or below 150°C.”",
      "difficulty": "hard"
     },
@@ -2225,23 +2673,23 @@ export default {
      "prompt": "The nomogram is used to determine BSA (in m²) from weight and height: the BSA is read where a straight line connecting the height and weight of the ______ intersects the surface-area column.",
      "options": [
       "calamine",
-      "calculate",
+      "child",
       "calculated",
-      "child"
+      "calculate"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “The nomogram is used to determine BSA (in m²) from weight and height: the BSA is read where a straight line connecting the height and weight of the child intersects the surface-area column.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The term “percent” and its sign (%) mean “by the hundred” or “in a hundred” percentage ______ “rate per hundred.” So 50 percent (or 50%) and a percentage of 50 are equivalent expressions.",
      "options": [
-      "means",
+      "magnesium",
       "meals",
-      "measure",
-      "magnesium"
+      "means",
+      "measure"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “The term “percent” and its sign (%) mean “by the hundred” or “in a hundred” percentage means “rate per hundred.” So 50 percent (or 50%) and a percentage of 50 are equivalent expressions.”",
      "difficulty": "hard"
     }
@@ -3680,7 +4128,58 @@ export default {
     "Lab 7: Conductometry",
     "Corrected G (G’)"
    ],
-   "ready": false
+   "ready": false,
+   "summary": {
+    "keyPoints": [
+     "Pharmaceutical Analytical Chemistry-II (PC 203).",
+     "Measuring the potential difference between a reference and an indicator electrode in a solution to get its concentration.",
+     "Lab 6: First and second derivatives mL of titrant.",
+     "First derivative curve (dE/dV vs. mean volume).",
+     "Conductometric Titration: It involves measurement of conductance after successive addition of titrant.",
+     "It is the ability of the electrolyte solution to carry the electric current."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Conductometric titration of HCl with 1 N NaOH.",
+       "End point = 9.6 mL."
+      ]
+     }
+    ],
+    "revision": [
+     "Conductometric titration of HCl with 1 N NaOH.",
+     "End point = 9.6 mL."
+    ],
+    "definitions": [
+     {
+      "term": "Conductometric Titration",
+      "definition": "It involves measurement of conductance after successive addition of titrant."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "It is the ability of the electrolyte ______ to carry the electric current.",
+     "options": [
+      "conductometric",
+      "titrant",
+      "solution",
+      "titration"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “It is the ability of the electrolyte solution to carry the electric current.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Conductometric Titration",
+     "back": "It involves measurement of conductance after successive addition of titrant.",
+     "kind": "definition"
+    }
+   ],
+   "readingMinutes": 2
   },
   {
    "id": "lecture-1-circulatory-disturbances",
@@ -4005,11 +4504,11 @@ export default {
      "prompt": "Leukemia is a cancer of the blood or bone marrow. Bone marrow produces blood cells. Leukemia can develop due to a problem with blood cell ______. It usually affects the leukocytes, or white blood cells.",
      "options": [
       "anemia",
-      "anemia-",
       "production",
-      "blood"
+      "blood",
+      "anemia-"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Leukemia is a cancer of the blood or bone marrow. Bone marrow produces blood cells. Leukemia can develop due to a problem with blood cell production. It usually affects the leukocytes, or white blood cells.”",
      "difficulty": "hard"
     },
@@ -4018,34 +4517,34 @@ export default {
      "options": [
       "anemia",
       "anemia-",
-      "blood",
-      "marrow"
+      "marrow",
+      "blood"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Neoplastic myeloblasts proliferate inside bone marrow replacing hematopoitic elements leading to defective production of mature.”",
      "difficulty": "medium"
     },
     {
      "prompt": "May be caused by decreased intrinsic factor associated with gastrectomy, pernicious ______.",
      "options": [
-      "anemia",
+      "anemia-",
       "blood",
       "cells",
-      "anemia-"
+      "anemia"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “May be caused by decreased intrinsic factor associated with gastrectomy, pernicious anemia.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Define anemia, describe its ______ manifestations, list its types and causes.",
      "options": [
-      "anemia-",
       "clinical",
+      "blood",
       "cells",
-      "blood"
+      "anemia-"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Define anemia, describe its clinical manifestations, list its types and causes.”",
      "difficulty": "easy"
     },
@@ -4053,11 +4552,11 @@ export default {
      "prompt": "CBC: pancytopenia, increased total leukocytic count formed of malignant ______.",
      "options": [
       "anemia-",
-      "blood",
       "myeloblasts",
-      "cells"
+      "cells",
+      "blood"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “CBC: pancytopenia, increased total leukocytic count formed of malignant myeloblasts.”",
      "difficulty": "easy"
     },
@@ -4066,34 +4565,34 @@ export default {
      "options": [
       "anemia-",
       "blood",
-      "cells",
-      "leukemia"
+      "leukemia",
+      "cells"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Explain pathogenesis and clinical picture of leukemia.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Clinical picture of iron def anemia http://image.slidesharecdn.com/anemia2011-110310112104-phpapp01/95/______2011-14-728.jpg?cb=1299756106.",
      "options": [
-      "anemia-",
+      "blood",
       "cells",
       "deficiency",
-      "blood"
+      "anemia-"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Clinical picture of iron def anemia http://image.slidesharecdn.com/anemia2011-110310112104-phpapp01/95/anemia-2011-14-728.jpg?cb=1299756106.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Megaloblastic anemia due to vitamin B12 ______.",
      "options": [
-      "blood",
       "deficiency",
+      "cells",
       "define",
-      "cells"
+      "blood"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Megaloblastic anemia due to vitamin B12 deficiency.”",
      "difficulty": "easy"
     }
@@ -4479,34 +4978,34 @@ export default {
      "options": [
       "adequate",
       "atherosclerosis",
-      "cardiac",
-      "failure"
+      "failure",
+      "cardiac"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Heart failure is a state in which the ventricular myocardium fails to maintain a circulation adequate for the needs of the body despite adequate venous filling pressure.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Are the most ______ complication in acute MI. These occur due to ischemic injury or irritation to the conduction system.",
      "options": [
-      "common",
+      "cardiac",
       "causal",
       "clinical",
-      "cardiac"
+      "common"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Are the most common complication in acute MI. These occur due to ischemic injury or irritation to the conduction system.”",
      "difficulty": "medium"
     },
     {
      "prompt": "It is due to sudden thrombotic occlusion of atherosclerotic stenosed coronaries by ______.",
      "options": [
-      "adequate",
       "atherosclerosis",
+      "cardiac",
       "causal",
-      "cardiac"
+      "adequate"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “It is due to sudden thrombotic occlusion of atherosclerotic stenosed coronaries by atherosclerosis.”",
      "difficulty": "medium"
     },
@@ -4514,11 +5013,11 @@ export default {
      "prompt": "In Chronic HF , ______ output is diminished and tissue hypoxia results.",
      "options": [
       "Adequate",
-      "Causal",
       "Cardiac",
-      "Clinical"
+      "Clinical",
+      "Causal"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “In Chronic HF , Cardiac output is diminished and tissue hypoxia results.”",
      "difficulty": "easy"
     },
@@ -4527,34 +5026,34 @@ export default {
      "options": [
       "adequate",
       "causal",
-      "clinical",
-      "males"
+      "males",
+      "clinical"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “It is 4-5 times common in males as in females.”",
      "difficulty": "easy"
     },
     {
      "prompt": "It is also commonly referred to as \"______ attack\".",
      "options": [
-      "heart",
+      "adequate",
       "causal",
       "clinical",
-      "adequate"
+      "heart"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “It is also commonly referred to as \"heart attack\".”",
      "difficulty": "easy"
     },
     {
      "prompt": "It is common in males between 45-54 ______.",
      "options": [
-      "adequate",
       "years",
+      "causal",
       "clinical",
-      "causal"
+      "adequate"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “It is common in males between 45-54 years.”",
      "difficulty": "easy"
     },
@@ -4562,11 +5061,11 @@ export default {
      "prompt": "Left ______ Failure the lungs: Show the picture of cvs followed by pulmonary edema. Sometimes pleural effusion.",
      "options": [
       "Adequate",
-      "Causal",
       "Ventricular",
-      "Clinical"
+      "Clinical",
+      "Causal"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Left Ventricular Failure the lungs: Show the picture of cvs followed by pulmonary edema. Sometimes pleural effusion.”",
      "difficulty": "medium"
     }
@@ -4718,12 +5217,12 @@ export default {
     {
      "prompt": "______ ulcers on greater curvature or not in antrum are more likely to be related to NSAID use, ulceration may also be caused by tumors, infections.",
      "options": [
-      "Accessed",
-      "Alcohol",
       "Gastric",
-      "Cancer"
+      "Alcohol",
+      "Cancer",
+      "Accessed"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Gastric ulcers on greater curvature or not in antrum are more likely to be related to NSAID use, ulceration may also be caused by tumors, infections.”",
      "difficulty": "hard"
     },
@@ -4731,23 +5230,23 @@ export default {
      "prompt": "Most ______ cause of esophagitis Due to reflux of gastric or duodenal contents into lower esophagus Esophageal squamous epithelium is prone to injury from acid.",
      "options": [
       "cancer",
-      "colon",
+      "common",
       "consumption",
-      "common"
+      "colon"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Most common cause of esophagitis Due to reflux of gastric or duodenal contents into lower esophagus Esophageal squamous epithelium is prone to injury from acid.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Some ______ may be asymptomatic, and tumors are detected by screening, especially if lesion is early.",
      "options": [
-      "patients",
+      "pathogenesis",
       "peptic",
-      "pylori",
-      "pathogenesis"
+      "patients",
+      "pylori"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Some patients may be asymptomatic, and tumors are detected by screening, especially if lesion is early.”",
      "difficulty": "medium"
     },
@@ -4755,23 +5254,23 @@ export default {
      "prompt": "May arise anywhere in the colorectum, but sigmoid ______ and rectum are most common sites.",
      "options": [
       "accessed",
-      "colon",
+      "alcohol",
       "cancer",
-      "alcohol"
+      "colon"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “May arise anywhere in the colorectum, but sigmoid colon and rectum are most common sites.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Erosion of GI ______ due to acidpeptic juices which is chronic and usually solitary.",
      "options": [
-      "epithelial",
-      "esophageal",
       "epithelium",
-      "esophagitis"
+      "esophageal",
+      "esophagitis",
+      "epithelial"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Erosion of GI epithelium due to acidpeptic juices which is chronic and usually solitary.”",
      "difficulty": "medium"
     },
@@ -4779,23 +5278,23 @@ export default {
      "prompt": "Other risk ______ are delayed gastric emptying, hypothyroidism, pregnancy, sliding hiatal hernia, tobacco.",
      "options": [
       "accessed",
-      "alcohol",
+      "factors",
       "cancer",
-      "factors"
+      "alcohol"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Other risk factors are delayed gastric emptying, hypothyroidism, pregnancy, sliding hiatal hernia, tobacco.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Weight gain, in ______ ulcer, as the pain is relieved by eating.",
      "options": [
-      "duodenal",
+      "accessed",
       "alcohol",
-      "cancer",
-      "accessed"
+      "duodenal",
+      "cancer"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Weight gain, in duodenal ulcer, as the pain is relieved by eating.”",
      "difficulty": "easy"
     },
@@ -4803,11 +5302,11 @@ export default {
      "prompt": "Abdominal pain, classically epigastric, strongly correlated with mealtimes. In case of duodenal ______, the pain appears about three hours after taking a meal and wakes the person from sleep.",
      "options": [
       "accessed",
-      "ulcers",
+      "alcohol",
       "cancer",
-      "alcohol"
+      "ulcers"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Abdominal pain, classically epigastric, strongly correlated with mealtimes. In case of duodenal ulcers, the pain appears about three hours after taking a meal and wakes the person from sleep.”",
      "difficulty": "hard"
     }
@@ -4869,8 +5368,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Other risk factors are delayed ______ emptying, hypothyroidism, pregnancy, sliding hiatal hernia, tobacco.",
-     "back": "Gastric",
+     "front": "Other risk ______ are delayed gastric emptying, hypothyroidism, pregnancy, sliding hiatal hernia, tobacco.",
+     "back": "Factors",
      "kind": "cloze"
     },
     {
@@ -5643,8 +6142,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "______ nerve fibers that conduct impulses from the CNS to skeletal muscles.",
-     "back": "Somatic",
+     "front": "Somatic nerve fibers that conduct impulses from the CNS to skeletal ______.",
+     "back": "Muscles",
      "kind": "cloze"
     },
     {
@@ -5663,8 +6162,8 @@ export default {
      "kind": "cloze"
     },
     {
-     "front": "Innervates smooth and cardiac muscle, glands, and GI ______.",
-     "back": "Neurons",
+     "front": "Innervates smooth and ______ muscle, glands, and GI neurons.",
+     "back": "Cardiac",
      "kind": "cloze"
     },
     {
@@ -5789,12 +6288,12 @@ export default {
     {
      "prompt": "The two layers of pleura in each sac are so close to each other, but they are not ______ to each other separated by only a few milliliters of intrapleural fluid.",
      "options": [
-      "attached",
+      "alveolar",
       "alveoli",
-      "blood",
-      "alveolar"
+      "attached",
+      "blood"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “The two layers of pleura in each sac are so close to each other, but they are not attached to each other separated by only a few milliliters of intrapleural fluid.”",
      "difficulty": "hard"
     },
@@ -5802,23 +6301,23 @@ export default {
      "prompt": "Respiratory membrane separates air in the alveoli from the blood in capillary. It is formed by the ______ membrane and capillary membrane.",
      "options": [
       "alveoli",
-      "alveolar",
+      "blood",
       "bronchi",
-      "blood"
+      "alveolar"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Respiratory membrane separates air in the alveoli from the blood in capillary. It is formed by the alveolar membrane and capillary membrane.”",
      "difficulty": "medium"
     },
     {
      "prompt": "The quantity of oxygen reaching the tissues is ______ but the cell is unable to utilize the oxygen because a toxic agent—cyanide.",
      "options": [
-      "alveoli",
-      "blood",
       "normal",
-      "bronchi"
+      "blood",
+      "bronchi",
+      "alveoli"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “The quantity of oxygen reaching the tissues is normal but the cell is unable to utilize the oxygen because a toxic agent—cyanide.”",
      "difficulty": "medium"
     },
@@ -5826,23 +6325,23 @@ export default {
      "prompt": "It lowers the surface tension of the water ______ at the alveolar surface (that is, makes the lungs easier to expand).",
      "options": [
       "layers",
-      "located",
+      "layer",
       "lungs",
-      "layer"
+      "located"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “It lowers the surface tension of the water layer at the alveolar surface (that is, makes the lungs easier to expand).”",
      "difficulty": "medium"
     },
     {
      "prompt": "Inspiration is initiated by the neurally induced contraction of the ______ and the “inspiratory” intercostal muscles located between the ribs.",
      "options": [
-      "diaphragm",
+      "diameter",
       "dimensions",
-      "divides",
-      "diameter"
+      "diaphragm",
+      "divides"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Inspiration is initiated by the neurally induced contraction of the diaphragm and the “inspiratory” intercostal muscles located between the ribs.”",
      "difficulty": "medium"
     },
@@ -5850,23 +6349,23 @@ export default {
      "prompt": "A deep breath increases its secretion (by stretching the type II ______). Its concentration decreases when breaths are small.",
      "options": [
       "alveoli",
-      "cells",
+      "blood",
       "bronchi",
-      "blood"
+      "cells"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “A deep breath increases its secretion (by stretching the type II cells). Its concentration decreases when breaths are small.”",
      "difficulty": "medium"
     },
     {
      "prompt": "The airways are all the tubes through which air flows between the external environment and the ______.",
      "options": [
-      "blood",
-      "bronchi",
       "alveoli",
-      "bronchiole"
+      "bronchi",
+      "bronchiole",
+      "blood"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “The airways are all the tubes through which air flows between the external environment and the alveoli.”",
      "difficulty": "medium"
     },
@@ -5874,11 +6373,11 @@ export default {
      "prompt": "When the diameter of bronchiole becomes 1 mm or less, it is ______ terminal bronchiole.",
      "options": [
       "blood",
-      "bronchi",
+      "called",
       "bronchiole",
-      "called"
+      "bronchi"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “When the diameter of bronchiole becomes 1 mm or less, it is called terminal bronchiole.”",
      "difficulty": "medium"
     }
@@ -6086,12 +6585,12 @@ export default {
     {
      "prompt": "The parts of the heart normally beat in orderly sequence: Contraction of the atria (______ systole) is followed by contraction of the ventricles (ventricular systole) and during diastole all four chambers are relaxed.",
      "options": [
-      "aorta",
-      "aortic",
       "atrial",
-      "arterial"
+      "aortic",
+      "arterial",
+      "aorta"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “The parts of the heart normally beat in orderly sequence: Contraction of the atria (atrial systole) is followed by contraction of the ventricles (ventricular systole) and during diastole all four chambers are relaxed.”",
      "difficulty": "hard"
     },
@@ -6099,23 +6598,23 @@ export default {
      "prompt": "Systemic Circulation starts from left ventricle ends in right ______ transports oxygenated blood to all organs & transports nonoxygenated blood back to the heart is a high-pressure circulation.",
      "options": [
       "aorta",
-      "aortic",
+      "atrium",
       "arterial",
-      "atrium"
+      "aortic"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Systemic Circulation starts from left ventricle ends in right atrium transports oxygenated blood to all organs & transports nonoxygenated blood back to the heart is a high-pressure circulation.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Pulmonary Circulation starts from right ventricle ends in left atrium transports nonoxygenated blood to the lungs & transports oxygenated blood back to the ______ is a low-pressure circulation.",
      "options": [
-      "heart",
+      "aorta",
       "aortic",
-      "arterial",
-      "aorta"
+      "heart",
+      "arterial"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Pulmonary Circulation starts from right ventricle ends in left atrium transports nonoxygenated blood to the lungs & transports oxygenated blood back to the heart is a low-pressure circulation.”",
      "difficulty": "hard"
     },
@@ -6123,23 +6622,23 @@ export default {
      "prompt": "Mean arterial blood pressure is the average pressure existing in the ______. Normal mean arterial pressure: 93 mm Hg (80 + 13 = 93).",
      "options": [
       "aorta",
-      "arteries",
+      "aortic",
       "arterial",
-      "aortic"
+      "arteries"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Mean arterial blood pressure is the average pressure existing in the arteries. Normal mean arterial pressure: 93 mm Hg (80 + 13 = 93).”",
      "difficulty": "hard"
     },
     {
      "prompt": "So, the stimulation of this area causes vasoconstriction and rise in ______ blood pressure. This area is also concerned with acceleration of heart rate.",
      "options": [
-      "aorta",
-      "aortic",
       "arterial",
-      "baroreceptors"
+      "aortic",
+      "baroreceptors",
+      "aorta"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “So, the stimulation of this area causes vasoconstriction and rise in arterial blood pressure. This area is also concerned with acceleration of heart rate.”",
      "difficulty": "hard"
     },
@@ -6147,23 +6646,23 @@ export default {
      "prompt": "Baroreceptors are situated in the carotid sinus and wall of the ______ arch and send impulses through glossopharyngeal n & vagus n respectively.",
      "options": [
       "aorta",
-      "baroreceptors",
+      "aortic",
       "blood",
-      "aortic"
+      "baroreceptors"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Baroreceptors are situated in the carotid sinus and wall of the aortic arch and send impulses through glossopharyngeal n & vagus n respectively.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Hypertension that is the result of complex and poorly understood processes is not so logically ______ primary, or essential, hypertension (90%).",
      "options": [
-      "called",
+      "cardiac",
       "carries",
-      "center",
-      "cardiac"
+      "called",
+      "center"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Hypertension that is the result of complex and poorly understood processes is not so logically called primary, or essential, hypertension (90%).”",
      "difficulty": "medium"
     },
@@ -6171,11 +6670,11 @@ export default {
      "prompt": "Arterial blood pressure is ______ as the lateral • pressure exerted by the column of blood on wall of arteries.",
      "options": [
       "aorta",
-      "defined",
+      "baroreceptors",
       "blood",
-      "baroreceptors"
+      "defined"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Arterial blood pressure is defined as the lateral • pressure exerted by the column of blood on wall of arteries.”",
      "difficulty": "medium"
     }
@@ -6380,11 +6879,11 @@ export default {
      "prompt": "Food is moved towards the esophagus by contraction of the pharyngeal muscles. Protective ______ are initiated in this phase (elevation of the soft palate, closure of the epiglottis). It is involuntary.",
      "options": [
       "absorption",
+      "acids",
       "reflexes",
-      "action",
-      "acids"
+      "action"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Food is moved towards the esophagus by contraction of the pharyngeal muscles. Protective reflexes are initiated in this phase (elevation of the soft palate, closure of the epiglottis). It is involuntary.”",
      "difficulty": "hard"
     },
@@ -6393,34 +6892,34 @@ export default {
      "options": [
       "digestion",
       "digestive",
-      "duodenum",
-      "droplets"
+      "droplets",
+      "duodenum"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “In a process called emulsification, bile salt micelles are secreted into the duodenum and act to break up the fat droplets into tiny emulsification droplets of triglycerides.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Is secreted in response to the presence of chyme in the upper portions of the small ______.",
      "options": [
-      "absorption",
+      "intestine",
       "acids",
       "action",
-      "intestine"
+      "absorption"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Is secreted in response to the presence of chyme in the upper portions of the small intestine.”",
      "difficulty": "medium"
     },
     {
      "prompt": "As a result of the action of these enzymes, polypeptide chains are digested into free amino ______.",
      "options": [
+      "absorption",
       "acids",
-      "action",
       "amylase",
-      "absorption"
+      "action"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “As a result of the action of these enzymes, polypeptide chains are digested into free amino acids.”",
      "difficulty": "medium"
     },
@@ -6428,11 +6927,11 @@ export default {
      "prompt": "Food is moved towards the ______ by peristaltic movement of the esophageal wall. It is involuntary.",
      "options": [
       "salivary",
+      "secrete",
       "stomach",
-      "secreted",
-      "secrete"
+      "secreted"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Food is moved towards the stomach by peristaltic movement of the esophageal wall. It is involuntary.”",
      "difficulty": "medium"
     },
@@ -6441,34 +6940,34 @@ export default {
      "options": [
       "absorption",
       "action",
-      "blood",
-      "amylase"
+      "amylase",
+      "blood"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Second, bile serves as a means for excretion of several important waste products from the blood.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Deglutition is the act of transforming food from the ______ cavity to the stomach.",
      "options": [
-      "absorption",
+      "buccal",
       "action",
       "amylase",
-      "buccal"
+      "absorption"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Deglutition is the act of transforming food from the buccal cavity to the stomach.”",
      "difficulty": "medium"
     },
     {
      "prompt": "The stimulus for CCK is mainly the presence of ______ foods in the duodenum.",
      "options": [
+      "absorption",
       "fatty",
-      "action",
       "amylase",
-      "absorption"
+      "action"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “The stimulus for CCK is mainly the presence of fatty foods in the duodenum.”",
      "difficulty": "medium"
     }
@@ -6642,11 +7141,11 @@ export default {
      "prompt": "Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty ______ with dark red areas of congestion.",
      "options": [
       "comment",
-      "congested",
       "change",
-      "congestion"
+      "congestion",
+      "congested"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.”",
      "difficulty": "hard"
     },
@@ -6655,34 +7154,34 @@ export default {
      "options": [
       "Areas",
       "Congested",
-      "Congestion",
-      "Comment"
+      "Comment",
+      "Congestion"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Comment: the left ventricle of the heart is opened to multiple polypoid large bulky vegetations on the mitral valve ranging in size from ….to …..cm.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Comment: the ______ is opened to show a malignant ulcer with raised everted edges, necrotic floor, irregular in shape, measuring ….x…cm.",
      "options": [
-      "intestine",
+      "areas",
       "congested",
       "congestion",
-      "areas"
+      "intestine"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor, irregular in shape, measuring ….x…cm.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Comment: the left ventricular wall is thickened > 2cm due to hypertrophy. This is typical for hypertensive ______ disease.",
      "options": [
-      "areas",
       "heart",
+      "congested",
       "congestion",
-      "congested"
+      "areas"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Comment: the left ventricular wall is thickened > 2cm due to hypertrophy. This is typical for hypertensive heart disease.”",
      "difficulty": "medium"
     },
@@ -6690,11 +7189,11 @@ export default {
      "prompt": "Alveolar septa are thickened by ______ dilated capillaries and edema fluid.",
      "options": [
       "areas",
-      "congestion",
       "congested",
-      "epithelium"
+      "epithelium",
+      "congestion"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Alveolar septa are thickened by congested dilated capillaries and edema fluid.”",
      "difficulty": "easy"
     },
@@ -6703,34 +7202,34 @@ export default {
      "options": [
       "areas",
       "congestion",
-      "epithelium",
-      "irregular"
+      "irregular",
+      "epithelium"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Comment: the left ventricle shows a large mural thrombus irregular in shape measuring.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Diagnosis: chronic venous ______ of the liver.",
      "options": [
-      "congestion",
+      "areas",
       "epithelium",
       "large",
-      "areas"
+      "congestion"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Diagnosis: chronic venous congestion of the liver.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Centrilobular zone: congested CV and ______ sinusoids.",
      "options": [
-      "areas",
       "liver",
+      "epithelium",
       "large",
-      "epithelium"
+      "areas"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Centrilobular zone: congested CV and liver sinusoids.”",
      "difficulty": "easy"
     }
@@ -6867,24 +7366,24 @@ export default {
     {
      "prompt": "Specimen: liver. ______: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish.",
      "options": [
-      "Comment",
+      "Cancer",
       "Chronic",
       "Columnar",
-      "Cancer"
+      "Comment"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Specimen: liver. Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Specimen: ______ intestine. Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor,.",
      "options": [
-      "areas",
       "large",
+      "arrow",
       "barrett",
-      "arrow"
+      "areas"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Specimen: large intestine. Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor,.”",
      "difficulty": "medium"
     },
@@ -6892,11 +7391,11 @@ export default {
      "prompt": "Leukemia is a cancer of the ______ or Diagnosis:.",
      "options": [
       "areas",
-      "arrow",
       "blood",
-      "barrett"
+      "barrett",
+      "arrow"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Leukemia is a cancer of the blood or Diagnosis:.”",
      "difficulty": "easy"
     },
@@ -6905,34 +7404,34 @@ export default {
      "options": [
       "areas",
       "arrow",
-      "barrett",
-      "liver"
+      "liver",
+      "barrett"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Are of the liver atrophic (pressure necrosis, hypoxia.”",
      "difficulty": "easy"
     },
     {
      "prompt": "This is typical for hypertensive ______ disease.",
      "options": [
-      "heart",
+      "areas",
       "arrow",
       "barrett",
-      "areas"
+      "heart"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “This is typical for hypertensive heart disease.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Specimen: an opened heart. Comment: the left ventricle shows a large mural thrombus, ______ in shape, measuring …x… cm with rough thrombusmyocardium.",
      "options": [
-      "areas",
       "irregular",
+      "arrow",
       "barrett",
-      "arrow"
+      "areas"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Specimen: an opened heart. Comment: the left ventricle shows a large mural thrombus, irregular in shape, measuring …x… cm with rough thrombusmyocardium.”",
      "difficulty": "medium"
     },
@@ -6940,11 +7439,11 @@ export default {
      "prompt": "The underlying showsmyocardial irregular whitish area of fibrosis (blue ______) indicating that point the thrombus was on top of healed.",
      "options": [
       "areas",
-      "barrett",
       "arrow",
-      "cancer"
+      "cancer",
+      "barrett"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “The underlying showsmyocardial irregular whitish area of fibrosis (blue arrow) indicating that point the thrombus was on top of healed.”",
      "difficulty": "medium"
     },
@@ -6953,10 +7452,10 @@ export default {
      "options": [
       "cancer",
       "columnar",
-      "congested",
-      "chronic"
+      "chronic",
+      "congested"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Liver areas of fatty change with dark red areas of congestion. Diagnosis: chronic venous congestion (CVC) of the liver.”",
      "difficulty": "medium"
     }
@@ -7144,34 +7643,34 @@ export default {
      "options": [
       "Areas",
       "Arrow",
-      "Barrett",
-      "Comment"
+      "Comment",
+      "Barrett"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Specimen: liver. Comment: the liver is enlarged in size. Cut section shows nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion. Diagnosis: chronic venous congestion (CVC) of the liver.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Columnar metaplasia results from chronic gastroesophageal reflux disease (GERD). Note the columnar epithelium to the left (red arrow) and the squamous epithelium to the right (black arrow). This is “typical” ______ mucosa.",
      "options": [
-      "Barrett",
+      "Areas",
       "Arrow",
       "Blood",
-      "Areas"
+      "Barrett"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Columnar metaplasia results from chronic gastroesophageal reflux disease (GERD). Note the columnar epithelium to the left (red arrow) and the squamous epithelium to the right (black arrow). This is “typical” Barrett mucosa.”",
      "difficulty": "hard"
     },
     {
      "prompt": "Specimen: opened heart. Comment: the left ventricle is opened to show multiple polypoid, large, bulky vegetations on the mitral valve (blue ______), ranging in size from … to … cm.",
      "options": [
-      "areas",
       "arrow",
+      "blood",
       "columnar",
-      "blood"
+      "areas"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Specimen: opened heart. Comment: the left ventricle is opened to show multiple polypoid, large, bulky vegetations on the mitral valve (blue arrow), ranging in size from … to … cm.”",
      "difficulty": "hard"
     },
@@ -7179,11 +7678,11 @@ export default {
      "prompt": "Specimen: large intestine. Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor, irregular in shape, measuring …x… cm. ______:.",
      "options": [
       "Areas",
-      "Blood",
       "Diagnosis",
-      "Columnar"
+      "Columnar",
+      "Blood"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Specimen: large intestine. Comment: the intestine is opened to show a malignant ulcer with raised everted edges, necrotic floor, irregular in shape, measuring …x… cm. Diagnosis:.”",
      "difficulty": "hard"
     },
@@ -7192,34 +7691,34 @@ export default {
      "options": [
       "large",
       "liver",
-      "lobar",
-      "lower"
+      "lower",
+      "lobar"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “The colour of the lower lobe is different from the colour of the upper lobe.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Cm due to hypertrophy. This is typical for hypertensive ______ disease. Diagnosis:.",
      "options": [
-      "heart",
+      "areas",
       "blood",
       "columnar",
-      "areas"
+      "heart"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Cm due to hypertrophy. This is typical for hypertensive heart disease. Diagnosis:.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Leukemia is a cancer of the ______ or bone marrow.",
      "options": [
-      "areas",
       "blood",
+      "columnar",
       "endocarditis",
-      "columnar"
+      "areas"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Leukemia is a cancer of the blood or bone marrow.”",
      "difficulty": "easy"
     },
@@ -7227,11 +7726,11 @@ export default {
      "prompt": "Specimen: an opened heart. Comment: the left ventricle shows a ______ mural thrombus, irregular in shape, measuring …x… cm with rough surface. The underlying myocardium shows irregular whitish area of fibrosis (blue arrow) indicating that the thrombus was on top of healed myocardial infarction. Diagnosis: mural thrombus.",
      "options": [
       "areas",
-      "columnar",
       "large",
-      "endocarditis"
+      "endocarditis",
+      "columnar"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Specimen: an opened heart. Comment: the left ventricle shows a large mural thrombus, irregular in shape, measuring …x… cm with rough surface. The underlying myocardium shows irregular whitish area of fibrosis (blue arrow) indicating that the thrombus was on top of healed myocardial infarction. Diagnosis: mural thrombus.”",
      "difficulty": "hard"
     }
@@ -7400,12 +7899,12 @@ export default {
     {
      "prompt": "Alveolar septa are thickened by ______ dilated capillaries and oedema fluid. Alveoli contain oedema fluid, RBCs and haemosiderin-laden macrophages.",
      "options": [
-      "areas",
-      "arrow",
       "congested",
-      "black"
+      "arrow",
+      "black",
+      "areas"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Alveolar septa are thickened by congested dilated capillaries and oedema fluid. Alveoli contain oedema fluid, RBCs and haemosiderin-laden macrophages.”",
      "difficulty": "medium"
     },
@@ -7413,23 +7912,23 @@ export default {
      "prompt": "______ are atrophic (pressure necrosis, hypoxia).",
      "options": [
       "Areas",
-      "Arrow",
+      "Hepatocytes",
       "Black",
-      "Hepatocytes"
+      "Arrow"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Hepatocytes are atrophic (pressure necrosis, hypoxia).”",
      "difficulty": "easy"
     },
     {
      "prompt": "The left(cross ventricular wall is ______.",
      "options": [
-      "thickened",
+      "areas",
       "arrow",
-      "black",
-      "areas"
+      "thickened",
+      "black"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “The left(cross ventricular wall is thickened.”",
      "difficulty": "easy"
     },
@@ -7437,23 +7936,23 @@ export default {
      "prompt": "Liver a nutmeg appearance due to alternation of yellowish areas of ______ change with dark red areas of congestion.",
      "options": [
       "areas",
-      "fatty",
+      "arrow",
       "black",
-      "arrow"
+      "fatty"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Liver a nutmeg appearance due to alternation of yellowish areas of fatty change with dark red areas of congestion.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Shallow, sharply demarcated ______ with a clean base, surrounded by hyperemia and some smaller ulcers.",
      "options": [
-      "areas",
-      "arrow",
       "ulcer",
-      "black"
+      "arrow",
+      "black",
+      "areas"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Shallow, sharply demarcated ulcer with a clean base, surrounded by hyperemia and some smaller ulcers.”",
      "difficulty": "medium"
     },
@@ -7461,23 +7960,23 @@ export default {
      "prompt": "Multiple polypoid, ______, bulky vegetations on the mitral valve of the opened left ventricle.",
      "options": [
       "areas",
-      "arrow",
+      "large",
       "black",
-      "large"
+      "arrow"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Multiple polypoid, large, bulky vegetations on the mitral valve of the opened left ventricle.”",
      "difficulty": "medium"
     },
     {
      "prompt": "The thrombo-embolus has the same internal structure as seen in a recent ______.",
      "options": [
-      "thrombus",
+      "areas",
       "arrow",
-      "black",
-      "areas"
+      "thrombus",
+      "black"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “The thrombo-embolus has the same internal structure as seen in a recent thrombus.”",
      "difficulty": "medium"
     },
@@ -7485,11 +7984,11 @@ export default {
      "prompt": "Blood vessel with dark ______ of RBCs and WBCs on a fibrin background.",
      "options": [
       "arrow",
-      "areas",
+      "black",
       "central",
-      "black"
+      "areas"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Blood vessel with dark areas of RBCs and WBCs on a fibrin background.”",
      "difficulty": "medium"
     }
@@ -7561,6 +8060,3914 @@ export default {
      "kind": "cloze"
     }
    ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "lecture-1-herbs",
+   "subject": "Pharmacognosy-II",
+   "title": "Pharmacognosy-II - Lecture 1 - Herbs",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 52,
+   "words": 645,
+   "driveId": "1o1qJZZI-Fyh1_jOOqIR2m30q-UfPmGL2",
+   "driveUrl": "https://drive.google.com/file/d/1o1qJZZI-Fyh1_jOOqIR2m30q-UfPmGL2/view",
+   "topics": [
+    "Fall Semestre 2026-2027",
+    "September 2026",
+    "Lecture 1",
+    "Pharm D",
+    "Pharmacognosy Department",
+    "Weight %",
+    "Lecture 1: Herbs 1/4",
+    "Lecture 2: Herbs 2/4"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Faculty of Pharmacy-Badr University in Cairo.",
+     "Lecture 6: Barks and Wood 2/2.",
+     "Lecture 7: Underground organs 1/4.",
+     "Lecture 8: Underground organs 2/4.",
+     "Lecture 9: Underground organs 3/4.",
+     "Lecture 10: Underground organs 3/4+Quiz-2."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "W. C. Evans. “Trease and Evans' Pharmacognosy”, W.B. Saunders.",
+       "Pitman Medical Pub. Co, (1958).",
+       "II. Herbs containing Volatile oil."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "It also, acts for conducting the water and minerals to the leaves and the elaborated food from the leaves to the root.",
+       "Marked with alternate ridges & furrows.",
+       "With angles & sides may."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Where the branches arise from lateral axillary buds.",
+       "A- Monopodial or Racemose or Indefinite Branching.",
+       "In which the main axis continues to grow from the apical growing point, giving off lateral branches that don’t exceed its length."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "It includes all the tissues of the stem.",
+       "Outer sheath of the vascular bundles.",
+       "Vary in thickness from a single layer to generally several layers."
+      ]
+     }
+    ],
+    "revision": [
+     "W. C. Evans. “Trease and Evans' Pharmacognosy”, W.B. Saunders.",
+     "Pitman Medical Pub. Co, (1958).",
+     "II. Herbs containing Volatile oil.",
+     "Upper part of the aerial shoot i.e. tops e.g. Cannabis.",
+     "Whole aerial parts e.g. Lobelia.",
+     "Whole undifferentiated plant body or thallus e.g. Carrageen &.",
+     "Herbs according to life duration:.",
+     "Live for one season or one year and dies."
+    ],
+    "definitions": [
+     {
+      "term": "Lower parts",
+      "definition": "woody & herbaceous in the upper part e.g. Thyme."
+     },
+     {
+      "term": "The growing point",
+      "definition": "divided into 2 halves which grow out into two equally strong branches and so on in Thallophytes e.g. Carageen = Chondrus."
+     },
+     {
+      "term": "Short",
+      "definition": "when breaks quickly & straight across smooth fractured surface."
+     },
+     {
+      "term": "Short (fibrous)",
+      "definition": "when resist during breaking showing fibrous projections protruding from the broken surface."
+     },
+     {
+      "term": "Splintery",
+      "definition": "when breaking irregularly giving jagged projecting points in the broken surfaces."
+     },
+     {
+      "term": "Flexible",
+      "definition": "when readily bending & breaks only by twisting."
+     },
+     {
+      "term": "Horny",
+      "definition": "when it is hard to break."
+     },
+     {
+      "term": "Outer region",
+      "definition": "usually formed of collenchyma or parenchyma."
+     },
+     {
+      "term": "Phloem",
+      "definition": "sieve tubes + phloem parenchyma+ phloem fibers."
+     },
+     {
+      "term": "Xylem",
+      "definition": "Lignified, formed either of 1ry xylem only or it may show a little amount of 2ry tissues."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "The growing point is divided into 2 halves which grow out into two equally strong ______ and so on in Thallophytes e.g. Carageen = Chondrus.",
+     "options": [
+      "branches",
+      "broken",
+      "bundles",
+      "aerial"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The growing point is divided into 2 halves which grow out into two equally strong branches and so on in Thallophytes e.g. Carageen = Chondrus.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "When it attaches itself to a ______ by means of tendrils or hooks due to its low content of supporting elements e.g.",
+     "options": [
+      "aerial",
+      "support",
+      "bundles",
+      "broken"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “When it attaches itself to a support by means of tendrils or hooks due to its low content of supporting elements e.g.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "With the main axis of plant lies along the ground. At each node, roots & ______ shoots are given.",
+     "options": [
+      "broken",
+      "bundles",
+      "aerial",
+      "herbaceous"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “With the main axis of plant lies along the ground. At each node, roots & aerial shoots are given.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Small stem with lower parts are woody & ______ in the upper part.",
+     "options": [
+      "broken",
+      "bundles",
+      "leaves",
+      "herbaceous"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Small stem with lower parts are woody & herbaceous in the upper part.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ parts are woody & herbaceous in the upper part e.g. Thyme.",
+     "options": [
+      "Lower",
+      "Bundles",
+      "Leaves",
+      "Broken"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Lower parts are woody & herbaceous in the upper part e.g. Thyme.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Lower ______ are woody & herbaceous in the upper part.",
+     "options": [
+      "broken",
+      "parts",
+      "leaves",
+      "bundles"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Lower parts are woody & herbaceous in the upper part.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Soft, easily ______, Thick, Fleshy due to Shrubs & trees with large usually green stored water e.g. amounts of secondary xylem e.g. Eucalyptus.",
+     "options": [
+      "bundles",
+      "leaves",
+      "broken",
+      "organs"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Soft, easily broken, Thick, Fleshy due to Shrubs & trees with large usually green stored water e.g. amounts of secondary xylem e.g. Eucalyptus.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Xylem: Lignified, formed either of 1ry xylem only or it may show a little amount of 2ry ______.",
+     "options": [
+      "bundles",
+      "leaves",
+      "organs",
+      "tissues"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Xylem: Lignified, formed either of 1ry xylem only or it may show a little amount of 2ry tissues.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Lower parts",
+     "back": "woody & herbaceous in the upper part e.g. Thyme.",
+     "kind": "definition"
+    },
+    {
+     "front": "The growing point",
+     "back": "divided into 2 halves which grow out into two equally strong branches and so on in Thallophytes e.g. Carageen = Chondrus.",
+     "kind": "definition"
+    },
+    {
+     "front": "Short",
+     "back": "when breaks quickly & straight across smooth fractured surface.",
+     "kind": "definition"
+    },
+    {
+     "front": "Short (fibrous)",
+     "back": "when resist during breaking showing fibrous projections protruding from the broken surface.",
+     "kind": "definition"
+    },
+    {
+     "front": "Splintery",
+     "back": "when breaking irregularly giving jagged projecting points in the broken surfaces.",
+     "kind": "definition"
+    },
+    {
+     "front": "Flexible",
+     "back": "when readily bending & breaks only by twisting.",
+     "kind": "definition"
+    },
+    {
+     "front": "Horny",
+     "back": "when it is hard to break.",
+     "kind": "definition"
+    },
+    {
+     "front": "Outer region",
+     "back": "usually formed of collenchyma or parenchyma.",
+     "kind": "definition"
+    },
+    {
+     "front": "Phloem",
+     "back": "sieve tubes + phloem parenchyma+ phloem fibers.",
+     "kind": "definition"
+    },
+    {
+     "front": "Xylem",
+     "back": "Lignified, formed either of 1ry xylem only or it may show a little amount of 2ry tissues.",
+     "kind": "definition"
+    },
+    {
+     "front": "Upper part of the ______ shoot i.e. tops e.g. Cannabis.",
+     "back": "Aerial",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ and display of the leaves and flowers.",
+     "back": "Support",
+     "kind": "cloze"
+    },
+    {
+     "front": "It also, acts for conducting the water and minerals to the ______ and the elaborated food from the leaves to the root.",
+     "back": "Leaves",
+     "kind": "cloze"
+    },
+    {
+     "front": "Soft, easily ______, Thick, Fleshy due to Shrubs & trees with large usually green stored water e.g. amounts of secondary xylem e.g. Eucalyptus.",
+     "back": "Broken",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 4
+  },
+  {
+   "id": "lecture-2-herbs-containing-volatile-oil-and-alkaloids",
+   "subject": "Pharmacognosy-II",
+   "title": "Pharmacognosy-II - Lecture 2 - Volatile Oil and Alkaloid Herbs",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 54,
+   "words": 522,
+   "driveId": "1x7rUV8p3lNErgvD556OVHhCqluIUKkiH",
+   "driveUrl": "https://drive.google.com/file/d/1x7rUV8p3lNErgvD556OVHhCqluIUKkiH/view",
+   "topics": [
+    "Fall Semestre 2026-2027",
+    "September 2026",
+    "Lecture 2",
+    "Pharm D",
+    "Herba Thymi; Common",
+    "Family Labiatae (Lamiaceae)",
+    "Thyme Herb",
+    "Antispasmodic (Flavonoids)"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "II. Herbs containing Volatile oil.",
+     "Dried aerial parts of tops of Mentha piperita.",
+     "Quadrangular, green to dark purple, nearly glabrous.",
+     "Sharply serrate margin. light or dark.",
+     "Circular, grayishbrown or purplish & hairy.",
+     "Narrow pith & wide xylem."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Check atlas for drawings 178, 234.",
+       "Due to the presence of volatile oils they are used as carminative and digestive.",
+       "It relieves colonic spasm and bowel irritability."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Volatile oil rich in Citral (Geranial and neral).",
+       "Stomachic, anti-emetic in folk medicine.",
+       "II. Herbs containing Volatile oil:."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Catharanthus roseus (Vinca rosea), Family Apocyanaeae.",
+       "Geographical source Africa, India, Thailand, Australia and Mediterranean countries.",
+       "The Non-glandular uni-cellular hairs of the stem and leaves."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Large doses will cause toxicity and includes vomiting & cardiovascular collapse.",
+       "Phenylalkylamine alkaloid ephedrine, pseudoephedrine, isoephedrine,.",
+       "L-methyl ephedrine, norisoephedrine & methyl isoephedrine."
+      ]
+     }
+    ],
+    "revision": [
+     "Check atlas for drawings 178, 234.",
+     "Due to the presence of volatile oils they are used as carminative and digestive.",
+     "It relieves colonic spasm and bowel irritability.",
+     "Expectorant (secretolytic) in cases of whooping cough, bronchitis.",
+     "Due to the presence of volatile oils, it gives red color.",
+     "Drop of HNO3 → a deep bluish green color is developed.",
+     "Illustration of the special chemical test of Mentha.",
+     "Menthene. Oil of peppermint is sometimes adulterated with menthene, which is a dementholized oil of Peppermint."
+    ],
+    "definitions": [
+     {
+      "term": "Lobelia",
+      "definition": "used widely in cases of spasmodic asthma chronic bronchitis."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Due to the presence of ______ oils they are used as carminative and digestive.",
+     "options": [
+      "volatile",
+      "alkaloids",
+      "asthma",
+      "action"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Due to the presence of volatile oils they are used as carminative and digestive.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "It is obtained from leaves & whole plant of Cymbopogon proximus ______ Graminae.",
+     "options": [
+      "action",
+      "family",
+      "asthma",
+      "alkaloids"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “It is obtained from leaves & whole plant of Cymbopogon proximus family Graminae.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "It is obtained from ______ & whole plant of Cymbopogon citratus family Graminae.",
+     "options": [
+      "action",
+      "alkaloids",
+      "leaves",
+      "asthma"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “It is obtained from leaves & whole plant of Cymbopogon citratus family Graminae.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Indole ______, the most important of them are: vinblastine, vincristin, vincrosidine and vincamine.",
+     "options": [
+      "action",
+      "asthma",
+      "cases",
+      "alkaloids"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Indole alkaloids, the most important of them are: vinblastine, vincristin, vincrosidine and vincamine.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "An injection of ______ HCl is used in the resuscitation of new-born infants.",
+     "options": [
+      "lobeline",
+      "asthma",
+      "cases",
+      "action"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “An injection of lobeline HCl is used in the resuscitation of new-born infants.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Which of the following ______ is rich in volatile compounds as Phenolic compounds?",
+     "options": [
+      "action",
+      "herbs",
+      "cases",
+      "asthma"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Which of the following herbs is rich in volatile compounds as Phenolic compounds?”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "All of the following are CORRECT regarding the characters of ______ herb, EXCEPT?",
+     "options": [
+      "Action",
+      "Asthma",
+      "Mentha",
+      "Cases"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “All of the following are CORRECT regarding the characters of Mentha herb, EXCEPT?”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Lobelia is used widely in cases of spasmodic ______ chronic bronchitis.",
+     "options": [
+      "action",
+      "cases",
+      "colic",
+      "asthma"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Lobelia is used widely in cases of spasmodic asthma chronic bronchitis.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Lobelia",
+     "back": "used widely in cases of spasmodic asthma chronic bronchitis.",
+     "kind": "definition"
+    },
+    {
+     "front": "Dried aerial parts of tops of ______ piperita.",
+     "back": "Mentha",
+     "kind": "cloze"
+    },
+    {
+     "front": "Due to the presence of ______ oils they are used as carminative and digestive.",
+     "back": "Volatile",
+     "kind": "cloze"
+    },
+    {
+     "front": "It is obtained from leaves & whole plant of Cymbopogon proximus ______ Graminae.",
+     "back": "Family",
+     "kind": "cloze"
+    },
+    {
+     "front": "It has smooth muscle relaxant action, so used for ______ of renal colic and removal of urethra calculus.",
+     "back": "Treatment",
+     "kind": "cloze"
+    },
+    {
+     "front": "It is obtained from ______ & whole plant of Cymbopogon citratus family Graminae.",
+     "back": "Leaves",
+     "kind": "cloze"
+    },
+    {
+     "front": "Anisocytic stomata covered with ______ cuticle.",
+     "back": "Smooth",
+     "kind": "cloze"
+    },
+    {
+     "front": "Tropane ______ mostly hyoscyamine, hyoscine, atropine.",
+     "back": "Alkaloids",
+     "kind": "cloze"
+    },
+    {
+     "front": "The drug has a parasympatholytic ______.",
+     "back": "Action",
+     "kind": "cloze"
+    },
+    {
+     "front": "Used in cases of ______ as bronchodilator.",
+     "back": "Asthma",
+     "kind": "cloze"
+    },
+    {
+     "front": "Mainly of ______ & with lesser amounts of lobelanine, lobelanidine [lobeline is liquid alkaloid].",
+     "back": "Lobeline",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 3
+  },
+  {
+   "id": "lecture-3-herbs-containing-cannabis",
+   "subject": "Pharmacognosy-II",
+   "title": "Pharmacognosy-II - Lecture 3 - Cannabis",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 35,
+   "words": 552,
+   "driveId": "1ApNS9gOsEdvU2FQ4taR8DrgGGsNt1fha",
+   "driveUrl": "https://drive.google.com/file/d/1ApNS9gOsEdvU2FQ4taR8DrgGGsNt1fha/view",
+   "topics": [
+    "Fall Semestre 2026-2027",
+    "October 2026",
+    "Lecture 3",
+    "Pharm D",
+    "Mentha & Thyme",
+    "Hyoscyamus, Vinca, Lobelia, Ephedra",
+    "✓ Synonymus",
+    "✓ Origin"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "II. Herbs containing Volatile oil:.",
+     "The dried flowering & fruiting tops of the cultivated female plants of Cannabis sativa Var. Indica Family.",
+     "General feature of Cannabis Herb.",
+     "Cannabis sativa is grown in temperate climates for its bast fibers.",
+     "The more the temperate climate the less resin is found in the pistillate flowering tops of Cannabis.",
+     "It is cultivated extensively in tropical countries, its resin content is high."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Cannabis sativa stem longitudinal section.",
+       "Cannabis sativa fruits that contain the seeds.",
+       "Pressed between hands or under feet,."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Relief of nausea & vomiting caused by chemotherapy.",
+       "It is also used to stimulate the appetite of AIDS patients.",
+       "CNS stimulant, producing mental excitement (high)."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Sterols as stigmasterol, β- sitosterols.",
+       "Powerful antioxidant (free radical scavenger).",
+       "Supportive treatment for Acute and Chronic Hepatitis and liver cirrhosis induced by alcohol and drugs."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Alkaloids obtained physiological active from lysergic acid.",
+       "Used to relief migraine a. Stimulant action on plain alone or with caffeine (to muscles, especially of the enhance absorption & uterus potentiate analgesia).",
+       "B. Increase uterine contractions(Oxytocic i.e."
+      ]
+     }
+    ],
+    "revision": [
+     "Cannabis sativa stem longitudinal section.",
+     "Cannabis sativa fruits that contain the seeds.",
+     "Pressed between hands or under feet,.",
+     "It well be flattened mass and dried in shades.",
+     "Prepared from the dried flowering tops and leaves of the female plant.",
+     "Light brown to black color.",
+     "Characteristics of the powdered cannabis.",
+     "The euphoric principals are cannibinol."
+    ],
+    "definitions": [
+     {
+      "term": "Cannabis sativa",
+      "definition": "grown in temperate climates for its bast fibers."
+     },
+     {
+      "term": "Thallophytes",
+      "definition": "a sub-division of the plant kingdom but are not differentiated into root, stem and leaves."
+     },
+     {
+      "term": "Ergot",
+      "definition": "a fungus belonging to the class Ascomycetes."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "The more the temperate climate the less resin is found in the pistillate flowering tops of ______.",
+     "options": [
+      "Cannabis",
+      "Color",
+      "Dried",
+      "Blood"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The more the temperate climate the less resin is found in the pistillate flowering tops of Cannabis.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Thallophytes are a sub-division of the ______ kingdom but are not differentiated into root, stem and leaves.",
+     "options": [
+      "blood",
+      "plant",
+      "dried",
+      "color"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Thallophytes are a sub-division of the plant kingdom but are not differentiated into root, stem and leaves.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "They are lower form of ______ that include bacteria, algae, fungi & lichens.",
+     "options": [
+      "blood",
+      "color",
+      "plants",
+      "dried"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “They are lower form of plants that include bacteria, algae, fungi & lichens.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Cannabis ______ is grown in temperate climates for its bast fibers.",
+     "options": [
+      "blood",
+      "color",
+      "dried",
+      "sativa"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Cannabis sativa is grown in temperate climates for its bast fibers.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "______ is a fungus belonging to the class Ascomycetes.",
+     "options": [
+      "Ergot",
+      "Color",
+      "Dried",
+      "Blood"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Ergot is a fungus belonging to the class Ascomycetes.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Reddish violet ______ is given in the aqueous layer.",
+     "options": [
+      "blood",
+      "color",
+      "family",
+      "dried"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Reddish violet color is given in the aqueous layer.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "TetraHydroCannabinol (Δ9-THC) present in glandular shaggy hair***** most abundantly on the floral calyxes and bracts of ______ plants.",
+     "options": [
+      "blood",
+      "dried",
+      "female",
+      "family"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “TetraHydroCannabinol (Δ9-THC) present in glandular shaggy hair***** most abundantly on the floral calyxes and bracts of female plants.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Cannabis sativa",
+     "back": "grown in temperate climates for its bast fibers.",
+     "kind": "definition"
+    },
+    {
+     "front": "Thallophytes",
+     "back": "a sub-division of the plant kingdom but are not differentiated into root, stem and leaves.",
+     "kind": "definition"
+    },
+    {
+     "front": "Ergot",
+     "back": "a fungus belonging to the class Ascomycetes.",
+     "kind": "definition"
+    },
+    {
+     "front": "The dried flowering & fruiting tops of the cultivated female plants of ______ sativa Var. Indica Family.",
+     "back": "Cannabis",
+     "kind": "cloze"
+    },
+    {
+     "front": "Cannabis ______ is grown in temperate climates for its bast fibers.",
+     "back": "Sativa",
+     "kind": "cloze"
+    },
+    {
+     "front": "Prepared from the dried flowering tops and leaves of the ______ plant.",
+     "back": "Female",
+     "kind": "cloze"
+    },
+    {
+     "front": "TetraHydroCannabinol (Δ9-THC) present in glandular shaggy hair***** most abundantly on the floral calyxes and bracts of female ______.",
+     "back": "Plants",
+     "kind": "cloze"
+    },
+    {
+     "front": "The drug consists of the dried or fresh whole plant obtained from Ruta graveolens ______.",
+     "back": "Family",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 3
+  },
+  {
+   "id": "lecture-4-herbs-marines",
+   "subject": "Pharmacognosy-II",
+   "title": "Pharmacognosy-II - Lecture 4 - Marine Herbs",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 31,
+   "words": 704,
+   "driveId": "1i6lwDzFFHtBuUxDfB3GNtn5OQiHQzIDK",
+   "driveUrl": "https://drive.google.com/file/d/1i6lwDzFFHtBuUxDfB3GNtn5OQiHQzIDK/view",
+   "topics": [
+    "Fall Semestre 2026-2027",
+    "October 2026",
+    "Lecture 4",
+    "Pharm D",
+    "Mentha & Thyme",
+    "Hyoscyamus, Vinca, Lobelia, Ephedra",
+    "Marine Algae = Seaweed",
+    "➢ Not Like Plants"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "II. Herbs containing Volatile oil:.",
+     "Marine biopharmaceutical compounds are under the late clinical trials stages.",
+     "Samples of marine organisms near shores are collected by hand or by snorkeling.",
+     "Divers can dive only up to 100 feet as if they are going deeper than that, they will suffer from Azotemia.",
+     "He will suffer from narcotism, will be staggered and can die.",
+     "For samples from depths that cannot be achieved by SCUBA diving, submersibles may be used."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Brine shrimp, so it must contain pharmacologically active compounds that are toxic to Brine shrimps in large doses.",
+       "There are three main types of marine plants:.",
+       "Seagrasses, Mangroves and Algae (Seaweeds."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "No vascular system (internal transport system).",
+       "No roots, stems, leaves and flowers.",
+       "Use the pigment chlorophyll for photosynthesis but also contain other pigments which may be coloured red, blue, brown or gold."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "All sponges are aquatic, completely sessile and filter feeders.",
+       "Genetic analysis has revealed they are the most primitive animal group alive today and are probably some of the first animals to ever appear on the earth.",
+       "Their body is a network of pores, canals, and passage ways."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "So Jelly fish toxins, may be used in the future as lead drugs.",
+       "A Nucleoside isolated from a Caribbean marine sponge.",
+       "Used in acute myelocytic leukemia [lymphoma]."
+      ]
+     }
+    ],
+    "revision": [
+     "Brine shrimp, so it must contain pharmacologically active compounds that are toxic to Brine shrimps in large doses.",
+     "There are three main types of marine plants:.",
+     "Seagrasses, Mangroves and Algae (Seaweeds.",
+     "Like plants on land, most plants under the sea need sunlight for photosynthesis. This means that they normally live in the topmost layers of the ocean.",
+     "Unlike land plants, marine plants get their nutrients from the water around them, not through their roots. Instead, their roots are used to anchor them to the seafloor and stop them floating away.",
+     "Polyhalogenated monoterpens [from red algae].",
+     "Nucleosides [Adenine and cytosine derivatives from sponges].",
+     "Polyethers or Polyketides [Halichondin B from sponges]."
+    ],
+    "definitions": [
+     {
+      "term": "Marine biopharmaceutical compounds",
+      "definition": "under the late clinical trials stages."
+     },
+     {
+      "term": "The holes",
+      "definition": "pores through which the sponge draws in water for feeding, and expels wastes."
+     },
+     {
+      "term": "All sponges",
+      "definition": "aquatic, completely sessile and filter feeders."
+     },
+     {
+      "term": "Their body",
+      "definition": "a network of pores, canals, and passage ways."
+     },
+     {
+      "term": "Now it",
+      "definition": "manufactured by Wex Pharmaceuticals and approved by Health Canada as a strong pain killer drug in cancer{Halneuron }in very low concentration."
+     },
+     {
+      "term": "The technique",
+      "definition": "actively researched and tested in clinical trials for restoring vision in retinal degenerative diseases."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Unlike land plants, ______ plants get their nutrients from the water around them, not through their roots. Instead, their roots are used to anchor them to the seafloor and stop them floating away.",
+     "options": [
+      "algae",
+      "marine",
+      "green",
+      "brown"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Unlike land plants, marine plants get their nutrients from the water around them, not through their roots. Instead, their roots are used to anchor them to the seafloor and stop them floating away.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Polypeptides{main one is a 47 amino acids polypeptide}act by increasing K+ influx in nerves and cells leading to severe irritation and edema in ______ dose.",
+     "options": [
+      "algae",
+      "brown",
+      "large",
+      "green"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Polypeptides{main one is a 47 amino acids polypeptide}act by increasing K+ influx in nerves and cells leading to severe irritation and edema in large dose.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "In contrast, brown ______ (Phaeophyta), coloured with fucoxanthin pigment, are usually found in cold or temperate water.",
+     "options": [
+      "brown",
+      "green",
+      "isolated",
+      "algae"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “In contrast, brown algae (Phaeophyta), coloured with fucoxanthin pigment, are usually found in cold or temperate water.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The holes are pores through which the ______ draws in water for feeding, and expels wastes.",
+     "options": [
+      "sponge",
+      "green",
+      "isolated",
+      "brown"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The holes are pores through which the sponge draws in water for feeding, and expels wastes.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "They have no nervous ______, so they are the only animals that don't react when disturbed.",
+     "options": [
+      "brown",
+      "system",
+      "isolated",
+      "green"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “They have no nervous system, so they are the only animals that don't react when disturbed.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "All ______ are aquatic, completely sessile and filter feeders.",
+     "options": [
+      "brown",
+      "green",
+      "sponges",
+      "isolated"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “All sponges are aquatic, completely sessile and filter feeders.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "The true producer of ______ is a gram-ve organism.",
+     "options": [
+      "brown",
+      "green",
+      "isolated",
+      "tetrodotoxin"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The true producer of tetrodotoxin is a gram-ve organism.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "There are three main types of marine ______:.",
+     "options": [
+      "plants",
+      "green",
+      "isolated",
+      "brown"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “There are three main types of marine plants:.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Marine biopharmaceutical compounds",
+     "back": "under the late clinical trials stages.",
+     "kind": "definition"
+    },
+    {
+     "front": "The holes",
+     "back": "pores through which the sponge draws in water for feeding, and expels wastes.",
+     "kind": "definition"
+    },
+    {
+     "front": "All sponges",
+     "back": "aquatic, completely sessile and filter feeders.",
+     "kind": "definition"
+    },
+    {
+     "front": "Their body",
+     "back": "a network of pores, canals, and passage ways.",
+     "kind": "definition"
+    },
+    {
+     "front": "Now it",
+     "back": "manufactured by Wex Pharmaceuticals and approved by Health Canada as a strong pain killer drug in cancer{Halneuron }in very low concentration.",
+     "kind": "definition"
+    },
+    {
+     "front": "The technique",
+     "back": "actively researched and tested in clinical trials for restoring vision in retinal degenerative diseases.",
+     "kind": "definition"
+    },
+    {
+     "front": "______ biopharmaceutical compounds are under the late clinical trials stages.",
+     "back": "Marine",
+     "kind": "cloze"
+    },
+    {
+     "front": "There are three main types of marine ______:.",
+     "back": "Plants",
+     "kind": "cloze"
+    },
+    {
+     "front": "Nucleosides [Adenine and cytosine derivatives from ______].",
+     "back": "Sponges",
+     "kind": "cloze"
+    },
+    {
+     "front": "No vascular ______ (internal transport system).",
+     "back": "System",
+     "kind": "cloze"
+    },
+    {
+     "front": "Use the ______ chlorophyll for photosynthesis but also contain other pigments which may be coloured red, blue, brown or gold.",
+     "back": "Pigment",
+     "kind": "cloze"
+    },
+    {
+     "front": "The holes are pores through which the ______ draws in water for feeding, and expels wastes.",
+     "back": "Sponge",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ (TTX) isolated from Pufferfish,octopuses and seastars.",
+     "back": "Tetrodotoxin",
+     "kind": "cloze"
+    },
+    {
+     "front": "A Nucleoside ______ from a Caribbean marine sponge.",
+     "back": "Isolated",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 4
+  },
+  {
+   "id": "lecture-5-barks-pt-i",
+   "subject": "Pharmacognosy-II",
+   "title": "Pharmacognosy-II - Lecture 5 - Barks Part 1",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 42,
+   "words": 523,
+   "driveId": "1SAPRKxeM_A0edyNQ7HH6gWn5KHgWoi2Z",
+   "driveUrl": "https://drive.google.com/file/d/1SAPRKxeM_A0edyNQ7HH6gWn5KHgWoi2Z/view",
+   "topics": [
+    "Fall Semestre 2026-2027",
+    "October 2026",
+    "Lecture 5",
+    "Pharm D",
+    "Cinchona & Pomegranate",
+    "Cinnamon & Cassia",
+    "Cascara & Frangula",
+    "Cinchona & Pomegranate"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "III. Barks containing Volatile oil :.",
+     "IV. Barks containing Anthraquinone glycosides:.",
+     "V. Barks containing Saponin glycosides:.",
+     "VI. Barks containing Phenolic glycosides:.",
+     "All tissues outside cambium of woody plants.",
+     "Activation the cork cambium to protect the internal tissues."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Wherever it is activated, it produces cork to the outside and secondary cortex to the inside.",
+       "If all layers of the bark are present.",
+       "If any layer of the tissue of the bark is removed."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Some important features of the outer surface of the stem bark.",
+       "Type of fungus that grows on the bark surface.",
+       "It exists as a grayish thalloid structure."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Outer sheath of the vascular bundles.",
+       "Formed of single layer to several layers.",
+       "Sieve tubes + phloem parenchyma+ phloem fibres."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Bitter tonic & stomachic [Total extract in the form of tincture].",
+       "Gargles in the form of decoction due to its tannin.",
+       "Antiarrythmic & treatment of atrial fibrillation [Quinidine]."
+      ]
+     }
+    ],
+    "revision": [
+     "Wherever it is activated, it produces cork to the outside and secondary cortex to the inside.",
+     "If all layers of the bark are present.",
+     "If any layer of the tissue of the bark is removed.",
+     "Spring or early summer {when the cambium is active} & more easily torn.",
+     "After a period of rain.",
+     "Longitudinal incisions followed by horizontal ones.",
+     "With a knife [wood may be present].",
+     "Removal of cork, secondary cortex or whole tissues outside the 2ry phloem."
+    ],
+    "definitions": [
+     {
+      "term": "Wherever it",
+      "definition": "activated, it produces cork to the outside and secondary cortex to the inside."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Wherever it is activated, it produces cork to the outside and secondary ______ to the inside.",
+     "options": [
+      "cambium",
+      "cortex",
+      "cinnamon",
+      "cinchona"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Wherever it is activated, it produces cork to the outside and secondary cortex to the inside.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Spring or early summer {when the cambium is ______} & more easily torn.",
+     "options": [
+      "alkaloid",
+      "alkaloids",
+      "active",
+      "barks"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Spring or early summer {when the cambium is active} & more easily torn.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "When single or double quills are packed ______ one another.",
+     "options": [
+      "alkaloid",
+      "alkaloids",
+      "barks",
+      "inside"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “When single or double quills are packed inside one another.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "If all ______ of the bark are present.",
+     "options": [
+      "layers",
+      "alkaloids",
+      "barks",
+      "alkaloid"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “If all layers of the bark are present.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "When the ______ side is the outer side.",
+     "options": [
+      "cambium",
+      "concave",
+      "cinnamon",
+      "cinchona"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “When the concave side is the outer side.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Removal of cork, secondary cortex or whole tissues ______ the 2ry phloem.",
+     "options": [
+      "alkaloid",
+      "alkaloids",
+      "outside",
+      "barks"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Removal of cork, secondary cortex or whole tissues outside the 2ry phloem.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "The greater shrinkage of the softer ______ result in formation of wrinkles.",
+     "options": [
+      "alkaloid",
+      "alkaloids",
+      "barks",
+      "tissues"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The greater shrinkage of the softer tissues result in formation of wrinkles.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Some important features of the ______ surface of the stem bark.",
+     "options": [
+      "outer",
+      "alkaloids",
+      "barks",
+      "alkaloid"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Some important features of the outer surface of the stem bark.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Wherever it",
+     "back": "activated, it produces cork to the outside and secondary cortex to the inside.",
+     "kind": "definition"
+    },
+    {
+     "front": "III. Barks containing ______ oil :.",
+     "back": "Volatile",
+     "kind": "cloze"
+    },
+    {
+     "front": "All tissues ______ cambium of woody plants.",
+     "back": "Outside",
+     "kind": "cloze"
+    },
+    {
+     "front": "Activation the cork cambium to protect the internal ______.",
+     "back": "Tissues",
+     "kind": "cloze"
+    },
+    {
+     "front": "Wherever it is activated, it produces cork to the outside and ______ cortex to the inside.",
+     "back": "Secondary",
+     "kind": "cloze"
+    },
+    {
+     "front": "If all ______ of the bark are present.",
+     "back": "Layers",
+     "kind": "cloze"
+    },
+    {
+     "front": "Spring or early summer {when the ______ is active} & more easily torn.",
+     "back": "Cambium",
+     "kind": "cloze"
+    },
+    {
+     "front": "Removal of cork, secondary cortex or whole tissues outside the 2ry ______.",
+     "back": "Phloem",
+     "kind": "cloze"
+    },
+    {
+     "front": "It ______ low % of or no active constituents.",
+     "back": "Contains",
+     "kind": "cloze"
+    },
+    {
+     "front": "When the ______ side is the outer side.",
+     "back": "Concave",
+     "kind": "cloze"
+    },
+    {
+     "front": "When ______ or double quills are packed inside one another.",
+     "back": "Single",
+     "kind": "cloze"
+    },
+    {
+     "front": "Produce cork to outside and secondary ______ to the inside.",
+     "back": "Cortex",
+     "kind": "cloze"
+    },
+    {
+     "front": "Contains CaOx crystals as Quillaia, Starch as ______.",
+     "back": "Cinnamon",
+     "kind": "cloze"
+    },
+    {
+     "front": "The main source of the ______ ingredients.",
+     "back": "Active",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 3
+  },
+  {
+   "id": "lecture-6-barks-pt-ii",
+   "subject": "Pharmacognosy-II",
+   "title": "Pharmacognosy-II - Lecture 6 - Barks Part 2",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 39,
+   "words": 494,
+   "driveId": "1u-p3KUWH0gvXGSHlDBPXRme5NQH8Tzep",
+   "driveUrl": "https://drive.google.com/file/d/1u-p3KUWH0gvXGSHlDBPXRme5NQH8Tzep/view",
+   "topics": [
+    "Fall Semestre 2026-2027",
+    "November 2026",
+    "Lecture 6",
+    "Pharm D",
+    "Cinchona & Pomegranate",
+    "Cinnamon & Cassia",
+    "Cascara & Frangula",
+    "Buckthorn, Cascara Sagrada"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "III. Barks containing Volatile oil :.",
+     "IV. Barks containing Anthraquinone glycosides:.",
+     "V. Barks containing Saponin glycosides:.",
+     "VI. Barks containing Phenolic glycosides:.",
+     "IV. Barks containing Anthraquinones, Cascara & Frangula.",
+     "Collected 1 year before being used in medicine & not after 4 years of collection. Why?"
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "An irritant substance present in the bark disappears upon storage.",
+       "Laxative and purgative, it stimulates the muscular coat of the large intestine and produces purgation.",
+       "Used in slimming herbal teas."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Phenolic glycosides: salicin and salicortin.",
+       "Tannins: mainly catechins, gallotannins and condensed tannins (procyanidins).",
+       "Salicin is converted by intestinal flora to salicylic acid."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Annular ( the thickening is in the form of separate rings).",
+       "Spiral ( Spirally coiled around the vessel).",
+       "Reticulate (The thickening meet together forming a network)."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Local antibacterial in sore throat (mouth wash).",
+       "Resin useful in chronic gout & rheumatism (folk medicine).",
+       "Aleppo galls, Blue galls, Nut galls."
+      ]
+     }
+    ],
+    "revision": [
+     "An irritant substance present in the bark disappears upon storage.",
+     "Laxative and purgative, it stimulates the muscular coat of the large intestine and produces purgation.",
+     "Used in slimming herbal teas.",
+     "Inflammatory conditions of the alimentary tract.",
+     "IV. Barks containing Saponin glycosides, Quillaia.",
+     "Dried inner barkof Quillaia saponaria.",
+     "Large flat pieces & chips.",
+     "Styloids or prism of Ca ox."
+    ],
+    "definitions": [
+     {
+      "term": "Tannins",
+      "definition": "mainly catechins, gallotannins and condensed tannins (procyanidins)."
+     },
+     {
+      "term": "Salicin",
+      "definition": "converted by intestinal flora to salicylic acid."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Fagaceae. The galls are collected before the ______ of the insect.",
+     "options": [
+      "barks",
+      "dried",
+      "galls",
+      "escape"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Fagaceae. The galls are collected before the escape of the insect.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "What is the difference between blue & white ______?",
+     "options": [
+      "galls",
+      "dried",
+      "glycosides",
+      "barks"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “What is the difference between blue & white galls?”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "When the vessel stops its function, the parenchyma around it grows ______ the vessel through the pits, so the vessel become blocked.",
+     "options": [
+      "barks",
+      "inside",
+      "glycosides",
+      "dried"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “When the vessel stops its function, the parenchyma around it grows inside the vessel through the pits, so the vessel become blocked.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Pathological outgrowths formed by the deposition of an egg by the Gall-wasp ______, Adleria gallae tinctoria.",
+     "options": [
+      "barks",
+      "dried",
+      "insect",
+      "glycosides"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Pathological outgrowths formed by the deposition of an egg by the Gall-wasp insect, Adleria gallae tinctoria.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ sap wood of the trunk & branches of Picrasma excelsa.",
+     "options": [
+      "Barks",
+      "Glycosides",
+      "Phenolic",
+      "Dried"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Dried sap wood of the trunk & branches of Picrasma excelsa.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "IV. ______ containing Anthraquinones, Cascara & Frangula.",
+     "options": [
+      "Barks",
+      "Phenolic",
+      "Salix",
+      "Glycosides"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “IV. Barks containing Anthraquinones, Cascara & Frangula.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Spiral ( Spirally coiled around the ______).",
+     "options": [
+      "glycosides",
+      "vessel",
+      "salix",
+      "phenolic"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Spiral ( Spirally coiled around the vessel).”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Tannins",
+     "back": "mainly catechins, gallotannins and condensed tannins (procyanidins).",
+     "kind": "definition"
+    },
+    {
+     "front": "Salicin",
+     "back": "converted by intestinal flora to salicylic acid.",
+     "kind": "definition"
+    },
+    {
+     "front": "IV. Barks containing Saponin ______, Quillaia.",
+     "back": "Glycosides",
+     "kind": "cloze"
+    },
+    {
+     "front": "IV. Barks containing ______ glycosides, Salix.",
+     "back": "Phenolic",
+     "kind": "cloze"
+    },
+    {
+     "front": "Spiral ( Spirally coiled around the ______).",
+     "back": "Vessel",
+     "kind": "cloze"
+    },
+    {
+     "front": "When the vessel stops its function, the parenchyma around it grows ______ the vessel through the pits, so the vessel become blocked.",
+     "back": "Inside",
+     "kind": "cloze"
+    },
+    {
+     "front": "Pathological outgrowths formed by the deposition of an egg by the Gall-wasp ______, Adleria gallae tinctoria.",
+     "back": "Insect",
+     "kind": "cloze"
+    },
+    {
+     "front": "Fagaceae. The galls are collected before the ______ of the insect.",
+     "back": "Escape",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 3
+  },
+  {
+   "id": "lecture-7-subterranean-organs",
+   "subject": "Pharmacognosy-II",
+   "title": "Pharmacognosy-II - Lecture 7 - Subterranean Organs 1",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 36,
+   "words": 609,
+   "driveId": "15Vt_o5Y5TKyBDen4Y4kXo0VLgfqDm1Bg",
+   "driveUrl": "https://drive.google.com/file/d/15Vt_o5Y5TKyBDen4Y4kXo0VLgfqDm1Bg/view",
+   "topics": [
+    "Fall Semestre 2026-2027",
+    "November 2026",
+    "Lecture 7",
+    "Pharm D",
+    "Lectures Outline",
+    "Ginger, Curcuma, Galengal, Valerian, Garlic",
+    "Gentian, Jalap, Sarsaparilla",
+    "Ipecacuanha, Calumba, Aconite, Rauwolfia, Colchicum"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "II. Subterranean containing volatile oils:.",
+     "Liquorice, Senega, Ginseng, Dioscorea, Rhubarb, Squill,.",
+     "V. Subterranean containing Other constituents:.",
+     "I. Introduction to Subterranean organs.",
+     "Difference between Subterranean Root & Stem.",
+     "Carbohydrates in Rhubarb & Ipecacuhana."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Sugars as in Squill & Gentian and thus, serve as storage organs.",
+       "Grow below the soil, downwards towards water.",
+       "No buds but growing zone called root cap or calyptra."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "They are adventitious, nearly above the soil.",
+       "They are adventitious to anchor the ground.",
+       "Largest at the middle and tapering towards both ends."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Central, is enclosed in a single or many layered pericycle. The vascular bundles, formed of xylem and phloem, are arranged in a circle and alternating in position so that each lies on different radius.",
+       "Occurs in radial groups with the protoxylem towards the periphery of the root, i.e. exarch.",
+       "Phloem groups are usually separated from the xylem by a narrow zone of parenchyma (conduction parenchyma)."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "It has a terminal bud (growing point) protected by leaves not by a root cap.",
+       "They act as storage organs for reserve food materials.",
+       "The lower side bears roots while the upper shows scale leaves and buds of the aerial shoots."
+      ]
+     }
+    ],
+    "revision": [
+     "Sugars as in Squill & Gentian and thus, serve as storage organs.",
+     "Grow below the soil, downwards towards water.",
+     "No buds but growing zone called root cap or calyptra.",
+     "Carry out lateral branches called lateral roots, that are similar in structure & general character but differ in direction.",
+     "Absorption of water & soluble substances from the soil.",
+     "Fixation of the plant in the soil.",
+     "Covered by the Root Cap helping the root to penetrate soil particles.",
+     "Zone of absorption (Zone of root hairs)."
+    ],
+    "definitions": [
+     {
+      "term": "Phloem groups",
+      "definition": "usually separated from the xylem by a narrow zone of parenchyma (conduction parenchyma)."
+     },
+     {
+      "term": "Irregularly wedged wood",
+      "definition": "present due to the formation of one rarely two or more parenchymatous medullary rays."
+     },
+     {
+      "term": "Tertiary cambia",
+      "definition": "developed in the wide parenchymatous xylem in the form of circles, curves or concentric rings, producing only parenchyma on both sides, enclosing a few xylem vessels."
+     },
+     {
+      "term": "Phloem",
+      "definition": "weakly developed narrow-wedged ring around the xylem."
+     },
+     {
+      "term": "Abnormal bundles",
+      "definition": "produced in the pith in the form of radiating structure called Star spot."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Central, is enclosed in a single or many layered pericycle. The vascular bundles, formed of xylem and ______, are arranged in a circle and alternating in position so that each lies on different radius.",
+     "options": [
+      "adventitious",
+      "bears",
+      "phloem",
+      "called"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Central, is enclosed in a single or many layered pericycle. The vascular bundles, formed of xylem and phloem, are arranged in a circle and alternating in position so that each lies on different radius.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Tertiary cambia are ______ in the wide parenchymatous xylem in the form of circles, curves or concentric rings, producing only parenchyma on both sides, enclosing a few xylem vessels.",
+     "options": [
+      "adventitious",
+      "bears",
+      "called",
+      "developed"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Tertiary cambia are developed in the wide parenchymatous xylem in the form of circles, curves or concentric rings, producing only parenchyma on both sides, enclosing a few xylem vessels.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Cambium retains the stellate form & ONLY little secondary xylem, but very wide phloem, consistingmostly ______ with little amount of sieve tissue are produced.",
+     "options": [
+      "parenchyma",
+      "bears",
+      "called",
+      "adventitious"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Cambium retains the stellate form & ONLY little secondary xylem, but very wide phloem, consistingmostly parenchyma with little amount of sieve tissue are produced.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The rest of wide cortex is formed of parenchyma ______ which usually contains starch granules and sometimes calcium oxalate crystals.",
+     "options": [
+      "adventitious",
+      "cells",
+      "called",
+      "bears"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The rest of wide cortex is formed of parenchyma cells which usually contains starch granules and sometimes calcium oxalate crystals.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Carry out lateral branches ______ lateral roots, that are similar in structure & general character but differ in direction.",
+     "options": [
+      "adventitious",
+      "bears",
+      "called",
+      "hairs"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Carry out lateral branches called lateral roots, that are similar in structure & general character but differ in direction.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Irregularly wedged wood are present due to the formation of one rarely two or more parenchymatous ______ rays.",
+     "options": [
+      "adventitious",
+      "bears",
+      "hairs",
+      "medullary"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Irregularly wedged wood are present due to the formation of one rarely two or more parenchymatous medullary rays.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______, the outermost layer of which is the exodermis, thickened more or less thichened and occasionally lignified.",
+     "options": [
+      "Parenchymatous",
+      "Bears",
+      "Hairs",
+      "Adventitious"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Parenchymatous, the outermost layer of which is the exodermis, thickened more or less thichened and occasionally lignified.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Phloem groups are usually separated from the ______ by a narrow zone of parenchyma (conduction parenchyma).",
+     "options": [
+      "adventitious",
+      "xylem",
+      "hairs",
+      "bears"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Phloem groups are usually separated from the xylem by a narrow zone of parenchyma (conduction parenchyma).”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Phloem groups",
+     "back": "usually separated from the xylem by a narrow zone of parenchyma (conduction parenchyma).",
+     "kind": "definition"
+    },
+    {
+     "front": "Irregularly wedged wood",
+     "back": "present due to the formation of one rarely two or more parenchymatous medullary rays.",
+     "kind": "definition"
+    },
+    {
+     "front": "Tertiary cambia",
+     "back": "developed in the wide parenchymatous xylem in the form of circles, curves or concentric rings, producing only parenchyma on both sides, enclosing a few xylem vessels.",
+     "kind": "definition"
+    },
+    {
+     "front": "Phloem",
+     "back": "weakly developed narrow-wedged ring around the xylem.",
+     "kind": "definition"
+    },
+    {
+     "front": "Abnormal bundles",
+     "back": "produced in the pith in the form of radiating structure called Star spot.",
+     "kind": "definition"
+    },
+    {
+     "front": "Difference between ______ Root & Stem.",
+     "back": "Subterranean",
+     "kind": "cloze"
+    },
+    {
+     "front": "Sugars as in Squill & Gentian and thus, serve as storage ______.",
+     "back": "Organs",
+     "kind": "cloze"
+    },
+    {
+     "front": "Grow below the soil, downwards ______ water.",
+     "back": "Towards",
+     "kind": "cloze"
+    },
+    {
+     "front": "No buds but growing zone ______ root cap or calyptra.",
+     "back": "Called",
+     "kind": "cloze"
+    },
+    {
+     "front": "Carry out lateral branches called lateral roots, that are similar in ______ & general character but differ in direction.",
+     "back": "Structure",
+     "kind": "cloze"
+    },
+    {
+     "front": "Primary root: ______ into Tap root/Fibrous root.",
+     "back": "Developed",
+     "kind": "cloze"
+    },
+    {
+     "front": "They are ______, nearly above the soil.",
+     "back": "Adventitious",
+     "kind": "cloze"
+    },
+    {
+     "front": "It bears root hairs as ______ out- growths of the cells.",
+     "back": "Lateral",
+     "kind": "cloze"
+    },
+    {
+     "front": "______, the outermost layer of which is the exodermis, thickened more or less thichened and occasionally lignified.",
+     "back": "Parenchymatous",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 4
+  },
+  {
+   "id": "lecture-8-subterranean-organs",
+   "subject": "Pharmacognosy-II",
+   "title": "Pharmacognosy-II - Lecture 8 - Subterranean Organs 2",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 35,
+   "words": 542,
+   "driveId": "1h0qvbzXlYR6_VVtEnyukY0Y30wKf1jXl",
+   "driveUrl": "https://drive.google.com/file/d/1h0qvbzXlYR6_VVtEnyukY0Y30wKf1jXl/view",
+   "topics": [
+    "Fall Semestre 2026-2027",
+    "November 2026",
+    "Lecture 8",
+    "Pharm D",
+    "Lectures Outline",
+    "Ginger, Curcuma, Galengal, Valerian, Garlic",
+    "Gentian, Jalap, Sarsaparilla",
+    "Ipecacuanha, Calumba, Aconite, Rauwolfia, Colchicum"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "II. Subterranean containing volatile oils:.",
+     "Liquorice, Senega, Ginseng, Dioscorea, Rhubarb, Squill,.",
+     "V. Subterranean containing Other constituents:.",
+     "Deprived of its roots & outer dark tissues & known as unbleached.",
+     "Whitened by dusting with calcium carbonate or lime.",
+     "SO, LESS Susceptible to insect attacks."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Septate Non lignified fiber EXCEPT middle lamella.",
+       "Reticularly lignified xylem with associated pigment cells.",
+       "Pungent, phenolic, oily one of them principle (gives."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Antimicrobial due to phenolic content.",
+       "Dried rhizomes and roots of Valeriana officinalis, Family.",
+       "Valerianaceae, collected in Autumn &dried."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Long term storage of garlic.",
+       "It has powerful biological activity and highly interesting.",
+       "It is more stable than allicin."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Liqueritin, isoliquertin, rhamnoliquertin {yellow color}.",
+       "Powder + 66% H2SO4 (Orange red colour) (Triterenoids).",
+       "Demulcent & symptomatic relief of peptic ulcer."
+      ]
+     }
+    ],
+    "revision": [
+     "Septate Non lignified fiber EXCEPT middle lamella.",
+     "Reticularly lignified xylem with associated pigment cells.",
+     "Pungent, phenolic, oily one of them principle (gives.",
+     "Curcumin, a pungency) and crystalline yellow destroyed by Alkali substance.",
+     "Test for volatile oil by Sudan III.",
+     "Mix powder with a mix. of ether &.",
+     "Put a drop on a filter paper, a yellow color is produced.",
+     "Upon addition of boric acid, it will turn orange red."
+    ],
+    "definitions": []
+   },
+   "mcqs": [
+    {
+     "prompt": "Put a drop on a filter paper, a ______ color is produced.",
+     "options": [
+      "activity",
+      "yellow",
+      "dried",
+      "cells"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Put a drop on a filter paper, a yellow color is produced.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "It is a defensive compound produced by ______ under stress conditions .",
+     "options": [
+      "activity",
+      "cells",
+      "garlic",
+      "dried"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “It is a defensive compound produced by garlic under stress conditions .”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Active Constituents as ______ oil are removed by distillation.",
+     "options": [
+      "activity",
+      "cells",
+      "dried",
+      "volatile"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Active Constituents as volatile oil are removed by distillation.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "A ______ that improves the ability of organism to adapt to external and internal disturbances.",
+     "options": [
+      "substance",
+      "cells",
+      "dried",
+      "activity"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “A substance that improves the ability of organism to adapt to external and internal disturbances.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Tomex helps to maintain vitality and ______ and to increase mental and physical performance.",
+     "options": [
+      "cells",
+      "activity",
+      "family",
+      "dried"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Tomex helps to maintain vitality and activity and to increase mental and physical performance.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Deprived of its ______ & outer dark tissues & known as unbleached.",
+     "options": [
+      "cells",
+      "dried",
+      "roots",
+      "family"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Deprived of its roots & outer dark tissues & known as unbleached.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "______ root & root stock of Polygala senega, Family Polygalaceae.",
+     "options": [
+      "Cells",
+      "Family",
+      "Ginseng",
+      "Dried"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Dried root & root stock of Polygala senega, Family Polygalaceae.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Liquorice, Senega, ______, Dioscorea, Rhubarb, Squill, Gentian, Jalap, Sarsaparilla.",
+     "options": [
+      "Ginseng",
+      "Family",
+      "Phenolic",
+      "Cells"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Liquorice, Senega, Ginseng, Dioscorea, Rhubarb, Squill, Gentian, Jalap, Sarsaparilla.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Liquorice, Senega, ______, Dioscorea, Rhubarb, Squill,.",
+     "back": "Ginseng",
+     "kind": "cloze"
+    },
+    {
+     "front": "Pungent, ______, oily one of them principle (gives.",
+     "back": "Phenolic",
+     "kind": "cloze"
+    },
+    {
+     "front": "Curcumin, a pungency) and crystalline yellow destroyed by Alkali ______.",
+     "back": "Substance",
+     "kind": "cloze"
+    },
+    {
+     "front": "Test for ______ oil by Sudan III.",
+     "back": "Volatile",
+     "kind": "cloze"
+    },
+    {
+     "front": "Mix ______ with a mix. of ether &.",
+     "back": "Powder",
+     "kind": "cloze"
+    },
+    {
+     "front": "Put a drop on a filter paper, a ______ color is produced.",
+     "back": "Yellow",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ & chemical properties of the oil differs.",
+     "back": "Physical",
+     "kind": "cloze"
+    },
+    {
+     "front": "Dried rhizomes of Alpinia officinarum, ______ Zingiberaceae.",
+     "back": "Family",
+     "kind": "cloze"
+    },
+    {
+     "front": "When ______ is crushed or chopped.",
+     "back": "Garlic",
+     "kind": "cloze"
+    },
+    {
+     "front": "It has powerful biological ______ and highly interesting.",
+     "back": "Activity",
+     "kind": "cloze"
+    },
+    {
+     "front": "Liquorice, ______, Ginseng, Dioscorea, Rhubarb, Squill, Gentian, Jalap, Sarsaparilla.",
+     "back": "Senega",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ of rheumatoid arthritis as anti-inflammatory.",
+     "back": "Treatment",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 3
+  },
+  {
+   "id": "lecture-9-subterranean-organs",
+   "subject": "Pharmacognosy-II",
+   "title": "Pharmacognosy-II - Lecture 9 - Subterranean Organs 3",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 21,
+   "words": 362,
+   "driveId": "1NZcRMJ3cMc4ZbPdrmIZoNnk22U4XNfAX",
+   "driveUrl": "https://drive.google.com/file/d/1NZcRMJ3cMc4ZbPdrmIZoNnk22U4XNfAX/view",
+   "topics": [
+    "Fall Semestre 2026-2027",
+    "November 2026",
+    "Lecture 9",
+    "Pharm D",
+    "Lectures Outline",
+    "Ginger, Curcuma, Galengal, Valerian, Garlic",
+    "Gentian, Jalap, Sarsaparilla",
+    "Ipecacuanha, Calumba, Aconite, Rauwolfia, Colchicum"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "II. Subterranean containing volatile oils:.",
+     "Liquorice, Senega, Ginseng, Dioscorea, Rhubarb, Squill,.",
+     "V. Subterranean containing Other constituents:.",
+     "Dried roots & rhizomes of Dioscorea.",
+     "Dried roots & sometimes the rhizome of Smilax ornata (Jamaica.",
+     "Dried rhizome & big roots of Rheum palmatum, Rheum officinale deprived of most of the bark Except Rheum rhaponticum, Family."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Free aglycone: Chrysophanol, aloe emodin, rhein.",
+       "Glycosides (Gluco aloe-emodin & glucorhein).",
+       "Anthrones of chrysophanol, aloemodin & dianthrones of rhein."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Extract powder with alcohol, then examine one spot on filter paper under.",
+       "UV, a distinct blue fluorescence (indicate rhapontic rhubarb).",
+       "Cephaelis accuminata (Cartagena or Panama Ipeca), Family."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Yellow color appears which changes into red upon standing.",
+       "Ipecacuanha root has Three actions:.",
+       "The expectorant action is due to the irritant effect of emetine & cephaline on the GIT, which causes a reflex increase in the secretion of respiratory tract fluid."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Sclerides & vessels give red color with NH3.",
+       "Dried rhizome & roots of Rauwolfia serpentina,.",
+       "Treatment of insomnia, used as sedative & hypnotic."
+      ]
+     }
+    ],
+    "revision": [
+     "Free aglycone: Chrysophanol, aloe emodin, rhein.",
+     "Glycosides (Gluco aloe-emodin & glucorhein).",
+     "Anthrones of chrysophanol, aloemodin & dianthrones of rhein.",
+     "Heterodianthroes (palmidin A, B &C).",
+     "Boil powder with alc. KOH, filter, boil then with HCL,.",
+     "Shake with ether, separate the ether layer, then add NH3, rose red color in aqueous layer.",
+     "Yellow needle sublimate which dissolves in KOH gives red color.",
+     "Extract powder with alcohol, then examine one spot on filter paper under."
+    ],
+    "definitions": [
+     {
+      "term": "Roots",
+      "definition": "collected from soil by picking with a pointed stick, then dried in the sun."
+     },
+     {
+      "term": "The expectorant action",
+      "definition": "due to the irritant effect of emetine & cephaline on the GIT, which causes a reflex increase in the secretion of respiratory tract fluid."
+     },
+     {
+      "term": "As an emetic",
+      "definition": "Due to local irritation of the gastric mucosa, this produces reflex vomiting action."
+     },
+     {
+      "term": "Corms",
+      "definition": "often collected in early summer in June or July i.e."
+     },
+     {
+      "term": "Colchicum preparations",
+      "definition": "used to relieve the pain and inflammations and shorten the duration of acute gout but must be employed with caution."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "The expectorant ______ is due to the irritant effect of emetine & cephaline on the GIT, which causes a reflex increase in the secretion of respiratory tract fluid.",
+     "options": [
+      "chrysophanol",
+      "colchicum",
+      "action",
+      "collected"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “The expectorant action is due to the irritant effect of emetine & cephaline on the GIT, which causes a reflex increase in the secretion of respiratory tract fluid.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "______ preparations are used to relieve the pain and inflammations and shorten the duration of acute gout but must be employed with caution.",
+     "options": [
+      "Chrysophanol",
+      "Collected",
+      "Color",
+      "Colchicum"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Colchicum preparations are used to relieve the pain and inflammations and shorten the duration of acute gout but must be employed with caution.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "In the ______ of amoebic dysentery, emetine hydrochloride is given by injection and emetine & bismuth iodide by mouth.",
+     "options": [
+      "treatment",
+      "collected",
+      "color",
+      "chrysophanol"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “In the treatment of amoebic dysentery, emetine hydrochloride is given by injection and emetine & bismuth iodide by mouth.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Roots are ______ from soil by picking with a pointed stick, then dried in the sun.",
+     "options": [
+      "chrysophanol",
+      "collected",
+      "corms",
+      "color"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Roots are collected from soil by picking with a pointed stick, then dried in the sun.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ are often collected in early summer in June or July i.e.",
+     "options": [
+      "Chrysophanol",
+      "Color",
+      "Corms",
+      "Dioscorea"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Corms are often collected in early summer in June or July i.e.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "______ rhizome & big roots of Rheum palmatum, Rheum officinale deprived of most of the bark Except Rheum rhaponticum, Family.",
+     "options": [
+      "Chrysophanol",
+      "Color",
+      "Dioscorea",
+      "Dried"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Dried rhizome & big roots of Rheum palmatum, Rheum officinale deprived of most of the bark Except Rheum rhaponticum, Family.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Shake with ether, separate the ether layer, then add NH3, rose red ______ in aqueous layer.",
+     "options": [
+      "color",
+      "dioscorea",
+      "emetine",
+      "chrysophanol"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Shake with ether, separate the ether layer, then add NH3, rose red color in aqueous layer.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "As an emetic: Due to local irritation of the gastric mucosa, this produces ______ vomiting action.",
+     "options": [
+      "rhein",
+      "reflex",
+      "rhizome",
+      "rheum"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “As an emetic: Due to local irritation of the gastric mucosa, this produces reflex vomiting action.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Roots",
+     "back": "collected from soil by picking with a pointed stick, then dried in the sun.",
+     "kind": "definition"
+    },
+    {
+     "front": "The expectorant action",
+     "back": "due to the irritant effect of emetine & cephaline on the GIT, which causes a reflex increase in the secretion of respiratory tract fluid.",
+     "kind": "definition"
+    },
+    {
+     "front": "As an emetic",
+     "back": "Due to local irritation of the gastric mucosa, this produces reflex vomiting action.",
+     "kind": "definition"
+    },
+    {
+     "front": "Corms",
+     "back": "often collected in early summer in June or July i.e.",
+     "kind": "definition"
+    },
+    {
+     "front": "Colchicum preparations",
+     "back": "used to relieve the pain and inflammations and shorten the duration of acute gout but must be employed with caution.",
+     "kind": "definition"
+    },
+    {
+     "front": "Dried roots & sometimes the ______ of Smilax ornata (Jamaica.",
+     "back": "Rhizome",
+     "kind": "cloze"
+    },
+    {
+     "front": "Dried rhizome & big roots of Rheum palmatum, Rheum officinale deprived of most of the bark Except Rheum rhaponticum, ______.",
+     "back": "Family",
+     "kind": "cloze"
+    },
+    {
+     "front": "Boil ______ with alc. KOH, filter, boil then with HCL,.",
+     "back": "Powder",
+     "kind": "cloze"
+    },
+    {
+     "front": "Extract powder with alcohol, then examine one spot on ______ paper under.",
+     "back": "Filter",
+     "kind": "cloze"
+    },
+    {
+     "front": "The expectorant action is due to the irritant effect of ______ & cephaline on the GIT, which causes a reflex increase in the secretion of respiratory tract fluid.",
+     "back": "Emetine",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "lecture-10-unorganized-drugs",
+   "subject": "Pharmacognosy-II",
+   "title": "Pharmacognosy-II - Lecture 10 - Unorganized Drugs",
+   "kind": "lecture",
+   "category": "lectures",
+   "pages": 40,
+   "words": 1630,
+   "driveId": "1Ea2_pQb7rfska6dzLklrBCTkPqoLCxQb",
+   "driveUrl": "https://drive.google.com/file/d/1Ea2_pQb7rfska6dzLklrBCTkPqoLCxQb/view",
+   "topics": [
+    "Fall Semestre 2026-2027",
+    "November 2026",
+    "Pharm D",
+    "Unorganized Drugs",
+    "Unorganized Drugs",
+    "Unorganized Drugs",
+    "Dried Latex: Opium",
+    "Dried Extracts: Agar, Gelatin, Catechu"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "They are either mixtures of chemical substances or decomposition products of substances that are originally present in the biological source of the drug.",
+     "Derived from parts of plants or animals.",
+     "Obtained by some process of extraction such as incision, decoction and expression.",
+     "Mostly solids, but some are semi-solids or fluids such as oils and balsams.",
+     "No cellular or definite structures.",
+     "They are obtained from plants or animal either:."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Natural secretion e.g. Myrrh & beeswax.",
+       "Extraction with certain solvent e.g.",
+       "Incision e.g. Gums and opium."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Used to treat constipation by increasing the moisture of stool producing a laxative effect – Bulk laxative.",
+       "In research labs, in the preparation of culture media.",
+       "Boil I g of agar powder with 100 ml of water then cool to form a stiff gel."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Prepare an aqueous soln. by boiling in water followed by filteration:.",
+       "Borax Test for Anthranols: Add 0.2 g of borax to 5 ml of the aloe soln. and boil. Pour few drops of this soln. to a test tube of water, a green florescence is produced.",
+       "Modified Borntrager’s test for C-glycosides: Heat the powder with few drops Fe Cl3 and dil. HCl. Filter, cool and extract with benzene and allow to separate. Add."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Color is brownish yellow to reddish brown and is covered with grayish or yellow dust.",
+       "Myrrh contains 7-17% volatile oil having the characteristic odor of myrrh containing terpenes, sesquiterpenes and eugenol.",
+       "Used for sore throats and gingivitis as well as mild inflammatory skin problems for its antibacterial and antifungal."
+      ]
+     }
+    ],
+    "revision": [
+     "Natural secretion e.g. Myrrh & beeswax.",
+     "Extraction with certain solvent e.g.",
+     "Incision e.g. Gums and opium.",
+     "Resin: Colophony, Guiacum b) Oleoresin: Mastic, Copaiba c) Oleogumresin: Myrrh, Asafoetida, Galbanum d) Balsams: Benzoin, Balsam Peru.",
+     "Oils and Fats: Olive oil, Almond oil.",
+     "It is an emulsion or suspension in which:.",
+     "Latex is usually produced in laticifers tissues.",
+     "Opium contains about 30 different alkaloids, (belonging to different chemical groups) which some of which are combined with meconic acid, others with sulfuric acid and some as free alkaloids."
+    ],
+    "definitions": [
+     {
+      "term": "Resin",
+      "definition": "Colophony, Guiacum b) Oleoresin: Mastic, Copaiba c) Oleogumresin: Myrrh, Asafoetida, Galbanum d) Balsams: Benzoin, Balsam Peru."
+     },
+     {
+      "term": "The remaining alkaloids",
+      "definition": "present in very small quantities constituting together rather more than 1% of the drug."
+     },
+     {
+      "term": "Codeine",
+      "definition": "(5 X LESS potent than morphine)."
+     },
+     {
+      "term": "Algae",
+      "definition": "collected and spread out to dry."
+     },
+     {
+      "term": "The decoction",
+      "definition": "put in boxes and left to cool and dry to form a jelly which is finally cut by knives into strips or bars and dried."
+     },
+     {
+      "term": "Agar",
+      "definition": "insoluble in cold water but swells to form a mucilagenous mass."
+     },
+     {
+      "term": "Origin",
+      "definition": "It is a mixture of gel-forming proteins obtained by treating certain animal tissues, particularly skin and bones with hot water."
+     },
+     {
+      "term": "Aloes",
+      "definition": "the solid residue obtained by the evaporation of the liquid which drains from transversely cut leaves of several Aloe species Family Liliaceae."
+     },
+     {
+      "term": "The juice",
+      "definition": "present in enlarged pericyclic cells just beneath the epidermis."
+     },
+     {
+      "term": "Sources",
+      "definition": "Aloe vera which is well known in Africa."
+     },
+     {
+      "term": "Aloe gel",
+      "definition": "composed of polysaccharides, vitamins and minerals and is used in cosmetic purposes (Aloe vera products) for its emollient, moisturizing and healing properties."
+     },
+     {
+      "term": "The colophony oleoresin",
+      "definition": "produced by the trees in schizogenous ducts and is greatly increased by injury."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Borax Test for Anthranols: Add 0.2 g of borax to 5 ml of the aloe soln. and boil. Pour few ______ of this soln. to a test tube of water, a green florescence is produced.",
+     "options": [
+      "acids",
+      "drops",
+      "alkaloids",
+      "alcohol"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Borax Test for Anthranols: Add 0.2 g of borax to 5 ml of the aloe soln. and boil. Pour few drops of this soln. to a test tube of water, a green florescence is produced.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Shake an ______ of freshly powdered colophony in petroleum ether and filter. Shake the filtrate with an equal volume of dil. Copper acetate, a bright blue green colour is produced in the organic layer.",
+     "options": [
+      "acids",
+      "alcohol",
+      "amount",
+      "alkaloids"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Shake an amount of freshly powdered colophony in petroleum ether and filter. Shake the filtrate with an equal volume of dil. Copper acetate, a bright blue green colour is produced in the organic layer.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The 2 principal constituents are agarose (the neutral galactose polymer free from sulphate ion), responsible for the gel strength of agar and agaropectin (the sulphonated ______) responsible for making its viscosity.",
+     "options": [
+      "acids",
+      "alcohol",
+      "alkaloids",
+      "polysaccharide"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “The 2 principal constituents are agarose (the neutral galactose polymer free from sulphate ion), responsible for the gel strength of agar and agaropectin (the sulphonated polysaccharide) responsible for making its viscosity.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The ______ is put in boxes and left to cool and dry to form a jelly which is finally cut by knives into strips or bars and dried.",
+     "options": [
+      "decoction",
+      "alcohol",
+      "alkaloids",
+      "acids"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The decoction is put in boxes and left to cool and dry to form a jelly which is finally cut by knives into strips or bars and dried.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The Aloe gel is composed of polysaccharides, vitamins and minerals and is used in cosmetic purposes (Aloe vera ______) for its emollient, moisturizing and healing properties.",
+     "options": [
+      "plants",
+      "products",
+      "powder",
+      "potent"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The Aloe gel is composed of polysaccharides, vitamins and minerals and is used in cosmetic purposes (Aloe vera products) for its emollient, moisturizing and healing properties.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "To a 1% soln. of ______ in acetic anhydride, add an amount of sulphuric acid, a bright purplish-red colour is produced rapidly changing to violet.",
+     "options": [
+      "cases",
+      "color",
+      "colophony",
+      "colour"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “To a 1% soln. of colophony in acetic anhydride, add an amount of sulphuric acid, a bright purplish-red colour is produced rapidly changing to violet.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "It is the dried mucilagenous substance prepared from evaporating the ______ decoction of Gelidium species Family Gelidiaeae and bother closely related allied red algae.",
+     "options": [
+      "acids",
+      "alcohol",
+      "alkaloids",
+      "aqueous"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “It is the dried mucilagenous substance prepared from evaporating the aqueous decoction of Gelidium species Family Gelidiaeae and bother closely related allied red algae.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Aloes is the solid residue obtained by the evaporation of the liquid which drains from transversely cut leaves of several Aloe species ______ Liliaceae.",
+     "options": [
+      "Family",
+      "Followed",
+      "Formed",
+      "Filter"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Aloes is the solid residue obtained by the evaporation of the liquid which drains from transversely cut leaves of several Aloe species Family Liliaceae.”",
+     "difficulty": "hard"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Resin",
+     "back": "Colophony, Guiacum b) Oleoresin: Mastic, Copaiba c) Oleogumresin: Myrrh, Asafoetida, Galbanum d) Balsams: Benzoin, Balsam Peru.",
+     "kind": "definition"
+    },
+    {
+     "front": "The remaining alkaloids",
+     "back": "present in very small quantities constituting together rather more than 1% of the drug.",
+     "kind": "definition"
+    },
+    {
+     "front": "Codeine",
+     "back": "(5 X LESS potent than morphine).",
+     "kind": "definition"
+    },
+    {
+     "front": "Algae",
+     "back": "collected and spread out to dry.",
+     "kind": "definition"
+    },
+    {
+     "front": "The decoction",
+     "back": "put in boxes and left to cool and dry to form a jelly which is finally cut by knives into strips or bars and dried.",
+     "kind": "definition"
+    },
+    {
+     "front": "Agar",
+     "back": "insoluble in cold water but swells to form a mucilagenous mass.",
+     "kind": "definition"
+    },
+    {
+     "front": "Origin",
+     "back": "It is a mixture of gel-forming proteins obtained by treating certain animal tissues, particularly skin and bones with hot water.",
+     "kind": "definition"
+    },
+    {
+     "front": "Aloes",
+     "back": "the solid residue obtained by the evaporation of the liquid which drains from transversely cut leaves of several Aloe species Family Liliaceae.",
+     "kind": "definition"
+    },
+    {
+     "front": "The juice",
+     "back": "present in enlarged pericyclic cells just beneath the epidermis.",
+     "kind": "definition"
+    },
+    {
+     "front": "Sources",
+     "back": "Aloe vera which is well known in Africa.",
+     "kind": "definition"
+    },
+    {
+     "front": "Aloe gel",
+     "back": "composed of polysaccharides, vitamins and minerals and is used in cosmetic purposes (Aloe vera products) for its emollient, moisturizing and healing properties.",
+     "kind": "definition"
+    },
+    {
+     "front": "The colophony oleoresin",
+     "back": "produced by the trees in schizogenous ducts and is greatly increased by injury.",
+     "kind": "definition"
+    },
+    {
+     "front": "They are either mixtures of chemical substances or decomposition ______ of substances that are originally present in the biological source of the drug.",
+     "back": "Products",
+     "kind": "cloze"
+    },
+    {
+     "front": "Derived from parts of ______ or animals.",
+     "back": "Plants",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 10
+  },
+  {
+   "id": "herbs-studyguide",
+   "subject": "Pharmacognosy-II",
+   "title": "Pharmacognosy-II - Herbs Study Guide",
+   "kind": "sheet",
+   "category": "summaries",
+   "pages": 12,
+   "words": 2937,
+   "driveId": "1oZeesKbYBdyJlrVcqaKX80J7Smaz4EPF",
+   "driveUrl": "https://drive.google.com/file/d/1oZeesKbYBdyJlrVcqaKX80J7Smaz4EPF/view",
+   "topics": [
+    "(Hyoscyamus, Vinca, Lobelia)",
+    "Ephedrine (Ephedra)",
+    "Labiatae (Lamiaceae)",
+    "Labiatae (Lamiaceae)",
+    "Brown (Phaeophyta)",
+    "Green (Chlorophyta)",
+    "Red (Rhodophyta)",
+    "Sponges (Phylum Porifera)"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Herbs: Study Guide for Lectures 1 – 4.",
+     "How to revise from this guide (smart route).",
+     "Round 1 (fast, ~30 min): read Part A (high-yield cheat sheet + master tables + exam traps). This is what examiners love to ask.",
+     "Round 2: read the lecture summaries in Part B, plant by plant, and tick off each plant's 5 things: origin/family, morphology/microscopy, constituents, uses, test.",
+     "Round 3: do the MCQ booklet (separate PDF) with the answers covered. Every wrong answer: go back to the matching table row.",
+     "Last night: re-read only Part A and the tests table."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Chemical structures are left out on purpose, as requested.",
+       "Part A – Cheat sheet.",
+       "Master table of all herbs."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Menthol crystals + few drops vanillin/H2SO4.",
+       "Thymol crystals + 1 ml glacial acetic acid + few drops conc. H2SO4.",
+       "Creamy white turbidity / ppt."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Quadrangular, green to dark purple, nearly glabrous.",
+       "Circular, greyish-brown or purplish, hairy.",
+       "Opposite decussate, petiolate, ovate-lanceolate, acute apex, sharply serrate, green with purplish tinge."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Sedative in hysteria and mania.",
+       "Analgesic in neuralgia (narcotic but not addictive like morphine).",
+       "Relief of nausea + vomiting caused by chemotherapy."
+      ]
+     }
+    ],
+    "revision": [
+     "Chemical structures are left out on purpose, as requested.",
+     "Part A – Cheat sheet.",
+     "Master table of all herbs.",
+     "Part B – Lecture 1 (intro, quick).",
+     "Lecture 2 (volatile oil + alkaloid herbs).",
+     "Lecture 3 (cannabis, misc herbs, ergot).",
+     "A1. 25 facts you must know cold.",
+     "Pharmacognosy herb = tender part of the plant axis (stem) + leaves, flowers & fruits. Botany: non-woody, non-permanent stem that dies after fruiting."
+    ],
+    "definitions": [
+     {
+      "term": "Herbs",
+      "definition": "Study Guide for Lectures 1 – 4."
+     },
+     {
+      "term": "Last night",
+      "definition": "re-read only Part A and the tests table."
+     },
+     {
+      "term": "Chemical structures",
+      "definition": "left out on purpose, as requested."
+     },
+     {
+      "term": "Life duration",
+      "definition": "annual = monocarpic, no reserve food."
+     },
+     {
+      "term": "Mentha",
+      "definition": "Labiatae, quadrangular herbaceous stem, sharply serrate leaves, menthol."
+     },
+     {
+      "term": "Thyme",
+      "definition": "circular fruticose stem, entire leaves, thymol + carvacrol."
+     },
+     {
+      "term": "Cannabis",
+      "definition": "tops of female plant (higher THC)."
+     },
+     {
+      "term": "Ergot",
+      "definition": "ergometrine = oxytocic / postpartum hemorrhage."
+     },
+     {
+      "term": "Ergotism",
+      "definition": "gangrenous (St Anthony's fire) vs nervous/convulsive. Tests: sclererythrin (reddish violet) and Van Urk."
+     },
+     {
+      "term": "Marines",
+      "definition": "brine shrimp toxicity = classic first screen."
+     },
+     {
+      "term": "Compounds",
+      "definition": "water-insoluble → extract with organic solvent."
+     },
+     {
+      "term": "Seaweeds",
+      "definition": "Protista, not plants: brown (fucoxanthin, cold), green (chlorophyll, warm, most common), red."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "The true producer is the gram-negative Pseudoalteromonas living on them. A potent guanidine neurotoxin, Na+ channel blocker: binds voltage-gated Na+ channels, blocks Na+ entry, so no action potentials, no nerve messages, no muscle contraction. Now made by Wex Pharmaceuticals, approved by Health Canada as Halneuron for ______ pain at very low concentration.",
+     "options": [
+      "cannabidiol",
+      "cancer",
+      "carminative",
+      "cannabis"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The true producer is the gram-negative Pseudoalteromonas living on them. A potent guanidine neurotoxin, Na+ channel blocker: binds voltage-gated Na+ channels, blocks Na+ entry, so no action potentials, no nerve messages, no muscle contraction. Now made by Wex Pharmaceuticals, approved by Health Canada as Halneuron for cancer pain at very low concentration.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Oceans cover >70% of the earth: a rich source of bioactive products. Before the early 1970s there was no SCUBA diving or submarines, so ______ natural products is a modern science (late 1970s).",
+     "options": [
+      "margin",
+      "marianum",
+      "marine",
+      "marijuana"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Oceans cover >70% of the earth: a rich source of bioactive products. Before the early 1970s there was no SCUBA diving or submarines, so marine natural products is a modern science (late 1970s).”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Round 1 (fast, ~30 min): read Part A (high-yield cheat sheet + ______ tables + exam traps). This is what examiners love to ask.",
+     "options": [
+      "margin",
+      "marianum",
+      "marijuana",
+      "master"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Round 1 (fast, ~30 min): read Part A (high-yield cheat sheet + master tables + exam traps). This is what examiners love to ask.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "Thyme stem kind: slide L2 says ______, L1 says suffruticose. Depth sickness in slide L4 is called.",
+     "options": [
+      "fruticose",
+      "fibres",
+      "filter",
+      "female"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Thyme stem kind: slide L2 says fruticose, L1 says suffruticose. Depth sickness in slide L4 is called.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Those from lysergic acid are physiologically ______. Ergot should yield about 0.15% total alkaloids calculated as ergotoxine.",
+     "options": [
+      "acute",
+      "active",
+      "alkaloid",
+      "aerial"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Those from lysergic acid are physiologically active. Ergot should yield about 0.15% total alkaloids calculated as ergotoxine.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Beam's test (petroleum ______ → alc. KOH → violet-red) is specific to cannabidiol, NOT THC.",
+     "options": [
+      "belladonna",
+      "blood",
+      "benzene",
+      "brown"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Beam's test (petroleum benzene → alc. KOH → violet-red) is specific to cannabidiol, NOT THC.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Seaweeds are Protista, not plants: ______ (fucoxanthin, cold), green (chlorophyll, warm, most common), red.",
+     "options": [
+      "belladonna",
+      "blood",
+      "bundles",
+      "brown"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Seaweeds are Protista, not plants: brown (fucoxanthin, cold), green (chlorophyll, warm, most common), red.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "The ______ are water insoluble. Extraction: homogenize sample, extract with a suitable organic solvent.",
+     "options": [
+      "compounds",
+      "cannabinoids",
+      "cannabis",
+      "cannabidiol"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The compounds are water insoluble. Extraction: homogenize sample, extract with a suitable organic solvent.”",
+     "difficulty": "medium"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Herbs",
+     "back": "Study Guide for Lectures 1 – 4.",
+     "kind": "definition"
+    },
+    {
+     "front": "Last night",
+     "back": "re-read only Part A and the tests table.",
+     "kind": "definition"
+    },
+    {
+     "front": "Chemical structures",
+     "back": "left out on purpose, as requested.",
+     "kind": "definition"
+    },
+    {
+     "front": "Life duration",
+     "back": "annual = monocarpic, no reserve food.",
+     "kind": "definition"
+    },
+    {
+     "front": "Mentha",
+     "back": "Labiatae, quadrangular herbaceous stem, sharply serrate leaves, menthol.",
+     "kind": "definition"
+    },
+    {
+     "front": "Thyme",
+     "back": "circular fruticose stem, entire leaves, thymol + carvacrol.",
+     "kind": "definition"
+    },
+    {
+     "front": "Cannabis",
+     "back": "tops of female plant (higher THC).",
+     "kind": "definition"
+    },
+    {
+     "front": "Ergot",
+     "back": "ergometrine = oxytocic / postpartum hemorrhage.",
+     "kind": "definition"
+    },
+    {
+     "front": "Ergotism",
+     "back": "gangrenous (St Anthony's fire) vs nervous/convulsive. Tests: sclererythrin (reddish violet) and Van Urk.",
+     "kind": "definition"
+    },
+    {
+     "front": "Marines",
+     "back": "brine shrimp toxicity = classic first screen.",
+     "kind": "definition"
+    },
+    {
+     "front": "Compounds",
+     "back": "water-insoluble → extract with organic solvent.",
+     "kind": "definition"
+    },
+    {
+     "front": "Seaweeds",
+     "back": "Protista, not plants: brown (fucoxanthin, cold), green (chlorophyll, warm, most common), red.",
+     "kind": "definition"
+    },
+    {
+     "front": "Round 1 (fast, ~30 min): read Part A (high-yield cheat sheet + ______ tables + exam traps). This is what examiners love to ask.",
+     "back": "Master",
+     "kind": "cloze"
+    },
+    {
+     "front": "Round 2: read the lecture summaries in Part B, plant by plant, and tick off each plant's 5 things: origin/family, morphology/microscopy, ______, uses, test.",
+     "back": "Constituents",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 18
+  },
+  {
+   "id": "barks-studyguide",
+   "subject": "Pharmacognosy-II",
+   "title": "Pharmacognosy-II - Barks Study Guide",
+   "kind": "sheet",
+   "category": "summaries",
+   "pages": 10,
+   "words": 2355,
+   "driveId": "1wj6dQxXpo-kfg0CApQFLXGrL0oiNkRfd",
+   "driveUrl": "https://drive.google.com/file/d/1wj6dQxXpo-kfg0CApQFLXGrL0oiNkRfd/view",
+   "topics": [
+    "Quillaia, Salix, Hamamelis, Wood: Quassia & Guaiacum, Galls)",
+    "Cinnamon /",
+    "Cinnamon /",
+    "Cinnamon /",
+    "Cascara /",
+    "Cinnamon (Ceylon)",
+    "Cassia (Chinese)",
+    "Wood (Lignum)"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Barks, Woods & Galls: Study Guide for Lectures 5 – 6.",
+     "How to revise from this guide (smart route).",
+     "Round 1 (fast): Part A: cheat sheet, master table, chemical tests (name + colour only), exam traps.",
+     "Round 2: Part B: lecture summaries drug by drug. For each drug tick 5 things: origin/family, shape/microscopy, constituents, uses, test.",
+     "Round 3: the MCQ booklet (separate PDF) with the answers covered.",
+     "For every mistake go back to the table row."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Last night: re-read Part A only.",
+       "Chemical tests list only the test name and the colour/result, with a note where the slide gives one.",
+       "Part B: Lecture 5 (intro to barks, Cinchona, Pomegranate, Cinnamon & Cassia)."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Dried stem bark of Rhamnus purshianus.",
+       "Laxative/purgative (stimulates muscular coat of large intestine).",
+       "Contraindicated in pregnancy, lactation, children, GIT inflammation, obstruction."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Removal: longitudinal incisions followed by horizontal ones, with a knife (wood may be present).",
+       "Drying: sun heat (natural) or artificial heat.",
+       "Decortication: removal of cork, secondary cortex or whole tissues outside the 2ry phloem. Why? (1) they contain low % or no active constituents."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Sacred bark, cascara sagrada, buckthorn.",
+       "Alder buckthorn bark, black alder bark.",
+       "Anthraquinone glycosides: cascarosides A, B."
+      ]
+     }
+    ],
+    "revision": [
+     "Last night: re-read Part A only.",
+     "Chemical tests list only the test name and the colour/result, with a note where the slide gives one.",
+     "Part B: Lecture 5 (intro to barks, Cinchona, Pomegranate, Cinnamon & Cassia).",
+     "Lecture 6 (Cascara & Frangula,.",
+     "A1. 28 facts you must know cold.",
+     "Bark = all tissues outside the cambium of woody plants. Wood (lignum) = all tissues inside the cambium.",
+     "Complete bark = all layers present.",
+     "Incomplete bark = any layer removed (Quillaia is incomplete: inner bark only)."
+    ],
+    "definitions": [
+     {
+      "term": "The cortex",
+      "definition": "the main source of active ingredients (alkaloids in Cinchona, volatile oil in Cinnamon, saponins in Quillaia, anthraquinones in Cascara)."
+     },
+     {
+      "term": "Cinchona tests",
+      "definition": "sublimation → reddish fumes (cinchona red)."
+     },
+     {
+      "term": "Cinnamon uses",
+      "definition": "antispasmodic, carminative, flavouring, aromatic antiseptic (eugenol)."
+     },
+     {
+      "term": "Cascara",
+      "definition": "cascarosides A, B + free anthraquinones."
+     },
+     {
+      "term": "Frangula",
+      "definition": "glucofrangulin + frangulin + free anthraquinone."
+     },
+     {
+      "term": "Cascara contraindications",
+      "definition": "pregnancy, lactation, children, inflammatory GIT conditions, intestinal obstruction."
+     },
+     {
+      "term": "Quillaia uses",
+      "definition": "emulsifying agent, foaming agent, expectorant (low dose), shampoos/anti-dandruff, manufacture of cortisone and sex hormones."
+     },
+     {
+      "term": "Sapwood",
+      "definition": "outer, lighter, living, conducts water (Quassia). Heartwood: inner, darker, dead, support only, vessels blocked by resin (Guaiacum)."
+     },
+     {
+      "term": "Vessels types",
+      "definition": "annular, spiral, reticulate, pitted. Tyloses = parenchyma outgrowth through pits blocking a vessel."
+     },
+     {
+      "term": "Eugenol",
+      "definition": "present in cinnamon, absent in cassia."
+     },
+     {
+      "term": "Cinnamon",
+      "definition": "quill, yellowish brown, warm sweet, eugenol present, aldehyde 65%, fibres <30 µ, starch."
+     },
+     {
+      "term": "Root bark",
+      "definition": "cambium in pericycle, no lenticels, no epiphytes, thinner. Stem bark: thicker, lenticels, epiphytes."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "The fresh bark is unsuitable (causes gripping and nausea). During storage enzymatic hydrolysis and oxidation modify the ______ constituents and thus the cathartic activity.",
+     "options": [
+      "anthraquinone",
+      "alkaloids",
+      "anthraquinones",
+      "aldehyde"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “The fresh bark is unsuitable (causes gripping and nausea). During storage enzymatic hydrolysis and oxidation modify the anthraquinone constituents and thus the cathartic activity.”",
+     "difficulty": "hard"
+    },
+    {
+     "prompt": "The cortex is the main source of ______ ingredients (alkaloids in Cinchona, volatile oil in Cinnamon, saponins in Quillaia, anthraquinones in Cascara).",
+     "options": [
+      "agent",
+      "active",
+      "alkaloids",
+      "aldehyde"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “The cortex is the main source of active ingredients (alkaloids in Cinchona, volatile oil in Cinnamon, saponins in Quillaia, anthraquinones in Cascara).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Pharmacology: salicin is converted by intestinal flora to salicylic acid. Uses: ______, rheumatic ailments, headaches, common cold/influenza, analgesic for headache and toothache.",
+     "options": [
+      "family",
+      "ferric",
+      "fever",
+      "fibres"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Pharmacology: salicin is converted by intestinal flora to salicylic acid. Uses: fever, rheumatic ailments, headaches, common cold/influenza, analgesic for headache and toothache.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Quassia family is Simaroubaceae (slide: Simarubaceae). ______/Cinnamon/Hamamelis names as on slides. Pomegranate family: Punicaceae (as on slide).",
+     "options": [
+      "Cambium",
+      "Cascara",
+      "Cascarosides",
+      "Cinchona"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Quassia family is Simaroubaceae (slide: Simarubaceae). Cinchona/Cinnamon/Hamamelis names as on slides. Pomegranate family: Punicaceae (as on slide).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ = deeply concave on the inner side. Recurved = concave side is the outer side.",
+     "options": [
+      "Channeled",
+      "Cascara",
+      "Cascarosides",
+      "Cambium"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Channeled = deeply concave on the inner side. Recurved = concave side is the outer side.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Incomplete bark = any layer removed (Quillaia is incomplete: ______ bark only).",
+     "options": [
+      "incomplete",
+      "inner",
+      "inside",
+      "insect"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Incomplete bark = any layer removed (Quillaia is incomplete: inner bark only).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Quercus infectoria (Fagaceae). Galls are collected before the ______ of the insect.",
+     "options": [
+      "emerald",
+      "epiphytes",
+      "escape",
+      "eugenol"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Quercus infectoria (Fagaceae). Galls are collected before the escape of the insect.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Their ______ and number are used to distinguish the bark type.",
+     "options": [
+      "salicin",
+      "salicylic",
+      "salix",
+      "shape"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Their shape and number are used to distinguish the bark type.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "The cortex",
+     "back": "the main source of active ingredients (alkaloids in Cinchona, volatile oil in Cinnamon, saponins in Quillaia, anthraquinones in Cascara).",
+     "kind": "definition"
+    },
+    {
+     "front": "Cinchona tests",
+     "back": "sublimation → reddish fumes (cinchona red).",
+     "kind": "definition"
+    },
+    {
+     "front": "Cinnamon uses",
+     "back": "antispasmodic, carminative, flavouring, aromatic antiseptic (eugenol).",
+     "kind": "definition"
+    },
+    {
+     "front": "Cascara",
+     "back": "cascarosides A, B + free anthraquinones.",
+     "kind": "definition"
+    },
+    {
+     "front": "Frangula",
+     "back": "glucofrangulin + frangulin + free anthraquinone.",
+     "kind": "definition"
+    },
+    {
+     "front": "Cascara contraindications",
+     "back": "pregnancy, lactation, children, inflammatory GIT conditions, intestinal obstruction.",
+     "kind": "definition"
+    },
+    {
+     "front": "Quillaia uses",
+     "back": "emulsifying agent, foaming agent, expectorant (low dose), shampoos/anti-dandruff, manufacture of cortisone and sex hormones.",
+     "kind": "definition"
+    },
+    {
+     "front": "Sapwood",
+     "back": "outer, lighter, living, conducts water (Quassia). Heartwood: inner, darker, dead, support only, vessels blocked by resin (Guaiacum).",
+     "kind": "definition"
+    },
+    {
+     "front": "Vessels types",
+     "back": "annular, spiral, reticulate, pitted. Tyloses = parenchyma outgrowth through pits blocking a vessel.",
+     "kind": "definition"
+    },
+    {
+     "front": "Eugenol",
+     "back": "present in cinnamon, absent in cassia.",
+     "kind": "definition"
+    },
+    {
+     "front": "Cinnamon",
+     "back": "quill, yellowish brown, warm sweet, eugenol present, aldehyde 65%, fibres <30 µ, starch.",
+     "kind": "definition"
+    },
+    {
+     "front": "Root bark",
+     "back": "cambium in pericycle, no lenticels, no epiphytes, thinner. Stem bark: thicker, lenticels, epiphytes.",
+     "kind": "definition"
+    },
+    {
+     "front": "Round 1 (fast): Part A: cheat sheet, master table, ______ tests (name + colour only), exam traps.",
+     "back": "Chemical",
+     "kind": "cloze"
+    },
+    {
+     "front": "Round 2: Part B: lecture summaries drug by drug. For each drug tick 5 things: origin/family, shape/microscopy, ______, uses, test.",
+     "back": "Constituents",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 15
+  },
+  {
+   "id": "herbs-mastertable",
+   "subject": "Pharmacognosy-II",
+   "title": "Pharmacognosy-II - Herbs Master Table",
+   "kind": "sheet",
+   "category": "summaries",
+   "pages": 2,
+   "words": 319,
+   "driveId": "1iKfQw3kzMJ0u8d4-qzPH2Cu6v2QtEa4R",
+   "driveUrl": "https://drive.google.com/file/d/1iKfQw3kzMJ0u8d4-qzPH2Cu6v2QtEa4R/view",
+   "topics": [
+    "Hypericum (St"
+   ],
+   "ready": false,
+   "summary": {
+    "keyPoints": [
+     "Main use of the constituents.",
+     "Volatile oil: free menthol, menthol esters, menthone.",
+     "Menthol/oil: spasmolytic (colonic spasm, bowel irritability.",
+     "Enteric-coated capsules), carminative, digestive, respiratory decongestant.",
+     "Locally cooling/anesthetic (stimulates cold nerves).",
+     "Volatile oil: phenols thymol and carvacrol."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Thymol/carvacrol: antimicrobial, anthelmintic, expectorant (whooping cough, bronchitis).",
+       "Volatile oil rich in sesquiterpenes and triterpenes.",
+       "Smooth muscle relaxant: renal colic and removal of ureteric stones."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Vincristine: acute lymphoid leukemia in children.",
+       "Piperidine alkaloids: mainly lobeline (liquid), lobelanine, lobelanidine.",
+       "Lobelic acid, resin, gum, vit A & C, Mn."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Anti-inflammatory in MS and epilepsy.",
+       "Rutin: strengthens capillaries, improves circulation (hands/feet), chronic venous insufficiency, varicose veins.",
+       "Silymarin (flavonoid complex): flavonolignans silybin, isosilybin, silychristin, silydianin."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Ergometrine: oxytocic, reduces postpartum hemorrhage.",
+       "Cytarabine (Ara-C, Cytosar-U): cytosine nucleoside.",
+       "Vidarabine (Ara-A, Vira-A): adenine nucleoside."
+      ]
+     }
+    ],
+    "revision": [
+     "Thymol/carvacrol: antimicrobial, anthelmintic, expectorant (whooping cough, bronchitis).",
+     "Volatile oil rich in sesquiterpenes and triterpenes.",
+     "Smooth muscle relaxant: renal colic and removal of ureteric stones.",
+     "Volatile oil rich in citral (geranial + neral).",
+     "Diuretic, emmenagogue, stomachic, anti-emetic, sedative, carminative, antirheumatic.",
+     "Tropane alkaloids, mostly hyoscyamine, hyoscine, atropine.",
+     "Parasympatholytic: antispasmodic in intestinal/biliary colic, relieves gripping of purgatives (senna), asthma bronchodilator.",
+     "Catharanthus roseus (Vinca rosea) (Apocynaceae)."
+    ],
+    "definitions": [
+     {
+      "term": "Smooth muscle relaxant",
+      "definition": "renal colic and removal of ureteric stones."
+     },
+     {
+      "term": "Smooth muscle relaxant (parasympatholytic)",
+      "definition": "antispasmodic in intestinal/biliary colic, relieves gripping of purgatives (senna), asthma bronchodilator."
+     },
+     {
+      "term": "Lobeline",
+      "definition": "spasmodic asthma, chronic bronchitis, anti-smoking (nicotine substitute), lobeline HCl injection = respiratory stimulant for newborns."
+     },
+     {
+      "term": "Phenylalkylamine alkaloids",
+      "definition": "ephedrine, pseudoephedrine, isoephedrine, L-methylephedrine, nor-isoephedrine, methyl-isoephedrine."
+     },
+     {
+      "term": "Phenylalkylamine alkaloids (sympathomimetic)",
+      "definition": "bronchodilator (longer than adrenaline, oral), nasal decongestant, thermogenic (weight loss)."
+     },
+     {
+      "term": "Rutin",
+      "definition": "strengthens capillaries, improves circulation (hands/feet), chronic venous insufficiency, varicose veins."
+     },
+     {
+      "term": "Silymarin",
+      "definition": "antioxidant, hepatitis and cirrhosis (alcohol/drugs), antidote for mushroom poisoning."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Lobeline: spasmodic asthma, chronic bronchitis, anti-smoking (nicotine substitute), lobeline HCl injection = respiratory ______ for newborns.",
+     "options": [
+      "stimulant",
+      "lobeline",
+      "menthol",
+      "alkaloids"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Lobeline: spasmodic asthma, chronic bronchitis, anti-smoking (nicotine substitute), lobeline HCl injection = respiratory stimulant for newborns.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "THC/______: sedative (hysteria, mania), analgesic (neuralgia), anti-emetic in chemotherapy, appetite stimulant (AIDS), CNS stimulant.",
+     "options": [
+      "alkaloids",
+      "resin",
+      "menthol",
+      "lobeline"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “THC/resin: sedative (hysteria, mania), analgesic (neuralgia), anti-emetic in chemotherapy, appetite stimulant (AIDS), CNS stimulant.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ oil rich in citral (geranial + neral).",
+     "options": [
+      "Alkaloids",
+      "Lobeline",
+      "Volatile",
+      "Menthol"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Volatile oil rich in citral (geranial + neral).”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Smooth muscle relaxant",
+     "back": "renal colic and removal of ureteric stones.",
+     "kind": "definition"
+    },
+    {
+     "front": "Smooth muscle relaxant (parasympatholytic)",
+     "back": "antispasmodic in intestinal/biliary colic, relieves gripping of purgatives (senna), asthma bronchodilator.",
+     "kind": "definition"
+    },
+    {
+     "front": "Lobeline",
+     "back": "spasmodic asthma, chronic bronchitis, anti-smoking (nicotine substitute), lobeline HCl injection = respiratory stimulant for newborns.",
+     "kind": "definition"
+    },
+    {
+     "front": "Phenylalkylamine alkaloids",
+     "back": "ephedrine, pseudoephedrine, isoephedrine, L-methylephedrine, nor-isoephedrine, methyl-isoephedrine.",
+     "kind": "definition"
+    },
+    {
+     "front": "Phenylalkylamine alkaloids (sympathomimetic)",
+     "back": "bronchodilator (longer than adrenaline, oral), nasal decongestant, thermogenic (weight loss).",
+     "kind": "definition"
+    },
+    {
+     "front": "Rutin",
+     "back": "strengthens capillaries, improves circulation (hands/feet), chronic venous insufficiency, varicose veins.",
+     "kind": "definition"
+    },
+    {
+     "front": "Silymarin",
+     "back": "antioxidant, hepatitis and cirrhosis (alcohol/drugs), antidote for mushroom poisoning.",
+     "kind": "definition"
+    },
+    {
+     "front": "______ oil: free menthol, menthol esters, menthone.",
+     "back": "Volatile",
+     "kind": "cloze"
+    },
+    {
+     "front": "______/oil: spasmolytic (colonic spasm, bowel irritability.",
+     "back": "Menthol",
+     "kind": "cloze"
+    },
+    {
+     "front": "Tropane ______, mostly hyoscyamine, hyoscine, atropine.",
+     "back": "Alkaloids",
+     "kind": "cloze"
+    },
+    {
+     "front": "Lobeline: spasmodic asthma, chronic bronchitis, anti-smoking (nicotine substitute), lobeline HCl injection = respiratory ______ for newborns.",
+     "back": "Stimulant",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "barks-mastertable",
+   "subject": "Pharmacognosy-II",
+   "title": "Pharmacognosy-II - Barks Master Table",
+   "kind": "sheet",
+   "category": "summaries",
+   "pages": 2,
+   "words": 246,
+   "driveId": "1cxI5Y6e0QHDO4pOco8-Vpefr34LUv-oE",
+   "driveUrl": "https://drive.google.com/file/d/1cxI5Y6e0QHDO4pOco8-Vpefr34LUv-oE/view",
+   "topics": [
+    "Cinnamon (Ceylon)",
+    "Cinchona /",
+    "Cinnamon / Cassia",
+    "Cinnamon / Cassia",
+    "Cinnamon / Cassia",
+    "Cascara / Frangula"
+   ],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Barks, woods and galls master table: drug.",
+     "Main use of the constituents.",
+     "Ledgeriana + C. calisaya (yellow),.",
+     "Quinoline alkaloids (~30, total = totaquine): quinine + quinidine, cinchonine + cinchonidine (stereoisomer pairs).",
+     "Salts of quinic acid + cinchotannic acid (condensed tannins → cinchona red).",
+     "Cinchonine + cinchonidine: antirheumatic, antipyretic."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Anthelmintic (tapeworm), astringent, ↓cardiac risk factors, antioxidant.",
+       "Stem bark of coppiced shoots, cortex mostly removed.",
+       "Volatile oil: cinnamic aldehyde (65%) + eugenol."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Higher % condensed tannins, mucilage.",
+       "Same uses as cinnamon (more astringent and mucilaginous).",
+       "Anthraquinone glycosides: cascarosides A, B."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Saponin glycosides (10%): quillajic acid, quillaia-sapotoxin.",
+       "Emulsifying + foaming agent, expectorant (low dose), shampoos/anti-dandruff, manufacture of cortisone + sex hormones.",
+       "Bark of 2-3 year-old branches."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Bitter principles: picrasmin, quassin, neoquassin.",
+       "Parasiticide (head + body lice).",
+       "Local antibacterial (sore throat mouthwash), fungistatic, respiratory complaints, chronic gout/rheumatism (folk), bed sores."
+      ]
+     }
+    ],
+    "revision": [
+     "Anthelmintic (tapeworm), astringent, ↓cardiac risk factors, antioxidant.",
+     "Stem bark of coppiced shoots, cortex mostly removed.",
+     "Volatile oil: cinnamic aldehyde (65%) + eugenol.",
+     "Volatile oil: antispasmodic (mild GIT cramps), antiflatulent, carminative, flavouring, aromatic antiseptic (eugenol).",
+     "Total extract: warming stimulant, emmenagogue.",
+     "Volatile oil: cinnamic aldehyde (80%), NO eugenol.",
+     "Higher % condensed tannins, mucilage.",
+     "Same uses as cinnamon (more astringent and mucilaginous)."
+    ],
+    "definitions": [
+     {
+      "term": "Volatile oil",
+      "definition": "antispasmodic (mild GIT cramps), antiflatulent, carminative, flavouring, aromatic antiseptic (eugenol)."
+     },
+     {
+      "term": "Volatile oil (contraindicated)",
+      "definition": "pregnancy, lactation, children, GIT inflammation, obstruction."
+     },
+     {
+      "term": "Volatile oil (topical)",
+      "definition": "inflammatory skin conditions (acne), hemorrhoids, varicose veins."
+     }
+    ]
+   },
+   "mcqs": [
+    {
+     "prompt": "Quinoline alkaloids (~30, total = totaquine): quinine + quinidine, cinchonine + ______ (stereoisomer pairs).",
+     "options": [
+      "cinchonine",
+      "cinchonidine",
+      "condensed",
+      "cinnamic"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Quinoline alkaloids (~30, total = totaquine): quinine + quinidine, cinchonine + cinchonidine (stereoisomer pairs).”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "______ antibacterial (sore throat mouthwash), fungistatic, respiratory complaints, chronic gout/rheumatism (folk), bed sores.",
+     "options": [
+      "Aldehyde",
+      "Antioxidant",
+      "Local",
+      "Astringent"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Local antibacterial (sore throat mouthwash), fungistatic, respiratory complaints, chronic gout/rheumatism (folk), bed sores.”",
+     "difficulty": "medium"
+    },
+    {
+     "prompt": "Salts of quinic acid + cinchotannic acid (______ tannins → cinchona red).",
+     "options": [
+      "cinchonine",
+      "cinnamic",
+      "colour",
+      "condensed"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Salts of quinic acid + cinchotannic acid (condensed tannins → cinchona red).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Volatile oil: antispasmodic (mild GIT cramps), antiflatulent, carminative, flavouring, aromatic antiseptic (______).",
+     "options": [
+      "eugenol",
+      "antioxidant",
+      "astringent",
+      "aldehyde"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Volatile oil: antispasmodic (mild GIT cramps), antiflatulent, carminative, flavouring, aromatic antiseptic (eugenol).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Same uses as cinnamon (more ______ and mucilaginous).",
+     "options": [
+      "aldehyde",
+      "astringent",
+      "cinchonine",
+      "antioxidant"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Same uses as cinnamon (more astringent and mucilaginous).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "______ (up to 10%): gallic acid + hamamelitannin.",
+     "options": [
+      "Aldehyde",
+      "Antioxidant",
+      "Tannins",
+      "Cinchonine"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Tannins (up to 10%): gallic acid + hamamelitannin.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Topical: inflammatory skin conditions (acne), ______, varicose veins.",
+     "options": [
+      "aldehyde",
+      "antioxidant",
+      "cinchonine",
+      "hemorrhoids"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Topical: inflammatory skin conditions (acne), hemorrhoids, varicose veins.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Local astringent (piles, hemorrhoids), alkaloid poisoning, ______, anti-inflammatory.",
+     "options": [
+      "antioxidant",
+      "cinchonine",
+      "cinnamic",
+      "aldehyde"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Local astringent (piles, hemorrhoids), alkaloid poisoning, antioxidant, anti-inflammatory.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Volatile oil",
+     "back": "antispasmodic (mild GIT cramps), antiflatulent, carminative, flavouring, aromatic antiseptic (eugenol).",
+     "kind": "definition"
+    },
+    {
+     "front": "Volatile oil (contraindicated)",
+     "back": "pregnancy, lactation, children, GIT inflammation, obstruction.",
+     "kind": "definition"
+    },
+    {
+     "front": "Volatile oil (topical)",
+     "back": "inflammatory skin conditions (acne), hemorrhoids, varicose veins.",
+     "kind": "definition"
+    },
+    {
+     "front": "Salts of quinic acid + cinchotannic acid (______ tannins → cinchona red).",
+     "back": "Condensed",
+     "kind": "cloze"
+    },
+    {
+     "front": "Anthelmintic (tapeworm), ______, ↓cardiac risk factors, antioxidant.",
+     "back": "Astringent",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ oil: cinnamic aldehyde (65%) + eugenol.",
+     "back": "Volatile",
+     "kind": "cloze"
+    },
+    {
+     "front": "Volatile oil: antispasmodic (mild GIT cramps), antiflatulent, carminative, flavouring, aromatic antiseptic (______).",
+     "back": "Eugenol",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ (up to 10%): gallic acid + hamamelitannin.",
+     "back": "Tannins",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "anomalous-root-comparison",
+   "subject": "Pharmacognosy-II",
+   "title": "Pharmacognosy-II - Anomalous Root Comparison",
+   "kind": "sheet",
+   "category": "summaries",
+   "pages": 1,
+   "words": 103,
+   "driveId": "1W4xArkHmCK9VC7r6tvQsfmxW8DxfP-zS",
+   "driveUrl": "https://drive.google.com/file/d/1W4xArkHmCK9VC7r6tvQsfmxW8DxfP-zS/view",
+   "topics": [],
+   "ready": true,
+   "summary": {
+    "keyPoints": [
+     "Anomalous Structure of Roots – Comparison.",
+     "Small dense xylem, weak phloem, starchy phelloderm.",
+     "Tertiary cambia as circles and curves.",
+     "Well-developed xylem and interxylary phloem.",
+     "Keel and irregularly wedged xylem.",
+     "Stellate cambium, little xylem, wide phloem, wide medullary rays, welldeveloped pith."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "Tertiary cambia in the xylem as circles, curves or concentric rings.",
+       "Well developed, main part of root."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Mostly parenchyma with scattered vessel groups.",
+       "Weakly developed, narrowwedged ring around xylem."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Only parenchyma produced on both sides of tertiary cambia.",
+       "Several abnormal islands of interxylary phloem."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Abnormal at one place → external ridge (keel).",
+       "Mostly parenchyma, little sieve tissue."
+      ]
+     }
+    ],
+    "revision": [
+     "Tertiary cambia in the xylem as circles, curves or concentric rings.",
+     "Well developed, main part of root.",
+     "Mostly parenchyma with scattered vessel groups.",
+     "Weakly developed, narrowwedged ring around xylem.",
+     "Only parenchyma produced on both sides of tertiary cambia.",
+     "Several abnormal islands of interxylary phloem.",
+     "Abnormal at one place → external ridge (keel).",
+     "Mostly parenchyma, little sieve tissue."
+    ],
+    "definitions": []
+   },
+   "mcqs": [
+    {
+     "prompt": "Stellate cambium, ______ xylem, wide phloem, wide medullary rays, welldeveloped pith.",
+     "options": [
+      "abnormal",
+      "little",
+      "circles",
+      "cambia"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Stellate cambium, little xylem, wide phloem, wide medullary rays, welldeveloped pith.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Tertiary ______ in the xylem as circles, curves or concentric rings.",
+     "options": [
+      "abnormal",
+      "circles",
+      "cambia",
+      "curves"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Tertiary cambia in the xylem as circles, curves or concentric rings.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Only ______ produced on both sides of tertiary cambia.",
+     "options": [
+      "abnormal",
+      "circles",
+      "curves",
+      "parenchyma"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Only parenchyma produced on both sides of tertiary cambia.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "______ at one place → external ridge (keel).",
+     "options": [
+      "Abnormal",
+      "Curves",
+      "Developed",
+      "Circles"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Abnormal at one place → external ridge (keel).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Small dense xylem, weak ______, starchy phelloderm.",
+     "options": [
+      "circles",
+      "phloem",
+      "developed",
+      "curves"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Small dense xylem, weak phloem, starchy phelloderm.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Tertiary cambia as ______ and curves.",
+     "options": [
+      "curves",
+      "developed",
+      "circles",
+      "interxylary"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Tertiary cambia as circles and curves.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Well ______, main part of root.",
+     "options": [
+      "curves",
+      "interxylary",
+      "medullary",
+      "developed"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Well developed, main part of root.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "______ parenchyma with scattered vessel groups.",
+     "options": [
+      "Mostly",
+      "Interxylary",
+      "Medullary",
+      "Curves"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Mostly parenchyma with scattered vessel groups.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Small dense xylem, weak ______, starchy phelloderm.",
+     "back": "Phloem",
+     "kind": "cloze"
+    },
+    {
+     "front": "______ cambia as circles and curves.",
+     "back": "Tertiary",
+     "kind": "cloze"
+    },
+    {
+     "front": "Tertiary ______ in the xylem as circles, curves or concentric rings.",
+     "back": "Cambia",
+     "kind": "cloze"
+    },
+    {
+     "front": "Mostly ______ with scattered vessel groups.",
+     "back": "Parenchyma",
+     "kind": "cloze"
+    }
+   ],
+   "readingMinutes": 2
+  },
+  {
+   "id": "herbs-chemical-tests",
+   "subject": "Pharmacognosy-II",
+   "title": "Pharmacognosy-II - Herbs Chemical Tests",
+   "kind": "sheet",
+   "category": "summaries",
+   "pages": 9,
+   "words": 0,
+   "driveId": "1FYBA2aC-m8zbteijQEeO9658ZzM4jfxW",
+   "driveUrl": "https://drive.google.com/file/d/1FYBA2aC-m8zbteijQEeO9658ZzM4jfxW/view",
+   "topics": [],
+   "ready": false
+  },
+  {
+   "id": "pharmacognosy-ii-practical-manual",
+   "subject": "Pharmacognosy-II",
+   "title": "Pharmacognosy-II - Practical Manual",
+   "kind": "practical",
+   "category": "practical",
+   "pages": 19,
+   "words": 5,
+   "driveId": "1c0lyVpnZZvbXSc9EAvG_TjtpBRkvAcFb",
+   "driveUrl": "https://drive.google.com/file/d/1c0lyVpnZZvbXSc9EAvG_TjtpBRkvAcFb/view",
+   "topics": [
+    "Department: Pharmacognosy",
+    "Laboratory Number: …………………………………",
+    "Colchicum Corm"
+   ],
+   "ready": false
+  },
+  {
+   "id": "cogno-ii-practical-sheet-revision",
+   "subject": "Pharmacognosy-II",
+   "title": "Pharmacognosy-II - Practical Sheet Revision",
+   "kind": "practical",
+   "category": "practical",
+   "pages": 14,
+   "words": 80,
+   "driveId": "1phpqpE4qZHQhwNeDH5EdKvIWr6JNkRJA",
+   "driveUrl": "https://drive.google.com/file/d/1phpqpE4qZHQhwNeDH5EdKvIWr6JNkRJA/view",
+   "topics": [
+    "PHARMACOGNOSY · PRACTICAL SHEET",
+    "PART 01",
+    "Unorganized Drugs",
+    "Cinnamon & Cassia",
+    "Gum Tragacanth",
+    "Gum Acacia",
+    "PART 02",
+    "Labiaceous Hair"
+   ],
+   "ready": false,
+   "summary": {
+    "keyPoints": [
+     "Two subsidiary cells, common wall at right angles to the guard cells.",
+     "Rounded apex lumen funnel-shaped pits.",
+     "In phloroglucinol + conc. HCl.",
+     "Phloem fibers & Isodiametric sclereides.",
+     "Reticulated xylem vessels (Non lignified).",
+     "Bordered pitted xylem vessels (lignified)."
+    ],
+    "sections": [
+     {
+      "title": "Key ideas 1",
+      "points": [
+       "NH3 test persistent froth for 10 mins canary yellow colour.",
+       "Cherry red / rose-red color."
+      ]
+     },
+     {
+      "title": "Key ideas 2",
+      "points": [
+       "Picric acid a canary yellow ppt.",
+       "Biuret's Test a violet color."
+      ]
+     },
+     {
+      "title": "Key ideas 3",
+      "points": [
+       "Barium chloride test white ppt (barium sulfate).",
+       "Gum Tragacanth deep blue color."
+      ]
+     },
+     {
+      "title": "Key ideas 4",
+      "points": [
+       "Olive green to blue color."
+      ]
+     }
+    ],
+    "revision": [
+     "NH3 test persistent froth for 10 mins canary yellow colour.",
+     "Cherry red / rose-red color.",
+     "Picric acid a canary yellow ppt.",
+     "Biuret's Test a violet color.",
+     "Barium chloride test white ppt (barium sulfate).",
+     "Gum Tragacanth deep blue color.",
+     "Olive green to blue color."
+    ],
+    "definitions": []
+   },
+   "mcqs": [
+    {
+     "prompt": "NH3 test persistent froth for 10 mins ______ yellow colour.",
+     "options": [
+      "barium",
+      "cells",
+      "canary",
+      "color"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “NH3 test persistent froth for 10 mins canary yellow colour.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Picric acid a canary ______ ppt.",
+     "options": [
+      "barium",
+      "cells",
+      "color",
+      "yellow"
+     ],
+     "answer": 3,
+     "explanation": "From the lecture: “Picric acid a canary yellow ppt.”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Reticulated xylem vessels (Non ______).",
+     "options": [
+      "lignified",
+      "cells",
+      "color",
+      "barium"
+     ],
+     "answer": 0,
+     "explanation": "From the lecture: “Reticulated xylem vessels (Non lignified).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Bordered pitted xylem ______ (lignified).",
+     "options": [
+      "barium",
+      "vessels",
+      "color",
+      "cells"
+     ],
+     "answer": 1,
+     "explanation": "From the lecture: “Bordered pitted xylem vessels (lignified).”",
+     "difficulty": "easy"
+    },
+    {
+     "prompt": "Cherry red / rose-red ______.",
+     "options": [
+      "barium",
+      "cells",
+      "color",
+      "xylem"
+     ],
+     "answer": 2,
+     "explanation": "From the lecture: “Cherry red / rose-red color.”",
+     "difficulty": "easy"
+    }
+   ],
+   "cards": [],
    "readingMinutes": 2
   },
   {
