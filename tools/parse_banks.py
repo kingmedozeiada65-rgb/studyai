@@ -16,6 +16,8 @@ import sys
 Q_NUM_ONLY = re.compile(r"^(\d{1,3})[.)]?$")
 Q_NUM_STEM = re.compile(r"^(\d{1,3})[.)]\s+(\S.*)$")
 OPTION = re.compile(r"^([A-D])[).]\s*(.*)$")
+Q_NUM_SPACE = re.compile(r"^(\d{1,3})\s+([A-Z(].{4,})$")
+KEY_LECTURE = re.compile(r"^Answers?\s*·\s*Lecture\s+(\d+)", re.I)
 LECTURE = re.compile(r"^(Lecture\s+\d+.*|Section\b.*|Answers?\s*·.*)$", re.I)
 KEY_HEAD = re.compile(r"^(answer key|answers?\b.*|#\s*Ans|.*Correct answer.*)$", re.I)
 
@@ -38,7 +40,7 @@ def parse_questions(lines):
     i = 0
     while i < len(lines):
         raw = lines[i].strip()
-        if not raw:
+        if not raw or " | " in raw or re.match(r"^\d+\s*/\s*\d+$", raw):
             i += 1
             continue
         if LECTURE.match(raw) and not Q_NUM_STEM.match(raw):
@@ -59,6 +61,12 @@ def parse_questions(lines):
             stem = " ".join(buf)
         else:
             m = Q_NUM_STEM.match(raw)
+            if not m:
+                m2 = Q_NUM_SPACE.match(raw)
+                if m2:
+                    nxt = next((l.strip() for l in lines[i + 1:] if l.strip()), "")
+                    if OPTION.match(nxt):
+                        m = m2
             if m and len(raw) < 400:
                 num = int(m.group(1))
                 stem = m.group(2).strip()
@@ -96,13 +104,24 @@ def parse_questions(lines):
 
 
 def parse_key(lines):
-    """Two shapes: '12. B – note' inline, or a table of number / letter / note."""
-    answers, i = {}, 0
+    """Returns (flat answers, answers per lecture). Two shapes: '12. B – note'
+    inline, or a table of number / letter / note. Banks that restart numbering
+    each lecture also restart the key each lecture, so they are kept apart."""
+    answers, per_lecture, current, i = {}, {}, None, 0
     while i < len(lines):
         s = lines[i].strip()
+        ml = KEY_LECTURE.match(s)
+        if ml:
+            current = int(ml.group(1))
+            per_lecture.setdefault(current, {})
+            i += 1
+            continue
         m = re.match(r"^(\d{1,3})[.)]?\s*([A-D])\s*[–\-—:.]?\s*(.*)$", s)
         if m and len(s) < 400:
-            answers[int(m.group(1))] = {"letter": m.group(2), "note": m.group(3).strip()}
+            entry = {"letter": m.group(2), "note": m.group(3).strip()}
+            answers[int(m.group(1))] = entry
+            if current is not None:
+                per_lecture[current][int(m.group(1))] = entry
             i += 1
             continue
         m = Q_NUM_ONLY.match(s)
@@ -121,24 +140,36 @@ def parse_key(lines):
                         if lines[j].strip():
                             note.append(lines[j].strip())
                         j += 1
-                    answers[num] = {"letter": letter, "note": " ".join(note).strip()}
+                    entry = {"letter": letter, "note": " ".join(note).strip()}
+                    answers[num] = entry
+                    if current is not None:
+                        per_lecture[current][num] = entry
                     i = j
                     continue
         i += 1
-    return answers
+    return answers, per_lecture
 
 
 def build(path):
     lines = read_lines(path)
     qlines, klines = split_question_and_key(lines)
     sections = parse_questions(qlines)
-    answers = parse_key(klines)
-    # numbering restarts per lecture in some banks, so answers are consumed in order
+    answers, per_lecture = parse_key(klines)
     ordered = [q for s in sections for q in s["questions"]]
     matched = 0
-    if answers:
+    if per_lecture:
+        for sec in sections:
+            ml = re.search(r"Lecture\s+(\d+)", sec["title"])
+            table = per_lecture.get(int(ml.group(1)), {}) if ml else {}
+            for q in sec["questions"]:
+                a = table.get(q["num"])
+                if a:
+                    q["answer"] = "ABCD".index(a["letter"])
+                    q["explanation"] = a["note"]
+                    matched += 1
+    elif answers:
         keys = sorted(answers)
-        if len(keys) >= len(ordered) * 0.9 and keys[0] == 1:
+        if keys and len(keys) >= len(ordered) * 0.9 and keys[0] == 1:
             for q in ordered:
                 a = answers.get(q["num"])
                 if a:

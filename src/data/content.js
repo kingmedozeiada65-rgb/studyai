@@ -461,24 +461,24 @@ export default {
     {
      "prompt": "Source: Lecture 1 – ______ disturbances, Prof. Marwa Mosaad (slides 3–10: normal circulation, hyperaemia & congestion, lt/rt ventricular failure, systemic venous congestion, oedema). Thrombosis and everything after it are outside this map.",
      "options": [
-      "Arterioles",
+      "Circulatory",
       "Blood",
       "Capillaries",
-      "Circulatory"
+      "Arterioles"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Source: Lecture 1 – Circulatory disturbances, Prof. Marwa Mosaad (slides 3–10: normal circulation, hyperaemia & congestion, lt/rt ventricular failure, systemic venous congestion, oedema). Thrombosis and everything after it are outside this map.”",
      "difficulty": "hard"
     },
     {
      "prompt": "SELF-TEST — ______ answer is on the slides above cover the page and answer from memory.",
      "options": [
+      "arterioles",
       "every",
-      "blood",
       "capillaries",
-      "arterioles"
+      "blood"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “SELF-TEST — every answer is on the slides above cover the page and answer from memory.”",
      "difficulty": "medium"
     },
@@ -486,11 +486,11 @@ export default {
      "prompt": "Which generalized oedema is most ______ in the face & eye lids, and which as ascites?",
      "options": [
       "arterioles",
+      "blood",
       "obvious",
-      "capillaries",
-      "blood"
+      "capillaries"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Which generalized oedema is most obvious in the face & eye lids, and which as ascites?”",
      "difficulty": "medium"
     },
@@ -499,34 +499,34 @@ export default {
      "options": [
       "arterioles",
       "capillaries",
-      "blood",
-      "congestion"
+      "congestion",
+      "blood"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Congestion: is passive hyperaemia due to engorgement of veins and venules by blood.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Define hyperaemia and ______. Which one is active and which is passive?",
      "options": [
-      "arterioles",
+      "congestion",
       "capillaries",
       "failure",
-      "congestion"
+      "arterioles"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Define hyperaemia and congestion. Which one is active and which is passive?”",
      "difficulty": "easy"
     },
     {
      "prompt": "Physiological: in skeletal & cardiac muscles in ______ artery muscular exercise, in GIT after eating.",
      "options": [
+      "arterioles",
       "pulmonary",
-      "capillaries",
       "failure",
-      "arterioles"
+      "capillaries"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Physiological: in skeletal & cardiac muscles in pulmonary artery muscular exercise, in GIT after eating.”",
      "difficulty": "medium"
     },
@@ -534,11 +534,11 @@ export default {
      "prompt": "Name the two types of venous congestion and the side of heart ______ behind each.",
      "options": [
       "arterioles",
+      "capillaries",
       "failure",
-      "heart",
-      "capillaries"
+      "heart"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Name the two types of venous congestion and the side of heart failure behind each.”",
      "difficulty": "medium"
     },
@@ -547,10 +547,10 @@ export default {
      "options": [
       "arterioles",
       "capillaries",
-      "systemic",
-      "heart"
+      "heart",
+      "systemic"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “If the right ventricle fails → systemic venous lymphatic obstruction as in elephantiasis.”",
      "difficulty": "medium"
     }
@@ -730,24 +730,24 @@ export default {
     {
      "prompt": "When total WBC ______ is high, the rise can reflect malignant myeloblasts rather than functioning WBCs.",
      "options": [
-      "count",
+      "anemia",
       "blood",
       "deficiency",
-      "anemia"
+      "count"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “When total WBC count is high, the rise can reflect malignant myeloblasts rather than functioning WBCs.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Iron handling: Diet → stomach → duodenal absorption → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone ______ (RBC synthesis).",
      "options": [
-      "anemia",
       "marrow",
+      "blood",
       "deficiency",
-      "blood"
+      "anemia"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Iron handling: Diet → stomach → duodenal absorption → transferrin → liver/spleen storage (ferritin or hemosiderin) or bone marrow (RBC synthesis).”",
      "difficulty": "medium"
     },
@@ -755,11 +755,11 @@ export default {
      "prompt": "Clinical: Weakness from ______, sore beefy tongue, CNS defects. Subacute combined degeneration of the spinal cord.",
      "options": [
       "blood",
-      "deficiency",
       "anemia",
-      "granulocyte"
+      "granulocyte",
+      "deficiency"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Clinical: Weakness from anemia, sore beefy tongue, CNS defects. Subacute combined degeneration of the spinal cord.”",
      "difficulty": "medium"
     },
@@ -768,34 +768,34 @@ export default {
      "options": [
       "deficiency",
       "granulocyte",
-      "infection",
-      "blood"
+      "blood",
+      "infection"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Reduced oxygen-carrying capacity of blood due to fewer RBCs or lower hemoglobin (Hb) concentration.”",
      "difficulty": "medium"
     },
     {
      "prompt": "______: Koilonychia (spoon-shaped nails), cheilosis (cracks at mouth corners), smooth atrophic tongue.",
      "options": [
-      "Severe",
+      "Deficiency",
       "Granulocyte",
       "Infection",
-      "Deficiency"
+      "Severe"
      ],
-     "answer": 0,
+     "answer": 3,
      "explanation": "From the lecture: “Severe: Koilonychia (spoon-shaped nails), cheilosis (cracks at mouth corners), smooth atrophic tongue.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Severe ______ loss: Agranulocytosis. Clinical: Infection risk, chills, fever, fatigue, ulcers.",
      "options": [
-      "deficiency",
       "granulocyte",
+      "infection",
       "neutrophilia",
-      "infection"
+      "deficiency"
      ],
-     "answer": 1,
+     "answer": 0,
      "explanation": "From the lecture: “Severe granulocyte loss: Agranulocytosis. Clinical: Infection risk, chills, fever, fatigue, ulcers.”",
      "difficulty": "easy"
     },
@@ -803,11 +803,11 @@ export default {
      "prompt": "Bacterial ______. A marked reactive rise may be a leukemoid reaction.",
      "options": [
       "deficiency",
-      "neutrophilia",
       "infection",
-      "reactive"
+      "reactive",
+      "neutrophilia"
      ],
-     "answer": 2,
+     "answer": 1,
      "explanation": "From the lecture: “Bacterial infection. A marked reactive rise may be a leukemoid reaction.”",
      "difficulty": "easy"
     },
@@ -816,10 +816,10 @@ export default {
      "options": [
       "Deficiency",
       "Reactive",
-      "Shift",
-      "Neutrophilia"
+      "Neutrophilia",
+      "Shift"
      ],
-     "answer": 3,
+     "answer": 2,
      "explanation": "From the lecture: “Leukocytosis: ↑ WBC count. Neutrophilia: ↑ neutrophils (a granulocyte).”",
      "difficulty": "easy"
     }
@@ -1274,23 +1274,23 @@ export default {
      "prompt": "______ of lung tissue due to the presence of intra-alveolar inflammatory exudate of infective origin.",
      "options": [
       "Blood",
-      "Consolidation",
+      "Children",
       "Exudate",
-      "Children"
+      "Consolidation"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Consolidation of lung tissue due to the presence of intra-alveolar inflammatory exudate of infective origin.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Systemic effect: exotoxin spreads in the ______ → injury to different organs.",
      "options": [
-      "children",
-      "exudate",
       "blood",
-      "inflammation"
+      "exudate",
+      "inflammation",
+      "children"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Systemic effect: exotoxin spreads in the blood → injury to different organs.”",
      "difficulty": "easy"
     },
@@ -1298,23 +1298,23 @@ export default {
      "prompt": "Microscopic: bronchi, bronchioles and adjacent alveoli full of suppurative ______.",
      "options": [
       "children",
-      "inflammation",
+      "exudate",
       "multiple",
-      "exudate"
+      "inflammation"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Microscopic: bronchi, bronchioles and adjacent alveoli full of suppurative exudate.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Diffuse suppurative ______ of the tonsil and surrounding tissue.",
      "options": [
-      "inflammation",
+      "children",
       "multiple",
-      "pseudomembrane",
-      "children"
+      "inflammation",
+      "pseudomembrane"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Diffuse suppurative inflammation of the tonsil and surrounding tissue.”",
      "difficulty": "easy"
     },
@@ -1322,23 +1322,23 @@ export default {
      "prompt": "Local effect: ______ in the upper respiratory tract (URT).",
      "options": [
       "children",
-      "pseudomembrane",
+      "multiple",
       "spread",
-      "multiple"
+      "pseudomembrane"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Local effect: pseudomembrane in the upper respiratory tract (URT).”",
      "difficulty": "easy"
     },
     {
      "prompt": "Acute ______ = Group A betahemolytic streptococci (most common).",
      "options": [
-      "children",
-      "multiple",
       "tonsillitis",
-      "spread"
+      "multiple",
+      "spread",
+      "children"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Acute tonsillitis = Group A betahemolytic streptococci (most common).”",
      "difficulty": "easy"
     },
@@ -1346,23 +1346,23 @@ export default {
      "prompt": "Yellowish dots on the ______ = acute follicular tonsillitis.",
      "options": [
       "children",
-      "multiple",
+      "tonsil",
       "spread",
-      "tonsil"
+      "multiple"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Yellowish dots on the tonsil = acute follicular tonsillitis.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Diphtheria = C. diphtheriae, droplet, ______, incubation 1–7 days.",
      "options": [
-      "children",
+      "multiple",
       "spread",
-      "suppurative",
-      "multiple"
+      "children",
+      "suppurative"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Diphtheria = C. diphtheriae, droplet, children, incubation 1–7 days.”",
      "difficulty": "easy"
     }
@@ -1529,24 +1529,24 @@ export default {
     {
      "prompt": "Greater curvature / non-antral ______ are more likely duodenum and jejunum due to excess gastrin secretion by a tumor.",
      "options": [
-      "blood",
+      "ulcers",
       "cancer",
       "colon",
-      "ulcers"
+      "blood"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Greater curvature / non-antral ulcers are more likely duodenum and jejunum due to excess gastrin secretion by a tumor.”",
      "difficulty": "medium"
     },
     {
      "prompt": "It is the most ______ cause of esophagitis.",
      "options": [
+      "blood",
       "common",
-      "cancer",
       "colon",
-      "blood"
+      "cancer"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “It is the most common cause of esophagitis.”",
      "difficulty": "easy"
     },
@@ -1554,11 +1554,11 @@ export default {
      "prompt": "Esophageal squamous ______ is prone to acid.",
      "options": [
       "blood",
+      "cancer",
       "epithelium",
-      "colon",
-      "cancer"
+      "colon"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “Esophageal squamous epithelium is prone to acid.”",
      "difficulty": "easy"
     },
@@ -1567,34 +1567,34 @@ export default {
      "options": [
       "Blood",
       "Cancer",
-      "Duodenal",
-      "Colon"
+      "Colon",
+      "Duodenal"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Duodenal ulcer pain occurs about 3 hours after meals and may wake the patient from sleep.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Duodenal ulcer → pain relieved by food, and pain may occur 3 ______ after meals.",
      "options": [
-      "blood",
+      "hours",
       "cancer",
       "colon",
-      "hours"
+      "blood"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “Duodenal ulcer → pain relieved by food, and pain may occur 3 hours after meals.”",
      "difficulty": "medium"
     },
     {
      "prompt": "Weight gain may ______ in duodenal ulcer because eating relieves pain.",
      "options": [
+      "blood",
       "occur",
-      "cancer",
       "colon",
-      "blood"
+      "cancer"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “Weight gain may occur in duodenal ulcer because eating relieves pain.”",
      "difficulty": "easy"
     },
@@ -1602,11 +1602,11 @@ export default {
      "prompt": "H. pylori damages the mucosa, while ______ reduce its protective mechanisms.",
      "options": [
       "Blood",
+      "Cancer",
       "Nsaids",
-      "Colon",
-      "Cancer"
+      "Colon"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “H. pylori damages the mucosa, while NSAIDs reduce its protective mechanisms.”",
      "difficulty": "easy"
     },
@@ -1615,10 +1615,10 @@ export default {
      "options": [
       "blood",
       "cancer",
-      "ulcer",
-      "colon"
+      "colon",
+      "ulcer"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “Peptic ulcer: chronic erosion of GI epithelium due to acid-.”",
      "difficulty": "easy"
     }
@@ -1784,12 +1784,12 @@ export default {
     {
      "prompt": "LV free wall rupture is the most common type of ______ rupture.",
      "options": [
-      "myocardial",
+      "angina",
       "blood",
-      "coronary",
-      "angina"
+      "myocardial",
+      "coronary"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “LV free wall rupture is the most common type of myocardial rupture.”",
      "difficulty": "easy"
     },
@@ -1797,23 +1797,23 @@ export default {
      "prompt": "Atherosclerosis is the major cause of reduced coronary ______ flow.",
      "options": [
       "angina",
-      "blood",
+      "coronary",
       "death",
-      "coronary"
+      "blood"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Atherosclerosis is the major cause of reduced coronary blood flow.”",
      "difficulty": "easy"
     },
     {
      "prompt": "IHD is an imbalance between cardiac blood supply ______.",
      "options": [
-      "angina",
-      "coronary",
       "ischemia",
-      "death"
+      "coronary",
+      "death",
+      "angina"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “IHD is an imbalance between cardiac blood supply ischemia.”",
      "difficulty": "easy"
     },
@@ -1821,23 +1821,23 @@ export default {
      "prompt": "______ pain is relieved by rest or sublingual nitroglycerine.",
      "options": [
       "Coronary",
-      "Death",
+      "Angina",
       "Decreased",
-      "Angina"
+      "Death"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Angina pain is relieved by rest or sublingual nitroglycerine.”",
      "difficulty": "easy"
     },
     {
      "prompt": "Angina is transient ischemia without myocyte ______.",
      "options": [
-      "death",
+      "coronary",
       "decreased",
-      "dysfunction",
-      "coronary"
+      "death",
+      "dysfunction"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Angina is transient ischemia without myocyte death.”",
      "difficulty": "easy"
     },
@@ -1845,23 +1845,23 @@ export default {
      "prompt": "Sudden occlusion of big ______ artery → VF.",
      "options": [
       "decreased",
-      "coronary",
+      "dysfunction",
       "failure",
-      "dysfunction"
+      "coronary"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “Sudden occlusion of big coronary artery → VF.”",
      "difficulty": "easy"
     },
     {
      "prompt": "______ blood and oxygen supply to the myocardium.",
      "options": [
-      "Dysfunction",
-      "Failure",
       "Decreased",
-      "Myocyte"
+      "Failure",
+      "Myocyte",
+      "Dysfunction"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “Decreased blood and oxygen supply to the myocardium.”",
      "difficulty": "easy"
     },
@@ -1869,11 +1869,11 @@ export default {
      "prompt": "Transient myocardial ischemia insufficient to cause ______ death.",
      "options": [
       "dysfunction",
-      "failure",
+      "myocyte",
       "necrosis",
-      "myocyte"
+      "failure"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “Transient myocardial ischemia insufficient to cause myocyte death.”",
      "difficulty": "easy"
     }
@@ -2152,12 +2152,12 @@ export default {
     {
      "prompt": "Glycerin of ______ acid is an admixture of glyceryl borate and glycerin, mixed while hot, because glyceryl borate is too viscid to be used alone – so it is used together with glycerin for use as a throat paint.",
      "options": [
-      "boric",
+      "balance",
       "benzoate",
-      "borate",
-      "balance"
+      "boric",
+      "borate"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “Glycerin of boric acid is an admixture of glyceryl borate and glycerin, mixed while hot, because glyceryl borate is too viscid to be used alone – so it is used together with glycerin for use as a throat paint.”",
      "difficulty": "hard"
     },
@@ -2165,23 +2165,23 @@ export default {
      "prompt": "The ______ dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.",
      "options": [
       "acacia",
-      "adult",
+      "acidic",
       "action",
-      "acidic"
+      "adult"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “The adult dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.”",
      "difficulty": "hard"
     },
     {
      "prompt": "When a formula specifies a total amount, we may ______ how much of each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor:.",
      "options": [
-      "daily",
-      "dilution",
       "determine",
-      "directed"
+      "dilution",
+      "directed",
+      "daily"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “When a formula specifies a total amount, we may determine how much of each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor:.”",
      "difficulty": "hard"
     },
@@ -2189,23 +2189,23 @@ export default {
      "prompt": "When a ______ specifies a total amount, we may determine how much each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor.",
      "options": [
       "factor",
-      "filter",
+      "formula",
       "final",
-      "formula"
+      "filter"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “When a formula specifies a total amount, we may determine how much each ingredient is needed to obtain a desired total amount by using a factor, then multiplying the quantity of each ingredient by the factor.”",
      "difficulty": "hard"
     },
     {
      "prompt": "A sulpha drug suspension ______ 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?",
      "options": [
-      "contains",
+      "calamine",
       "calculate",
-      "calculated",
-      "calamine"
+      "contains",
+      "calculated"
      ],
-     "answer": 0,
+     "answer": 2,
      "explanation": "From the lecture: “A sulpha drug suspension contains 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?”",
      "difficulty": "hard"
     },
@@ -2213,23 +2213,23 @@ export default {
      "prompt": "At temperatures above 150°C, glycerin instead forms Acrolein (CH2=CHCHO) – a colorless liquid, b.p. 52°C, with an extremely unpleasant smell resembling burning fats – so the ______ step is kept at or below 150°C.",
      "options": [
       "effect",
-      "evaporation",
+      "elixir",
       "emulsion",
-      "elixir"
+      "evaporation"
      ],
-     "answer": 1,
+     "answer": 3,
      "explanation": "From the lecture: “At temperatures above 150°C, glycerin instead forms Acrolein (CH2=CHCHO) – a colorless liquid, b.p. 52°C, with an extremely unpleasant smell resembling burning fats – so the evaporation step is kept at or below 150°C.”",
      "difficulty": "hard"
     },
     {
      "prompt": "The nomogram is used to determine BSA (in m²) from weight and height: the BSA is read where a straight line connecting the height and weight of the ______ intersects the surface-area column.",
      "options": [
-      "calamine",
-      "calculate",
       "child",
-      "calculated"
+      "calculate",
+      "calculated",
+      "calamine"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": "From the lecture: “The nomogram is used to determine BSA (in m²) from weight and height: the BSA is read where a straight line connecting the height and weight of the child intersects the surface-area column.”",
      "difficulty": "hard"
     },
@@ -2237,11 +2237,11 @@ export default {
      "prompt": "The term “percent” and its sign (%) mean “by the hundred” or “in a hundred” percentage ______ “rate per hundred.” So 50 percent (or 50%) and a percentage of 50 are equivalent expressions.",
      "options": [
       "magnesium",
-      "meals",
+      "means",
       "measure",
-      "means"
+      "meals"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": "From the lecture: “The term “percent” and its sign (%) mean “by the hundred” or “in a hundred” percentage means “rate per hundred.” So 50 percent (or 50%) and a percentage of 50 are equivalent expressions.”",
      "difficulty": "hard"
     }
@@ -2716,11 +2716,11 @@ export default {
      "prompt": "The ______ dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.",
      "options": [
       "aspirin",
+      "bottle",
       "adult",
-      "calculate",
-      "bottle"
+      "calculate"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “The adult dose of a drug is 250 mg, and an elixir contains 50 mg/ml. Using the body surface area method, calculate the number of ml needed for a 44 lb child who measures 110 cm in height (BSA.”",
      "difficulty": "hard"
     },
@@ -2729,34 +2729,34 @@ export default {
      "options": [
       "sodium",
       "strength",
-      "solution",
-      "substance"
+      "substance",
+      "solution"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “They do not react with each other in solution (no free acid, so no eﬀervescence, and no precipitate forms). Each simply dissolves in the vehicle, so plain dissolution is enough and no special compounding technique is needed.”",
      "difficulty": "hard"
     },
     {
      "prompt": "A sulpha drug suspension ______ 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?",
      "options": [
-      "calculate",
+      "contains",
       "chemical",
       "child",
-      "contains"
+      "calculate"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “A sulpha drug suspension contains 3 g of the drug per fluidounce of the suspension. The average adult dose of the drug is 1.5 g. What household measure should be given to a 25 lb baby?”",
      "difficulty": "hard"
     },
     {
      "prompt": "How many grams of a chemical are left in a 1-oz. (avoir.) ______ after enough of it has been used to make 2000 tablets, each containing 1/200 gr of the chemical?",
      "options": [
+      "aspirin",
       "bottle",
-      "calculate",
       "chemical",
-      "aspirin"
+      "calculate"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “How many grams of a chemical are left in a 1-oz. (avoir.) bottle after enough of it has been used to make 2000 tablets, each containing 1/200 gr of the chemical?”",
      "difficulty": "hard"
     },
@@ -2764,11 +2764,11 @@ export default {
      "prompt": "The dose of mitocin injection is 20 mg per day. Using the nomogram, determine the daily dose for a ______ who weighs 144 lb and measures 68 inches in height.",
      "options": [
       "pharmacist",
+      "phenyl",
       "patient",
-      "potassium",
-      "phenyl"
+      "potassium"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "From the lecture: “The dose of mitocin injection is 20 mg per day. Using the nomogram, determine the daily dose for a patient who weighs 144 lb and measures 68 inches in height.”",
      "difficulty": "hard"
     },
@@ -2777,34 +2777,34 @@ export default {
      "options": [
       "Calculate",
       "Chemical",
-      "Aspirin",
-      "Child"
+      "Child",
+      "Aspirin"
      ],
-     "answer": 2,
+     "answer": 3,
      "explanation": "From the lecture: “The contents of two containers of Aspirin are weighed: 10℥, 5ʒ, 15 gr and 1 lb, 2℥, 2ʒ, 18 gr, respectively. What is the combined weight of the contents?”",
      "difficulty": "hard"
     },
     {
      "prompt": "If the adult dose of a drug is 100 mg, what would be the dose for a ______ with a BSA of 0.7 square meters?",
      "options": [
-      "calculate",
+      "child",
       "chemical",
       "citrate",
-      "child"
+      "calculate"
      ],
-     "answer": 3,
+     "answer": 0,
      "explanation": "From the lecture: “If the adult dose of a drug is 100 mg, what would be the dose for a child with a BSA of 0.7 square meters?”",
      "difficulty": "hard"
     },
     {
      "prompt": "An alcoholic solution of a ______ has a specific gravity of 0.82. What is the ratio strength.",
      "options": [
+      "calculate",
       "chemical",
-      "citrate",
       "elixir",
-      "calculate"
+      "citrate"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": "From the lecture: “An alcoholic solution of a chemical has a specific gravity of 0.82. What is the ratio strength.”",
      "difficulty": "medium"
     }
@@ -12870,24 +12870,24 @@ export default {
    "courseAuthored": true,
    "sections": [
     {
-     "title": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols (45 questions)",
-     "count": 9
+     "title": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols",
+     "count": 43
     },
     {
-     "title": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7) (24 questions)",
-     "count": 9
+     "title": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)",
+     "count": 24
     },
     {
-     "title": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations (37 questions)",
-     "count": 9
+     "title": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations",
+     "count": 37
     },
     {
      "title": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44",
-     "count": 9
+     "count": 44
     },
     {
      "title": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41",
-     "count": 9
+     "count": 41
     }
    ],
    "mcqs": [
@@ -12899,10 +12899,10 @@ export default {
       "A homogeneous one-phase system of two or more components",
       "A coarse dispersion of solid particles in a liquid"
      ],
-     "answer": 1,
-     "explanation": "The square of the average particle diameter (d²) ‫الفكرة‬",
+     "answer": 2,
+     "explanation": "A homogeneous one-phase system of two or more components ‫ بيتفرق جزيئات أو‬solute ‫ والـ‬،homogeneous ‫ و‬solution = one phase ‫الـ‬ .‫أيونات‬",
      "difficulty": "course",
-     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols (45 questions)"
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
     },
     {
      "prompt": "The component dispersed as molecules or ions in a solution is the:",
@@ -12912,10 +12912,10 @@ export default {
       "Propellant",
       "Solute"
      ],
-     "answer": 0,
-     "explanation": "A fourfold increase in sedimentation rate",
+     "answer": 3,
+     "explanation": "Solute",
      "difficulty": "course",
-     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols (45 questions)"
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
     },
     {
      "prompt": "Which preparation is an exception to the rule that the solvent is present in the greater amount?",
@@ -12925,10 +12925,10 @@ export default {
       "Tincture",
       "Spirit"
      ],
-     "answer": 3,
-     "explanation": "Controlled precipitation (chemical) or milling (physical)",
+     "answer": 1,
+     "explanation": "Syrup BP (66.7% w/w sucrose)",
      "difficulty": "course",
-     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols (45 questions)"
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
     },
     {
      "prompt": "Solid dispersions (solid in solid) are used to:",
@@ -12938,10 +12938,10 @@ export default {
       "Improve the bioavailability of poorly soluble drugs",
       "Mask the taste of bitter drugs"
      ],
-     "answer": 3,
-     "explanation": "Small particles dissolve and the drug recrystallizes on larger particles, increasing the average size",
+     "answer": 2,
+     "explanation": "Improve the bioavailability of poorly soluble drugs",
      "difficulty": "course",
-     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols (45 questions)"
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
     },
     {
      "prompt": "Carbonated water is an example of:",
@@ -12951,10 +12951,10 @@ export default {
       "Solid dissolved in liquid",
       "Gas dissolved in gas"
      ],
-     "answer": 2,
-     "explanation": "Hydrophilic polymers adsorbed on the drug particles",
+     "answer": 1,
+     "explanation": "Gas dissolved in liquid",
      "difficulty": "course",
-     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols (45 questions)"
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
     },
     {
      "prompt": "Which pair is correctly matched?",
@@ -12964,10 +12964,10 @@ export default {
       "Vinegar – liquid in liquid",
       "Dry air – solid in gas"
      ],
-     "answer": 3,
-     "explanation": "Monitor changes in particle size and physical stability",
+     "answer": 2,
+     "explanation": "Vinegar – liquid in liquid",
      "difficulty": "course",
-     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols (45 questions)"
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
     },
     {
      "prompt": "Which of the following is a polyphasic liquid dosage form?",
@@ -12977,10 +12977,10 @@ export default {
       "Non-aqueous solution",
       "Emulsion"
      ],
-     "answer": 1,
-     "explanation": "Low",
+     "answer": 3,
+     "explanation": "Emulsion suspensions, emulsions, :‫ أو أكتر‬phase ‫ = اتنين‬polyphasic ‫الـ‬ .colloids",
      "difficulty": "course",
-     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols (45 questions)"
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
     },
     {
      "prompt": "An emulsion is a dispersion of:",
@@ -12990,10 +12990,10 @@ export default {
       "A gas in a solid",
       "A solid drug in a liquid vehicle"
      ],
-     "answer": 2,
-     "explanation": "Surface-active agents that decrease interfacial tension",
+     "answer": 1,
+     "explanation": "A liquid drug in a liquid vehicle .liquid ‫ في‬liquid، Emulsion = liquid ‫ في‬Suspension = solid",
      "difficulty": "course",
-     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols (45 questions)"
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
     },
     {
      "prompt": "In an aerosol, after actuation of the valve the propellant:",
@@ -13004,9 +13004,451 @@ export default {
       "Is absorbed with the drug"
      ],
      "answer": 2,
-     "explanation": "Aggregate spontaneously to lower the free energy",
+     "explanation": "Evaporates, leaving the active agent as droplets, particles or foam",
      "difficulty": "course",
-     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols (45 questions)"
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Elixirs are:",
+     "options": [
+      "Aqueous solutions containing sugar",
+      "Extracts of crude drugs in water",
+      "Aromatic materials dissolved in alcohol",
+      "Sweetened hydroalcoholic solutions"
+     ],
+     "answer": 3,
+     "explanation": "Sweetened hydroalcoholic solutions",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Aromatic materials dissolved in alcohol are called:",
+     "options": [
+      "Elixirs",
+      "Spirits",
+      "Aromatic waters",
+      "Syrups"
+     ],
+     "answer": 1,
+     "explanation": "Spirits",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Tinctures are solutions prepared by:",
+     "options": [
+      "Reacting two acids",
+      "Dissolving sugar in water",
+      "Mixing oils with water",
+      "Extracting active constituents from crude drugs"
+     ],
+     "answer": 3,
+     "explanation": "Extracting active constituents from crude drugs",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Oral solutions are usually absorbed faster than suspensions or solid dosage forms because:",
+     "options": [
+      "They are sterile",
+      "They have higher viscosity",
+      "The drug is already dissolved",
+      "They contain preservatives"
+     ],
+     "answer": 2,
+     "explanation": "The drug is already dissolved .‫ أسرع‬absorption ‫ فالـ‬،dissolution ‫مفيش خطوة‬",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Which is NOT an advantage of solutions?",
+     "options": [
+      "Easy administration to infants and elderly",
+      "Easy taste-masking of bitter drugs",
+      "High stability of ingredients",
+      "Dose uniformity"
+     ],
+     "answer": 2,
+     "explanation": "High stability of ingredients .)‫ بتاعتها قليلة (من العيوب‬solutions stability ‫الـ‬",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Which is a disadvantage of solutions?",
+     "options": [
+      "Reduced gastric irritation",
+      "Dose uniformity",
+      "Immediate availability for absorption",
+      "Support growth of microorganisms, so preservatives are needed"
+     ],
+     "answer": 3,
+     "explanation": "Support growth of microorganisms, so preservatives are needed",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Injection solutions must be:",
+     "options": [
+      "Sterile and pyrogen-free",
+      "Hydroalcoholic and sweetened",
+      "Saturated with aromatics",
+      "Highly viscous"
+     ],
+     "answer": 0,
+     "explanation": "Sterile and pyrogen-free",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Water is the most widely used pharmaceutical solvent mainly because it:",
+     "options": [
+      "Is physiologically compatible and non-toxic",
+      "Is volatile",
+      "Is a selective solvent",
+      "Has a low dielectric constant"
+     ],
+     "answer": 0,
+     "explanation": "Is physiologically compatible and non-toxic",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "The high dielectric constant of water means that it:",
+     "options": [
+      "Is non-polar",
+      "Dissolves a wide range of ionizable materials",
+      "Dissolves only oils",
+      "Prevents microbial growth"
+     ],
+     "answer": 1,
+     "explanation": "Dissolves a wide range of ionizable materials",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Water is rarely used to extract active constituents from plants because:",
+     "options": [
+      "It cannot dissolve any alkaloids",
+      "It lacks selectivity and dissolves unwanted salts and impurities",
+      "It has a low boiling point",
+      "It is toxic"
+     ],
+     "answer": 1,
+     "explanation": "It lacks selectivity and dissolves unwanted salts and impurities",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Hard water contains:",
+     "options": [
+      "Dissolved gases only",
+      "Chloride and fluoride only",
+      "Sodium hydroxide",
+      "Calcium and magnesium cations"
+     ],
+     "answer": 3,
+     "explanation": "Calcium and magnesium cations .+Mg2 ‫ و‬+Ca2",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Potable (tap) water is unsuitable for some pharmaceutical purposes because of:",
+     "options": [
+      "Possible bacterial contamination",
+      "Its low pH",
+      "Its high price",
+      "Its radioactivity"
+     ],
+     "answer": 0,
+     "explanation": "Possible bacterial contamination .‫ممكن يكون فيه بكتيريا وأمالح‬",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Which is NOT a method of preparing purified water?",
+     "options": [
+      "Distillation",
+      "Filtration through filter paper",
+      "Reverse osmosis",
+      "Deionization (ion exchange)"
+     ],
+     "answer": 1,
+     "explanation": "Filtration through filter paper",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Repeating distillation on the collected distillate to improve purity is called:",
+     "options": [
+      "Percolation",
+      "Deionization",
+      "Reverse osmosis",
+      "Double distillation"
+     ],
+     "answer": 3,
+     "explanation": "Double distillation",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "In deionization, the cation exchanger replaces cations with:",
+     "options": [
+      "Sodium ions",
+      "Hydrogen ions (H+)",
+      "Chloride ions",
+      "Hydroxyl ions (OH−)"
+     ],
+     "answer": 1,
+     "explanation": "Hydrogen ions (H+)",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "In a reverse osmosis system, carbon is used to remove:",
+     "options": [
+      "Dissolved CO2",
+      "Chlorine, which damages the membrane",
+      "Sodium ions",
+      "Pyrogens"
+     ],
+     "answer": 1,
+     "explanation": "Chlorine, which damages the membrane .suspended impurities ‫ إلزالة الـ‬pre-filtration ‫الـ‬",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "The key requirements of reverse osmosis are:",
+     "options": [
+      "Talc and filter paper",
+      "Heat and a condenser",
+      "Acid and base resins",
+      "A membrane and water under pressure"
+     ],
+     "answer": 3,
+     "explanation": "A membrane and water under pressure .‫ من الشوائب الذايبة‬%99–90 ‫ويشيل تقريًبا‬",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Water for injection is obtained by:",
+     "options": [
+      "Sterilizing pyrogen-free distilled water immediately after collection",
+      "Boiling tap water",
+      "Adding preservatives to purified water",
+      "Passing tap water through carbon"
+     ],
+     "answer": 0,
+     "explanation": "Sterilizing pyrogen-free distilled water immediately after collection .parenteral solutions ‫بيستخدم في الـ‬",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Water free from dissolved gases is prepared by boiling pyrogen-free distilled water for:",
+     "options": [
+      "10 minutes, then sealing and sterilizing",
+      "1 minute",
+      "1 hour",
+      "24 hours"
+     ],
+     "answer": 0,
+     "explanation": "10 minutes, then sealing and sterilizing .O2 ‫ أو‬CO2 ‫لألدوية الحساسة لـ‬",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Bacteriostatic water for injection is characterized by:",
+     "options": [
+      "Being non-sterile",
+      "Containing no additives",
+      "Being free from dissolved gases",
+      "Containing one or more suitable antimicrobial agents"
+     ],
+     "answer": 3,
+     "explanation": "Containing one or more suitable antimicrobial agents",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Purified Water USP must NOT be used for:",
+     "options": [
+      "Oral solutions",
+      "Parenteral formulations (use Water for Injections BP)",
+      "Syrup preparation",
+      "Aromatic waters"
+     ],
+     "answer": 1,
+     "explanation": "Parenteral formulations (use Water for Injections BP) ‫ اللي بيحصل فيه الـ‬phase ‫ هو الـ‬solvent ‫ والـ‬،‫ هو اللي بيتذاب‬solute ‫الـ‬ .dispersion .‫ أكتر‬solute ‫ يعني الـ‬%33.3 ‫ وماء‬%66.7 ‫السيروب فيه سكر‬ .‫ لألدوية الضعيفة الذوبان‬bioavailability ‫ بيحسن الـ‬solid dispersion ‫الـ‬ .water (liquid) ‫ في‬CO2 (gas) ‫ في‬water. Amalgam = liquid (mercury) ‫ في‬Vinegar = acetic acid .solid (silver) .‫ بيطرد المنتج وبعدين بيتبخر فوًر ا‬propellant ‫الـ‬ Elixir = water + ethanol + sweetener. Syrup = water + sugar. ‫ في‬alcohol، Aromatic water = aromatic ‫ في‬Spirit = aromatic .water hydroalcoholic ‫ أو‬alcohol ‫ ذايبة في‬chemicals ‫ممكن كمان تكون‬ .solvent .sweeteners ‫ محتاجة‬،bulky، dose inaccuracy :‫من العيوب كمان‬ ‫ و‬sterile ‫ والزم تكون‬external use (parenteral) ‫ هي الـ‬injections ‫الـ‬ .pyrogen-free .‫تركيبها مناسبة للجسم ومش سامة‬ .selective ‫ده نفس السبب اللي بيخليها مش‬ Lack of selectivity. .distillation, deionization, reverse osmosis :‫ طرق‬3 ‫الـ‬ .−Anion (base) exchanger → OH ‫ و‬،+Cation (acid) exchanger → H .antimicrobial ‫ اللي مفيهوش‬sterile water for irrigation ‫عكس الـ‬ .mL 100 ‫ لكل‬mg 1 ‫ فيه أقل من‬solid residue ‫الـ‬ Pharmaceutical Dosage Form I – Liquid Dosage Forms | 22 / 27",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Aromatic waters are:",
+     "options": [
+      "Oil-in-water emulsions",
+      "Sugar solutions",
+      "Alcoholic extracts of crude drugs",
+      "Clear solutions saturated with volatile or aromatic substances"
+     ],
+     "answer": 3,
+     "explanation": "Clear solutions saturated with volatile or aromatic substances .medicated waters ‫ أو‬Hydrolata ‫اسمهم كمان‬",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "In the alternate solution method, talc acts as:",
+     "options": [
+      "A distributing agent that increases the surface area and aids filtration",
+      "A sweetener",
+      "A preservative",
+      "An antioxidant"
+     ],
+     "answer": 0,
+     "explanation": "A distributing agent that increases the surface area and aids filtration",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "In the dilution method, a concentrated alcoholic solution of volatile oil is:",
+     "options": [
+      "Distilled",
+      "Mixed with sucrose",
+      "Diluted with purified water when needed (1 : 39)",
+      "Evaporated to dryness"
+     ],
+     "answer": 2,
+     "explanation": "Diluted with purified water when needed (1 :",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Which statement about preservation of aromatic waters is correct?",
+     "options": [
+      "Preservatives are always added",
+      "They are stored in the light",
+      "No preservative is added; discard them if they become cloudy",
+      "They are made in large quantities"
+     ],
+     "answer": 2,
+     "explanation": "No preservative is added; discard them if they become cloudy .‫ وبكميات تتستخدم بسرعة‬fresh ‫بيتحضروا‬",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Lowering the temperature of an aromatic water causes cloudiness because it is:",
+     "options": [
+      "A dilute solution",
+      "A hydroalcoholic mixture",
+      "A saturated solution",
+      "A suspension"
+     ],
+     "answer": 2,
+     "explanation": "A saturated solution",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Aromatic water may be 'salted out' by:",
+     "options": [
+      "Very soluble salts; this is overcome by replacing part with purified water",
+      "Acids; overcome by heating",
+      "Sugars; overcome by adding talc",
+      "Oils; overcome by filtering"
+     ],
+     "answer": 0,
+     "explanation": "Very soluble salts; this is overcome by replacing part with purified water",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Which aromatic water is NOT used as an oral vehicle?",
+     "options": [
+      "Dill water",
+      "Peppermint water",
+      "Cinnamon water",
+      "Rose water"
+     ],
+     "answer": 3,
+     "explanation": "Rose water",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Hamamelis water is used as:",
+     "options": [
+      "An astringent in after-shave lotions",
+      "A perfume",
+      "An oral sweetener",
+      "A preservative"
+     ],
+     "answer": 0,
+     "explanation": "An astringent in after-shave lotions",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "A main advantage of non-aqueous solvents over water is that they can be used for:",
+     "options": [
+      "Depot therapy (slow release of drug)",
+      "Hard water softening",
+      "Parenteral sterilization",
+      "Sweetening"
+     ],
+     "answer": 0,
+     "explanation": "Depot therapy (slow release of drug)",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Alcohol USP contains:",
+     "options": [
+      "50% v/v ethanol",
+      "99.5% w/w ethanol",
+      "94.9 – 96.0% v/v ethanol",
+      "70% v/v ethanol"
+     ],
+     "answer": 2,
+     "explanation": "94.9 – 96.0% v/v ethanol",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Recommended alcohol limit in OTC oral products for children under 6 years is:",
+     "options": [
+      "20%",
+      "10%",
+      "0.5%",
+      "5%"
+     ],
+     "answer": 2,
+     "explanation": "0.5%",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Mixing 50 mL alcohol with 50 mL water gives about:",
+     "options": [
+      "103 mL",
+      "90 mL",
+      "97 mL, because of volume contraction (~3%)",
+      "100 mL"
+     ],
+     "answer": 2,
+     "explanation": "97 mL, because of volume contraction (~3%) .%50 ‫ مش‬%49 ‫ قوته حوالي‬Diluted alcohol ‫عشان كده‬",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
+    },
+    {
+     "prompt": "Rubbing alcohol contains about:",
+     "options": [
+      "70% v/v ethyl alcohol with bitter denaturants",
+      "30% v/v isopropyl alcohol",
+      "100% methanol",
+      "95% ethyl alcohol only"
+     ],
+     "answer": 0,
+     "explanation": "70% v/v ethyl alcohol with bitter denaturants ‫ لمنع‬denatonium benzoate ‫ أو‬denaturants: sucrose octaacetate ‫الـ‬ .‫الشرب‬ .volatile oil ‫ للـ‬surface area ‫ بيزود الـ‬talc ‫الـ‬ .‫ بينفصل‬aromatic ‫الـ‬ after-shave، ‫ في‬Rose water = perfume، Hamamelis = astringent .Camphor water = eye drops/eye washes .water ‫كمان بيتستخدموا لو الدوا مش بيدوب أو مش ثابت في‬ Dehydrated alcohol ≥ 99.5%. .%10 :‫ والكبار‬12 ‫ فوق‬،%5 :‫ سنة‬12–6",
+     "difficulty": "course",
+     "section": "Lecture 1 · Introduction · Aqueous solvents · Aromatic waters · Alcohols"
     },
     {
      "prompt": "Glycerin dissolves solutes slowly unless heated because it is:",
@@ -13016,10 +13458,10 @@ export default {
       "Non-polar",
       "Viscous"
      ],
-     "answer": 1,
-     "explanation": "The square of the average particle diameter (d²) ‫الفكرة‬",
+     "answer": 3,
+     "explanation": "Viscous",
      "difficulty": "course",
-     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7) (24 questions)"
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
     },
     {
      "prompt": "Which solvent is frequently substituted for glycerin in modern formulations?",
@@ -13030,9 +13472,9 @@ export default {
       "Liquid paraffin"
      ],
      "answer": 0,
-     "explanation": "A fourfold increase in sedimentation rate",
+     "explanation": "Propylene glycol",
      "difficulty": "course",
-     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7) (24 questions)"
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
     },
     {
      "prompt": "Almond oil is used as a solvent for oily phenol injections because water is unsuitable due to:",
@@ -13042,10 +13484,10 @@ export default {
       "Its alcohol content",
       "Its high viscosity"
      ],
-     "answer": 3,
-     "explanation": "Controlled precipitation (chemical) or milling (physical)",
+     "answer": 1,
+     "explanation": "The caustic nature of aqueous phenol solutions",
      "difficulty": "course",
-     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7) (24 questions)"
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
     },
     {
      "prompt": "DMSO is used mainly because it:",
@@ -13055,10 +13497,10 @@ export default {
       "Is a preservative",
       "Is non-polar"
      ],
-     "answer": 3,
-     "explanation": "Small particles dissolve and the drug recrystallizes on larger particles, increasing the average size",
+     "answer": 0,
+     "explanation": "Aids penetration of drugs through the skin (e.g. carrier for idoxuridine)",
      "difficulty": "course",
-     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7) (24 questions)"
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
     },
     {
      "prompt": "Ethyl ether is NOT used for internal preparations because:",
@@ -13068,10 +13510,10 @@ export default {
       "It is insoluble in alcohol",
       "It is non-volatile"
      ],
-     "answer": 2,
-     "explanation": "Hydrophilic polymers adsorbed on the drug particles",
+     "answer": 0,
+     "explanation": "It has its own therapeutic activity",
      "difficulty": "course",
-     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7) (24 questions)"
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
     },
     {
      "prompt": "Light liquid paraffin oily nasal drops are rarely used now because of the risk of:",
@@ -13082,9 +13524,9 @@ export default {
       "Lipoid pneumonia"
      ],
      "answer": 3,
-     "explanation": "Monitor changes in particle size and physical stability",
+     "explanation": "Lipoid pneumonia",
      "difficulty": "course",
-     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7) (24 questions)"
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
     },
     {
      "prompt": "70% isopropyl alcohol is commonly used by diabetic patients for:",
@@ -13094,10 +13536,10 @@ export default {
       "Preserving insulin by ingestion",
       "Preparing needles and syringes and disinfecting the skin before insulin injection"
      ],
-     "answer": 1,
-     "explanation": "Low",
+     "answer": 3,
+     "explanation": "Preparing needles and syringes and disinfecting the skin before insulin injection",
      "difficulty": "course",
-     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7) (24 questions)"
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
     },
     {
      "prompt": "Different salt forms of a drug have different solubility mainly because of differences in their:",
@@ -13107,10 +13549,10 @@ export default {
       "Packaging",
       "Color"
      ],
-     "answer": 2,
-     "explanation": "Surface-active agents that decrease interfacial tension",
+     "answer": 1,
+     "explanation": "Crystal properties",
      "difficulty": "course",
-     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7) (24 questions)"
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
     },
     {
      "prompt": "The acceptable pH range for oral solutions is about:",
@@ -13120,10 +13562,205 @@ export default {
       "1 to 3",
       "5 to 8"
      ],
-     "answer": 2,
-     "explanation": "Aggregate spontaneously to lower the free energy",
+     "answer": 3,
+     "explanation": "5 to 8",
      "difficulty": "course",
-     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7) (24 questions)"
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
+    },
+    {
+     "prompt": "Commonly used co-solvents include:",
+     "options": [
+      "Talc, acacia, sucrose",
+      "Benzoic acid, parabens",
+      "Acetates, citrates",
+      "Glycerol, propylene glycol, ethanol and PEG"
+     ],
+     "answer": 3,
+     "explanation": "Glycerol, propylene glycol, ethanol and PEG",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
+    },
+    {
+     "prompt": "Solubilization by surfactants occurs:",
+     "options": [
+      "At any concentration",
+      "Only at the water–air interface",
+      "Only below the CMC",
+      "Only at concentrations above the CMC, inside micelles"
+     ],
+     "answer": 3,
+     "explanation": "Only at concentrations above the CMC, inside micelles",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
+    },
+    {
+     "prompt": "A poorly water-soluble drug is located in the micelle:",
+     "options": [
+      "Outside the micelle",
+      "On the hydrophilic surface only",
+      "In the water phase",
+      "In the hydrophobic core"
+     ],
+     "answer": 3,
+     "explanation": "In the hydrophobic core",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
+    },
+    {
+     "prompt": "A concern with complexation is that the complex must:",
+     "options": [
+      "Dissociate after administration so the drug can be absorbed",
+      "Contain alcohol",
+      "Be highly viscous",
+      "Remain insoluble"
+     ],
+     "answer": 0,
+     "explanation": "Dissociate after administration so the drug can be absorbed",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
+    },
+    {
+     "prompt": "A simple solution is prepared by:",
+     "options": [
+      "Dissolving the solute in a large portion of the solvent, then completing to volume",
+      "Reacting two solutes",
+      "Distilling the solvent",
+      "Extracting a crude drug"
+     ],
+     "answer": 0,
+     "explanation": "Dissolving the solute in a large portion of the solvent, then completing to volume",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
+    },
+    {
+     "prompt": "Solutions prepared by extraction of crude vegetable or animal materials are often called:",
+     "options": [
+      "Elixirs",
+      "Aerosols",
+      "Extractives",
+      "Colloids"
+     ],
+     "answer": 2,
+     "explanation": "Extractives",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
+    },
+    {
+     "prompt": "Excipients are best described as:",
+     "options": [
+      "Physiologically inert compounds that facilitate administration, stabilize or enhance solubility of the drug",
+      "Sterilizing agents only",
+      "Active therapeutic agents",
+      "Packaging materials"
+     ],
+     "answer": 0,
+     "explanation": "Physiologically inert compounds that facilitate administration, stabilize or enhance solubility of the drug",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
+    },
+    {
+     "prompt": "The solid residue of Purified Water USP after evaporation must be less than:",
+     "options": [
+      "1 g per 100 mL",
+      "1 mg per 100 mL",
+      "10 mg per 100 mL",
+      "100 mg per 100 mL"
+     ],
+     "answer": 1,
+     "explanation": "1 mg per 100 mL",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
+    },
+    {
+     "prompt": "Glycerol and propylene glycol differ in that:",
+     "options": [
+      "Both are monohydric",
+      "Both are polymers",
+      "Glycerol is a triol and propylene glycol is a diol",
+      "Glycerol is a diol and PG is a triol"
+     ],
+     "answer": 2,
+     "explanation": "Glycerol is a triol and propylene glycol is a diol",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
+    },
+    {
+     "prompt": "Which PEG grades are preferred as co-solvents?",
+     "options": [
+      "Solid PEGs only",
+      "PEG 200 and PEG 400",
+      "PEG 4000 and 6000",
+      "PEG 20000"
+     ],
+     "answer": 1,
+     "explanation": "PEG 200 and PEG 400 .auxiliary solvent ‫ و‬stabilizer ‫ و‬preservative ‫ومع ذلك هو‬ DMSO = highly polar. .collodions ‫ في‬co-solvent ‫ وكـ‬extraction ‫بيتستخدم للـ‬ .solute–solute bonds ‫اللي بتحدد الطاقة الالزمة لكسر‬ .buffer ‫ ونثبته بـ‬،ionization ‫ يزود الـ‬pH ‫بنختار‬ CMC = critical micelle concentration. .micelle ‫ فبتبقى على سطح الـ‬polar groups ‫لو الدوا فيه‬ .hydrophilic polymer (high MW) ‫ هو‬complexing agent ‫خصوًصا لو الـ‬ .simple solution، chemical reaction، extraction :‫ طرق‬3 ‫الـ‬ .low molecular weight grades ‫الـ‬ Pharmaceutical Dosage Form I – Liquid Dosage Forms | 23 / 27",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
+    },
+    {
+     "prompt": "The buffer capacity in oral solutions should be:",
+     "options": [
+      "Zero",
+      "As high as possible",
+      "Greater than body fluids",
+      "Enough to control formulation pH but overcome by body fluids after administration"
+     ],
+     "answer": 3,
+     "explanation": "Enough to control formulation pH but overcome by body fluids after administration",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
+    },
+    {
+     "prompt": "Density modifiers (e.g. dextrose) are mainly needed for:",
+     "options": [
+      "Aromatic waters",
+      "Spinal anesthetics",
+      "Eye drops",
+      "Oral syrups"
+     ],
+     "answer": 1,
+     "explanation": "Spinal anesthetics",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
+    },
+    {
+     "prompt": "Isotonicity adjustment should be done:",
+     "options": [
+      "Before adding any ingredient",
+      "After adding all other ingredients",
+      "Never",
+      "Only for oral solutions"
+     ],
+     "answer": 1,
+     "explanation": "After adding all other ingredients",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
+    },
+    {
+     "prompt": "Sugar-based sweeteners should be avoided in formulations for:",
+     "options": [
+      "Children and diabetic patients",
+      "Adults only",
+      "Elderly only",
+      "Athletes"
+     ],
+     "answer": 0,
+     "explanation": "Children and diabetic patients",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
+    },
+    {
+     "prompt": "Which is an ionic (anionic) viscosity-enhancing polymer?",
+     "options": [
+      "Polyvinylpyrrolidone",
+      "Sodium carboxymethylcellulose",
+      "Hydroxyethylcellulose",
+      "Methylcellulose"
+     ],
+     "answer": 1,
+     "explanation": "Sodium carboxymethylcellulose Examples: acetates, citrates, phosphates. .‫ بتحدد هل المحلول يطلع وال ينزل‬CSF ‫الكثافة بالنسبة للـ‬ .NaCl ‫ و‬agents: dextrose ‫ الـ‬.osmotic pressure ‫كل مكّون بيساهم في الـ‬ .sorbitol ‫ أو‬aspartame ‫ أو‬saccharin sodium ‫بنستخدم‬ .non-ionic ‫ والباقي‬،anionic ‫ كمان‬Sodium alginate",
+     "difficulty": "course",
+     "section": "Lecture 2 · Non-aqueous solvents · Solubility enhancement · Excipients (1–7)"
     },
     {
      "prompt": "Which antioxidant is suitable for oil-based solutions?",
@@ -13134,9 +13771,9 @@ export default {
       "Ascorbic acid"
      ],
      "answer": 1,
-     "explanation": "The square of the average particle diameter (d²) ‫الفكرة‬",
+     "explanation": "Butylated hydroxytoluene (BHT)",
      "difficulty": "course",
-     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations (37 questions)"
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
     },
     {
      "prompt": "Chelating agents such as EDTA are combined with antioxidants to:",
@@ -13146,10 +13783,10 @@ export default {
       "Complex heavy-metal ions that catalyze oxidation",
       "Increase viscosity"
      ],
-     "answer": 0,
-     "explanation": "A fourfold increase in sedimentation rate",
+     "answer": 2,
+     "explanation": "Complex heavy-metal ions that catalyze oxidation",
      "difficulty": "course",
-     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations (37 questions)"
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
     },
     {
      "prompt": "Antioxidants are typically used at concentrations below:",
@@ -13159,10 +13796,10 @@ export default {
       "0.2% w/w",
       "5% w/w"
      ],
-     "answer": 3,
-     "explanation": "Controlled precipitation (chemical) or milling (physical)",
+     "answer": 2,
+     "explanation": "0.2% w/w",
      "difficulty": "course",
-     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations (37 questions)"
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
     },
     {
      "prompt": "The usual ratio of methyl to propyl parahydroxybenzoate is:",
@@ -13172,10 +13809,10 @@ export default {
       "5 : 5",
       "1 : 9"
      ],
-     "answer": 3,
-     "explanation": "Small particles dissolve and the drug recrystallizes on larger particles, increasing the average size",
+     "answer": 1,
+     "explanation": "9:1",
      "difficulty": "course",
-     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations (37 questions)"
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
     },
     {
      "prompt": "Which is NOT a factor affecting preservative efficacy in oral solutions?",
@@ -13185,10 +13822,10 @@ export default {
       "pH of the formulation",
       "Color of the formulation"
      ],
-     "answer": 2,
-     "explanation": "Hydrophilic polymers adsorbed on the drug particles",
+     "answer": 3,
+     "explanation": "Color of the formulation MIC = minimum inhibitory concentration.",
      "difficulty": "course",
-     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations (37 questions)"
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
     },
     {
      "prompt": "A flavor suitable for masking a bitter taste is:",
@@ -13198,10 +13835,10 @@ export default {
       "Cherry, mint or anise",
       "Citrus"
      ],
-     "answer": 3,
-     "explanation": "Monitor changes in particle size and physical stability",
+     "answer": 2,
+     "explanation": "Cherry, mint or anise Salty: butterscotch, apricot, vanilla... | Sour: citrus, raspberry | Sweet: vanilla, fruit, berry.",
      "difficulty": "course",
-     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations (37 questions)"
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
     },
     {
      "prompt": "Flavor adjuncts such as menthol and chloroform act by:",
@@ -13211,10 +13848,10 @@ export default {
       "Preserving the solution",
       "Chelating metals"
      ],
-     "answer": 1,
-     "explanation": "Low",
+     "answer": 0,
+     "explanation": "Desensitizing the taste receptors",
      "difficulty": "course",
-     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations (37 questions)"
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
     },
     {
      "prompt": "The color of a formulation should:",
@@ -13225,9 +13862,9 @@ export default {
       "Contradict the flavor"
      ],
      "answer": 2,
-     "explanation": "Surface-active agents that decrease interfacial tension",
+     "explanation": "Match its flavor (e.g. green for mint)",
      "difficulty": "course",
-     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations (37 questions)"
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
     },
     {
      "prompt": "Unflavored syrup is an aqueous solution containing:",
@@ -13237,10 +13874,374 @@ export default {
       "50% dextrose",
       "85% sucrose"
      ],
-     "answer": 2,
-     "explanation": "Aggregate spontaneously to lower the free energy",
+     "answer": 3,
+     "explanation": "85% sucrose",
      "difficulty": "course",
-     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations (37 questions)"
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "Traditional syrups with high sucrose concentration do not need preservatives because of:",
+     "options": [
+      "High pH",
+      "Low water activity (little free water)",
+      "Presence of alcohol",
+      "Their color"
+     ],
+     "answer": 1,
+     "explanation": "Low water activity (little free water)",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "Sorbitol Solution USP contains:",
+     "options": [
+      "85% w/v sorbitol",
+      "64% w/w sorbitol",
+      "10% sorbitol",
+      "100% sorbitol"
+     ],
+     "answer": 1,
+     "explanation": "64% w/w sorbitol",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "Medicinal products intended for children and diabetics must be:",
+     "options": [
+      "Sugar-free",
+      "Alcoholic",
+      "Highly acidic",
+      "Sucrose-saturated"
+     ],
+     "answer": 0,
+     "explanation": "Sugar-free",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "Cherry and orange syrups may cause precipitation of:",
+     "options": [
+      "Basic drugs only",
+      "Parabens only",
+      "Sugars",
+      "Acidic or zwitterionic drugs (they are acidic syrups)"
+     ],
+     "answer": 3,
+     "explanation": "Acidic or zwitterionic drugs (they are acidic syrups) .)acid-labile( ‫ األدوية الحساسة للحمض‬stability ‫ويقللوا‬",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "Syrup USP is self-preserved when its sucrose concentration:",
+     "options": [
+      "Is very dilute",
+      "Approaches but does not reach saturation",
+      "Is exactly saturated",
+      "Is below 20%"
+     ],
+     "answer": 1,
+     "explanation": "Approaches but does not reach saturation .‫ مع تغير الحرارة‬crystallization ‫ قد يسبب‬Saturated",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "Inversion of sucrose produces:",
+     "options": [
+      "Caramel only",
+      "Two molecules of sucrose",
+      "Dextrose (glucose) and levulose (fructose)",
+      "Alcohol and CO2"
+     ],
+     "answer": 2,
+     "explanation": "Dextrose (glucose) and levulose (fructose)",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "The speed of inversion is greatly increased by:",
+     "options": [
+      "Glycerin",
+      "Alkalis",
+      "Acids (and heat)",
+      "Alcohol"
+     ],
+     "answer": 2,
+     "explanation": "Acids (and heat)",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "Invert sugar compared with sucrose is:",
+     "options": [
+      "Equally sweet",
+      "About 1.23 times sweeter",
+      "Less sweet",
+      "Tasteless"
+     ],
+     "answer": 1,
+     "explanation": "About 1.23 times sweeter .Sucrose 100، dextrose 74، levulose 173",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "The brown discoloration of syrups is mainly due to:",
+     "options": [
+      "Talc",
+      "Sorbitol",
+      "Levulose (caramelization)",
+      "Dextrose"
+     ],
+     "answer": 2,
+     "explanation": "Levulose (caramelization) .‫الحرارة الزايدة بتدمر الحالوة وتعمل سائل بني غامق‬",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "Dextrose (as syrup sugar) is used only in syrups containing:",
+     "options": [
+      "Alcohol only",
+      "Alkalis",
+      "Oils",
+      "Acids, as sucrose would hydrolyze there"
+     ],
+     "answer": 3,
+     "explanation": "Acids, as sucrose would hydrolyze there",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "A preservative is required in a syrup if the sucrose concentration is less than:",
+     "options": [
+      "85% w/v",
+      "10% w/v",
+      "100% w/v",
+      "95% w/v"
+     ],
+     "answer": 0,
+     "explanation": "85% w/v",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "Benzoates, parabens and sorbic acid are most effective in:",
+     "options": [
+      "Alkaline syrups",
+      "Solid dosage forms",
+      "Acid syrups",
+      "Oily solutions"
+     ],
+     "answer": 2,
+     "explanation": "Acid syrups",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "Syrups prepared by the hot method are characterized by:",
+     "options": [
+      "Being colorless always",
+      "Being preserved only by alcohol",
+      "Not undergoing any inversion",
+      "Light amber color and better keeping quality"
+     ],
+     "answer": 3,
+     "explanation": "Light amber color and better keeping quality",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "The agitation method of preparing syrups is used when ingredients are:",
+     "options": [
+      "Insoluble",
+      "Volatile (bottle twice the volume of syrup)",
+      "Gases",
+      "Non-volatile and heat-stable"
+     ],
+     "answer": 1,
+     "explanation": "Volatile (bottle twice the volume of syrup)",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "Syrups made by adding a tincture or extract to syrup often show:",
+     "options": [
+      "Complete sterility",
+      "Increased sweetness",
+      "Precipitation (due to alcohol-dissolved resins and oils)",
+      "Crystal clarity"
+     ],
+     "answer": 2,
+     "explanation": "Precipitation (due to alcohol-dissolved resins and oils)",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "In the percolation method of syrup preparation, the sugar should be:",
+     "options": [
+      "Caramelized",
+      "Coarse granular",
+      "Dissolved in advance",
+      "Powdered"
+     ],
+     "answer": 1,
+     "explanation": "Coarse granular",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "A saccharometer is used to determine:",
+     "options": [
+      "The specific gravity of syrups (sugar concentration)",
+      "Water hardness",
+      "pH",
+      "Viscosity"
+     ],
+     "answer": 0,
+     "explanation": "The specific gravity of syrups (sugar concentration)",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "Syrups should be stored:",
+     "options": [
+      "At 40 °C",
+      "Half-filled",
+      "In cool, dark place, not above 25 °C, in well-filled stoppered bottles",
+      "In the sun"
+     ],
+     "answer": 2,
+     "explanation": "In cool, dark place, not above 25 °C, in wellfilled stoppered bottles",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "Simple syrup can be mixed with alcohol without crystallization up to about:",
+     "options": [
+      "10%",
+      "50%",
+      "90%",
+      "0%"
+     ],
+     "answer": 0,
+     "explanation": "10%",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "Reducing sugars formed by inversion are useful because they:",
+     "options": [
+      "Kill bacteria",
+      "Retard oxidation of other substances (e.g. ferrous carbonate in Blaud's pills)",
+      "Cause precipitation",
+      "Increase hardness"
+     ],
+     "answer": 1,
+     "explanation": "Retard oxidation of other substances (e.g. ferrous carbonate in Blaud's pills)",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "Syrups are preferred to elixirs for children because they contain:",
+     "options": [
+      "Oils",
+      "No sugar",
+      "More alcohol",
+      "Little or no alcohol"
+     ],
+     "answer": 3,
+     "explanation": "Little or no alcohol",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "Syrup tolu is an example of syrups prepared by:",
+     "options": [
+      "Chemical reaction",
+      "Addition of ingredients to syrup",
+      "Dissolving sugar only",
+      "Extraction"
+     ],
+     "answer": 3,
+     "explanation": "Extraction",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "How much of 85% w/v syrup is equivalent to 100 mL of 65% w/v sucrose solution?",
+     "options": [
+      "85 mL",
+      "76.5 mL (free water = 23.5 mL)",
+      "100 mL",
+      "65 mL"
+     ],
+     "answer": 1,
+     "explanation": "76.5 mL (free water = 23.5 mL) oil: BHT, BHA, propyl ‫ الـ‬.ascorbic acid ‫ و‬aqueous: sulphites ‫الـ‬ .gallate .antimicrobial spectrum ‫الخلطة بتوسع الـ‬ Non-sucrose base. .cariogenic ‫ و‬glycogenic ‫ألن السكروز‬ C12H22O11 + H2O → 2 C6H12O6 .catalysis ‫ بيعمل‬+H ‫الـ‬ ‫ ويدعم نمو الميكروبات فبنضيف‬%50 ‫ عند‬saturated solution ‫بيعمل‬ .‫ كتير‬glycerin .inversion ‫ بس الزيادة منها تعمل‬،‫الحرارة بتعّقم‬ e.g. senna syrup. .‫ مش مشدود وال مفكوك‬cotton plug ‫والـ‬ ‫ واألحماض المركزة بتعمل‬،‫ للسكروز‬crystallization ‫الكحول العالي بيعمل‬ .hydrolysis .chemical reaction ‫ مثال للـ‬Iodotannic acid syrup x = (65 × 100) / 85 = 76.5 mL. Pharmaceutical Dosage Form I – Liquid Dosage Forms | 24 / 27",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "Rx: sucrose 127.5 g, water to 190 mL, benzoic acid 2%. Volume of preserved (85%) syrup is:",
+     "options": [
+      "160 mL",
+      "155 mL",
+      "140 mL",
+      "150 mL"
+     ],
+     "answer": 3,
+     "explanation": "150 mL 127.5 × 100 / 85 = 150 mL.",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "In the same prescription, the free water is:",
+     "options": [
+      "30 mL",
+      "35 mL",
+      "50 mL",
+      "40 mL"
+     ],
+     "answer": 3,
+     "explanation": "40 mL 190 − 150 = 40 mL.",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "In the same prescription, the amount of benzoic acid is:",
+     "options": [
+      "0.6 g",
+      "1.1 g",
+      "0.8 g",
+      "1 g"
+     ],
+     "answer": 2,
+     "explanation": "0.8 g 2% × 40 mL = 0.8 g.",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "Rx: sucrose 45 g, water to 80 mL, benzoic acid 0.3%. Volume of 85% syrup is:",
+     "options": [
+      "83.94 mL",
+      "46.94 mL",
+      "38.49 mL",
+      "52.94 mL"
+     ],
+     "answer": 3,
+     "explanation": "52.94 mL 45 × 100 / 85 = 52.94 mL.",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
+    },
+    {
+     "prompt": "In the same prescription, the free water and benzoic acid amount are:",
+     "options": [
+      "31.05 mL and 0.07 g",
+      "45.05 mL and 0.09 g",
+      "37.05 mL and 0.05 g",
+      "27.05 mL and 0.08 g"
+     ],
+     "answer": 3,
+     "explanation": "27.05 mL and 0.08 g .g 0.08 ≈ 27.05 × %0.3 ‫ و‬،27.05 ≈ 52.94 − 80",
+     "difficulty": "course",
+     "section": "Lecture 3 · Excipients (8–10) · Oral solutions · Syrups · Calculations"
     },
     {
      "prompt": "An elixir is:",
@@ -13251,7 +14252,7 @@ export default {
       "An aqueous solution for rectal use"
      ],
      "answer": 1,
-     "explanation": "The square of the average particle diameter (d²) ‫الفكرة‬",
+     "explanation": "A clear, sweetened hydroalcoholic solution for oral use",
      "difficulty": "course",
      "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
     },
@@ -13264,7 +14265,7 @@ export default {
       "Always 95%"
      ],
      "answer": 0,
-     "explanation": "A fourfold increase in sedimentation rate",
+     "explanation": "Unique to each formulation, enough to keep all components in solution",
      "difficulty": "course",
      "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
     },
@@ -13276,8 +14277,8 @@ export default {
       "Act as propellants",
       "Increase the alcohol content"
      ],
-     "answer": 3,
-     "explanation": "Controlled precipitation (chemical) or milling (physical)",
+     "answer": 0,
+     "explanation": "Enhance solubility and allow the alcohol concentration to be reduced",
      "difficulty": "course",
      "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
     },
@@ -13289,8 +14290,8 @@ export default {
       "2% v/v",
       "1% v/v"
      ],
-     "answer": 3,
-     "explanation": "Small particles dissolve and the drug recrystallizes on larger particles, increasing the average size",
+     "answer": 1,
+     "explanation": "10% v/v",
      "difficulty": "course",
      "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
     },
@@ -13303,7 +14304,7 @@ export default {
       "They are acidic"
      ],
      "answer": 2,
-     "explanation": "Hydrophilic polymers adsorbed on the drug particles",
+     "explanation": "Their sucrose concentration is lower than in syrups .syrup, sorbitol solution, saccharin sodium ‫بنستخدم‬",
      "difficulty": "course",
      "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
     },
@@ -13315,8 +14316,8 @@ export default {
       "Is insoluble in alcohol",
       "Is a viscosity enhancer"
      ],
-     "answer": 3,
-     "explanation": "Monitor changes in particle size and physical stability",
+     "answer": 1,
+     "explanation": "Is used in small quantities and is soluble in the high-alcohol vehicle .‫السكروز ذوبانه محدود في الكحول العالي‬",
      "difficulty": "course",
      "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
     },
@@ -13329,7 +14330,7 @@ export default {
       "Require two preservatives"
      ],
      "answer": 1,
-     "explanation": "Low",
+     "explanation": "Do not require a preservative",
      "difficulty": "course",
      "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
     },
@@ -13341,8 +14342,8 @@ export default {
       "They are non-volatile",
       "They are water-soluble"
      ],
-     "answer": 2,
-     "explanation": "Surface-active agents that decrease interfacial tension",
+     "answer": 0,
+     "explanation": "Alcohol dissolves flavors that are poorly soluble in water",
      "difficulty": "course",
      "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
     },
@@ -13354,8 +14355,463 @@ export default {
       "They are hygroscopic",
       "Some components are volatile"
      ],
+     "answer": 3,
+     "explanation": "Some components are volatile",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "The alcohol concentration in the USP Phenobarbital Elixir is:",
+     "options": [
+      "60% v/v",
+      "20% v/v",
+      "0.5% v/v",
+      "2% v/v"
+     ],
+     "answer": 1,
+     "explanation": "20% v/v",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "In Theophylline Elixir, citric acid is used for:",
+     "options": [
+      "Flavoring",
+      "Sweetening",
+      "pH regulation",
+      "Co-solvency"
+     ],
      "answer": 2,
-     "explanation": "Aggregate spontaneously to lower the free energy",
+     "explanation": "pH regulation",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Linctuses are:",
+     "options": [
+      "Rectal solutions",
+      "Viscous oral preparations with a high percentage of sucrose, mainly for cough",
+      "Clear hydroalcoholic solutions",
+      "Aqueous solutions for body cavities"
+     ],
+     "answer": 1,
+     "explanation": "Viscous oral preparations with a high percentage of sucrose, mainly for cough",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "A sugar-free linctus is formulated by replacing sucrose with:",
+     "options": [
+      "Alcohol",
+      "Talc",
+      "Sorbitol and a sweetening agent",
+      "Glycerin only"
+     ],
+     "answer": 2,
+     "explanation": "Sorbitol and a sweetening agent",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Mouthwashes and gargles are designed for:",
+     "options": [
+      "Treatment of infection and inflammation of the oral cavity",
+      "Cleansing of wounds",
+      "Bowel clearance",
+      "Nasal decongestion"
+     ],
+     "answer": 0,
+     "explanation": "Treatment of infection and inflammation of the oral cavity .co-solvent ‫ كـ‬alcohol ‫ وممكن‬،vehicle = water",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Alcohol used as co-solvent in mouthwashes may:",
+     "options": [
+      "Enhance the antimicrobial properties of the therapeutic agent",
+      "Reduce solubility",
+      "Increase viscosity only",
+      "Cause caries"
+     ],
+     "answer": 0,
+     "explanation": "Enhance the antimicrobial properties of the therapeutic agent .non-cariogenic sweeteners ‫بيستخدم معاها‬",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Enemas are administered:",
+     "options": [
+      "Into the nose",
+      "Orally for systemic effect",
+      "Into the ear",
+      "Rectally, to ensure clearance of the bowel"
+     ],
+     "answer": 3,
+     "explanation": "Rectally, to ensure clearance of the bowel .‫ بتزود الماء في األمعاء الغليظة أو بتلين البراز‬Osmotic laxatives",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Arachis oil retention enema is an example where:",
+     "options": [
+      "The vehicle is alcohol",
+      "The drug is a salt",
+      "The vehicle is water",
+      "The vehicle itself promotes bowel evacuation"
+     ],
+     "answer": 3,
+     "explanation": "The vehicle itself promotes bowel evacuation",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Glycerol in enemas is included as a:",
+     "options": [
+      "Propellant",
+      "Viscosity enhancer to aid retention and reduce seepage",
+      "Preservative only",
+      "Colorant"
+     ],
+     "answer": 1,
+     "explanation": "Viscosity enhancer to aid retention and reduce seepage",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Aqueous enemas usually contain salts such as phosphates to:",
+     "options": [
+      "Alter osmolality and increase fluid movement into the rectal contents",
+      "Prevent evaporation",
+      "Increase alcohol content",
+      "Mask taste"
+     ],
+     "answer": 0,
+     "explanation": "Alter osmolality and increase fluid movement into the rectal contents",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Douches are:",
+     "options": [
+      "Oral viscous solutions",
+      "Oily eye drops",
+      "Suspensions for injection",
+      "Aqueous solutions for application into body cavities for cleansing or antiseptic purposes"
+     ],
+     "answer": 3,
+     "explanation": "Aqueous solutions for application into body cavities for cleansing or antiseptic purposes",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Nasal solutions are formulated in an aqueous vehicle and not in oil because:",
+     "options": [
+      "Oil is toxic orally",
+      "They are suspensions",
+      "They need high viscosity",
+      "The buffer capacity of the nasal mucosa is low"
+     ],
+     "answer": 3,
+     "explanation": "The buffer capacity of the nasal mucosa is low",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Nasal solutions are usually formulated at:",
+     "options": [
+      "pH 1.0",
+      "Hypertonic only",
+      "pH 6.8 and isotonic with nasal secretion",
+      "pH 12"
+     ],
+     "answer": 2,
+     "explanation": "pH 6.8 and isotonic with nasal secretion",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Otic solutions are simple solutions of drugs in:",
+     "options": [
+      "Ether",
+      "Oil only",
+      "Water, glycerol, propylene glycol or alcohol/water mixtures",
+      "Sucrose"
+     ],
+     "answer": 2,
+     "explanation": "Water, glycerol, propylene glycol or alcohol/water mixtures",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Irrigation solutions are:",
+     "options": [
+      "Non-sterile alcoholic solutions",
+      "Sterile, large-volume, aqueous isotonic solutions for cleansing body cavities and wounds",
+      "Small-volume oily solutions",
+      "Viscous sugar solutions"
+     ],
+     "answer": 1,
+     "explanation": "Sterile, large-volume, aqueous isotonic solutions for cleansing body cavities and wounds",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "The film former in collodions is:",
+     "options": [
+      "Pyroxylin (nitrocellulose)",
+      "Glycerin",
+      "Talc",
+      "Sucrose"
+     ],
+     "answer": 0,
+     "explanation": "Pyroxylin (nitrocellulose) .film ‫) بيتبخر ويسيب‬alcohol/acetone ‫ أو‬alcohol/ether( solvent ‫الـ‬",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Glycerites contain medicaments in not less than:",
+     "options": [
+      "10% alcohol",
+      "90% water",
+      "5% glycerin",
+      "50% by weight of glycerin"
+     ],
+     "answer": 3,
+     "explanation": "50% by weight of glycerin .jelly-like ‫ أو‬viscous",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Glycerites are mainly used as:",
+     "options": [
+      "Rectal laxatives",
+      "A vehicle in otic drops (hygroscopic, kept in a tight container)",
+      "Nasal sprays",
+      "Oral sweeteners"
+     ],
+     "answer": 1,
+     "explanation": "A vehicle in otic drops (hygroscopic, kept in a tight container) .‫ شفاف وبيتاخد عن طريق الفم‬،Elixir = water + alcohol + sweetener .‫ ليها تركيز كحول مختلف حسب ذوبان المكونات‬formulation ‫كل‬ .‫ده مهم عشان مشكلة الكحول في األطفال‬ .v/v %40 ‫وبعض المستحضرات أكتر من‬ .antimicrobial ‫الكحول نفسه‬ .‫ومتتخزنش في حرارة عالية‬ sorbitol solution ‫ و‬co-solvent ‫ كـ‬propylene glycol 10% ‫بيستخدم‬ .60% .‫ الملتهبة‬mucous membranes ‫بتهدي الـ‬ .bulb syringe ‫ — باستخدام‬Eye, nasal, pharyngeal, vaginal actives: antibiotics, cleansing agents, wax softeners. Pharmaceutical Dosage Form I – Liquid Dosage Forms | 25 / 27",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Spirits (as pharmacopoeial preparations) are:",
+     "options": [
+      "Aqueous sugar solutions",
+      "Aqueous extracts",
+      "Alcoholic or hydroalcoholic solutions of volatile oils used mainly as flavoring agents",
+      "Oil-in-water emulsions"
+     ],
+     "answer": 2,
+     "explanation": "Alcoholic or hydroalcoholic solutions of volatile oils used mainly as flavoring agents .Peppermint spirit :‫مثال‬",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "In preparing spirits by maceration, the leaves are first macerated in:",
+     "options": [
+      "Glycerin",
+      "Acetone",
+      "Purified water, to remove unwanted water-soluble materials",
+      "Oil"
+     ],
+     "answer": 2,
+     "explanation": "Purified water, to remove unwanted watersoluble materials .volatile oil ‫ وإضافة الـ‬filtration ‫ ثم‬،‫ لفترة طويلة‬alcohol ‫وبعدين في‬",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "A disperse system consists of:",
+     "options": [
+      "Only solids",
+      "Only gases",
+      "A single homogeneous phase",
+      "At least two phases: a dispersed (internal) phase and a continuous (external) phase"
+     ],
+     "answer": 3,
+     "explanation": "At least two phases: a dispersed (internal) phase and a continuous (external) phase",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "A suspension is:",
+     "options": [
+      "A true solution",
+      "A liquid dispersed in a liquid",
+      "A finely divided solid dispersed uniformly in a liquid dispersion medium",
+      "A gas dissolved in a liquid"
+     ],
+     "answer": 2,
+     "explanation": "A finely divided solid dispersed uniformly in a liquid dispersion medium",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Coarse dispersions (suspensions and emulsions) have particle size of:",
+     "options": [
+      "1 nm – 500 nm",
+      "10 – 50 µm",
+      "Less than 1 nm",
+      "0.5 – 10 µm"
+     ],
+     "answer": 1,
+     "explanation": "10 – 50 µm",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Which is an advantage of suspensions?",
+     "options": [
+      "They are physically very stable",
+      "They are always aesthetic",
+      "They are never bulky",
+      "Suitable for poorly soluble drugs without the large solvent volume or co-solvent precipitation of solutions"
+     ],
+     "answer": 3,
+     "explanation": "Suitable for poorly soluble drugs without the large solvent volume or co-solvent precipitation of solutions .controlled delivery (IM injections) ‫ وـ‬taste masking :‫كمان‬",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Which is a disadvantage of suspensions?",
+     "options": [
+      "They cannot be given to children",
+      "They cannot mask taste",
+      "They are always sterile",
+      "They are fundamentally unstable and need formulation skill"
+     ],
+     "answer": 3,
+     "explanation": "They are fundamentally unstable and need formulation skill .bulky ‫ وبتكون‬،‫ صعب‬aesthetic suspension :‫وكمان‬",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "An ideal suspension should:",
+     "options": [
+      "Settle immediately",
+      "Contain large gritty particles",
+      "Form a hard cake",
+      "Have a sediment that is easily redispersed by gentle shaking"
+     ],
+     "answer": 3,
+     "explanation": "Have a sediment that is easily redispersed by gentle shaking",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Oxytetracycline is given as a suspension of its calcium salt because it:",
+     "options": [
+      "Hydrolyzes rapidly in aqueous solution",
+      "Is highly soluble",
+      "Is non-toxic",
+      "Is a gas"
+     ],
+     "answer": 0,
+     "explanation": "Hydrolyzes rapidly in aqueous solution",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "The shelf life of reconstituted ampicillin suspension is usually:",
+     "options": [
+      "7 days at room temperature or 14 days if refrigerated",
+      "1 hour",
+      "6 months",
+      "1 year"
+     ],
+     "answer": 0,
+     "explanation": "7 days at room temperature or 14 days if refrigerated",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Kaolin, magnesium carbonate and magnesium trisilicate in suspensions are used for:",
+     "options": [
+      "Adsorption of toxins or neutralizing excess acidity",
+      "Preservation",
+      "Chelation",
+      "Sweetening"
+     ],
+     "answer": 0,
+     "explanation": "Adsorption of toxins or neutralizing excess acidity",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Menthol and eucalyptus oil are adsorbed on light magnesium carbonate in inhalation suspensions to:",
+     "options": [
+      "Increase solubility",
+      "Sterilize the product",
+      "Increase volatility",
+      "Obtain a more prolonged release"
+     ],
+     "answer": 3,
+     "explanation": "Obtain a more prolonged release",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Calamine Lotion BP is designed to:",
+     "options": [
+      "Penetrate deep into the skin",
+      "Be taken orally",
+      "Be injected",
+      "Leave a light deposit of the active agent on the skin after evaporation of the medium"
+     ],
+     "answer": 3,
+     "explanation": "Leave a light deposit of the active agent on the skin after evaporation of the medium",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Barium sulphate suspension is used as:",
+     "options": [
+      "Vaccine adjuvant",
+      "Antacid",
+      "X-ray contrast medium for the alimentary tract",
+      "Preservative"
+     ],
+     "answer": 2,
+     "explanation": "X-ray contrast medium for the alimentary tract",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Vaccines such as diphtheria and tetanus toxoids are adsorbed on:",
+     "options": [
+      "Talc",
+      "Barium sulphate",
+      "Kaolin",
+      "Aluminium hydroxide or phosphate"
+     ],
+     "answer": 3,
+     "explanation": "Aluminium hydroxide or phosphate",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Parenteral suspensions in fixed oils (e.g. sesame oil) are used to:",
+     "options": [
+      "Control the rate of drug absorption",
+      "Increase solubility in water",
+      "Sterilize the drug",
+      "Mask taste"
+     ],
+     "answer": 0,
+     "explanation": "Control the rate of drug absorption",
+     "difficulty": "course",
+     "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
+    },
+    {
+     "prompt": "Paracetamol suspension is preferred over the elixir for children because it is:",
+     "options": [
+      "Alcoholic",
+      "More palatable",
+      "Sugar-free only",
+      "More soluble"
+     ],
+     "answer": 1,
+     "explanation": "More palatable Colloidal 1–500 nm، Fine (magmas & gels) 0.5–10 µm، Molecular .< 1 nm .low sedimentation rate، good flow، small uniform particles :‫وكمان‬ .‫ ثابت‬dosage form ‫ بيدي‬insoluble calcium salt ‫الـ‬",
      "difficulty": "course",
      "section": "Lecture 4 · Elixirs · Linctuses · Other solutions · Suspensions (intro & applications) (44"
     },
@@ -13473,6 +14929,422 @@ export default {
      ],
      "answer": 2,
      "explanation": "Aggregate spontaneously to lower the free energy",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "In Stokes' equation, increasing the viscosity of the medium:",
+     "options": [
+      "Has no effect",
+      "Increases it",
+      "Decreases the velocity of sedimentation",
+      "Makes particles heavier"
+     ],
+     "answer": 2,
+     "explanation": "Decreases the velocity of sedimentation",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Viscosity-increasing agents used in suspensions include:",
+     "options": [
+      "Methylcellulose, HPMC, acacia and tragacanth",
+      "Talc",
+      "Sucrose and glucose",
+      "Ethanol"
+     ],
+     "answer": 0,
+     "explanation": "Methylcellulose, HPMC, acacia and tragacanth",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "If the density difference between the dispersed phase and the medium is zero:",
+     "options": [
+      "The suspension becomes flocculated",
+      "The particles dissolve",
+      "No sedimentation occurs",
+      "Sedimentation is maximal"
+     ],
+     "answer": 2,
+     "explanation": "No sedimentation occurs",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "The vehicle density can rarely be increased above about:",
+     "options": [
+      "5",
+      "1.3",
+      "10",
+      "0.5"
+     ],
+     "answer": 1,
+     "explanation": "1.3 .‫ أضعاف‬4 ‫ بيبقى‬rate ‫ الـ‬،‫ اتضاعف‬diameter ‫لو الـ‬ Reducing below 10 µm needs a lot of energy → compromise. .‫ممكن يحصل بسبب تغير بسيط في درجة الحرارة‬ .solid/liquid interface ‫ وعند‬vehicle/vapour ‫ عند‬adsorption ‫بيتم‬ .dose accuracy ‫ده بيأثر على‬ v = d² (ρs − ρo) g / 18η .‫عشان كده الفرق مش ممكن يتلغي تماًما‬ Pharmaceutical Dosage Form I – Liquid Dosage Forms | 26 / 27",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Density modifiers used to reduce the density difference in suspensions include:",
+     "options": [
+      "Talc",
+      "Surfactants",
+      "Methylcellulose",
+      "Sorbitol and mannitol"
+     ],
+     "answer": 3,
+     "explanation": "Sorbitol and mannitol .viscosity ‫وممكن كمان تزود الـ‬",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "A powder of density 1.3 g/cc and d = 2.5 µm settles in water at a rate of about:",
+     "options": [
+      "0 cm/s",
+      "10 cm/s",
+      "1.02 × 10⁻¹ cm/s",
+      "1.02 × 10⁻⁴ cm/s"
+     ],
+     "answer": 3,
+     "explanation": "1.02 × 10⁻⁴ cm/s",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "A flocculated suspension shows:",
+     "options": [
+      "A cloudy supernatant",
+      "No sediment at all",
+      "Rapid sedimentation with a loose, easily redispersed sediment",
+      "Slow sedimentation with a hard cake"
+     ],
+     "answer": 2,
+     "explanation": "Rapid sedimentation with a loose, easily redispersed sediment",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "A deflocculated suspension shows:",
+     "options": [
+      "A clear supernatant quickly",
+      "Particles as loose aggregates",
+      "Rapid sedimentation, loose sediment",
+      "Slow sedimentation, but the compact sediment (cake) is difficult to redisperse"
+     ],
+     "answer": 3,
+     "explanation": "Slow sedimentation, but the compact sediment (cake) is difficult to redisperse",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Which feature belongs to a flocculated suspension?",
+     "options": [
+      "Hard cake formation",
+      "Clear supernatant with a distinct boundary from the sediment",
+      "Cloudy supernatant that stays cloudy",
+      "Particles exist as separate entities"
+     ],
+     "answer": 1,
+     "explanation": "Clear supernatant with a distinct boundary from the sediment",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "An advantage of deflocculated systems is:",
+     "options": [
+      "Clear supernatant",
+      "Easy redispersion of the cake",
+      "Slow sedimentation allowing uniform dosing and a pleasing appearance",
+      "Large sediment volume"
+     ],
+     "answer": 2,
+     "explanation": "Slow sedimentation allowing uniform dosing and a pleasing appearance",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "The sedimentation volume F is:",
+     "options": [
+      "Vo / Vu",
+      "The ratio of the ultimate sediment volume (Vu) to the total suspension volume (Vo)",
+      "The viscosity of the medium",
+      "The density ratio"
+     ],
+     "answer": 1,
+     "explanation": "The ratio of the ultimate sediment volume (Vu) to the total suspension volume (Vo)",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "The sedimentation volume of the ideal suspension is:",
+     "options": [
+      "0",
+      "10",
+      "0.2",
+      "1"
+     ],
+     "answer": 3,
+     "explanation": "",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "The degree of flocculation (β) is calculated as:",
+     "options": [
+      "F / F∞ (F of flocculated ÷ F of deflocculated system)",
+      "Vu − Vo",
+      "F × F∞",
+      "F∞ / Vo"
+     ],
+     "answer": 0,
+     "explanation": "F / F∞ (F of flocculated ÷ F of deflocculated system)",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "If F = 0.8 for a flocculated suspension and F∞ = 0.2 for the deflocculated one, β equals:",
+     "options": [
+      "1",
+      "4",
+      "0.25",
+      "0.16"
+     ],
+     "answer": 1,
+     "explanation": "",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "An F value greater than 1 means:",
+     "options": [
+      "The suspension is a solution",
+      "The suspension is deflocculated",
+      "No sedimentation occurs",
+      "The sediment volume exceeds the original volume; extra vehicle should be added to cover the sediment"
+     ],
+     "answer": 3,
+     "explanation": "The sediment volume exceeds the original volume; extra vehicle should be added to cover the sediment",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Flocculation equilibrium is a system that is:",
+     "options": [
+      "Completely sedimented",
+      "Flocculated with no sedimentation or caking",
+      "A true solution",
+      "Deflocculated with hard cake"
+     ],
+     "answer": 1,
+     "explanation": "Flocculated with no sedimentation or caking",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Controlled flocculation is achieved by:",
+     "options": [
+      "Heating",
+      "Removing the vehicle",
+      "Particle size control plus flocculating agents, with sufficient viscosity",
+      "Increasing particle size only"
+     ],
+     "answer": 2,
+     "explanation": "Particle size control plus flocculating agents, with sufficient viscosity",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "The most common categories of flocculating agents are:",
+     "options": [
+      "Alcohols, sugars and acids",
+      "Oils, waxes and gums",
+      "Dyes and flavors",
+      "Electrolytes, surfactants and polymers"
+     ],
+     "answer": 3,
+     "explanation": "Electrolytes, surfactants and polymers",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Electrolytes cause flocculation by:",
+     "options": [
+      "Increasing density",
+      "Dissolving the particles",
+      "Increasing the particle charge",
+      "Reducing the zeta potential"
+     ],
+     "answer": 3,
+     "explanation": "Reducing the zeta potential",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Which ion is a more powerful flocculating agent?",
+     "options": [
+      "Sodium",
+      "All equal",
+      "Potassium",
+      "Calcium (divalent)"
+     ],
+     "answer": 3,
+     "explanation": "Calcium (divalent)",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Ionic surfactants cause flocculation by:",
+     "options": [
+      "Neutralizing the charge on the particles",
+      "Forming gel",
+      "Increasing density",
+      "Adsorbing on several particles"
+     ],
+     "answer": 0,
+     "explanation": "Neutralizing the charge on the particles",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Nonionic surfactants flocculate suspensions because:",
+     "options": [
+      "They dissolve the particles",
+      "They increase density",
+      "They neutralize the charge",
+      "Their long structure is adsorbed onto more than one particle"
+     ],
+     "answer": 3,
+     "explanation": "Their long structure is adsorbed onto more than one particle",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Hydrophilic polymers help suspension stability by:",
+     "options": [
+      "Increasing particle size",
+      "Increasing sedimentation",
+      "Removing wetting",
+      "Forming a network and acting as protective colloids that sterically prevent adhesion"
+     ],
+     "answer": 3,
+     "explanation": "Forming a network and acting as protective colloids that sterically prevent adhesion",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Which polymer acts as a polyelectrolyte and a good flocculating agent?",
+     "options": [
+      "Methyl paraben",
+      "Sodium carboxymethylcellulose (linear)",
+      "Polyvinylpyrrolidone (coiled)",
+      "Glycerin"
+     ],
+     "answer": 1,
+     "explanation": "Sodium carboxymethylcellulose (linear) .‫ بس‬steric stability ‫ فبيعمل‬PVP coiled",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Suspended particles larger than 5 µm are:",
+     "options": [
+      "Ideal for injections",
+      "Dissolved",
+      "Gritty and unsuitable for parenteral or ophthalmic preparations",
+      "Always flocculated"
+     ],
+     "answer": 2,
+     "explanation": "Gritty and unsuitable for parenteral or ophthalmic preparations .irritation ‫ممكن يسببوا‬",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Particles larger than 25 µm may:",
+     "options": [
+      "Clog the hypodermic needle (especially acicular particles)",
+      "Prevent sedimentation",
+      "Be invisible",
+      "Improve dissolution"
+     ],
+     "answer": 0,
+     "explanation": "Clog the hypodermic needle (especially acicular particles)",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Very fine particles in a non-flocculated suspension:",
+     "options": [
+      "Form large flocs",
+      "Sediment as a hard cake",
+      "Never sediment",
+      "Dissolve"
+     ],
+     "answer": 1,
+     "explanation": "Sediment as a hard cake",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Smaller particles increase the viscosity of a concentrated suspension because they have:",
+     "options": [
+      "Higher specific surface area",
+      "Lower density",
+      "Lower solubility",
+      "Higher molecular weight"
+     ],
+     "answer": 0,
+     "explanation": "Higher specific surface area",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Using smaller particles of a poorly soluble drug improves bioavailability because of:",
+     "options": [
+      "Lower density",
+      "Lower pH",
+      "Higher viscosity",
+      "Higher specific surface area, giving faster dissolution"
+     ],
+     "answer": 3,
+     "explanation": "Higher specific surface area, giving faster dissolution",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "Crystal growth in suspensions can be prevented by:",
+     "options": [
+      "Wide particle size range",
+      "Using the metastable polymorph",
+      "Temperature fluctuations",
+      "A narrow particle size range and surfactants or polymeric colloids"
+     ],
+     "answer": 3,
+     "explanation": "A narrow particle size range and surfactants or polymeric colloids",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "In polymorphic drugs, the metastable form is:",
+     "options": [
+      "The most soluble, and it converts to the more stable, less soluble form causing crystallization",
+      "Always preferred",
+      "The most stable and least soluble",
+      "Insoluble"
+     ],
+     "answer": 0,
+     "explanation": "The most soluble, and it converts to the more stable, less soluble form causing crystallization",
+     "difficulty": "course",
+     "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
+    },
+    {
+     "prompt": "The first step in the preparation of a suspension is:",
+     "options": [
+      "Adding preservatives",
+      "Sterilization",
+      "Wetting the particle-size-reduced powder",
+      "Adding flocculating agents"
+     ],
+     "answer": 2,
+     "explanation": "Wetting the particle-size-reduced powder (2.5×10⁻⁴)²(1.3−1.0)(980) / (18×0.01). F = Vu / Vo .caking ‫ أو‬sedimentation ‫ بدون‬F = 1: flocculated .4 = 0.2 / 0.8 :‫مثال‬ .sediment ‫ أضعاف‬4 ‫ بيعمل‬flocculated ‫يعني الـ‬ .redispersion ‫ مش عالية لدرجة تصعب الـ‬viscosity ‫وكمان الـ‬ .‫ زاد‬flocculating power ‫ الـ‬،‫ زادت‬valence ‫كل ما الـ‬ .‫ نادًر ا بتستخدم بسبب السمية‬trivalent ions ‫الـ‬ .controlled flocculation ‫عشان كده بنحتاج‬ .dose uniformity ‫وكمان بيحسن‬ .the most stable polymorph ‫ استخدام‬:‫الحل‬ ‫ لو‬flocculating agents ‫ وبعدها‬،suspending agents ‫بعدها‬ .deflocculated Pharmaceutical Dosage Form I – Liquid Dosage Forms | 27 / 27",
      "difficulty": "course",
      "section": "Lecture 5 · Formulation considerations · Stokes' law · Flocculation · Crystal growth (41"
     }
