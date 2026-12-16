@@ -5,6 +5,13 @@ import {
 } from './store.js';
 import { esc, icon, ring, barChart, meter, initials, timeAgo, kindLabel, thumbStyle, greeting } from './ui.js';
 
+const SHORT = {
+  'Dosage Forms and Pharmaceutics': 'Pharmaceutics',
+  'Organic Chemistry': 'Organic',
+  'Analytical Chemistry': 'Analytical',
+};
+const shortSubject = (name) => SHORT[name] || name;
+
 const appbar = (title, opts = {}) => `
   <header class="appbar" data-appbar>
     ${opts.back ? `<button class="iconbtn" data-act="back" aria-label="Back">${icon('back')}</button>` : ''}
@@ -262,7 +269,7 @@ export function renderLibrary(v) {
       ${subjects
         .map(
           (s) =>
-            `<button class="chip" aria-pressed="${filter === s.name}" data-act="filter-subject" data-subject="${esc(s.name)}">${esc(s.name.split(' ')[0])} · ${s.lectures}</button>`,
+            `<button class="chip" aria-pressed="${filter === s.name}" data-act="filter-subject" data-subject="${esc(s.name)}">${esc(shortSubject(s.name))} · ${s.lectures}</button>`,
         )
         .join('')}
     </div>
