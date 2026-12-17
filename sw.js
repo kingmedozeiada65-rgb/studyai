@@ -1,5 +1,5 @@
 /* StudyAI service worker: cache the app shell so it opens offline. */
-const CACHE = 'studyai-v1';
+const CACHE = 'studyai-v2';
 const SHELL = [
   './', './index.html', './styles.css', './manifest.webmanifest',
   './src/main.js', './src/store.js', './src/screens.js', './src/gen.js', './src/ui.js',
@@ -18,16 +18,15 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
+  // network first, so a new build shows up on the next open; the cache is the
+  // offline fallback rather than the answer
   event.respondWith(
-    caches.match(event.request).then((cached) => {
-      if (cached) return cached;
-      return fetch(event.request)
-        .then((response) => {
-          const copy = response.clone();
-          caches.open(CACHE).then((cache) => cache.put(event.request, copy)).catch(() => {});
-          return response;
-        })
-        .catch(() => caches.match('./index.html'));
-    }),
+    fetch(event.request)
+      .then((response) => {
+        const copy = response.clone();
+        caches.open(CACHE).then((cache) => cache.put(event.request, copy)).catch(() => {});
+        return response;
+      })
+      .catch(() => caches.match(event.request).then((cached) => cached || caches.match('./index.html'))),
   );
 });

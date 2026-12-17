@@ -189,6 +189,13 @@ MANIFEST.update({
 BANKS_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "banks_parsed.json")
 
 
+# decks with no text layer that were read with tesseract
+OCR_STEMS = {
+    "Lecture 8 - Communication Skills",
+    "Lecture 9 - Communication Skills",
+}
+
+
 def course_banks():
     """The course's own MCQ booklets, parsed by tools/parse_banks.py. These are
     the course's questions with the course's answer key, so they are kept apart
@@ -435,6 +442,14 @@ def definitions(points, limit=12):
     return out
 
 
+def repeated_phrase(p):
+    """Diagram labels and duplicated slide text ("Based on the X Based on Y")
+    make nonsense cards, so they are skipped."""
+    words = re.findall(r"[a-z]+", p.lower())
+    bigrams = list(zip(words, words[1:]))
+    return len(bigrams) != len(set(bigrams))
+
+
 def build_mcqs(points, terms, seed, limit=8, counts=None):
     # a short lecture simply cannot repeat a term three times, so ask less of it
     min_count = 3 if len(points) > 40 else 2
@@ -444,7 +459,7 @@ def build_mcqs(points, terms, seed, limit=8, counts=None):
     for p in ranked:
         if len(mcqs) >= limit:
             break
-        if len(p.split()) < 5:
+        if len(p.split()) < 7 or repeated_phrase(p):
             continue
         low = p.lower()
         for t in pool:
@@ -485,6 +500,8 @@ def build_cards(points, defs, terms, limit=14, term_counts=None):
         if len(cards) >= limit:
             break
         low = p.lower()
+        if len(p.split()) < 7 or repeated_phrase(p) or re.search(r"\ba\.\s|\b[a-z]\.\s[A-Z]", p):
+            continue
         for t in sorted(terms, key=len, reverse=True):
             if not (6 <= len(t) <= 20) or t in used:
                 continue
@@ -536,7 +553,22 @@ def sparse_cards(points, limit=10):
     return out
 
 
+def displayable(p):
+    """Slide furniture (diagram label runs, duplicated text, stray "a." bullets)
+    reads as gibberish in a summary, so it never becomes a key point."""
+    if len(p.split()) < 5:
+        return False
+    if repeated_phrase(p):
+        return False
+    if re.search(r"\ba\.\s|\b[a-z]\.\s[A-Z]", p):
+        return False
+    if re.search(r"\b[A-Z]{3,}\b[\s,]+\b[A-Z]{3,}\b", p):
+        return False
+    return True
+
+
 def summarise(points, terms):
+    points = [p for p in points if displayable(p)] or points
     total = max(1, len(points))
     scored = sorted(((score(p, terms, i, total), i, p) for i, p in enumerate(points)), reverse=True)
     picked, seen = [], set()
@@ -622,8 +654,10 @@ def main():
             entry["readingMinutes"] = max(2, round(words / 160))
             # a thin revision sheet is still worth shipping: two items of any kind
             # is more use to him than an empty screen
-            if not entry["mcqs"] and not entry["cards"]:
-                entry["cards"] = sparse_cards(points)
+            if len(entry["mcqs"]) + len(entry["cards"]) < 2:
+                extra = sparse_cards(points)
+                seen = {c["front"].lower() for c in entry["cards"]}
+                entry["cards"] += [c for c in extra if c["front"].lower() not in seen]
             entry["ready"] = (len(entry["mcqs"]) + len(entry["cards"])) >= 2
         if not entry["ready"] and 4 <= len(points) < 8:
             # too little prose to generate questions from, but the sheet may
@@ -632,6 +666,8 @@ def main():
             entry["cards"] = sparse_cards(points)
             entry["readingMinutes"] = max(2, round(words / 160))
             entry["ready"] = len(entry["cards"]) >= 2
+        if stem in OCR_STEMS and entry.get("ready"):
+            entry["ocr"] = True
         hand = handwritten.get(entry["id"])
         if hand:
             entry["summary"] = hand["summary"]

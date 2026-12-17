@@ -405,7 +405,7 @@ export function renderLecture(v, id) {
         <div class="item__thumb" style="${thumbStyle(accent)}">${esc(subjectOf(lecture.subject).code)}</div>
         <div class="grow">
           <div class="item__title" style="font-size:16px">${esc(lecture.title)}</div>
-          <div class="item__sub">${esc(lecture.subject)} · ${lecture.pages} page${lecture.pages === 1 ? '' : 's'}${lecture.readingMinutes ? ` · ${lecture.readingMinutes} min read` : ''}</div>
+          <div class="item__sub">${esc(lecture.subject)} · ${lecture.pages} page${lecture.pages === 1 ? '' : 's'}${lecture.readingMinutes ? ` · ${lecture.readingMinutes} min read` : ''}${lecture.ocr ? ' · read with OCR' : ''}</div>
           ${lecture.curated ? '<span class="pill pill--green" style="margin-top:6px">Curated deck</span>' : ''}
         </div>
       </div>
