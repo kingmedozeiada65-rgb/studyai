@@ -504,6 +504,38 @@ def build_cards(points, defs, terms, limit=14, term_counts=None):
     return cards[:limit]
 
 
+def sparse_cards(points, limit=10):
+    """Deck slides are often mostly pictures, so the few "Term: value" lines a
+    file does have are the only facts in it. They still make honest recall
+    cards; nothing is invented."""
+    out, seen = [], set()
+    for p in points:
+        m = re.match(r"^([A-Z][A-Za-z '`&/-]{2,28}?)\s*[:\u2013-]\s*(.+)$", p)
+        if not m:
+            continue
+        term, body = m.group(1).strip(" ,."), m.group(2).strip()
+        if len(body.split()) < 2 or len(body) > 180 or len(term.split()) > 4:
+            continue
+        if term.lower() in STOP or term.lower() in seen or VERBISH.search(term):
+            continue
+        if re.match(r"^(page|figure|table|slide|section|chapter)\b", term, re.I):
+            continue
+        if re.match(r"^q\d+\b", term, re.I):
+            continue
+        words_in_term = re.findall(r"[a-z]+", term.lower())
+        if len(words_in_term) != len(set(words_in_term)):
+            continue
+        if "___" in body or body.endswith("?") or body.endswith(":"):
+            continue
+        if len(body.split()) < 3:
+            continue
+        seen.add(term.lower())
+        out.append({"front": term, "back": body[:300], "kind": "definition"})
+        if len(out) >= limit:
+            break
+    return out
+
+
 def summarise(points, terms):
     total = max(1, len(points))
     scored = sorted(((score(p, terms, i, total), i, p) for i, p in enumerate(points)), reverse=True)
@@ -590,7 +622,16 @@ def main():
             entry["readingMinutes"] = max(2, round(words / 160))
             # a thin revision sheet is still worth shipping: two items of any kind
             # is more use to him than an empty screen
+            if not entry["mcqs"] and not entry["cards"]:
+                entry["cards"] = sparse_cards(points)
             entry["ready"] = (len(entry["mcqs"]) + len(entry["cards"])) >= 2
+        if not entry["ready"] and 4 <= len(points) < 8:
+            # too little prose to generate questions from, but the sheet may
+            # still hold a handful of real "term: value" facts worth learning
+            entry["summary"] = {"keyPoints": points[:8], "sections": [], "revision": [], "definitions": []}
+            entry["cards"] = sparse_cards(points)
+            entry["readingMinutes"] = max(2, round(words / 160))
+            entry["ready"] = len(entry["cards"]) >= 2
         hand = handwritten.get(entry["id"])
         if hand:
             entry["summary"] = hand["summary"]
