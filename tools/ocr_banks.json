@@ -1,0 +1,466 @@
+[
+ {
+  "id": "bank-dosage-forms-surfactants-and-emulsions-quiz",
+  "subject": "Dosage Forms and Pharmaceutics",
+  "title": "Dosage Forms - Surfactants and Emulsions Quiz",
+  "sourceFile": "Dosage Forms - Surfactants and Emulsions Quiz.pdf (read with OCR)",
+  "driveId": "1ePlPAju7EFv0Rq2O5eIIjB-5eBZbdsjS",
+  "driveUrl": "https://drive.google.com/file/d/1ePlPAju7EFv0Rq2O5eIIjB-5eBZbdsjS/view",
+  "sections": [
+   {
+    "title": "Dosage Forms - Surfactants and Emulsions Quiz",
+    "count": 35
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "In the dry gum method, the water is added:",
+    "options": [
+     "Drop by drop",
+     "Only after dilution",
+     "Before the acacia",
+     "All at once"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "In an o/w emulsion, Sudan III stains:",
+    "options": [
+     "Neither phase",
+     "Both phases",
+     "The continuous phase",
+     "The droplets"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "Alginate suspending agents:",
+    "options": [
+     "Are non-ionic polymers",
+     "Are unaffected by calcium ions",
+     "Gain viscosity on boiling",
+     "Lose viscosity above about 60 °C"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "Steric stabilization occurs when adsorbed polymer layers:",
+    "options": [
+     "Make physical barrier",
+     "Dissolve in the vehicle",
+     "Bridge the particles",
+     "Neutralize the charge"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "When methylcellulose solution is heated, it:",
+    "options": [
+     "Loses viscosity permanently",
+     "Becomes more soluble",
+     "Gels, then reverts on cooling",
+     "Precipitates as the free acid"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "The zeta potential is the potential at the:",
+    "options": [
+     "Inner Stern layer",
+     "Diffusion layer",
+     "Particle surface",
+     "Centre of the particle"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "In haemodialysis, bicarbonate (deficient in blood) moves:",
+    "options": [
+     "Into plasma proteins",
+     "Not at all",
+     "From dialysate to blood",
+     "From blood to dialysate"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "Brownian motion is slowed by:",
+    "options": [
+     "Heating",
+     "Raising vehicle viscosity",
+     "Smaller particles"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "In the oriented-wedge theory, the phase in which the emulsifier is more soluble becomes:",
+    "options": [
+     "The dispersed phase",
+     "The continuous phase"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "An anionic colloid and an anionic drug are on one side of a membrane. The drug transfer faster and more complete. This is called:",
+    "options": [
+     "Donan membrane effect",
+     "Stock’s law",
+     "Tyndall effect",
+     "Brownian motion"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "Which feature is unique property of lyophilic sols?",
+    "options": [
+     "Intense Tyndall effect",
+     "Reversibility",
+     "Coagulation by small electrolyte amounts",
+     "Charge essential for stability"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "Osmotic pressure can be used to determine:",
+    "options": [
+     "Particle charge",
+     "Zeta potential",
+     "Ie",
+     "Molecular weight"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "Which excipient is found in Suspensions but not in oral solutions?",
+    "options": [
+     "Sweetener",
+     "Wetting agent",
+     "Antioxidant"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "Oil-soluble additives such as salol need:",
+    "options": [
+     "Twice the water",
+     "50 % more gum",
+     "Less gum"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "Electrodialysis speeds purification by applying:",
+    "options": [
+     "Pressure",
+     "Centrifugal force",
+     "An electric potential"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "Which change would NOT slow sedimentation (Stokes’ law)?",
+    "options": [
+     "Adding a suspending agent",
+     "Raising vehicle viscosity",
+     "Reducing particle size",
+     "Increasing the density difference"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "In the plastic film theory, the best film should:",
+    "options": [
+     "Be hydrophobic",
+     "Be hydrophullic",
+     "have affinity to both phases",
+     "Be thin and rigid"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "Which change would NOT reduce creaming?",
+    "options": [
+     "Adding hydrophilic polymer (o/w)",
+     "Increasing droplet size",
+     "Using a colloid mill",
+     "Reducing the density difference"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "An arsenous sulfide sol made with excess mesic stable because:",
+    "options": [
+     "A solvent sheath forms",
+     "HS~ ions adsorb on particles",
+     "Excess water dilutes it",
+     "As** ions adsorb on particles"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "Ostwald ripening occurs because small droplets have:",
+    "options": [
+     "Lower pressure",
+     "Higher solubility",
+     "Less surface area"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "Above the CMC, a surfactant:",
+    "options": [
+     "Forms micelles",
+     "Exists only as monomers",
+     "Raises surface tension",
+     "Precipitates"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "Multiple emulsions have limited use because they:",
+    "options": [
+     "imposable to be made",
+     "Are too stable",
+     "Need no emulsifier",
+     "May revert to the primary emulsion"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "Parabens lose activity with polysorbate 80 mainly because they:",
+    "options": [
+     "Are bound to micelles",
+     "Oxidise",
+     "Precipitate with sucrose",
+     "Hydrolyse rapidly"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "High-speed mixing is most problematic for a:",
+    "options": [
+     "Thixotropic gel",
+     "Flocculated system",
+     "Deflocculated high-solids system",
+     "Pseudoplastic system"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "An intense Tyndall effect is typical of:",
+    "options": [
+     "Lyophobic sols",
+     "True solutions",
+     "Micellar solutions",
+     "Lyophilic sols"
+    ],
+    "answer": 0,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "An o/w emulsion prepared with 80 % oil phase is most likely to:",
+    "options": [
+     "Become a suspension",
+     "Remain stable",
+     "Form a microemulsion",
+     "Invert to w/o"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "Dry powder for reconstitution is used mainly for drugs that are:",
+    "options": [
+     "Oil-soluble",
+     "Highly water-soluble",
+     "Unstable in water",
+     "Bitter taste"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "Emulsification raises free energy mainly because:",
+    "options": [
+     "Density changes",
+     "Temperature rises",
+     "Interfacial area increases",
+     "Interfacial tension rises"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "Anionic surfactants are restricted to:",
+    "options": [
+     "External use",
+     "Oral use",
+     "Intravenous use"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "Surfactants aid emulsification mainly by:",
+    "options": [
+     "Raising viscosity",
+     "Lowering interfacial tension",
+     "Raising density",
+     "Raising cohesion"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "A hydrophobic drug powder floats and forms clumps. The best first step is to:",
+    "options": [
+     "Add an antioxidant",
+     "Levigate with a wetting agent",
+     "Raise the pH",
+     "Add a preservative"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "Raising the viscosity of one phase makes it more likely to be the:",
+    "options": [
+     "Emulsifier",
+     "Internal phase",
+     "External phase",
+     "Dispersed phase"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "A primary emulsion for 15 mL of liquid paraffin (3 : 2: 1) needs:",
+    "options": [
+     "5g gum + 15 mL water",
+     "3.7/5 g gum + 7.5 mL water",
+     "75g gum +10 mL water",
+     "5g gum + 10 mL water"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "The ideal flow behaviour of an oral suspension is:",
+    "options": [
+     "Newtonian",
+     "Dilatant",
+     "Pseudoplastic with rapid recovery",
+     "Plastic with no recovery"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   },
+   {
+    "prompt": "Surfactants with HLB 3-6 mainly form:",
+    "options": [
+     "o/w emulsions",
+     "True solutions",
+     "w/o emulsions"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "difficulty": "course",
+    "section": "Dosage Forms - Surfactants and Emulsions Quiz"
+   }
+  ],
+  "droppedWithoutAnswer": 0,
+  "ocr": true
+ }
+]

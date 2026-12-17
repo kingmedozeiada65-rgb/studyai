@@ -352,7 +352,7 @@ function renderBank(v, lecture) {
           <span class="typechip typechip--banks" style="margin-top:6px">Course questions</span>
         </div>
       </div>
-      <p class="small" style="margin-top:12px">These are your course's own questions with the course's answer key, not generated ones. ${lecture.mcqs.length} questions${sections.length ? ' in ' + sections.length + ' sections' : ''}.</p>
+      <p class="small" style="margin-top:12px">These are your course's own questions with the course's answer key, not generated ones. ${lecture.mcqs.length} questions${sections.length > 1 ? ' in ' + sections.length + ' sections' : ''}.</p>
       <div class="row" style="margin-top:14px;gap:8px">
         <button class="btn btn--block" data-act="start-quiz" data-id="${esc(lecture.id)}">${icon('quiz', 'ic ic--sm')} Practise 8 random</button>
       </div>
@@ -387,7 +387,13 @@ export function renderLecture(v, id) {
   const lecture = lectureById(id);
   if (!lecture) return `${appbar('Not found', { back: true })}<main class="screen"><p class="body">That lecture is no longer in your library.</p></main>`;
   if (lecture.category === 'banks') return renderBank(v, lecture);
-  const tab = v.tab || 'summary';
+  const hasSummary = Boolean(lecture.summary && lecture.summary.keyPoints.length);
+  const hasMcqs = Boolean(lecture.mcqs && lecture.mcqs.length);
+  const hasCards = Boolean(lecture.cards && lecture.cards.length);
+  let tab = v.tab || 'summary';
+  if ((tab === 'summary' && !hasSummary) || (tab === 'mcqs' && !hasMcqs) || (tab === 'cards' && !hasCards)) {
+    tab = hasSummary ? 'summary' : hasMcqs ? 'mcqs' : hasCards ? 'cards' : 'notes';
+  }
   const accent = subjectOf(lecture.subject).accent;
   const deck = deckStats(lecture);
   const quiz = quizStats(lecture.id);
@@ -413,7 +419,13 @@ export function renderLecture(v, id) {
            <a class="btn btn--ghost btn--block btn--sm" style="margin-top:10px" href="${esc(lecture.driveUrl)}" target="_blank" rel="noopener">${icon('doc', 'ic ic--sm')} Open in Drive</a>`}
     </div>
     <div class="tabs" style="margin-bottom:18px">
-      ${[['summary', 'Summary'], ['mcqs', 'MCQs'], ['cards', 'Cards'], ['notes', 'Notes']]
+      ${[
+        ['summary', 'Summary', Boolean(lecture.summary && lecture.summary.keyPoints.length)],
+        ['mcqs', 'MCQs', Boolean(lecture.mcqs && lecture.mcqs.length)],
+        ['cards', 'Cards', Boolean(lecture.cards && lecture.cards.length)],
+        ['notes', 'Notes', true],
+      ]
+        .filter(([, , on]) => on)
         .map(([key, label]) => `<button data-act="tab" data-tab="${key}" aria-pressed="${tab === key}">${label}</button>`)
         .join('')}
     </div>

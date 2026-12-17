@@ -161,6 +161,27 @@ MANIFEST = {
     'Tutorial 9 - SW': ('Scientific Writing & communication Skills', 'Scientific Writing - Tutorial 9', 'practical', '1aWrdWM-XCbIsQ5sZmic8YkYBgaydI6EI'),
 }
 
+# Added after the coverage audit: files that were genuinely missing from the app.
+MANIFEST.update({
+    "Lab 1 - Mentha & Thyme": ("Pharmacognosy-II", "Pharmacognosy-II - Lab 1 - Mentha and Thyme", "practical", "1-pA-VukdhO4FYsoD1kBo0AqTn3Bvhpbm"),
+    "Lab 2 - Hyoscyamus & Vinca": ("Pharmacognosy-II", "Pharmacognosy-II - Lab 2 - Hyoscyamus and Vinca", "practical", "1TXTMxSwR6rwDz-y6HtGdu220BRk2jm_K"),
+    "Lab 3 - Cinchona Bark": ("Pharmacognosy-II", "Pharmacognosy-II - Lab 3 - Cinchona Bark", "practical", "1CXibuLKwVcgpIEsZZTUWTvjUlEoydr-I"),
+    "Lab 4 - Cinnamon & Cassia": ("Pharmacognosy-II", "Pharmacognosy-II - Lab 4 - Cinnamon and Cassia", "practical", "1wy_UQ1uH9e5sCEgp4sN95sR7cs-WMVOn"),
+    "Lab 5 - Quassia & Galls": ("Pharmacognosy-II", "Pharmacognosy-II - Lab 5 - Quassia and Galls", "practical", "1LVj5gmDZ4dZV4_eVWWTrZvTGC27iREsR"),
+    "Lab 6": ("Pharmacognosy-II", "Pharmacognosy-II - Lab 6", "practical", "1PEwwW-EGrVKY9jUDfnx9OCYOKRCQqvd-"),
+    "Lab 7 - Ginger": ("Pharmacognosy-II", "Pharmacognosy-II - Lab 7 - Ginger", "practical", "1eMvmpNzwIxrmJHU2JMtoP3Q_1fifU_-0"),
+    "Lab 8 - Unorganized Drugs": ("Pharmacognosy-II", "Pharmacognosy-II - Lab 8 - Unorganized Drugs", "practical", "1qhBES7NjMXcaYkNQVnbifT-ZZK3bZ4BD"),
+    "Practical sheet revision": ("Pharmacognosy-II", "Pharmacognosy-II - Practical Sheet Revision (Full)", "practical", "1qnRZI8_e_mHKj1khjjZCZ9KkRzGnz4Ps"),
+    "Herbs Flashcards": ("Pharmacognosy-II", "Pharmacognosy-II - Herbs Flashcards", "cards", "1fykQOUgFGJpDIQ8eslVnDLjn8Cnhq0nU"),
+    "Herbs Essay & Short Answers": ("Pharmacognosy-II", "Pharmacognosy-II - Herbs Essay and Short Answers", "quiz", "1RnP7v1sgyoOEJnXlr7v0PbrGB8S8Iz8p"),
+    "Lab 1 - Examination of the pulse": ("Physiology & Pathophysiology", "Physiology - Lab 1 - Examination of the Pulse", "practical", "1fXIHNQJIXY2rodIod7Y-XWVV44W_fkUQ"),
+    "Lab 2 - Measurement of Arterial Blood Pressure": ("Physiology & Pathophysiology", "Physiology - Lab 2 - Arterial Blood Pressure", "practical", "1kx_Fh3RBPjXUdx0UzLUCqG4Hw-FFmF4c"),
+    "Lab 3 - Spirometer": ("Physiology & Pathophysiology", "Physiology - Lab 3 - Spirometer", "practical", "1pGFQvpv1Bj1KYFXrmKAmXRPArom2iHyZ"),
+    "Study Guide Physiology": ("Physiology & Pathophysiology", "Physiology - Study Guide", "sheet", "16b0nkyWbYttSB1bvitWH5Jl2YyWraiRT"),
+    "Quiz 1 Physiology": ("Physiology & Pathophysiology", "Physiology - Quiz 1", "quiz", "1-XgOBN5Wss5X0V7Y5nEoRTEvwt0s90Mx"),
+})
+
+
 
 
 
@@ -509,7 +530,7 @@ def main():
     text_dir = sys.argv[1] if len(sys.argv) > 1 else "/tmp/raw"
     subjects, lectures = {}, []
     handwritten = handwritten_sets()
-    seen_signatures = set()
+    seen_signatures = {}
     for stem, (subject, title, kind, drive_id) in MANIFEST.items():
         path = os.path.join(text_dir, stem + ".txt")
         if not os.path.exists(path):
@@ -547,10 +568,17 @@ def main():
         # long enough to tell two lectures apart, short enough to catch the same
         # document uploaded twice under different names
         signature = re.sub(r"\s+", " ", " ".join(points[2:20]).lower())[:800]
-        if signature and signature in seen_signatures:
-            continue
+        entry["_stem"] = stem
         if signature:
-            seen_signatures.add(signature)
+            owner = seen_signatures.get(signature)
+            if owner is not None:
+                # the solved copy carries the questions and the answers, so when
+                # the two versions match it is the one worth keeping
+                if "solved" in stem.lower() and "solved" not in owner.lower():
+                    lectures = [l for l in lectures if l.get("_stem") != owner]
+                else:
+                    continue
+            seen_signatures[signature] = stem
         if entry["ready"]:
             counts = term_counts(points)
             terms = terms_from(points)
@@ -560,7 +588,9 @@ def main():
             entry["mcqs"] = build_mcqs(points, terms, seed=abs(hash(stem)) % 9973, counts=counts)
             entry["cards"] = build_cards(points, defs, terms, term_counts=counts)
             entry["readingMinutes"] = max(2, round(words / 160))
-            entry["ready"] = len(entry["mcqs"]) >= 4 and (len(entry["cards"]) >= 4 or len(entry["mcqs"]) >= 6)
+            # a thin revision sheet is still worth shipping: two items of any kind
+            # is more use to him than an empty screen
+            entry["ready"] = (len(entry["mcqs"]) + len(entry["cards"])) >= 2
         hand = handwritten.get(entry["id"])
         if hand:
             entry["summary"] = hand["summary"]
@@ -570,9 +600,6 @@ def main():
             entry["ready"] = True
             entry["curated"] = True
         lectures.append(entry)
-        s = subjects.setdefault(subject, {"name": subject, "code": SUBJECT_META[subject]["code"], "accent": SUBJECT_META[subject]["accent"], "lectures": 0, "ready": 0})
-        s["lectures"] += 1
-        s["ready"] += 1 if entry["ready"] else 0
 
     for bank in course_banks():
         subject = bank["subject"]
@@ -600,6 +627,20 @@ def main():
             "cards": [],
             "summary": {"keyPoints": [], "sections": [], "revision": [], "definitions": []},
         })
+
+    # a bank read with OCR replaces the scanned file it came from
+    bank_drive_ids = {e["driveId"] for e in lectures if e.get("category") == "banks" and e.get("driveId")}
+    lectures = [e for e in lectures if not (e.get("category") != "banks" and e.get("driveId") in bank_drive_ids)]
+    for entry in lectures:
+        entry.pop("_stem", None)
+    for s_ in subjects.values():
+        s_["lectures"] = 0
+        s_["ready"] = 0
+    for entry in lectures:
+        meta = SUBJECT_META.get(entry["subject"], {"code": "GEN", "accent": "#8175E8"})
+        s_ = subjects.setdefault(entry["subject"], {"name": entry["subject"], "code": meta["code"], "accent": meta["accent"], "lectures": 0, "ready": 0})
+        s_["lectures"] += 1
+        s_["ready"] += 1 if entry["ready"] else 0
 
     payload = {
         "generatedAt": "2026-12-16",

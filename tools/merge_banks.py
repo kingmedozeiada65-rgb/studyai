@@ -7,6 +7,7 @@ answer would be a broken quiz item, so it is dropped rather than guessed.
 Usage: python3 tools/merge_banks.py <parsed.json> <drive_inventory.json>
 """
 import json
+import os
 import re
 import sys
 
@@ -69,6 +70,12 @@ def main():
             "questions": questions,
             "droppedWithoutAnswer": dropped,
         })
+    # banks recovered by OCR keep the same shape, so they merge the same way
+    ocr_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ocr_banks.json")
+    if os.path.exists(ocr_path):
+        with open(ocr_path, encoding="utf-8") as fh:
+            out.extend(json.load(fh))
+
     json.dump(out, sys.stdout, ensure_ascii=False, indent=1)
 
 
